@@ -127,10 +127,36 @@
     "lastScanAt": "2026-11-13T04:03:17.255Z"
   },
   "app-diagrams-net": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:06:22.295Z",
-    "lastTitle": "draw.io",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-11-29T06:07:36.120Z",
+        "lastSeenAt": "2026-11-29T06:07:36.120Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1795932451120.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1795932451120.png"
+        ]
+      },
+      {
+        "code": "title_changed",
+        "severity": "medium",
+        "evidence": "\"draw.io\" → \"Flowchart Maker & Online Diagram Software\"",
+        "firstSeenAt": "2026-11-29T06:07:36.120Z",
+        "lastSeenAt": "2026-11-29T06:07:36.120Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1795932451120.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1795932451120.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-11-29T06:07:36.120Z",
+    "lastTitle": "Flowchart Maker & Online Diagram Software",
     "lastSignals": [
+      "surface_lost",
       "title_changed"
     ],
     "lastDeepEvalAt": "2026-11-20T02:38:26.460Z",
@@ -702,7 +728,7 @@
   },
   "contadordepalabras-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:12.649Z",
+    "lastScanAt": "2026-11-29T06:06:31.245Z",
     "lastTitle": "Contador de palabras, contador de caracteres",
     "lastSignals": []
   },
@@ -862,13 +888,13 @@
   },
   "csv-safecheck-pages-dev": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:01.449Z",
+    "lastScanAt": "2026-11-29T06:05:36.538Z",
     "lastTitle": "CSV SafeCheck — Shopify product CSV preflight",
     "lastSignals": []
   },
   "csvjson-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:08:43.879Z",
+    "lastScanAt": "2026-11-29T06:09:39.870Z",
     "lastTitle": "CSV to JSON Converter — CSVJSON",
     "lastSignals": []
   },
@@ -952,7 +978,7 @@
   },
   "decode-base64-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-18T06:10:55.840Z",
+    "lastScanAt": "2026-11-29T06:03:26.001Z",
     "lastTitle": "Base64 Decode & Encode Online | Decode-Base64.com",
     "lastSignals": []
   },
@@ -987,7 +1013,7 @@
   },
   "diagrflow-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-18T06:11:39.508Z",
+    "lastScanAt": "2026-11-29T06:04:00.853Z",
     "lastTitle": "Create a PRISMA 2020 flow diagram — Diagrflow",
     "lastSignals": []
   },
@@ -1168,7 +1194,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:07:50.948Z",
+    "lastScanAt": "2026-11-29T06:08:59.141Z",
     "lastTitle": "AI Excel Editor Online — Edit XLSX with AI | ExcelCraft",
     "lastSignals": []
   },
@@ -1359,7 +1385,7 @@
   },
   "flukeout-github-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T02:39:23.327Z",
+    "lastScanAt": "2026-11-29T06:04:25.726Z",
     "lastTitle": "CSS Diner - Where we feast on CSS Selectors!",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-19T02:39:23.327Z",
@@ -1378,13 +1404,13 @@
   },
   "focus2grow-app-dealcove": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:08:26.587Z",
+    "lastScanAt": "2026-11-29T06:09:25.813Z",
     "lastTitle": "Einfaches CRM für kleine Unternehmen · Dealcove",
     "lastSignals": []
   },
   "fomrix-com-stl-viewer": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-18T06:11:12.737Z",
+    "lastScanAt": "2026-11-29T06:03:41.252Z",
     "lastTitle": "在线 STL 查看器，检查 3D 打印模型 | Fomrix",
     "lastSignals": []
   },
@@ -1397,7 +1423,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:07:37.899Z",
+    "lastScanAt": "2026-11-29T06:08:44.842Z",
     "lastTitle": "PNG Text Generator — Transparent Background Text | Fontique",
     "lastSignals": []
   },
@@ -1416,7 +1442,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:07:10.965Z",
+    "lastScanAt": "2026-11-29T06:08:21.804Z",
     "lastTitle": "Football Legends DB | Football History & Legends",
     "lastSignals": []
   },
@@ -1565,13 +1591,13 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:07:03.785Z",
+    "lastScanAt": "2026-11-29T06:08:13.878Z",
     "lastTitle": "SpellGenie — Free Spelling Test Maker with Audio",
     "lastSignals": []
   },
   "getwaves-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:03:34.616Z",
+    "lastScanAt": "2026-11-29T06:05:08.737Z",
     "lastTitle": "Get Waves – Create SVG waves for your next design",
     "lastSignals": []
   },
@@ -1864,7 +1890,7 @@
   },
   "imagecompressortokb-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:03:10.096Z",
+    "lastScanAt": "2026-11-29T06:04:34.993Z",
     "lastTitle": "Image Compressor to KB - Compress to a Target File Size",
     "lastSignals": []
   },
@@ -2207,7 +2233,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:06:56.948Z",
+    "lastScanAt": "2026-11-29T06:08:08.122Z",
     "lastTitle": "Crochet Pattern Generator — Photo to Chart, Free | Looprel",
     "lastSignals": []
   },
@@ -2399,11 +2425,24 @@
     "lastSignals": []
   },
   "mermaid-live": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-19T02:38:28.938Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-11-29T06:04:20.969Z",
+        "lastSeenAt": "2026-11-29T06:04:20.969Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mermaid-live-intent-1795932254891.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mermaid-live-outcome-1795932254891.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-11-29T06:04:20.969Z",
     "lastTitle": "Online FlowChart & Diagrams Editor - Mermaid Live Editor",
     "lastSignals": [
-      "probe_failed"
+      "surface_lost"
     ],
     "lastDeepEvalAt": "2026-11-19T02:38:28.938Z",
     "lastResolution": {
@@ -2592,7 +2631,7 @@
   },
   "nawtch-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:03:48.680Z",
+    "lastScanAt": "2026-11-29T06:05:25.084Z",
     "lastTitle": "Nawtch — Free Calorie & Macro Tracker, No Account Needed",
     "lastSignals": []
   },
@@ -2623,7 +2662,7 @@
   },
   "next-tools-dev": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:20.303Z",
+    "lastScanAt": "2026-11-29T06:05:52.920Z",
     "lastTitle": "Next-Tools - 开发者在线工具箱",
     "lastSignals": []
   },
@@ -2743,7 +2782,7 @@
   },
   "online-tone-generator-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:37.683Z",
+    "lastScanAt": "2026-11-29T06:06:53.769Z",
     "lastTitle": "Online Tone Generator — Sine, Square, Triangle, Sawtooth (20Hz–20kHz)",
     "lastSignals": []
   },
@@ -3157,15 +3196,15 @@
         "severity": "medium",
         "evidence": "No inputs, canvas, or buttons detected on the landing page",
         "firstSeenAt": "2026-11-19T06:06:29.545Z",
-        "lastSeenAt": "2026-11-19T06:06:29.545Z",
-        "seenCount": 1,
+        "lastSeenAt": "2026-11-29T06:07:44.554Z",
+        "seenCount": 2,
         "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-privacytests-org-intent-1795068382418.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-privacytests-org-outcome-1795068382418.png"
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-privacytests-org-intent-1795932456253.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-privacytests-org-outcome-1795932456253.png"
         ]
       }
     ],
-    "lastScanAt": "2026-11-19T06:06:29.545Z",
+    "lastScanAt": "2026-11-29T06:07:44.554Z",
     "lastTitle": "What are the best private browsers in 2026?",
     "lastSignals": [
       "surface_lost"
@@ -3224,11 +3263,21 @@
     "lastSignals": []
   },
   "ps-keepmot-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:06:10.463Z",
+    "openAnomalies": [
+      {
+        "code": "probe_failed",
+        "severity": "medium",
+        "evidence": "Rolling probe produced no inspection result",
+        "firstSeenAt": "2026-11-29T06:07:30.971Z",
+        "lastSeenAt": "2026-11-29T06:07:30.971Z",
+        "seenCount": 1,
+        "evidencePaths": []
+      }
+    ],
+    "lastScanAt": "2026-11-29T06:07:30.971Z",
     "lastTitle": "免费在线拼图工具_免登录无水印_高清图片拼接网站",
     "lastSignals": [
-      "surface_lost"
+      "probe_failed"
     ],
     "lastDeepEvalAt": "2026-11-20T02:36:54.473Z",
     "lastResolution": {
@@ -3289,7 +3338,7 @@
   },
   "qrcode-monkey-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:29.465Z",
+    "lastScanAt": "2026-11-29T06:06:47.860Z",
     "lastTitle": "QRCode Monkey - The free QR Code Generator to create custom QR Codes with Logo",
     "lastSignals": []
   },
@@ -3710,13 +3759,26 @@
   },
   "sirenmix-com-tools": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-18T06:11:45.604Z",
-    "lastTitle": "Free Online Audio Tools: BPM Changer, Key Shifter & Spectrum Analyzer | SirenMix",
+    "lastScanAt": "2026-11-29T06:04:06.144Z",
+    "lastTitle": "Free Audio Tools: BPM, Key Shifter & Spectrum | SirenMix",
     "lastSignals": []
   },
   "siteage-org": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-19T02:36:05.957Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-11-29T06:04:14.767Z",
+        "lastSeenAt": "2026-11-29T06:04:14.767Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-siteage-org-intent-1795932246285.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-siteage-org-outcome-1795932246285.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-11-29T06:04:14.767Z",
     "lastTitle": "Website Age Certification | SiteAge.org",
     "lastSignals": [
       "surface_lost"
@@ -3791,7 +3853,7 @@
   },
   "speed-cloudflare-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:51.704Z",
+    "lastScanAt": "2026-11-29T06:07:05.302Z",
     "lastTitle": "Internet Speed Test - Measure Network Performance | Cloudflare",
     "lastSignals": []
   },
@@ -3887,7 +3949,7 @@
   },
   "studycalcpro-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:57.450Z",
+    "lastScanAt": "2026-11-29T06:07:12.110Z",
     "lastTitle": "StudyTools — Free Online Calculators &amp; Study Tools for Students",
     "lastSignals": []
   },
@@ -3930,7 +3992,7 @@
   },
   "syncwhen-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-18T06:11:26.074Z",
+    "lastScanAt": "2026-11-29T06:03:50.984Z",
     "lastTitle": "SyncWhen - Free Scheduling Poll",
     "lastSignals": []
   },
@@ -3974,7 +4036,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:08:00.399Z",
+    "lastScanAt": "2026-11-29T06:09:06.420Z",
     "lastTitle": "US Import Duty Stack & Landed Cost Calculator 2026",
     "lastSignals": []
   },
@@ -4023,7 +4085,7 @@
   },
   "temp-mail-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:03:28.475Z",
+    "lastScanAt": "2026-11-29T06:04:56.752Z",
     "lastTitle": "Temp Mail - Disposable Temporary Email",
     "lastSignals": []
   },
@@ -4042,7 +4104,7 @@
   },
   "textbench-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:31.801Z",
+    "lastScanAt": "2026-11-29T06:06:04.710Z",
     "lastTitle": "Textbench — 63 text tools, one page, nothing uploaded.",
     "lastSignals": []
   },
@@ -4054,7 +4116,7 @@
   },
   "textlogo-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:09:00.711Z",
+    "lastScanAt": "2026-11-29T06:09:53.439Z",
     "lastTitle": "TextLogo: Free Text Logo Maker, Download PNG & SVG",
     "lastSignals": []
   },
@@ -4107,7 +4169,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:07:22.880Z",
+    "lastScanAt": "2026-11-29T06:08:32.743Z",
     "lastTitle": "AI Coding Handover Template for a New Chat | thredly",
     "lastSignals": []
   },
@@ -4130,8 +4192,8 @@
   },
   "time-is": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:44.432Z",
-    "lastTitle": "Time.is 01:05",
+    "lastScanAt": "2026-11-29T06:06:59.757Z",
+    "lastTitle": "Time.is 14:06",
     "lastSignals": []
   },
   "timelinevisualizer-org": {
@@ -4381,7 +4443,7 @@
   },
   "untrackedtools-com-en": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:03:17.397Z",
+    "lastScanAt": "2026-11-29T06:04:41.500Z",
     "lastTitle": "Free Online Tools - No Signup | UnTrackedTools",
     "lastSignals": []
   },
@@ -4464,7 +4526,7 @@
   },
   "visualgo-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:09.218Z",
+    "lastScanAt": "2026-11-29T06:05:43.000Z",
     "lastTitle": "visualising data structures and algorithms through animation - VisuAlgo",
     "lastSignals": []
   },
@@ -4835,7 +4897,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:08:19.048Z",
+    "lastScanAt": "2026-11-29T06:09:19.253Z",
     "lastTitle": "Free LinkedIn CSV Checker · OutreachGenie",
     "lastSignals": []
   },
@@ -4893,7 +4955,7 @@
   },
   "www-slabcalc-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:58.562Z",
+    "lastScanAt": "2026-11-29T06:06:18.608Z",
     "lastTitle": "Concrete Calculator — Cubic Yards, Bags & Weight | SlabCalc",
     "lastSignals": []
   },
@@ -4982,7 +5044,7 @@
   },
   "www-yhile-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:04:25.995Z",
+    "lastScanAt": "2026-11-29T06:05:59.573Z",
     "lastTitle": "yhile.com — Free Online Tools, APIs and AI Models",
     "lastSignals": []
   },
@@ -5054,7 +5116,7 @@
   },
   "z-ai": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-19T06:05:05.749Z",
+    "lastScanAt": "2026-11-29T06:06:24.870Z",
     "lastTitle": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
     "lastSignals": []
   },
