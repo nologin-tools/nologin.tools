@@ -144,29 +144,19 @@
     }
   },
   "archive-ph": {
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-11-14T06:25:11.504Z",
-        "lastSeenAt": "2026-11-24T06:19:11.205Z",
-        "seenCount": 2,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-24T06:19:11.205Z",
     "lastTitle": "archive.ph",
     "lastSignals": [
       "probe_failed"
     ],
-    "lastDeepEvalAt": "2026-10-31T02:44:17.756Z",
+    "lastDeepEvalAt": "2026-11-29T02:36:16.229Z",
     "lastResolution": {
       "outcome": "cleared",
-      "note": "Verified Cloudflare captcha challenge can be passed, historical snapshot index search executes without login.",
-      "at": "2026-10-31T02:44:17.756Z",
+      "note": "Verified archive.ph loads without login; searched example.com and received 1711 archived URL matches.",
+      "at": "2026-11-29T02:36:16.229Z",
       "closed": [
-        "surface_lost"
+        "probe_failed"
       ]
     }
   },
@@ -1132,6 +1122,17 @@
     "lastSignals": [
       "surface_lost"
     ]
+  },
+  "estimateyourpour-com": {
+    "lastDeepEvalAt": "2026-11-29T02:40:05.638Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-11-29T02:40:05.638Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-29T02:40:05.638Z"
   },
   "everytool4u-com": {
     "lastDeepEvalAt": "2026-11-05T03:39:24.541Z",
@@ -2109,32 +2110,20 @@
     "lastScanAt": "2026-11-17T02:49:50.089Z"
   },
   "kuakua-app": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Kuakua夸夸 - 用简单心理学与AI工具带来幸福、激发内在力量 | 成为更好的自己\" → \"Boost Happiness & Well-Being with AI Psychology Tools\"",
-        "firstSeenAt": "2026-11-09T06:28:22.311Z",
-        "lastSeenAt": "2026-11-09T06:28:22.311Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-kuakua-app-intent-1794205693119.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-kuakua-app-outcome-1794205693119.png"
-        ]
-      },
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-11-18T06:07:52.616Z",
-        "lastSeenAt": "2026-11-18T06:07:52.616Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-28T06:08:41.880Z",
     "lastTitle": "Boost Happiness & Well-Being with AI Psychology Tools",
-    "lastSignals": []
+    "lastSignals": [],
+    "lastDeepEvalAt": "2026-11-29T02:34:48.892Z",
+    "lastResolution": {
+      "outcome": "cleared",
+      "note": "Verified no login required; title changed to English (Boost Happiness & Well-Being with AI Psychology Tools); still displays heavy ad gating (Google Funding Choices rewarded ad modal) and 59 ad/analytics payloads matching existing emergency-only (61) tier.",
+      "at": "2026-11-29T02:34:48.892Z",
+      "closed": [
+        "title_changed",
+        "probe_failed"
+      ]
+    }
   },
   "lab-haoming-luo-com-morph": {
     "lastDeepEvalAt": "2026-11-25T02:48:07.164Z",
@@ -4345,39 +4334,17 @@
     "lastSignals": []
   },
   "u2c-app": {
-    "lastDeepEvalAt": "2026-10-29T03:19:07.008Z",
+    "lastDeepEvalAt": "2026-11-29T02:37:55.189Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
-      "at": "2026-10-29T03:19:07.008Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified u2c.app passes Cloudflare/loads cleanly without login; Weight conversion 42.5 kg -> 93.69646143 lb executed live in browser with 0 egress payloads.",
+      "at": "2026-11-29T02:37:55.189Z",
+      "closed": [
+        "surface_lost",
+        "title_changed"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-16T06:16:38.497Z",
-        "lastSeenAt": "2026-11-26T06:12:16.629Z",
-        "seenCount": 2,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-intent-1795673530266.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-outcome-1795673530266.png"
-        ]
-      },
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"U2C.app - Free Online Unit Converter\" → \"请稍候…\"",
-        "firstSeenAt": "2026-11-16T06:16:38.497Z",
-        "lastSeenAt": "2026-11-16T06:16:38.497Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-intent-1794809789838.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-outcome-1794809789838.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-26T06:12:16.629Z",
     "lastTitle": "请稍候…",
     "lastSignals": [
@@ -4519,6 +4486,17 @@
     "lastScanAt": "2026-11-24T06:28:35.887Z",
     "lastTitle": "Visual Timer – Free Online Countdown Timer for Kids & Classrooms",
     "lastSignals": []
+  },
+  "vocalheirloom-com-memory-extract-memory-extractor-html": {
+    "lastDeepEvalAt": "2026-11-29T02:46:26.615Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-11-29T02:46:26.615Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-29T02:46:26.615Z"
   },
   "vocalremover-org": {
     "openAnomalies": [],

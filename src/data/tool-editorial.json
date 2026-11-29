@@ -84320,5 +84320,107 @@
       "testedAt": "2026-11",
       "contentUpdatedAt": "2026-11-28T03:11:10.286Z"
     }
+  },
+  "estimateyourpour-com": {
+    "en": {
+      "bestFor": "Contractors and DIY builders estimating concrete volume, premix bag counts, and vehicle pickup trips across slabs, footings, piers, and steps.",
+      "pros": [
+        "Updates an interactive axonometric SVG schematic and volume readout in real time across Slab, Footing, Piers, and Steps modes",
+        "Calculates premix bag counts by weight preset (80 lb) and pickup trip limits from entered vehicle payload with zero login"
+      ],
+      "cons": [
+        "Lacks a one-click PDF, CSV, or printable material sheet export for jobsite sharing"
+      ],
+      "privacyVerdict": "Calculations run directly in the browser without uploading dimension inputs, while 6 telemetry beacons to Cloudflare RUM (/cdn-cgi/rum) and in.pvuv.ai/in were observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated live SVG schematic and numeric inputs for a 20x10x4 in slab (2.72 yd3 / 123 bags) and 1500 lb payload (7 trips); measured 213 ms max main-thread task, 0.01 CLS, and 6 analytics payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-29T02:40:05.607Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录估算现浇板、条形基础、桩柱与台阶混凝土方量、预拌袋数及车辆分趟运力的施工与 DIY 用户。",
+      "pros": [
+        "支持 Slab、Footing、Piers、Steps 四种结构模式，输入尺寸后实时更新轴测 SVG 示意图与立方码/立方米结果",
+        "内置 80 lb 袋装规格预设、损耗百分比与车载上限分趟计算，全程无需登录"
+      ],
+      "cons": [
+        "缺少一键导出 PDF、CSV 或打印材料清单的功能"
+      ],
+      "privacyVerdict": "体积与袋数计算在浏览器本地即时完成，未向后端上传尺寸输入；测试期间观测到 6 次发往 /cdn-cgi/rum 与 in.pvuv.ai/in 的访问遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测 20x10x4 英寸平板（输出 2.72 yd³、123 袋）及 1500 lb 车载上限（7 趟），切换 Steps 与 Laser 主题下 CLS 为 0.01。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-29T02:40:05.608Z"
+    }
+  },
+  "vocalheirloom-com-memory-extract-memory-extractor-html": {
+    "en": {
+      "bestFor": "Users extracting spoken-word or memory audio clips from MP4/MOV family videos into a merged MP3 file directly in the browser without uploading files.",
+      "pros": [
+        "Renders an interactive audio waveform timeline immediately after loading a local MP4 video and supports multi-clip Start Capture / Stop & Save Memory selection",
+        "Exports captured segments into a verified 43,820-byte ID3v2.4 MP3 (44.1 kHz) without login or watermarks"
+      ],
+      "cons": [
+        "Only supports MP3 output and requires playing through the selected segment in real time rather than instant range trimming",
+        "Displays a cookie consent banner for traffic analytics in the bottom-right corner"
+      ],
+      "privacyVerdict": "No outgoing payload-bearing requests were observed during video selection, waveform rendering, clip capture, or MP3 export (0 payloads); bounded capture alone does not verify behavior if the optional analytics cookie banner is accepted.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded a 6-second MP4 fixture, captured a 0:05 clip on the waveform timeline, and exported a 43,820-byte MPEG Layer III (ID3 v2.4.0, 56 kbps, 44.1 kHz) MP3 artifact with 96 ms max task, 0.01 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-29T02:46:26.590Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、在不上传原视频的前提下从 MP4/MOV 家庭视频中截取语音片段并导出为单个 MP3 文件的用户。",
+      "pros": [
+        "导入本地 MP4 后即时生成可跳转的音频波形时间轴，支持分段点击 Start Capture 与 Stop & Save Memory 收集多个片段",
+        "无需登录即可直接导出为无水印 MP3 文件，实测产出 43,820 字节 ID3v2.4（44.1 kHz）有效音频"
+      ],
+      "cons": [
+        "仅支持 MP3 单一导出格式，且需随视频播放实时录制片段而非直接按起止时间戳裁剪",
+        "右下角存在用于流量分析的 Cookie 同意横幅"
+      ],
+      "privacyVerdict": "在本地视频加载、波形绘制、片段捕获与 MP3 导出全过程中未观测到任何外发载荷请求（0 payloads）；仅凭未点击同意横幅下的受限捕获，不能替代隐私政策或接受分析 Cookie 后的行为验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测上传 6 秒 MP4 测试文件并截取 0:05 片段，成功导出 43,820 字节 ID3 v2.4.0 MP3（56 kbps、44.1 kHz），最大主线程任务 96 ms，CLS 0.01，外发载荷 0 次。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-29T02:46:26.591Z"
+    }
   }
 }
