@@ -309,6 +309,17 @@
     "lastTitle": "Free Unicode to Bijoy Converter + DOCX/XLSX",
     "lastSignals": []
   },
+  "bankratetoday-xyz-coast-fire-calculator": {
+    "lastDeepEvalAt": "2026-11-30T02:48:46.824Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-11-30T02:48:46.824Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:48:46.824Z"
+  },
   "batchquotelab-com": {
     "lastDeepEvalAt": "2026-11-18T02:54:15.099Z",
     "lastResolution": {
@@ -548,6 +559,17 @@
     "lastScanAt": "2026-11-21T06:08:28.840Z",
     "lastSignals": [],
     "lastTitle": "Free TDEE, Calorie Deficit & Macro Calculator 2026 | Calorique"
+  },
+  "candidtools-com": {
+    "lastDeepEvalAt": "2026-11-30T02:50:45.830Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-11-30T02:50:45.830Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:50:45.830Z"
   },
   "caniemail-com": {
     "openAnomalies": [],
@@ -819,32 +841,18 @@
     "lastSignals": []
   },
   "craiyon-com": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"请稍候…\" → \"Free AI Image Generator | Craiyon\"",
-        "firstSeenAt": "2026-11-25T06:06:51.171Z",
-        "lastSeenAt": "2026-11-25T06:06:51.171Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-craiyon-com-intent-1795586800820.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-craiyon-com-outcome-1795586800820.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-11-25T06:06:51.171Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:35:23.433Z",
     "lastTitle": "Free AI Image Generator | Craiyon",
     "lastSignals": [
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-11-18T02:32:33.427Z",
+    "lastDeepEvalAt": "2026-11-30T02:35:23.433Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified landing page loads at https://www.craiyon.com/en with prompt textarea and Draw now button (rolling scan WAF title_changed/surface_lost not reproduced on initial load). Prompt submission triggered POST /api/image/draw and Cloudflare Turnstile verification modal (not bypassed); existing editorial (score 63, emergency-only) remains accurate.",
-      "at": "2026-11-18T02:32:33.427Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 56, emergency-only)",
+      "at": "2026-11-30T02:35:23.433Z",
       "closed": [
-        "surface_lost",
         "title_changed"
       ]
     }
@@ -1085,6 +1093,17 @@
     "lastScanAt": "2026-11-21T06:10:25.166Z",
     "lastTitle": "Duck.ai 是由 DuckDuckGo 提供的免费人工智能私聊工具。",
     "lastSignals": []
+  },
+  "ductcfm-com": {
+    "lastDeepEvalAt": "2026-11-30T02:47:00.189Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-11-30T02:47:00.189Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:47:00.189Z"
   },
   "earchord-com": {
     "openAnomalies": [],
@@ -1972,6 +1991,17 @@
     "lastTitle": "IP/DNS Detect - What is your IP, what is your DNS, what informations you send to websites.",
     "lastSignals": []
   },
+  "ishortn-ink-fd-nologin-qr": {
+    "lastDeepEvalAt": "2026-11-30T02:41:01.840Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 74, capable-utility)",
+      "at": "2026-11-30T02:41:01.840Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:41:01.840Z"
+  },
   "isthissongai-app": {
     "lastDeepEvalAt": "2026-11-18T02:59:22.981Z",
     "lastResolution": {
@@ -2224,6 +2254,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-11-21T03:17:37.245Z"
   },
+  "llmpricecalc-com": {
+    "lastDeepEvalAt": "2026-11-30T02:59:48.511Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 75, capable-utility)",
+      "at": "2026-11-30T02:59:48.511Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:59:48.511Z"
+  },
   "looprel-com": {
     "lastDeepEvalAt": "2026-11-10T02:52:45.403Z",
     "lastResolution": {
@@ -2236,6 +2277,17 @@
     "lastScanAt": "2026-11-29T06:08:08.122Z",
     "lastTitle": "Crochet Pattern Generator — Photo to Chart, Free | Looprel",
     "lastSignals": []
+  },
+  "ltlfreightcalc-com": {
+    "lastDeepEvalAt": "2026-11-30T02:45:39.026Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-11-30T02:45:39.026Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:45:39.026Z"
   },
   "magicremover-org": {
     "lastDeepEvalAt": "2026-11-27T03:00:36.491Z",
@@ -2425,32 +2477,19 @@
     "lastSignals": []
   },
   "mermaid-live": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-29T06:04:20.969Z",
-        "lastSeenAt": "2026-11-29T06:04:20.969Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mermaid-live-intent-1795932254891.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mermaid-live-outcome-1795932254891.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-11-29T06:04:20.969Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:39:27.564Z",
     "lastTitle": "Online FlowChart & Diagrams Editor - Mermaid Live Editor",
     "lastSignals": [
       "surface_lost"
     ],
-    "lastDeepEvalAt": "2026-11-19T02:38:28.938Z",
+    "lastDeepEvalAt": "2026-11-30T02:39:27.564Z",
     "lastResolution": {
       "outcome": "editorial-updated",
       "note": "CADES deep evaluation synced (overall 95, editors-choice)",
-      "at": "2026-11-19T02:38:28.938Z",
+      "at": "2026-11-30T02:39:27.564Z",
       "closed": [
-        "probe_failed"
+        "surface_lost"
       ]
     }
   },
@@ -3764,30 +3803,17 @@
     "lastSignals": []
   },
   "siteage-org": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-29T06:04:14.767Z",
-        "lastSeenAt": "2026-11-29T06:04:14.767Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-siteage-org-intent-1795932246285.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-siteage-org-outcome-1795932246285.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-11-29T06:04:14.767Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:36:44.586Z",
     "lastTitle": "Website Age Certification | SiteAge.org",
     "lastSignals": [
       "surface_lost"
     ],
-    "lastDeepEvalAt": "2026-11-19T02:36:05.957Z",
+    "lastDeepEvalAt": "2026-11-30T02:36:44.586Z",
     "lastResolution": {
       "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
-      "at": "2026-11-19T02:36:05.957Z",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-11-30T02:36:44.586Z",
       "closed": [
         "surface_lost"
       ]
@@ -3850,6 +3876,17 @@
     "lastScanAt": "2026-11-21T06:07:41.713Z",
     "lastTitle": "Sort Visualizer",
     "lastSignals": []
+  },
+  "spare-email": {
+    "lastDeepEvalAt": "2026-11-30T02:53:51.250Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-11-30T02:53:51.250Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:53:51.250Z"
   },
   "speed-cloudflare-com": {
     "openAnomalies": [],
@@ -3969,6 +4006,17 @@
     "lastScanAt": "2026-11-26T06:11:39.802Z",
     "lastTitle": "Subscript and Superscript Generator — Copy & Paste ¹²³",
     "lastSignals": []
+  },
+  "sunsettoday-app": {
+    "lastDeepEvalAt": "2026-11-30T02:57:32.906Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 75, capable-utility)",
+      "at": "2026-11-30T02:57:32.906Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:57:32.906Z"
   },
   "svgrepo-com": {
     "openAnomalies": [],
@@ -4195,6 +4243,17 @@
     "lastScanAt": "2026-11-29T06:06:59.757Z",
     "lastTitle": "Time.is 14:06",
     "lastSignals": []
+  },
+  "timehalf-com": {
+    "lastDeepEvalAt": "2026-11-30T02:44:17.102Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-11-30T02:44:17.102Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-11-30T02:44:17.102Z"
   },
   "timelinevisualizer-org": {
     "lastDeepEvalAt": "2026-11-19T03:24:02.192Z",

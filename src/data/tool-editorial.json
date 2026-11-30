@@ -17655,17 +17655,17 @@
   },
   "mermaid-live": {
     "en": {
-      "bestFor": "Authoring, rendering, and sharing flowcharts, sequence diagrams, and architecture maps using Mermaid diagram-as-code syntax.",
+      "bestFor": "Authoring, rendering, and exporting flowcharts, sequence diagrams, and architecture maps using Mermaid diagram-as-code syntax.",
       "pros": [
         "Supports dozens of diagram types in a live Monaco-based code editor with real-time SVG canvas rendering",
         "Diagram state persists directly in the client URL hash fragment via pako deflate encoding without backend storage",
-        "Verified clean 24,985-byte SVG export alongside PNG, MMD, and Markdown embed outputs with zero watermarks"
+        "Verified clean 36,100-byte SVG export alongside PNG, MMD, and Markdown embed outputs with zero watermarks"
       ],
       "cons": [
-        "Initial visit displays a promotional modal for the paid Mermaid Visual Editor before clicking Stay in mermaid.live",
-        "Large or complex diagrams can trigger brief main-thread rendering pauses (251ms max task observed)"
+        "Top promotional banner advertises Mermaid Flow / Save diagram cloud workflow",
+        "Initial load and diagram switches can trigger brief main-thread rendering pauses (227ms max task observed)"
       ],
-      "privacyVerdict": "Diagram code and SVG rendering run in the browser with state encoded into the client #pako URL hash fragment; observed outgoing network payloads consisted of 9 analytics events sent to self-hosted Plausible (POST p.mermaid.live/api/event).",
+      "privacyVerdict": "Diagram code and SVG rendering run in the browser with state encoded into the client #pako URL hash fragment; observed outgoing network payloads consisted of 8 analytics events sent to self-hosted Plausible (POST p.mermaid.live/api/event).",
       "alternativeTo": [
         "PlantUML",
         "Draw.io",
@@ -17680,22 +17680,22 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Dismissed the Mermaid Visual Editor modal, switched between Sequence and Flowchart templates via Monaco editor and SVG canvas, and exported a clean 24,985-byte SVG artifact; observed 251ms max long task, 0.04 CLS, and 9 payloads to POST p.mermaid.live/api/event.",
+      "benchmarkNotes": "Switched between Sequence and Flowchart sample templates via the Monaco editor and SVG canvas, opened the Actions drawer, and exported a clean 36,100-byte SVG artifact; observed 227ms max long task, 0.02 CLS, and 8 payloads to POST p.mermaid.live/api/event.",
       "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-19T02:38:28.907Z"
+      "contentUpdatedAt": "2026-11-30T02:39:27.539Z"
     },
     "zh": {
-      "bestFor": "适合开发者与技术团队免登录使用 Mermaid 代码语法实时编写、渲染和分享流程图、时序图及架构图。",
+      "bestFor": "适合使用 Mermaid 代码语法在线编写、实时预览与导出流程图、时序图及架构图。",
       "pros": [
-        "内置 Monaco 代码编辑器与实时 SVG 画布渲染，支持 Flowchart、Sequence 等数十种图表类型",
-        "图表状态通过 pako 压缩编码直接保存在客户端 URL hash 片段中，无需后端账户存储",
-        "实测导出 24,985 字节无水印 SVG 文件，同时支持 PNG、MMD 及 Markdown 链接导出"
+        "内置 Monaco 代码编辑器与实时 SVG 画布渲染，支持二十余种图表类型与示例模板",
+        "图表状态通过 pako 压缩编码保存在浏览器 URL #pako 哈希片段中，无需后端存储",
+        "实测导出 36,100 字节纯净 SVG 矢量文件（无水印），同时提供 PNG、MMD 与 Markdown 导出"
       ],
       "cons": [
-        "首次访问会弹出 Mermaid Visual Editor 推广弹窗，需点击 Stay in mermaid.live 关闭",
-        "复杂图表渲染时主线程存在轻微阻塞（实测最大长任务 251ms）"
+        "顶部横幅与 Save diagram 按钮会引导尝试 Mermaid Flow 云端工作流",
+        "页面初始化与图表切换时存在轻微主线程渲染停顿（实测最长任务 227ms）"
       ],
-      "privacyVerdict": "图表编辑与 SVG 渲染在浏览器本地执行，数据编码保存在客户端 #pako URL 片段中；本次测试观察到 9 次发往自托管 Plausible 分析端点的外发请求（POST p.mermaid.live/api/event）。",
+      "privacyVerdict": "图表源码与 SVG 渲染在浏览器端完成并通过客户端 #pako URL 哈希持久化；测试期间观测到的 8 次外发请求均发送至自托管 Plausible 统计端点（POST p.mermaid.live/api/event）。",
       "alternativeTo": [
         "PlantUML",
         "Draw.io",
@@ -17710,9 +17710,9 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "关闭推广弹窗后通过 Monaco 编辑器与 SVG 画布切换 Sequence 和 Flowchart 模板，成功导出 24,985 字节无水印 SVG；实测最大长任务 251ms、CLS 0.04，观察到 9 个 POST p.mermaid.live/api/event 请求。",
+      "benchmarkNotes": "在 Monaco 编辑器与 SVG 画布间切换 Sequence 与 Flowchart 示例，展开 Actions 面板并导出 36,100 字节无水印 SVG 文件；主线程最长任务 227ms，CLS 为 0.02，捕获 8 次载荷（POST p.mermaid.live/api/event）。",
       "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-19T02:38:28.908Z"
+      "contentUpdatedAt": "2026-11-30T02:39:27.540Z"
     },
     "ja": {
       "bestFor": "Mermaid のコードとしてのダイアグラム構文を使用した、フローチャート、シーケンス図、アーキテクチャ マップの作成、レンダリング、共有。",
@@ -29837,64 +29837,62 @@
   },
   "craiyon-com": {
     "en": {
-      "bestFor": "Users seeking quick, unauthenticated 9-image grid generation from text prompts who can tolerate slower generation times and display advertisements",
+      "bestFor": "Quick unauthenticated text-to-image tests when Cloudflare Turnstile verification clears and ad tracking is acceptable.",
       "pros": [
-        "Generates a 3x3 grid of nine distinct image variations simultaneously from a single text prompt",
-        "Offers Art, Drawing, Photo, and None style presets with optional negative prompt filters without requiring an account",
-        "Permits direct download of individual generated images or screenshot capture"
+        "Provides a prompt textarea with style and aspect-ratio controls plus edit modes without requiring sign-up upfront",
+        "Supports submitting prompts directly via the Draw now action and renders community inspiration results on the landing page"
       ],
       "cons": [
-        "Enforces Cloudflare Managed Challenge Turnstile verification which can intercept automated or restricted network connections",
-        "Free generation queue requires 60 to 90 seconds per prompt with prominent banner advertisements",
-        "Output images include a watermarked Craiyon badge in the bottom corner; high-resolution upscaling requires a paid plan"
+        "Submitting a prompt triggers a Cloudflare Turnstile verification modal ('One more step before you proceed...') that blocks automated or restricted sessions",
+        "Transmits prompt data and telemetry across multiple third-party trackers including Google Analytics, DoubleClick, and Cloudflare RUM"
       ],
-      "privacyVerdict": "Server-side image generation egress observed; text prompts, IP addresses, and device security tokens are transmitted to Craiyon cloud clusters and Cloudflare verification endpoints (/cdn-cgi/challenge-platform).",
+      "privacyVerdict": "Server-side processing and multi-party tracking observed: 6 outgoing payloads captured during the session including POST /api/image/draw, POST /api/events, POST /cdn-cgi/rum, analytics.google.com/g/collect, and stats.g.doubleclick.net/g/collect.",
       "alternativeTo": [
         "bing-image-creator",
         "pollinations-ai",
         "huggingface-spaces"
       ],
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
       "verdictTier": "emergency-only",
-      "benchmarkNotes": "Captured Cloudflare Managed Challenge (Ray ID a3de9a050ccff7b5) with challenge-platform POST payload, 107ms main thread freeze, and unauthenticated 9-image generation capability.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Filled prompt into textarea and clicked Draw now; observed POST /api/image/draw and Cloudflare Turnstile modal with 83ms main-thread freeze and 0.35 CLS.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:35:23.410Z"
     },
     "zh": {
-      "bestFor": "需要免注册根据文本提示词一次性生成 9 张概念草图、能接受较长排队等待及页面展示广告的用户",
+      "bestFor": "在可通过 Cloudflare Turnstile 验证且接受广告与统计追踪的前提下进行免登录文本生图测试。",
       "pros": [
-        "单次输入文本提示词可同时生成 9 张不同构图的图片宫格矩阵",
-        "免登录提供艺术、手绘、照片等风格切换，并支持反向提示词过滤",
-        "允许用户直接保存单张生成图片或截图导出"
+        "无需提前注册即可访问提示词输入框、风格与比例选择器及多种图像编辑入口",
+        "点击 Draw now 可直接发起生图请求，首页同时展示社区示例画廊"
       ],
       "cons": [
-        "前端部署了 Cloudflare 托管人机验证，特定网络环境下容易触发验证拦截",
-        "免费生成队列每次需等待 60 至 90 秒，且页面伴随大量商业展示广告",
-        "免费版输出图片右下角带有水印标识，高分辨率放大功能需要付费订阅"
+        "提交提示词后立即弹出 Cloudflare Turnstile 人机验证遮罩（One more step before you proceed...），阻断连续交互",
+        "生图与浏览过程会向 Google Analytics、DoubleClick 与 Cloudflare RUM 等多个端点发送遥测载荷"
       ],
-      "privacyVerdict": "观测到服务端图像生成数据外发：输入的提示词、IP 地址与设备安全标识均上传至 Craiyon 云端 GPU 集群及 Cloudflare 安全端点（/cdn-cgi/challenge-platform），免费层级附带第三方广告追踪。",
+      "privacyVerdict": "实测存在服务端生图传输与第三方追踪：会话共捕获 6 次外发载荷，包含 POST /api/image/draw、POST /api/events、POST /cdn-cgi/rum、analytics.google.com/g/collect 与 stats.g.doubleclick.net/g/collect。",
       "alternativeTo": [
         "bing-image-creator",
         "pollinations-ai",
         "huggingface-spaces"
       ],
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
       "verdictTier": "emergency-only",
-      "benchmarkNotes": "捕获到 Cloudflare 托管验证页面（Ray ID a3de9a050ccff7b5）及 challenge-platform 遥测载荷，主线程最大延迟 107ms，提供免登录 9 宫格图像生成。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "向 textarea 填入提示词并点击 Draw now 后触发 POST /api/image/draw 与 Cloudflare Turnstile 验证弹窗，主线程最长阻塞 83ms，CLS 为 0.35。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:35:23.411Z"
     },
     "ja": {
       "bestFor": "生成時間が遅くても広告を表示できる、テキスト プロンプトからの非認証の 9 枚の画像グリッドの迅速な生成を求めるユーザー",
@@ -29911,10 +29909,10 @@
       "privacyVerdict": "サーバー側のイメージ生成の出力が確認されました。テキスト プロンプト、IP アドレス、デバイス セキュリティ トークンは、Craiyon クラウド クラスターと Cloudflare 検証エンドポイント (/cdn-cgi/challenge-platform) に送信されます。",
       "benchmarkNotes": "チャレンジ プラットフォーム POST ペイロード、107 ミリ秒のメイン スレッド フリーズ、および未認証の 9 イメージ生成機能を使用して、Cloudflare マネージド チャレンジ (Ray ID a3de9a050ccff7b5) をキャプチャしました。",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -29924,7 +29922,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     },
     "ko": {
       "bestFor": "느린 생성 시간을 허용하고 광고를 표시할 수 있는 텍스트 프롬프트에서 빠르고 인증되지 않은 9개 이미지 그리드 생성을 원하는 사용자",
@@ -29941,10 +29939,10 @@
       "privacyVerdict": "서버 측 이미지 생성 송신이 관찰되었습니다. 텍스트 프롬프트, IP 주소 및 장치 보안 토큰은 Craiyon 클라우드 클러스터 및 Cloudflare 확인 엔드포인트(/cdn-cgi/challenge-platform)로 전송됩니다.",
       "benchmarkNotes": "챌린지 플랫폼 POST 페이로드, 107ms 기본 스레드 동결 및 인증되지 않은 9개 이미지 생성 기능을 갖춘 캡처된 Cloudflare 관리형 챌린지(Ray ID a3de9a050ccff7b5).",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -29954,7 +29952,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     },
     "es": {
       "bestFor": "Usuarios que buscan una generación rápida y no autenticada de cuadrículas de 9 imágenes a partir de mensajes de texto que pueden tolerar tiempos de generación más lentos y mostrar anuncios.",
@@ -29971,10 +29969,10 @@
       "privacyVerdict": "Se observó salida de generación de imágenes del lado del servidor; Las indicaciones de texto, las direcciones IP y los tokens de seguridad del dispositivo se transmiten a los clústeres de nube de Craiyon y a los puntos finales de verificación de Cloudflare (/cdn-cgi/challenge-platform).",
       "benchmarkNotes": "Desafío administrado de Cloudflare capturado (Ray ID a3de9a050ccff7b5) con carga útil POST de plataforma de desafío, congelación del subproceso principal de 107 ms y capacidad de generación de 9 imágenes no autenticadas.",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -29984,7 +29982,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     },
     "fr": {
       "bestFor": "Utilisateurs recherchant une génération rapide et non authentifiée de grille de 9 images à partir d'invites textuelles, capables de tolérer des temps de génération plus lents et d'afficher des publicités.",
@@ -30001,10 +29999,10 @@
       "privacyVerdict": "Sortie de génération d’images côté serveur observée ; les invites textuelles, les adresses IP et les jetons de sécurité des appareils sont transmis aux clusters cloud Craiyon et aux points de terminaison de vérification Cloudflare (/cdn-cgi/challenge-platform).",
       "benchmarkNotes": "Défi géré Cloudflare capturé (Ray ID a3de9a050ccff7b5) avec charge utile POST de la plate-forme de défi, gel du thread principal de 107 ms et capacité de génération de 9 images non authentifiées.",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -30014,7 +30012,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     },
     "de": {
       "bestFor": "Benutzer, die eine schnelle, nicht authentifizierte 9-Bild-Rastergenerierung anhand von Texteingabeaufforderungen suchen und langsamere Generierungszeiten tolerieren und Werbung anzeigen können",
@@ -30031,10 +30029,10 @@
       "privacyVerdict": "Ausgehender Traffic bei der serverseitigen Bildgenerierung beobachtet; Textaufforderungen, IP-Adressen und Gerätesicherheitstoken werden an Craiyon-Cloud-Cluster und Cloudflare-Verifizierungsendpunkte (/cdn-cgi/challenge-platform) übertragen.",
       "benchmarkNotes": "Erfasste Cloudflare Managed Challenge (Ray-ID a3de9a050ccff7b5) mit Challenge-Plattform-POST-Nutzlast, 107 ms Haupt-Thread-Einfrieren und nicht authentifizierter 9-Image-Generierungsfunktion.",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -30044,7 +30042,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     },
     "pt": {
       "bestFor": "Usuários que buscam geração rápida e não autenticada de grade de 9 imagens a partir de prompts de texto que podem tolerar tempos de geração mais lentos e exibir anúncios",
@@ -30061,10 +30059,10 @@
       "privacyVerdict": "Saída de geração de imagem do lado do servidor observada; prompts de texto, endereços IP e tokens de segurança de dispositivos são transmitidos para clusters de nuvem Craiyon e endpoints de verificação Cloudflare (/cdn-cgi/challenge-platform).",
       "benchmarkNotes": "Desafio gerenciado Cloudflare capturado (Ray ID a3de9a050ccff7b5) com carga útil POST de plataforma de desafio, congelamento de thread principal de 107 ms e capacidade de geração de 9 imagens não autenticadas.",
       "productScore": {
-        "overall": 63,
-        "frictionless": 11,
-        "depth": 17,
-        "exportFreedom": 15,
+        "overall": 56,
+        "frictionless": 10,
+        "depth": 12,
+        "exportFreedom": 14,
         "privacy": 9,
         "polish": 11
       },
@@ -30074,7 +30072,7 @@
         "pollinations-ai",
         "huggingface-spaces"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-11"
     }
   },
   "teachablemachine-withgoogle-com": {
@@ -31229,7 +31227,7 @@
       "bestFor": "Domain owners, web historians, and developers seeking to look up website longevity, generate archival age badges, or download high-resolution certificates without registration.",
       "pros": [
         "Synthesizes domain longevity across Wayback Machine, Certificate Transparency, RDAP, and Common Crawl with immediate homepage lookup",
-        "Generates unwatermarked 4800x6400 PNG certificate downloads (3.86 MB verified) alongside selectable SVG badge styles such as Flat and Gold"
+        "Generates unwatermarked 4800x6400 PNG certificate downloads (3.88 MB verified) alongside selectable SVG badge styles such as FLAT"
       ],
       "cons": [
         "Estimated founding dates may diverge from private incorporation records when early public archival snapshots are sparse",
@@ -31241,42 +31239,42 @@
         "whois-com"
       ],
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Looked up github.com from the landing input, switched badge styles (Flat), triggered Copy Link, and downloaded a 3,861,150-byte 4800x6400 PNG certificate without watermarks or auth traps; observed 0ms baseline freeze, 162ms max task during badge switch, 0.00 CLS, and 3 payloads including POST /cdn-cgi/rum.",
+      "benchmarkNotes": "Looked up wikipedia.org (Online since January 13, 2001) via input and LOOK UP button, switched badge style to FLAT, clicked Copy Link, and exported a 3,886,696-byte 4800x6400 PNG certificate with zero watermark or auth trap; observed 284ms max freeze, 0.00 CLS, and 3 payloads including POST /cdn-cgi/rum.",
       "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-19T02:36:05.923Z"
+      "contentUpdatedAt": "2026-11-30T02:36:44.563Z"
     },
     "zh": {
-      "bestFor": "适合站长、网络历史研究者和开发者免登录查询网站上线年限、生成存档徽章或下载高分辨率证书。",
+      "bestFor": "适合域名持有者、网站历史研究者与开发者免注册查询网站上线年份、生成档案年龄徽章并下载高清证书。",
       "pros": [
-        "综合 Wayback Machine、Certificate Transparency、RDAP 与 Common Crawl 数据，首页输入框可直接完成域名年限查询",
-        "支持无水印 4800x6400 PNG 证书下载（实测 3.86 MB）及 Flat 等多种可切换 SVG 徽章样式"
+        "综合 Wayback Machine、证书透明度、RDAP 与 Common Crawl 数据，首页输入域名即可直出网站年龄认证结果",
+        "支持免费下载无水印 4800x6400 高清 PNG 证书（实测 3.88 MB）及多种可选 SVG 徽章样式（如 FLAT）"
       ],
       "cons": [
-        "当早期公开存档快照稀疏时，推算的建站年份可能与实际注册或上线时间存在偏差",
-        "若需纠偏域名年份记录，需通过域名认领流程进行所有权验证"
+        "当早期公开存档稀疏时，自动估算的上线日期可能与实际注册或企业成立日期存在偏差",
+        "若需纠正估算日期，页面提供了域名所有权认领验证入口"
       ],
-      "privacyVerdict": "无需账号或第三方广告追踪；本次查询与证书下载流程中观察到的外发请求仅包含 Cloudflare Web Analytics RUM 信标（POST /cdn-cgi/rum）及第一方 GET 请求。",
+      "privacyVerdict": "无需注册账号且未见第三方广告追踪器；查询与导出流程中观测到的外发网络活动仅限 Cloudflare Web Analytics RUM 遥测（POST /cdn-cgi/rum）及第一方 GET 请求。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在首页输入 github.com 完成查询，切换 Flat 徽章样式并点击 Copy Link，成功下载 3,861,150 字节 4800x6400 无水印 PNG 证书；基线阻塞 0ms，切换徽章时最大长任务 162ms，CLS 为 0.00，共观察到 3 个载荷（含 POST /cdn-cgi/rum）。",
+      "benchmarkNotes": "在首页输入 wikipedia.org 并点击 LOOK UP 获取 2001-01-13 上线证书，切换 FLAT 徽章并点击 Copy Link，随后导出 3,886,696 字节 4800x6400 PNG 证书且无水印或登录拦截；主线程最长阻塞 284ms，CLS 为 0.00，捕获 3 次载荷含 POST /cdn-cgi/rum。",
       "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-19T02:36:05.923Z"
+      "contentUpdatedAt": "2026-11-30T02:36:44.563Z"
     },
     "ja": {
       "bestFor": "ウェブサイトの寿命を証明したり、アーカイブ期間バッジを生成したり、登録せずに高解像度の証明書をダウンロードしたいと考えているドメイン所有者、ウェブ歴史家、開発者",
@@ -31291,9 +31289,9 @@
       "privacyVerdict": "ファーストパーティのCloudflare Web Analytics RUMビーコンに限定されたネットワークアクティビティを観察したプライバシー重視のパブリックドメイン検索。ドメインの寿命は、ユーザー追跡 Cookie やサードパーティの広告スクリプトを使用せずに、公開アーカイブから合成されます。",
       "benchmarkNotes": "2 つのファーストパーティ Cloudflare RUM ペイロードを記録し、632 ミリ秒のメイン スレッド ベースライン、30 文字のクリーンなクリップボード キャプチャを検証し、元の 3.86 MB 4800x6400 PNG 証明書のダウンロードを検査しました。",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -31318,9 +31316,9 @@
       "privacyVerdict": "자사 Cloudflare Web Analytics RUM 비콘으로 제한된 네트워크 활동을 관찰하여 개인 정보 보호 중심의 공개 도메인 조회. 도메인 수명은 사용자 추적 쿠키나 제3자 광고 스크립트 없이 공개 아카이브에서 합성됩니다.",
       "benchmarkNotes": "자사 Cloudflare RUM 페이로드 2개 기록, 기본 스레드 기준 632ms, 30자 클린 클립보드 캡처 확인, 깨끗한 3.86MB 4800x6400 PNG 인증서 다운로드 검사.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -31345,9 +31343,9 @@
       "privacyVerdict": "Búsqueda de dominio público centrada en la privacidad con actividad de red observada limitada a balizas RUM de Cloudflare Web Analytics propias; La longevidad del dominio se sintetiza a partir de archivos públicos sin cookies de seguimiento del usuario ni scripts publicitarios de terceros.",
       "benchmarkNotes": "Se registraron 2 cargas útiles de Cloudflare RUM propias, una línea de base del subproceso principal de 632 ms, una captura limpia del portapapeles de 30 caracteres verificada y una descarga impecable de un certificado PNG de 3,86 MB y 4800 x 6400.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -31372,9 +31370,9 @@
       "privacyVerdict": "Recherche du domaine public axée sur la confidentialité avec activité réseau observée limitée aux balises RUM Cloudflare Web Analytics propriétaires ; la longévité du domaine est synthétisée à partir d'archives publiques sans cookies de suivi des utilisateurs ni scripts publicitaires tiers.",
       "benchmarkNotes": "Enregistrement de 2 charges utiles Cloudflare RUM propriétaires, ligne de base du thread principal de 632 ms, vérification de la capture propre du presse-papiers de 30 caractères et inspection d'un téléchargement de certificat PNG vierge de 3,86 Mo 4800 x 6400.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -31399,9 +31397,9 @@
       "privacyVerdict": "Datenschutzorientierte Public-Domain-Suche mit beobachteter Netzwerkaktivität, die auf Erstanbieter-RUM-Beacons von Cloudflare Web Analytics beschränkt ist; Die Langlebigkeit der Domain wird aus öffentlichen Archiven ohne Benutzer-Tracking-Cookies oder Werbeskripts von Drittanbietern synthetisiert.",
       "benchmarkNotes": "Es wurden zwei Cloudflare-RUM-Nutzlasten von Erstanbietern aufgezeichnet, eine 632-ms-Haupt-Thread-Basislinie erstellt, eine saubere 30-Zeichen-Erfassung in der Zwischenablage überprüft und ein makelloser Download eines 3,86 MB großen PNG-Zertifikats (4800 x 6400) überprüft.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -31426,9 +31424,9 @@
       "privacyVerdict": "Pesquisa de domínio público com foco na privacidade com atividade de rede observada confinada a beacons RUM Cloudflare Web Analytics primários; a longevidade do domínio é sintetizada a partir de arquivos públicos, sem cookies de rastreamento de usuários ou scripts de publicidade de terceiros.",
       "benchmarkNotes": "Registrou 2 cargas úteis RUM da Cloudflare originais, linha de base do thread principal de 632 ms, verificou captura limpa da área de transferência de 30 caracteres e inspecionou um download de certificado PNG de 3,86 MB 4800 x 6400 impecável.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 17,
         "exportFreedom": 17,
         "privacy": 15,
         "polish": 13
@@ -84421,6 +84419,474 @@
       "benchmarkNotes": "实测上传 6 秒 MP4 测试文件并截取 0:05 片段，成功导出 43,820 字节 ID3 v2.4.0 MP3（56 kbps、44.1 kHz），最大主线程任务 96 ms，CLS 0.01，外发载荷 0 次。",
       "testedAt": "2026-11",
       "contentUpdatedAt": "2026-11-29T02:46:26.591Z"
+    }
+  },
+  "ishortn-ink-fd-nologin-qr": {
+    "en": {
+      "bestFor": "Generating static, non-expiring URL QR codes with instant PNG and SVG downloads without signing up.",
+      "pros": [
+        "Updates the QR code preview live on the canvas as the URL is typed without requiring an account",
+        "Exports a verified 1024x1024 PNG (27,823 bytes) with zero watermarks alongside a Download SVG option"
+      ],
+      "cons": [
+        "Loads third-party analytics trackers (PostHog, Umami, Cloudflare RUM) during normal usage",
+        "Dynamic editable and scan-tracking QR codes upsell creating a free iShortn account"
+      ],
+      "privacyVerdict": "The entered URL was rendered to the QR canvas without an API upload, but 5 analytics payloads were observed: POST /cdn-cgi/rum, POST us.i.posthog.com/e/, POST umami.kelvinamoaba.com/api/send, and POST us.i.posthog.com/i/v0/e/.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 19,
+        "depth": 12,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered https://nologin.tools into the Website URL input, verified live canvas preview update, and exported a clean 27,823-byte 1024x1024 PNG (Saved qr-code.png); observed 58ms max task freeze, 0.00 CLS, and 5 analytics payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:41:01.815Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册快速生成永不过期的静态网址二维码并导出高清 PNG 或 SVG 文件。",
+      "pros": [
+        "输入网址后画布实时更新二维码预览，无需登录或付费即可直接生成",
+        "实测导出 1024x1024 分辨率、27,823 字节无水印 PNG（Saved qr-code.png），同时提供 SVG 下载"
+      ],
+      "cons": [
+        "使用过程中会向 PostHog、Umami 与 Cloudflare RUM 发送统计分析载荷",
+        "动态可变码与扫码次数统计功能需要注册 iShortn 账号"
+      ],
+      "privacyVerdict": "输入的网址在浏览器端生成二维码且未上传至接口，但会话捕获到 5 次统计遥测外发请求：POST /cdn-cgi/rum、POST us.i.posthog.com/e/、POST umami.kelvinamoaba.com/api/send 与 POST us.i.posthog.com/i/v0/e/。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 19,
+        "depth": 12,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 Website URL 输入框填入 https://nologin.tools 并确认实时更新，通过 Download PNG 导出 27,823 字节 1024x1024 无水印 PNG；主线程最长阻塞 58ms，CLS 为 0.00，捕获 5 次统计外发载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:41:01.816Z"
+    }
+  },
+  "timehalf-com": {
+    "en": {
+      "bestFor": "Calculating US FLSA 1.5x overtime, 2.0x double-time, and 2026 federal OT tax deduction estimates with scenario comparison.",
+      "pros": [
+        "Updates weekly gross pay, blended rate, and annualized totals instantaneously across hourly and non-exempt salaried inputs",
+        "Supports scenario comparison (+ Save to Compare) and clean 216-character clipboard paystub export with zero watermarks or account gates"
+      ],
+      "cons": [
+        "Federal tax deduction estimates use simplified bracket assumptions rather than full W-4 withholding",
+        "Focused on US FLSA and state rules such as California OT rather than non-US payroll"
+      ],
+      "privacyVerdict": "Calculations ran in the browser without uploading wage inputs to a server; the only outgoing payload observed across 5 turns was a Cloudflare Web Analytics beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Set hourly rate to $36.50 and overtime hours to 12, saved two comparison scenarios, and copied a clean 216-character (6-line) paystub via Copy Paystub; observed 0ms max freeze, 0.00 CLS, and 1 payload (POST /cdn-cgi/rum).",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:44:17.081Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册计算美国 FLSA 1.5 倍加班费、2.0 倍双倍工资与 2026 年加班税前扣除估算并进行多方案对比。",
+      "pros": [
+        "输入时薪或非豁免年薪及加班工时后实时更新周总薪资、综合时薪与年化总额",
+        "支持一键保存对比方案（+ Save to Compare）并导出 216 字符无水印纯文本工资条摘要（Copy Paystub）"
+      ],
+      "cons": [
+        "2026 年联邦减税估算采用简化税率假设，不等同于完整 W-4 预扣计算",
+        "规则与表单主要针对美国 FLSA 及加州加班法等美国薪酬场景"
+      ],
+      "privacyVerdict": "薪资计算在浏览器端完成且未上传用户输入；5 轮测试期间仅捕获到 1 次 Cloudflare Web Analytics 遥测载荷（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "填入时薪 36.50 美元与 12 小时加班工时并保存两次方案对比，随后通过 Copy Paystub 导出 216 字符（6 行）纯净文本工资条；主线程阻塞 0ms，CLS 为 0.00，仅 1 次 POST /cdn-cgi/rum 载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:44:17.081Z"
+    }
+  },
+  "ltlfreightcalc-com": {
+    "en": {
+      "bestFor": "Calculating US LTL freight class, PCF density, and trailer linear-foot utilization across FCDC 18-tier and NMFTA Docket 2025-1 13-sub rules.",
+      "pros": [
+        "Computes PCF density, cubic feet, linear-foot deck usage, and freight class live alongside an isometric SVG cargo visualizer",
+        "Supports both 18-Tier Guide and 13-Sub 2025-1 schedules, multi-line BOL entries, scenario comparison, and 89-character clipboard BOL export"
+      ],
+      "cons": [
+        "No direct CSV or JSON file download button; exports rely on clipboard copy, shareable URLs, or print view",
+        "Density-based class output covers general density guidelines rather than commodity-specific NMFC tariff exceptions"
+      ],
+      "privacyVerdict": "Freight calculations execute in the browser without transmitting shipment dimensions to an API; the only outgoing payload observed across 5 turns was a Cloudflare Web Analytics beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated #qty-1 to 2 and #wt-1 to 600, switched to 13-Sub 2025-1, saved to compare, and exported an 89-character BOL line item via Copy BOL Line Item; observed 59ms max freeze, 0.03 CLS, and 1 payload (POST /cdn-cgi/rum).",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:45:39.004Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册计算美国零担货运（LTL）等级、PCF 密度与拖车线性英尺占用率（兼容 FCDC 18 级与 NMFTA 2025-1 13 级标准）。",
+      "pros": [
+        "实时计算 PCF 密度、体积立方英尺、拖车甲板占用比例与货运等级，并配有等轴测 SVG 货物透视图",
+        "支持 18 级与 2025-1 13 级两套规则切换、多行提单添加、方案对比及 89 字符无水印剪贴板提单导出"
+      ],
+      "cons": [
+        "未提供 CSV/JSON 文件直下载，导出方式以剪贴板复制、分享链接与打印视图为主",
+        "基于密度的通用分级结果不覆盖特定商品的 NMFC 专项例外条款"
+      ],
+      "privacyVerdict": "货运密度与分级计算在浏览器端执行，未将货物尺寸上传至接口；5 轮测试仅捕获到 1 次 Cloudflare Web Analytics 遥测载荷（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "将 #qty-1 改为 2、#wt-1 改为 600，切换至 13-Sub 2025-1 并保存对比，最后点击 Copy BOL Line Item 复制 89 字符提单行；主线程阻塞 59ms，CLS 为 0.03，捕获 1 次 POST /cdn-cgi/rum。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:45:39.005Z"
+    }
+  },
+  "ductcfm-com": {
+    "en": {
+      "bestFor": "HVAC engineers, technicians, and contractors sizing round and rectangular ducts via ASHRAE equal-friction calculations without login.",
+      "pros": [
+        "Computes round nominal diameter, Huebscher rectangular equivalence, actual friction, and velocity pressure live with an equal-friction dial",
+        "Supports material roughness comparison (Sheet Metal, Duct Board, Flex Duct), multi-run duct schedules, and 148-character clipboard spec export"
+      ],
+      "cons": [
+        "No direct downloadable PDF or spreadsheet report beyond clipboard spec summaries and shareable links",
+        "Manual J load and branch fitting static pressure drop remain separate from the quick equal-friction sizing deck"
+      ],
+      "privacyVerdict": "Airflow and duct sizing calculations executed in the browser without uploading run parameters to an API; the only outgoing payload observed across 5 turns was a Cloudflare Web Analytics beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Entered 850 CFM in #duct-cfm-input, switched material to Fibrous Duct Board (16 in diameter, 609 FPM), added Main Supply Trunk to the duct schedule, and copied a 148-character spec via Copy Spec Summary; observed 51ms max freeze, 0.02 CLS, and 1 payload (POST /cdn-cgi/rum).",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:47:00.166Z"
+    },
+    "zh": {
+      "bestFor": "适合暖通工程师与施工人员免登录基于 ASHRAE 等摩擦法（Equal-Friction）快速计算圆形及等效矩形风管尺寸。",
+      "pros": [
+        "输入风量 CFM 与摩擦率后实时计算圆管公称直径、Huebscher 等效矩形尺寸、实际摩阻与动压，并附直观风管标尺",
+        "支持镀锌铁皮、玻璃棉风管板与软管材质切换、多分支风管清单添加以及 148 字符无水印规格摘要导出"
+      ],
+      "cons": [
+        "除剪贴板规格摘要与分享链接外，未提供独立 PDF 或表格文件直接下载",
+        "聚焦等摩擦法风管定径，不包含完整 Manual J 负荷或局部管件阻损明细"
+      ],
+      "privacyVerdict": "风量与风管规格计算在浏览器端完成且未上传参数；5 轮交互期间仅捕获到 1 次 Cloudflare Web Analytics 遥测载荷（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 #duct-cfm-input 输入 850 CFM 并切换至 Fibrous Duct Board（计算 16\" 圆管、609 FPM），添加 Main Supply Trunk 分支后通过 Copy Spec Summary 复制 148 字符规格摘要；主线程阻塞 51ms，CLS 为 0.02，仅 1 次 POST /cdn-cgi/rum。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:47:00.166Z"
+    }
+  },
+  "bankratetoday-xyz-coast-fire-calculator": {
+    "en": {
+      "bestFor": "Modeling Canadian and US Coast FIRE retirement targets including CPP/OAS or Social Security start-age gaps without an account.",
+      "pros": [
+        "Supports Canada (RRSP/TFSA/CPP+OAS) and United States (401k/IRA/Social Security) modes plus Individual and Couple scenarios",
+        "Renders Coast FIRE age, retirement number, income breakdown, and portfolio growth chart with shareable URL parameters and export"
+      ],
+      "cons": [
+        "Fires 11 advertising and analytics beacons including Google Analytics, DoubleClick, and Google Ads remarketing/conversion endpoints",
+        "Sidebar newsletter subscription box and banking comparison links accompany the calculator"
+      ],
+      "privacyVerdict": "Retirement math ran in the browser with inputs encoded into URL query parameters, but 11 third-party analytics and advertising payloads were observed: POST analytics.google.com/g/collect, POST stats.g.doubleclick.net/g/collect, POST www.google.com/rmkt/collect/17331153455/, POST www.google.com/ccm/collect, POST ad.doubleclick.net/ccm/s/collect, and POST www.google.com/measurement/conversion.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated #cf_currentAge to 35 and #cf_currentAssets to 150000, applied average CPP+OAS ($1,629), clicked Calculate My Coast FIRE Number ($270K Coast FIRE number, age 44), and exported via Copy link (1,327-byte artifact + clipboard); observed 112ms max freeze, 0.00 CLS, and 11 ad/analytics payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:48:46.795Z"
+    },
+    "zh": {
+      "bestFor": "适合免登录测算加拿大与美国 Coast FIRE 退休目标，并可纳入 CPP/OAS 或社保领取年龄差。",
+      "pros": [
+        "支持加拿大（RRSP/TFSA/CPP+OAS）与美国（401k/IRA/Social Security）口径及个人/伴侣模式一键切换",
+        "计算 Coast FIRE 达标年龄（如 44 岁）、所需金额与退休收入构成，绘制资产增长曲线并支持带参链接与导出"
+      ],
+      "cons": [
+        "会话期间向 Google Analytics、DoubleClick 与 Google Ads 再营销/转化接口发送了 11 次追踪载荷",
+        "页面侧边栏包含邮件订阅框与银行利率推广导流链接"
+      ],
+      "privacyVerdict": "退休测算在浏览器端完成并将参数写入 URL 查询串，但捕获到 11 次第三方统计与广告追踪请求，包括 POST analytics.google.com/g/collect、POST stats.g.doubleclick.net/g/collect、POST www.google.com/rmkt/collect/17331153455/、POST www.google.com/ccm/collect、POST ad.doubleclick.net/ccm/s/collect 与 POST www.google.com/measurement/conversion。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "将 #cf_currentAge 设为 35、#cf_currentAssets 设为 150000，点击 Use average CPP + OAS（$1,629）并触发计算（Coast FIRE 目标 $270K、44 岁达标），最后通过 Copy link 导出 1,327 字节文件与剪贴板链接；主线程阻塞 112ms，CLS 为 0.00，捕获 11 次广告/统计载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:48:46.796Z"
+    }
+  },
+  "candidtools-com": {
+    "en": {
+      "bestFor": "Processing images, PDFs, audio, and everyday files in the browser across 170+ utilities without uploading file contents.",
+      "pros": [
+        "Provides 170+ browser-based tools including Image Compressor, EXIF stripper, PDF utilities, and vocal removal without requiring sign-up",
+        "Compressed a 324.78 KB PNG down to 77.92 KB (76% reduction) and exported a verified 79,787-byte 800x600 PNG with zero watermarks"
+      ],
+      "cons": [
+        "Fires analytics and session telemetry requests to n.candidtools.com and t.rentattention.com during page usage",
+        "Displays sponsored tool slots in the sidebar and home directory"
+      ],
+      "privacyVerdict": "Uploaded sample.png was compressed locally in the browser without uploading image bytes, but 9 analytics payloads were observed during the session: POST n.candidtools.com/e/, POST t.rentattention.com/e, POST n.candidtools.com/i/v0/e/, and POST n.candidtools.com/s/.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated to /image-compress, uploaded 324.78 KB sample.png (compressed to 77.92 KB at 90% quality), exported a clean 79,787-byte 800x600 PNG via Download compressed image, and toggled Dark mode; observed 78ms max freeze, 0.00 CLS, and 9 analytics payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:50:45.799Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册在浏览器本地一站式处理图片、PDF 与音频文件，涵盖 170 余款无需上传文件的实用工具。",
+      "pros": [
+        "提供图像压缩、EXIF 清除、PDF 转换与人声分离等 170 多款免登录浏览器工具",
+        "实测将 324.78 KB PNG 在浏览器端压缩至 77.92 KB（减少 76%），并导出 79,787 字节 800x600 无水印 PNG"
+      ],
+      "cons": [
+        "浏览与操作过程会向 n.candidtools.com 与 t.rentattention.com 发送 9 次统计与遥测请求",
+        "首页与侧边栏包含赞助广告位"
+      ],
+      "privacyVerdict": "上传的 sample.png 在浏览器端完成压缩且未向服务器发送图片数据，但会话期间捕获到 9 次统计遥测外发请求：POST n.candidtools.com/e/、POST t.rentattention.com/e、POST n.candidtools.com/i/v0/e/ 与 POST n.candidtools.com/s/。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "进入 /image-compress 上传 324.78 KB sample.png（90% 质量压缩至 77.92 KB），点击 Download compressed image 导出 79,787 字节 800x600 无水印 PNG 并切换 Dark mode；主线程阻塞 78ms，CLS 为 0.00，捕获 9 次遥测载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:50:45.800Z"
+    }
+  },
+  "spare-email": {
+    "en": {
+      "bestFor": "Generating disposable receive-only @sparemail.link inboxes with configurable expiry and credential recovery without signing up.",
+      "pros": [
+        "Automatically provisions a working temporary @sparemail.link address on visit and supports generating new addresses via POST /api/new_address",
+        "Supports custom mailbox expiry, credential-based inbox restoration, 60-second auto-refresh, and clean 32-character clipboard address copy"
+      ],
+      "cons": [
+        "Uses a Cloudflare Turnstile widget during initial address provisioning and mailbox credential restore",
+        "Receive-only inbox depends on Spare.Email servers and emits Cloudflare Insights RUM beacons"
+      ],
+      "privacyVerdict": "Server-side temporary email service: mailbox provisioning and polling transmit requests to Spare.Email endpoints (GET /open_api/settings, GET /api/settings, GET /api/mails, POST /api/new_address) alongside Cloudflare Web Analytics (POST cloudflareinsights.com/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Provisioned still-grove-82@sparemail.link, generated wander-zephyr-949@sparemail.link via 生成邮箱, inspected 邮箱设置 and 载入邮箱 credential textarea, clicked 刷新, and copied the 32-character email address via 复制; observed 139ms max freeze, 0.08 CLS, and 10 payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:53:51.220Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册快速生成一次性仅收信 @sparemail.link 临时邮箱，支持自定义过期时间与凭证恢复。",
+      "pros": [
+        "打开页面即自动分配可用临时邮箱地址，点击生成邮箱可通过 POST /api/new_address 立即创建新地址",
+        "支持自定义有效期、通过地址凭证重新载入邮箱、60 秒自动刷新及 32 字符邮箱地址一键复制"
+      ],
+      "cons": [
+        "初始化分配地址与载入旧邮箱弹窗内置 Cloudflare Turnstile 人机校验组件",
+        "收件箱依赖 Spare.Email 服务端运行，且页面会发送 Cloudflare Insights RUM 统计载荷"
+      ],
+      "privacyVerdict": "属于服务端临时邮箱工具：地址创建与收件轮询会请求 Spare.Email 服务端接口（GET /open_api/settings、GET /api/settings、GET /api/mails、POST /api/new_address），并观测到 Cloudflare RUM 上报（POST cloudflareinsights.com/cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "页面自动生成 still-grove-82@sparemail.link，点击生成邮箱创建 wander-zephyr-949@sparemail.link，测试邮箱设置与载入邮箱凭证文本框并触发刷新，随后点击复制导出 32 字符邮箱地址；主线程阻塞 139ms，CLS 为 0.08，捕获 10 次载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:53:51.220Z"
+    }
+  },
+  "sunsettoday-app": {
+    "en": {
+      "bestFor": "Looking up local sunrise, sunset, and daylight duration by city and date with quick copy or monthly print output.",
+      "pros": [
+        "Resolves city search (San Francisco) and arbitrary date queries (2026-06-21) immediately with timezone-aware sunrise, sunset, and daylight totals",
+        "Provides clean 106-character (4-line) clipboard copy via Copy times and a Print month option without registration"
+      ],
+      "cons": [
+        "Sends telemetry beacons to Google Analytics and Cloudflare RUM on navigation and lookup",
+        "Lacks CSV or iCalendar (.ics) file downloads beyond clipboard copy and print"
+      ],
+      "privacyVerdict": "City and date lookups navigate to query-parameterized routes and emit 14 observed network requests including POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum, and first-party GET navigations.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched San Francisco via #city-search and Search city, updated #sun-date to 2026-06-21 via Show times (05:49 sunrise, 20:36 sunset, 14 hr 47 min daylight), and exported 106 chars via Copy times; observed 61ms max freeze, 0.00 CLS, and 14 payloads.",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:57:32.882Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册按城市与日期查询当地日出、日落时间及昼长，并快速复制或打印月度时刻表。",
+      "pros": [
+        "支持城市搜索（如 San Francisco）与指定日期查询（如 2026-06-21），精准展示带时区的日出、日落与昼长",
+        "提供 106 字符（4 行）无水印剪贴板复制（Copy times）与月度打印（Print month）功能"
+      ],
+      "cons": [
+        "页面浏览与查询会向 Google Analytics 和 Cloudflare RUM 发送统计遥测载荷",
+        "除剪贴板复制与打印外，未提供 CSV 或 iCalendar（.ics）文件下载"
+      ],
+      "privacyVerdict": "城市与日期查询会跳转至带参页面并产生 14 次观测请求，包含 POST www.google-analytics.com/g/collect、POST /cdn-cgi/rum 与第一方 GET 路由请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "通过 #city-search 搜索 San Francisco 并在 #sun-date 设定 2026-06-21 点击 Show times（日出 05:49、日落 20:36、昼长 14 hr 47 min），随后通过 Copy times 复制 106 字符文本；主线程阻塞 61ms，CLS 为 0.00，捕获 14 次载荷。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:57:32.882Z"
+    }
+  },
+  "llmpricecalc-com": {
+    "en": {
+      "bestFor": "Estimating per-request and monthly Claude API token costs including prompt-length tiers and caching without registration.",
+      "pros": [
+        "Automatically switches between <=100K and >100K prompt tiers as #inputTokens changes and updates per-request and monthly totals live",
+        "Models input, output, cached read/write tokens, batch mode, and US-only routing options with zero main-thread jank"
+      ],
+      "cons": [
+        "No CSV, JSON, or clipboard export button for calculated cost breakdowns",
+        "Landing page focuses on Claude Haiku 5.5 vs 4.5 while other models require navigating to subpages"
+      ],
+      "privacyVerdict": "Token and request calculations ran in the browser without uploading parameters to an API; the only outgoing payload observed across 7 turns was a Cloudflare Web Analytics beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 12,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated #inputTokens to 150000 (crossing >100K tier), #requests to 2000, and #outputTokens to 40000, verifying live DOM calculation update to $350.00/mo ($0.175000/req); observed 0ms max freeze, 0.00 CLS, and 1 payload (POST /cdn-cgi/rum).",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:59:48.481Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册按输入/输出/缓存 Token 与月请求量估算 Claude API 单次及月度费用并对比长提示词分档。",
+      "pros": [
+        "修改 #inputTokens 超过 100K 阈值时自动切换计费档位，实时更新单次请求与月度总成本",
+        "支持缓存读写 Token、批处理与区域选项模拟，页面渲染零卡顿"
+      ],
+      "cons": [
+        "计算结果未提供 CSV、JSON 或剪贴板一键导出按钮",
+        "首页默认聚焦 Claude Haiku 5.5/4.5 对比，其他模型需进入子页面查看"
+      ],
+      "privacyVerdict": "Token 与费用测算在浏览器端完成且未上传输入参数；7 轮交互仅捕获到 1 次 Cloudflare Web Analytics 遥测载荷（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 12,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "将 #inputTokens 设为 150000（触发 >100K 档位）、#requests 设为 2000、#outputTokens 设为 40000 并读取 DOM 计算结果 $350.00/月（$0.175000/次）；主线程阻塞 0ms，CLS 为 0.00，仅 1 次 POST /cdn-cgi/rum。",
+      "testedAt": "2026-11",
+      "contentUpdatedAt": "2026-11-30T02:59:48.481Z"
     }
   }
 }
