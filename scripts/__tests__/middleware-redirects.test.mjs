@@ -3,69 +3,20 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  resolveCanonicalRedirect as resolveCanonicalRedirectUrl,
+  resolveFinalTarget,
+} from '../../src/lib/canonical-redirects.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
-const STATIC_REDIRECTS = JSON.parse(readFileSync(resolve(ROOT, 'src/data/redirects.json'), 'utf-8'));
-
-function resolveFinalTarget(initialTarget) {
-  let target = initialTarget;
-  let hops = 0;
-  while (STATIC_REDIRECTS[target] && hops < 5) {
-    target = STATIC_REDIRECTS[target];
-    hops++;
-  }
-  return target;
-}
 
 describe('Middleware SEO Redirects & Crawler Protection', () => {
-  const RETIRED_LOCALES = ['ja', 'ko', 'es', 'fr', 'de', 'pt'];
   const ALLOWED_QUERY_PATHS = /^\/(?:api|admin|ssr|(?:zh\/)?(?:submit\/success|finder))(\/|$)/;
-  const HAS_EXTENSION_REGEX = /\.\w+$/;
-  const SKIP_REDIRECT_REGEX = /^\/(api|admin|ssr|_astro)(\/|$)/;
   const BOT_REGEX = /Googlebot|bingbot|Baiduspider|YandexBot|DuckDuckBot|Applebot|Sogou|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Bytespider|ClaudeBot|GPTBot|PerplexityBot|NoLoginTools/i;
 
-  function resolveCanonicalRedirect(urlStr, method = 'GET') {
-    const url = new URL(urlStr);
-    const { pathname, hostname, search } = url;
-    const isSafeMethod = method === 'GET' || method === 'HEAD';
-    const isWww = hostname === 'www.nologin.tools' && !pathname.startsWith('/api/');
-
-    if (pathname.startsWith('/api/')) return null;
-
-    if (!isSafeMethod || SKIP_REDIRECT_REGEX.test(pathname) || HAS_EXTENSION_REGEX.test(pathname)) {
-      if (isWww) return `https://nologin.tools${pathname}${search}`;
-      return null;
-    }
-
-    let targetPath = pathname;
-    if (targetPath.length > 1 && targetPath.endsWith('/')) {
-      targetPath = targetPath.replace(/\/+$/, '') || '/';
-    }
-
-    const firstSegment = targetPath.split('/').filter(Boolean)[0];
-    if (firstSegment && RETIRED_LOCALES.includes(firstSegment)) {
-      const remainder = targetPath.slice(firstSegment.length + 1) || '/';
-      targetPath = remainder === '/' ? '/' : remainder.replace(/\/+$/, '');
-    }
-
-    const rawStaticTarget = STATIC_REDIRECTS[targetPath] || STATIC_REDIRECTS[pathname];
-    if (rawStaticTarget) {
-      targetPath = resolveFinalTarget(rawStaticTarget);
-      if (targetPath.length > 1 && targetPath.endsWith('/')) {
-        targetPath = targetPath.replace(/\/+$/, '') || '/';
-      }
-    }
-
-    const targetSearch = ALLOWED_QUERY_PATHS.test(targetPath) ? search : '';
-
-    if (isWww || targetPath !== pathname || targetSearch !== search) {
-      return isWww
-        ? `https://nologin.tools${targetPath}${targetSearch}`
-        : `${targetPath}${targetSearch}`;
-    }
-
-    return null;
+  function resolveCanonicalRedirect(urlStr, method = 'GET', redirectsOverride) {
+    return resolveCanonicalRedirectUrl(new URL(urlStr), method, redirectsOverride);
   }
 
   it('identifies search engine crawlers and AI bots', () => {
@@ -139,16 +90,38 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
     assert.ok(sitemapContent.includes("}, '2026-01-01');"), 'Must initialize reduce accumulator to baseline date');
   });
 
-  it('resolves restored delisted & renamed tools and comparisons in 1 hop across all locales', () => {
+  it('resolves restored delisted & renamed tools, GSC 404 failures, and automatic /badge/{slug} fallbacks in 1 hop across all locales', () => {
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/convertio-com/'), '/tool/convertio-co');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/tool/convertio-com'), '/zh/tool/convertio-co');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/de/tool/convertio-com/'), '/tool/convertio-co');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/convertio-com'), '/badge/convertio-co');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/archive-today'), '/tool/archive-ph');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/tool/archive-today/'), '/zh/tool/archive-ph');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/svgedit-netlify-app-editor-index-html'), '/category/design');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/ja/tool/quickstart-to/'), '/category/development');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/compare/svgedit-vs-svgomg/'), '/compare/haikei-vs-fffuel');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/compare/svgedit-vs-svgomg'), '/zh/compare/haikei-vs-fffuel');
+
+    // All 3 GSC Nov 28 failed 404 validation URLs resolve in a single 1-hop 301
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/cleanvideotext-com'), '/category/media');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/badge/cleanvideotext-com/'), '/zh/category/media');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/ja/tool/monkeetools-surge-sh'), '/tool/monkeetools-pages-dev');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/fr/badge/huggingface-co-chat'), '/category/ai');
+    assert.equal(resolveFinalTarget('/tool/monkeetools-surge-sh'), '/tool/monkeetools-pages-dev');
+
+    // Automatic /badge/{slug} & /zh/badge/{slug} inheritance when only /tool/{slug} is in STATIC_REDIRECTS
+    const customMap = {
+      '/tool/tool-only-delisted': '/category/ai',
+      '/badge/legacy-alias': '/badge/tool-only-delisted',
+    };
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/tool-only-delisted', 'GET', customMap), '/category/ai');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/fr/badge/tool-only-delisted/', 'GET', customMap), '/category/ai');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/badge/tool-only-delisted/', 'GET', customMap), '/zh/category/ai');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/es/badge/legacy-alias/', 'GET', customMap), '/category/ai');
+
+    // Genuinely nonexistent slugs are not redirected by static rules
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/nonexistent-xyz'), null);
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/nonexistent-xyz'), null);
   });
 
   it('pre-renders only approved tools in static [slug].astro routes and guards SSR routes against rejected/pending indexing', () => {
@@ -174,6 +147,15 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
       );
     }
 
+    // SSR badge routes redirect rejected tools via 301 to /badge (or localized /zh/badge) while returning 404 when !tool
+    const ssrBadgeEn = readFileSync(resolve(ROOT, 'src/pages/ssr/badge/[slug].astro'), 'utf-8');
+    assert.ok(ssrBadgeEn.includes('if (!tool)') && ssrBadgeEn.includes('status: 404'), 'ssr/badge/[slug].astro must return 404 for nonexistent tools');
+    assert.ok(ssrBadgeEn.includes("if (tool.status === 'rejected')") && ssrBadgeEn.includes('status: 301') && ssrBadgeEn.includes("Location: '/badge'"), 'ssr/badge/[slug].astro must 301 redirect rejected tools to /badge');
+
+    const ssrBadgeLang = readFileSync(resolve(ROOT, 'src/pages/ssr/[lang]/badge/[slug].astro'), 'utf-8');
+    assert.ok(ssrBadgeLang.includes('if (!tool)') && ssrBadgeLang.includes('status: 404'), 'ssr/[lang]/badge/[slug].astro must return 404 for nonexistent tools');
+    assert.ok(ssrBadgeLang.includes("if (tool.status === 'rejected')") && ssrBadgeLang.includes('status: 301') && ssrBadgeLang.includes("getLocalizedPath('/badge', locale)"), 'ssr/[lang]/badge/[slug].astro must 301 redirect rejected tools to localized /badge');
+
     const detailContent = readFileSync(resolve(ROOT, 'src/components/ToolDetailPage.astro'), 'utf-8');
     assert.ok(
       detailContent.includes('noindex={!isVerified ||'),
@@ -181,7 +163,7 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
     );
   });
 
-  it('isolates HTML Cache-Control headers across pending SSR rewrites, unprefixed negotiation routes, and /zh/* static routes', () => {
+  it('isolates HTML Cache-Control headers across pending SSR rewrites, unprefixed negotiation routes, POP Cache API, and /zh/* static routes', () => {
     const middlewareContent = readFileSync(resolve(ROOT, 'src/middleware.ts'), 'utf-8');
     assert.ok(
       middlewareContent.includes('withContentLanguage(ssrResponse, pathname, { noStore: true })'),
@@ -195,6 +177,15 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
       middlewareContent.includes("headers.set('Cache-Control', 'public, max-age=0, must-revalidate')") &&
         middlewareContent.includes("headers.set('Vary', 'Accept-Language, Cookie')"),
       'Unprefixed English routes must avoid s-maxage shared edge caching so Accept-Language & Cookie redirects are never bypassed'
+    );
+    assert.ok(
+      middlewareContent.includes("if (options?.isBot)") &&
+        middlewareContent.includes("headers.set('Vary', 'Accept-Language')"),
+      'Crawler responses on unprefixed English routes omit Cookie from Vary while POP Cache API serves HTML at the edge'
+    );
+    assert.ok(
+      middlewareContent.includes('buildEdgeCacheKey') && middlewareContent.includes('storeInEdgeCache'),
+      'Middleware must cache public 200 HTML in POP-local Cache API keyed by build version for fast Googlebot TTFB'
     );
     assert.ok(
       middlewareContent.includes("headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400')"),

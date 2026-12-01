@@ -5,10 +5,13 @@ import { getDb } from '../../../db';
 import { tools, tags, healthChecks, badgeDisplays } from '../../../db/schema';
 import { eq, desc } from 'drizzle-orm';
 import BadgeDetailPage from '../../../components/BadgeDetailPage.astro';
+import { getAvailableToolLocales, type BuildDataTool } from '../../../data/loader';
+import type { Locale } from '../../../i18n/config';
 
 const { slug } = Astro.params;
 const siteUrl = Astro.locals.runtime.env.SITE_URL || 'https://nologin.tools';
 
+let availableLocales = new Set<Locale>(['en']);
 let tool: any;
 let toolTags: { tagKey: string; tagValue: string }[] = [];
 let latestHealth: any;
@@ -25,12 +28,24 @@ try {
 
   tool = result;
 
-  if (!tool || tool.status === 'rejected') {
+  if (!tool) {
     return new Response('<html><head><meta name="robots" content="noindex"><title>404 Not Found</title></head><body>Not Found</body></html>', {
       status: 404,
       headers: { 'Content-Type': 'text/html; charset=utf-8' },
     });
   }
+
+  if (tool.status === 'rejected') {
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: '/badge',
+        'Cache-Control': 'public, max-age=86400',
+      },
+    });
+  }
+
+  availableLocales = getAvailableToolLocales(tool as unknown as BuildDataTool);
 
   // Fetch tags
   toolTags = await db
@@ -72,4 +87,5 @@ try {
   latestHealth={latestHealth ? { isOnline: latestHealth.isOnline, checkedAt: latestHealth.checkedAt } : null}
   slug={slug!}
   siteUrl={siteUrl}
+  availableLocales={availableLocales}
 />

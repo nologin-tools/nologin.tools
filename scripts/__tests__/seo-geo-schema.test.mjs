@@ -429,7 +429,7 @@ describe('SEO & GEO: Structured Data & Semantic Markup', () => {
     }
   });
 
-  it('Internal links to noindex /badge/[slug] pages carry rel="nofollow" and localized paths', () => {
+  it('Internal links to /badge/[slug] pages carry rel="nofollow" while approved BadgeDetailPage canonicalizes to /tool/[slug]', () => {
     const toolDetailContent = readFileSync(TOOL_DETAIL_PAGE, 'utf-8');
     assert.ok(!toolDetailContent.includes('href={`/badge/${tool.slug}#embed`}'), 'ToolDetailPage must not hardcode unlocalized /badge/${tool.slug}#embed');
     assert.ok(toolDetailContent.includes('href={getLocalizedPath(`/badge/${tool.slug}#embed`, locale)}'), 'ToolDetailPage must localize /badge/${tool.slug}#embed');
@@ -438,6 +438,29 @@ describe('SEO & GEO: Structured Data & Semantic Markup', () => {
 
     const badgeInfoContent = readFileSync(resolve(ROOT, 'src/components/BadgeInfoPage.astro'), 'utf-8');
     assert.ok(/href=\{getLocalizedPath\(`\/badge\/\$\{tool\.slug\}`, locale\)\}\s+rel="nofollow"/.test(badgeInfoContent), 'BadgeInfoPage link to /badge/[slug] must include rel="nofollow"');
+    assert.ok(
+      /href=\{tool\.url\}[\s\S]{0,120}rel="nofollow noopener noreferrer"/.test(badgeInfoContent),
+      'BadgeInfoPage Wall of Fame third-party tool.url links must include nofollow'
+    );
+
+    const badgeDetailContent = readFileSync(resolve(ROOT, 'src/components/BadgeDetailPage.astro'), 'utf-8');
+    assert.ok(badgeDetailContent.includes("const isApproved = tool.status === 'approved';"), 'BadgeDetailPage must check approved status');
+    assert.ok(badgeDetailContent.includes('isApproved ? getToolCanonicalPath(slug, canonicalLocale) : localizedBadgePath'), 'Approved BadgeDetailPage must canonicalize to /tool/[slug] (or /zh/tool/[slug]) to consolidate external badge backlinks');
+    assert.ok(badgeDetailContent.includes('const shouldNoindex = !isApproved || (availableLocales ? !availableLocales.has(locale) : false);'), 'BadgeDetailPage must only noindex unapproved or untranslated locale pages');
+    assert.ok(badgeDetailContent.includes('noindex={shouldNoindex}'), 'BadgeDetailPage must pass dynamic shouldNoindex to Layout');
+    assert.ok(badgeDetailContent.includes('availableLocales={availableLocales}'), 'BadgeDetailPage must pass availableLocales to Layout for clean hreflang');
+    assert.ok(!badgeDetailContent.replace(/https:\/\/nologintools\.org[^\s"]*/g, 'ORG_URL').match(/href=\{(?:tool\.url|githubEditReadmeUrl)\}[\s\S]{0,80}rel="noopener noreferrer"/), 'Third-party links on BadgeDetailPage must include nofollow');
+
+    for (const badgeRoute of [
+      'src/pages/badge/[slug].astro',
+      'src/pages/[lang]/badge/[slug].astro',
+      'src/pages/ssr/badge/[slug].astro',
+      'src/pages/ssr/[lang]/badge/[slug].astro',
+    ]) {
+      const routeContent = readFileSync(resolve(ROOT, badgeRoute), 'utf-8');
+      assert.ok(routeContent.includes('getAvailableToolLocales'), `${badgeRoute} must compute availableLocales`);
+      assert.ok(routeContent.includes('availableLocales={availableLocales}'), `${badgeRoute} must pass availableLocales to BadgeDetailPage`);
+    }
   });
 
   it('Organization JSON-LD across all Astro components uses unified logo and official contact email', () => {

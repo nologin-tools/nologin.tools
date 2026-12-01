@@ -5,6 +5,7 @@ import { formatDate } from '../lib/utils';
 import { getBadgeEmbedCode, BADGE_STYLES, BADGE_GROUPS, ORIGINAL_BADGE } from '../lib/badge';
 import { sortTagsCategoryFirst } from '../lib/tags';
 import { parseGitHubRepoUrl } from '../lib/github';
+import { getToolCanonicalPath, resolveToolCanonicalLocale } from '../lib/tool-seo.mjs';
 import { DEFAULT_LOCALE, type Locale } from '../i18n/config';
 import { t, loadTranslations, getLocalizedPath } from '../i18n/utils';
 import LanguageSwitcher from './LanguageSwitcher.astro';
@@ -26,14 +27,19 @@ interface Props {
   slug: string;
   siteUrl: string;
   locale?: Locale;
+  availableLocales?: Set<Locale>;
 }
 
-const { tool, toolTags, latestHealth, slug, siteUrl, locale = DEFAULT_LOCALE } = Astro.props;
+const { tool, toolTags, latestHealth, slug, siteUrl, locale = DEFAULT_LOCALE, availableLocales } = Astro.props;
 await loadTranslations(locale);
 
+const isApproved = tool.status === 'approved';
 const isPending = tool.status === 'pending';
 const isBadgeActive = tool.badgeDisplayType === 'explicit';
 const localizedBadgePath = getLocalizedPath(`/badge/${slug}`, locale);
+const canonicalLocale = resolveToolCanonicalLocale(locale, availableLocales);
+const canonicalPath = isApproved ? getToolCanonicalPath(slug, canonicalLocale) : localizedBadgePath;
+const shouldNoindex = !isApproved || (availableLocales ? !availableLocales.has(locale) : false);
 
 const githubParsed = tool.repoUrl ? parseGitHubRepoUrl(tool.repoUrl) : null;
 const githubEditReadmeUrl = githubParsed
@@ -84,12 +90,13 @@ const allEmbedCodes = Object.fromEntries(
 
 <Layout
   bare
-  noindex
+  noindex={shouldNoindex}
   title={`${tool.name} — ${isPending ? t(locale, 'badgeDetail.pendingVerification') : t(locale, 'badgeDetail.verifiedTitle')}`}
   description={isPending ? `${tool.name} is pending verification.` : `${tool.name} is NoLogin Verified. ${tool.coreTask}`}
-  canonicalOverride={localizedBadgePath}
+  canonicalOverride={canonicalPath}
   ogImagePath={`/api/og/badge/${slug}`}
   locale={locale}
+  availableLocales={availableLocales}
 >
   <script type="application/ld+json" set:html={JSON.stringify([breadcrumbLd, certificateLd])} />
 
@@ -193,7 +200,7 @@ const allEmbedCodes = Object.fromEntries(
           <div class="space-y-1 md:col-span-2">
             <dt class="text-sm font-medium text-neutral-500">{t(locale, 'badgeDetail.toolUrl')}</dt>
             <dd>
-              <a href={tool.url} target="_blank" rel="noopener noreferrer" class="text-lg font-bold text-blue-600 hover:text-blue-700 break-all underline decoration-blue-200 underline-offset-4">{tool.url}</a>
+              <a href={tool.url} target="_blank" rel="nofollow noopener noreferrer" class="text-lg font-bold text-blue-600 hover:text-blue-700 break-all underline decoration-blue-200 underline-offset-4">{tool.url}</a>
             </dd>
           </div>
           <div class="space-y-1 md:col-span-2">
@@ -341,7 +348,7 @@ const allEmbedCodes = Object.fromEntries(
 
       <!-- Actions -->
       <div class="flex flex-col sm:flex-row justify-center gap-4">
-        <a href={tool.url} target="_blank" rel="noopener noreferrer" class="btn-primary px-8 py-3 text-sm">{t(locale, 'badgeDetail.visitTool')}</a>
+        <a href={tool.url} target="_blank" rel="nofollow noopener noreferrer" class="btn-primary px-8 py-3 text-sm">{t(locale, 'badgeDetail.visitTool')}</a>
         <a href={getLocalizedPath(`/tool/${slug}`, locale)} class="inline-flex items-center justify-center text-sm font-bold text-neutral-600 underline underline-offset-4 decoration-neutral-300 hover:text-neutral-900 hover:decoration-neutral-900 transition-colors px-8 py-3 uppercase font-mono">{t(locale, 'badgeDetail.directoryListing')}</a>
       </div>
 
@@ -418,7 +425,7 @@ const allEmbedCodes = Object.fromEntries(
             <a
               href={githubEditReadmeUrl}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               class="shrink-0 btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs cursor-pointer"
             >
               <span>{t(locale, 'badgeDetail.githubEditReadme')}</span>
