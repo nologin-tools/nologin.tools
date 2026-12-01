@@ -29369,17 +29369,16 @@
   },
   "deepl-com-translator": {
     "en": {
-      "bestFor": "Writers, translators, and researchers needing high-accuracy multilingual machine translation for short text snippets without registering an account",
+      "bestFor": "Writers, translators, and researchers needing high-accuracy multilingual neural machine translation for text snippets without registering an account",
       "pros": [
-        "Delivers natural multilingual neural translations across 30+ languages with automatic source language detection",
-        "Provides quick one-click clipboard copying for both source and translated results alongside audio pronunciation playback"
+        "Delivers bidirectional neural translations across 30+ languages with automatic source detection and instant language swapping",
+        "Provides one-click clipboard copying, local undo/redo, clear controls, and text-to-speech playback without login"
       ],
       "cons": [
-        "Free web requests transmit input text to DeepL cloud clusters where data may be retained for model training under standard terms",
-        "Generated 32 network payloads during active use including telemetry endpoints at s.deepl.com and Usercentrics consent APIs",
-        "Frequent translation requests can trigger an interaction-only Cloudflare Shield verification challenge"
+        "Free web translation transmits input text to DeepL servers (w.deepl.com/web) with Pro-gated tone and style rules",
+        "Generated 38+ network payloads during testing including s.deepl.com/client-events, s.deepl.com/web/statistics, and feature-flagging.deepl.com telemetry"
       ],
-      "privacyVerdict": "Transmits 32 network payloads across DeepL translation endpoints (ita-free.www.deepl.com), telemetry services (s.deepl.com), and Usercentrics; free-tier submissions are processed server-side rather than locally.",
+      "privacyVerdict": "Server-side translation with telemetry: observed 38+ outgoing payloads during dogfooding to POST w.deepl.com/web, POST s.deepl.com/client-events, POST s.deepl.com/web/statistics, POST feature-flagging.deepl.com/v1/rgstr, and POST w.deepl.com/signin/oidc_refresh.",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
@@ -29393,22 +29392,22 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Measured 32 outgoing network payloads, 143ms max task delay with 0.06 CLS, and swift neural German output from an English paragraph.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Translated Chinese text to English and swapped languages for English-to-Chinese round-trip translation in DOM [data-testid='translator-target-input'], tested clear and clipboard copy controls, observing 365ms max main-thread task, 0.00 CLS, and 38+ outgoing network payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:43:11.508Z"
     },
     "zh": {
-      "bestFor": "需要免注册翻译短篇多语言文本、追求高译文质量与流畅度的文案工作者及研究人员",
+      "bestFor": "需要免注册快速进行多语言神经机器文本翻译的写作者、译员和研究人员。",
       "pros": [
-        "支持 30 多种语言的高质量神经网络翻译，具备源语言自动检测功能",
-        "提供针对原文与译文的一键剪贴板复制按钮及语音朗读播放"
+        "支持 30 多种语言的自动源语言检测与双向神经机器翻译，并支持一键切换源/目标语言",
+        "无需登录即可使用一键复制到剪贴板、本地撤销/重做、清空与语音朗读控件"
       ],
       "cons": [
-        "免费网页版会将输入文本传输至 DeepL 云端集群处理，且根据使用条款数据可能用于模型训练",
-        "会话期间产生 32 次网络请求，涉及 s.deepl.com 遥测端点与 Usercentrics 用户授权接口",
-        "高频翻译或特殊网络环境下会弹出 Cloudflare 验证滑块拦截操作"
+        "免费网页版将输入文本发送至 DeepL 云端（w.deepl.com/web）处理，语气与风格规则等功能需 Pro 订阅",
+        "实测过程中产生 38+ 次网络请求，包含 s.deepl.com/client-events、statistics 与 feature-flagging 遥测"
       ],
-      "privacyVerdict": "运行时向 DeepL 翻译接口 (ita-free.www.deepl.com)、遥测服务 (s.deepl.com) 及 Usercentrics 发送 32 次网络载荷；免费版文本完全由云端服务器解析处理，非本地离线运行。",
+      "privacyVerdict": "服务器端处理并伴随遥测上报：实测中观察到 38+ 次外发请求，包括 POST w.deepl.com/web、s.deepl.com/client-events、s.deepl.com/web/statistics、feature-flagging.deepl.com/v1/rgstr 与 w.deepl.com/signin/oidc_refresh。",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
@@ -29422,9 +29421,10 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "记录到 32 次网络载荷，主线程最大延迟 143ms，CLS 0.06，能够迅速将英文段落准确翻译为流畅德语。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 DOM [data-testid='translator-target-input'] 验证中译英及切换语言后的英译中往返翻译，测试清空与复制控件，主线程最大阻塞 365ms、CLS 0.00，观测到 38+ 次外发网络请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:43:11.509Z"
     },
     "ja": {
       "bestFor": "アカウントを登録せずに、短いテキストのスニペットに対する高精度の多言語機械翻訳を必要とする作家、翻訳者、研究者",
@@ -29447,13 +29447,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정 등록 없이 짧은 텍스트 조각에 대한 고정밀 다국어 기계 번역이 필요한 작가, 번역가, 연구자",
@@ -29476,13 +29476,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Escritores, traductores e investigadores que necesitan traducción automática multilingüe de alta precisión para fragmentos de texto cortos sin registrar una cuenta",
@@ -29505,13 +29505,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Écrivains, traducteurs et chercheurs ayant besoin d'une traduction automatique multilingue de haute précision pour de courts extraits de texte sans créer de compte",
@@ -29534,13 +29534,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Autoren, Übersetzer und Forscher, die eine hochpräzise mehrsprachige maschinelle Übersetzung für kurze Textausschnitte benötigen, ohne ein Konto zu registrieren",
@@ -29563,13 +29563,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Escritores, tradutores e pesquisadores que precisam de tradução automática multilíngue de alta precisão para pequenos trechos de texto sem registrar uma conta",
@@ -29592,13 +29592,13 @@
         "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "google-translate",
         "bing-translator",
         "lingva-translate"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "quillbot-com": {
@@ -84887,6 +84887,422 @@
       "benchmarkNotes": "将 #inputTokens 设为 150000（触发 >100K 档位）、#requests 设为 2000、#outputTokens 设为 40000 并读取 DOM 计算结果 $350.00/月（$0.175000/次）；主线程阻塞 0ms，CLS 为 0.00，仅 1 次 POST /cdn-cgi/rum。",
       "testedAt": "2026-11",
       "contentUpdatedAt": "2026-11-30T02:59:48.481Z"
+    }
+  },
+  "wirecalcs-com": {
+    "en": {
+      "bestFor": "Electricians, electrical engineers, and contractors calculating NEC 2026 voltage drop, conduit fill, and copper-vs-aluminum wire sizing without login.",
+      "pros": [
+        "Implements US NEC 2026 Chapter 9 Table 8/9 voltage drop calculations across 1-phase AC, 3-phase AC, and DC systems with live NEC drop meters",
+        "Provides side-by-side copper vs. aluminum sizing comparisons, saved run schedules, and clean unwatermarked CSV schedule export"
+      ],
+      "cons": [
+        "Fires first-party and third-party telemetry beacons (POST /_t, google-analytics.com/g/collect, and /cdn-cgi/rum) during use",
+        "Focused strictly on US NEC/AWG standards rather than IEC metric wire sizing"
+      ],
+      "privacyVerdict": "Calculations and CSV generation run client-side in the browser without uploading circuit parameters to a computation API, though 3 outgoing telemetry payloads were observed: POST /_t, POST www.google-analytics.com/g/collect, and POST /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated one-way length to 250 ft, switched to 3-Ph AC, saved run 'Shop Subpanel' (computing 10.18 V / 4.24% drop and recommending 4 AWG Cu), and exported a clean 259-byte CSV schedule with 0ms freeze, 0.01 CLS, and 3 telemetry payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:45:07.217Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录计算美标 NEC 2026 线路压降、穿管填充率及铜铝线径对比的电工、电气工程师与工程承包商。",
+      "pros": [
+        "基于 NEC 2026 第 9 章表 8/9 阻抗参数实时计算单相交流、三相交流与直流压降并给出线径升级建议",
+        "提供铜线与铝线并排合规对比、多回路保存记录及无水印 CSV 计划表导出"
+      ],
+      "cons": [
+        "使用过程中会发送第一方及第三方遥测请求（POST /_t、google-analytics.com/g/collect 与 /cdn-cgi/rum）",
+        "计算标准主要面向美国 NEC 与 AWG 线规，未覆盖 IEC 公制标准"
+      ],
+      "privacyVerdict": "压降计算与 CSV 生成均在浏览器本地完成，不会向计算接口上传电路参数，但实测观察到 3 条遥测上报请求：POST /_t、POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "将单程长度设为 250 ft、切换为三相交流并保存回路“Shop Subpanel”（计算结果为 10.18 V / 4.24% 压降并推荐 4 AWG 铜线），成功导出 259 字节干净 CSV 计划表，主线程阻塞 0ms、CLS 0.01，观测到 3 次遥测请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:45:07.218Z"
+    }
+  },
+  "pdfmetadataremover-com": {
+    "en": {
+      "bestFor": "Privacy-conscious users needing to inspect and strip author, title, creator, and timestamp metadata from one or multiple PDFs in the browser.",
+      "pros": [
+        "Displays 8 PDF metadata fields (Title, Author, Subject, Keywords, Creator, Producer, Creation/Modification dates) prior to scrubbing",
+        "Supports batch multi-PDF processing with direct individual PDF download or 761-byte ZIP archive export without login or watermarks"
+      ],
+      "cons": [
+        "Emits a Cloudflare Insights RUM beacon (cloudflareinsights.com/cdn-cgi/rum) on page load",
+        "Scrubs document metadata fields only; does not redact visible text or flatten annotations"
+      ],
+      "privacyVerdict": "PDF parsing, metadata stripping, and ZIP packaging ran locally in the browser without uploading the PDF fixture; 1 outgoing telemetry request was observed to POST cloudflareinsights.com/cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 0.6 KB sample.pdf (1 page), clicked Clean PDFs, and exported cleaned output via Download all as ZIP producing a valid 761-byte ZIP artifact with 0ms freeze, 0.00 CLS, and 1 Cloudflare RUM beacon.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:48:37.950Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器中免登录查看并批量清除 PDF 作者、标题、创建工具与时间戳等元数据的隐私关注用户。",
+      "pros": [
+        "清理前直观展示 Title、Author、Subject、Keywords、Creator、Producer 及创建/修改日期等 8 项 PDF 元数据字段",
+        "支持多文件批量处理，无需登录即可直接下载单个清理后 PDF 或打包导出无水印 ZIP 压缩包"
+      ],
+      "cons": [
+        "页面加载时会向 cloudflareinsights.com/cdn-cgi/rum 发送 1 条 Cloudflare RUM 遥测请求",
+        "仅清理文件元数据属性，不提供正文遮罩涂黑或批注扁平化功能"
+      ],
+      "privacyVerdict": "PDF 解析、元数据清除与 ZIP 打包均在浏览器本地执行，未将 PDF 文件上传至服务器；实测观察到 1 条外发遥测请求：POST cloudflareinsights.com/cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 0.6 KB（1 页）sample.pdf，点击 Clean PDFs 后通过 Download all as ZIP 成功导出 761 字节有效 ZIP 压缩包，主线程阻塞 0ms、CLS 0.00，观测到 1 次 Cloudflare RUM 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:48:37.950Z"
+    }
+  },
+  "imagecolorremover-com": {
+    "en": {
+      "bestFor": "Designers and marketers needing to quickly remove, isolate, or swap a target color in logos and graphics into transparent PNGs directly in the browser.",
+      "pros": [
+        "Supports three targeted canvas pixel modes (Make transparent, Replace color, Keep color) with live Result/Original split toggle",
+        "Exports full-resolution 800x600 transparent PNG artifacts (181,143 bytes) locally without login, limits, or watermarks"
+      ],
+      "cons": [
+        "Emits a first-party Cloudflare RUM beacon (POST /cdn-cgi/rum) during page interaction",
+        "Focused on single-color chroma/tolerance keying rather than AI subject segmentation for complex backgrounds"
+      ],
+      "privacyVerdict": "Image loading, canvas color keying, and PNG encoding occurred locally in the browser without uploading the fixture; 1 outgoing telemetry request was observed to POST /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded 800x600 sample.png, toggled Replace color and Make transparent modes, and exported a clean 181,143-byte 800x600 transparent PNG via Download transparent PNG with 96ms max freeze, 0.00 CLS, and 1 Cloudflare RUM payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:50:27.476Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器中免登录快速去除、保留或替换 Logo 与图片中指定颜色并导出透明 PNG 的设计师与运营人员。",
+      "pros": [
+        "提供 Make transparent、Replace color 与 Keep color 三种像素处理模式，并支持结果与原图实时切换对比",
+        "本地免登录直接导出原始尺寸 800x600 透明 PNG（181,143 字节），无任何水印或下载门槛"
+      ],
+      "cons": [
+        "交互期间会发送 1 条 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum）",
+        "基于单色容差抠图而非复杂场景的 AI 主体识别分割"
+      ],
+      "privacyVerdict": "图片读取、画布像素颜色替换与透明 PNG 导出均在浏览器本地完成，未向服务器上传测试图片；实测观察到 1 条外发遥测请求：POST /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 800x600 sample.png，依次切换 Replace color 与 Make transparent 模式，点击 Download transparent PNG 成功导出 181,143 字节（800x600）无水印透明 PNG，最大阻塞 96ms、CLS 0.00，观测到 1 次 Cloudflare RUM 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:50:27.477Z"
+    }
+  },
+  "appkitdemos-com-toolboxquote": {
+    "en": {
+      "bestFor": "Solo tradespeople, contractors, and freelancers creating client quotes, invoices, and follow-up reply messages locally without an account.",
+      "pros": [
+        "Combines categorized reply message templates, an itemized quote/invoice builder with tax and discounts, and a local history dashboard",
+        "Zero outgoing network payloads observed during testing; supports one-click sample data exploration and clean browser print-to-PDF export"
+      ],
+      "cons": [
+        "PDF export delegates to the browser print dialog (window.print) rather than generating a standalone client-side PDF file download",
+        "Experienced 0.31 CLS when loading sample data and switching between views"
+      ],
+      "privacyVerdict": "No outgoing network payloads were observed across 8 interaction turns; business details, customers, and invoice history are stored locally in the browser.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Loaded sample data, filtered History with #hist-search ('Greenway'), opened Quote Q-0901 with 2 itemized lines and 20% VAT, and triggered Download PDF (window.print invoked) with 0ms max freeze, 0.31 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:53:22.954Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录在本地快速生成客户报价单、发票及标准沟通话术模板的个体工匠、工程承包商与自由职业者。",
+      "pros": [
+        "集成话术模板库、含税费与折扣的分项报价/发票编辑器以及本地账单历史看板",
+        "测试全程未观测到外发网络请求，支持一键加载示例数据与无水印浏览器打印/PDF 导出"
+      ],
+      "cons": [
+        "PDF 导出调用浏览器打印对话框（window.print），而非直接生成独立下载的 PDF 文件",
+        "加载示例数据并切换标签页时出现 0.31 的布局偏移（CLS）"
+      ],
+      "privacyVerdict": "在 8 轮交互测试中未观测到任何外发网络请求，商家信息、客户名录与账单历史均保存在本地浏览器中。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "加载示例数据并在 History 搜索框 #hist-search 输入“Greenway”筛选，打开含 2 条明细与 20% 税率的报价单 Q-0901，触发 Download PDF（成功唤醒打印导出），最大阻塞 0ms、CLS 0.31、0 外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T02:53:22.955Z"
+    }
+  },
+  "aprirep7m-com": {
+    "en": {
+      "bestFor": "Italian professionals, accountants, and citizens who receive CAdES .p7m digitally signed PEC attachments and need to inspect signatures and extract the embedded PDF locally without installing desktop software.",
+      "pros": [
+        "Parses CMS/CAdES .p7m envelopes locally in 0.09s to display signer metadata, embedded content type, and technical signature verification details",
+        "Extracts and downloads the embedded PDF (646 bytes verified) with zero watermarks, zero login, and zero outgoing network payloads observed"
+      ],
+      "cons": [
+        "Displayed a red notice 'Il servizio esportazioni non è disponibile. L'anteprima e la verifica restano accessibili.' on export despite triggering the 646-byte PDF download",
+        "Interface and documentation are solely in Italian; local verification covers technical cryptographic structure rather than live CA revocation checks"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads were observed during .p7m parsing, signature inspection, and PDF extraction after declining optional statistics.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 15,
+        "privacy": 19,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded a 2 KB DER-encoded CMS signed envelope (sample.pdf.p7m), verified local parsing in 0.09 s showing 1 signer and PDF payload, and clicked Scarica il PDF which downloaded the 646-byte PDF while showing an export-service unavailable banner, with 60ms max freeze, 0.07 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:02:41.236Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器本地快速查看意大利 PEC 电子挂号信附带的 CAdES .p7m 数字签名信封、核验签名信息并提取内嵌 PDF 的用户。",
+      "pros": [
+        "本地 0.09 秒内解析 CMS/CAdES .p7m 签名信封，展示签名人数量、内嵌文件类型及技术校验结果",
+        "免登录无水印提取并下载内嵌 PDF（实测成功下载 646 字节 PDF），拒绝统计后全程 0 外发网络请求"
+      ],
+      "cons": [
+        "点击导出时页面出现红色提示“Il servizio esportazioni non è disponibile”，尽管浏览器仍成功触发了 646 字节 PDF 下载",
+        "界面与说明仅提供意大利语，且本地校验不包含在线 CA 吊销状态查询"
+      ],
+      "privacyVerdict": "在拒绝可选统计后，整个 .p7m 解析、签名检查与 PDF 提取下载过程中未观测到任何外发网络请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 15,
+        "privacy": 19,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 2 KB DER 编码 CMS 签名文件 sample.pdf.p7m，本地耗时 0.09 秒解析出 1 位签名人与 PDF 正文，点击 Scarica il PDF 成功下载 646 字节 PDF（同时页面提示导出服务不可用），最大阻塞 60ms、CLS 0.07、0 外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:02:41.237Z"
+    }
+  },
+  "pokebonk-co-tools-fusion-finder": {
+    "en": {
+      "bestFor": "PokéBonk players checking Season 3 signature, reaction, and same-type move fusion recipes and partner requirements without an account.",
+      "pros": [
+        "Provides instant client-side pair lookup across 727 eligible moves and real-time filtering across 165 fusion recipes",
+        "Includes shareable pair URLs (Copy pair link) and zero mandatory login or account wall"
+      ],
+      "cons": [
+        "Emits a Cloudflare RUM telemetry beacon (POST /cdn-cgi/rum) and includes a privacy banner for optional Google Analytics, Microsoft Clarity, and AdSense",
+        "No structured JSON or CSV export of the fusion recipe table beyond URL pair sharing"
+      ],
+      "privacyVerdict": "Move pairing and recipe filtering run locally in the browser without uploading queries to a search API; 1 outgoing telemetry request was observed to POST /cdn-cgi/rum after declining optional analytics.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 12,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filtered 165 recipes down to 1 matching entry for 'Fire Spin' in #fusion-search and triggered the Razor Leaf + Solar Beam pair lookup returning 'Flower Beam' (Partner: Bulbasaur) with 94ms max freeze, 0.03 CLS, and 1 Cloudflare RUM payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:08:07.536Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录快速查询 PokéBonk 招式融合配方、触发条件与搭档宝可梦要求的玩家。",
+      "pros": [
+        "支持 727 个可选招式的组合配对查询，以及 165 条融合配方的即时关键词筛选",
+        "无需注册即可使用，并提供可分享的组合链接复制功能"
+      ],
+      "cons": [
+        "交互期间会发送 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum），并包含可选 Google Analytics、Clarity 与 AdSense 同意弹窗",
+        "除复制组合链接外，不支持将配方表导出为 CSV 或 JSON"
+      ],
+      "privacyVerdict": "招式配对与配方筛选均在浏览器本地执行，未向搜索接口上传查询；拒绝可选分析后实测观察到 1 条外发遥测请求：POST /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 12,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #fusion-search 输入“Fire Spin”将 165 条配方实时筛选为 1 条，并点击“Try Razor Leaf + Solar Beam”查询出“Flower Beam”（搭档 Bulbasaur），最大阻塞 94ms、CLS 0.03，观测到 1 次 Cloudflare RUM 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:08:07.537Z"
+    }
+  },
+  "convertirpngajpg-com": {
+    "en": {
+      "bestFor": "Spanish-speaking users converting PNG, WebP, HEIC, AVIF, SVG, or TIFF images to compressed JPGs locally in batch without uploading files.",
+      "pros": [
+        "Converts images locally in the browser with configurable JPG quality (85% default), custom width/height resizing, and transparency background fill (#FFFFFF)",
+        "Supports batch processing up to 30 files and exports clean 800x600 JPEG output (50,049 bytes, 85.0% size reduction from 324.8 KB PNG) without watermarks or login"
+      ],
+      "cons": [
+        "Interface is only available in Spanish without an English language toggle",
+        "Emits Cloudflare RUM telemetry beacons (POST /cdn-cgi/rum) during page interaction"
+      ],
+      "privacyVerdict": "Image decoding, canvas conversion, and JPEG encoding executed locally in the browser without uploading the image file; 2 outgoing telemetry requests were observed to POST /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 324.8 KB sample.png (800x600), converted locally to 48.9 KB JPG (85.0% reduction at 85% quality), and downloaded a verified 50,049-byte 800x600 JPEG artifact via Descargar sample.jpg with 0ms max freeze, 0.00 CLS, and 2 Cloudflare RUM payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:13:07.980Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器本地免登录批量将 PNG、WebP、HEIC、AVIF、SVG 或 TIFF 图片转换为可调质量 JPG 的西班牙语用户。",
+      "pros": [
+        "在浏览器本地完成格式转换，支持调整 JPG 压缩质量、自定义宽高尺寸及透明背景填充色",
+        "支持最多 30 个文件批量处理，实测将 324.8 KB PNG 本地压缩为 800x600、50,049 字节无水印 JPG 并免登录导出"
+      ],
+      "cons": [
+        "界面仅提供西班牙语，缺少英语或中文界面切换",
+        "页面交互期间会发送 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "图片解码、画布重绘与 JPG 编码均在浏览器本地完成，未向服务器上传测试图片；实测观察到 2 条外发遥测请求：POST /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 324.8 KB sample.png（800x600），在 85% 质量下本地转换为 48.9 KB JPG（体积减少 85.0%），点击 Descargar sample.jpg 成功下载 50,049 字节（800x600）JPEG 文件，主线程阻塞 0ms、CLS 0.00，观测到 2 次 Cloudflare RUM 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:13:07.980Z"
+    }
+  },
+  "chinese-name-generator-com-chinese-female-name-generator": {
+    "en": {
+      "bestFor": "Authors, parents, and language learners generating culturally authentic Chinese female names with pinyin, character radicals, and tone-harmony analysis without registering.",
+      "pros": [
+        "Returns structured character-by-character breakdowns including pinyin, radicals, surname rank, homophone risk, and tone-harmony checks",
+        "Supports both quick preview and full generator with Simplified/Traditional scripts, surname matching, pronunciation playback, and seal-maker integration without login"
+      ],
+      "cons": [
+        "Transmits form inputs to POST /api/generate-name for server-side composition",
+        "Loads multiple third-party analytics trackers: Google Analytics (www.google-analytics.com/g/collect), Microsoft Clarity (t.clarity.ms/collect), and Plausible (plausible.jeremyym0612.work/api/event)"
+      ],
+      "privacyVerdict": "Server-side name generation with multi-vendor analytics: observed 24 outgoing payloads including POST /api/generate-name, POST www.google-analytics.com/g/collect, POST t.clarity.ms/collect, and POST plausible.jeremyym0612.work/api/event.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filled #female-firstname ('Eleanor') and #female-occupation ('novelist'), selected Poetic style, generated '梁雅霁' (Liáng Yǎjì) via POST /api/generate-name with 5 PASS linguistic checks, regenerated another candidate ('谢婉书'), and opened #full-generator with 0ms freeze, 0.42 CLS, and 24 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:19:03.155Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录生成地道女性中文姓名并查看拼音、部首、声调搭配及谐音检查的小说作者、父母与中文学习者。",
+      "pros": [
+        "提供逐字释义、拼音、部首、姓氏常见度排名、谐音风险与四声平仄搭配等完整校验报告",
+        "免登录支持简繁体切换、姓氏音译/自选、真人/语音试听、一键复制与印章生成联动"
+      ],
+      "cons": [
+        "姓名生成需通过 POST /api/generate-name 提交输入至服务端处理",
+        "加载了多项第三方统计追踪脚本：Google Analytics、Microsoft Clarity（t.clarity.ms）与 Plausible"
+      ],
+      "privacyVerdict": "服务器端生成且包含多项统计上报：实测观察到 24 条外发请求，涵盖 POST /api/generate-name、www.google-analytics.com/g/collect、t.clarity.ms/collect 与 plausible.jeremyym0612.work/api/event。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "填写 #female-firstname（'Eleanor'）与 #female-occupation（'novelist'），选择 Poetic 风格后通过 POST /api/generate-name 生成“梁雅霁”（Liáng Yǎjì）及 5 项 PASS 语言学分析，换一批生成“谢婉书”并展开 #full-generator，最大阻塞 0ms、CLS 0.42、观测到 24 次外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-01T03:19:03.156Z"
     }
   }
 }

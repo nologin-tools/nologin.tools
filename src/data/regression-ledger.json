@@ -127,47 +127,45 @@
     "lastScanAt": "2026-11-13T04:03:17.255Z"
   },
   "app-diagrams-net": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-29T06:07:36.120Z",
-        "lastSeenAt": "2026-11-29T06:07:36.120Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1795932451120.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1795932451120.png"
-        ]
-      },
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"draw.io\" → \"Flowchart Maker & Online Diagram Software\"",
-        "firstSeenAt": "2026-11-29T06:07:36.120Z",
-        "lastSeenAt": "2026-11-29T06:07:36.120Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1795932451120.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1795932451120.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-29T06:07:36.120Z",
     "lastTitle": "Flowchart Maker & Online Diagram Software",
     "lastSignals": [
       "surface_lost",
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-11-20T02:38:26.460Z",
+    "lastDeepEvalAt": "2026-12-01T02:40:53.525Z",
     "lastResolution": {
       "outcome": "cleared",
-      "note": "Verified draw.io diagram editor loads without login (title updated to Untitled Diagram - draw.io), searched shape library, interacted with File/Save menu, 0 outgoing payloads.",
-      "at": "2026-11-20T02:38:26.460Z",
+      "note": "Verified draw.io editor loads cleanly after 2s splash screen ('Untitled Diagram - draw.io'), searched 'database' stencils, added shape, opened File->Save dialog with 0 auth traps and 0 outgoing network payloads.",
+      "at": "2026-12-01T02:40:53.525Z",
       "closed": [
+        "surface_lost",
         "title_changed"
       ]
     }
+  },
+  "appkitdemos-com-toolboxquote": {
+    "lastDeepEvalAt": "2026-12-01T02:53:23.004Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-12-01T02:53:23.004Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T02:53:23.004Z"
+  },
+  "aprirep7m-com": {
+    "lastDeepEvalAt": "2026-12-01T03:02:41.278Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-01T03:02:41.278Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T03:02:41.278Z"
   },
   "archive-ph": {
     "openAnomalies": [],
@@ -614,6 +612,17 @@
     "lastTitle": "ChatGPT: Chat, Work, Create & Code with AI",
     "lastSignals": []
   },
+  "chinese-name-generator-com-chinese-female-name-generator": {
+    "lastDeepEvalAt": "2026-12-01T03:19:03.194Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 77, capable-utility)",
+      "at": "2026-12-01T03:19:03.194Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T03:19:03.194Z"
+  },
   "choicervoicer-games": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-28T06:05:03.124Z",
@@ -804,6 +813,17 @@
     "lastTitle": "Convertio — 文件转换器",
     "lastSignals": []
   },
+  "convertirpngajpg-com": {
+    "lastDeepEvalAt": "2026-12-01T03:13:08.012Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-01T03:13:08.012Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T03:13:08.012Z"
+  },
   "convertlo-pro": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-22T06:13:06.488Z",
@@ -991,25 +1011,21 @@
     "lastSignals": []
   },
   "deepl-com-translator": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"DeepL Translator | World's Most Accurate Translator\" → \"DeepL翻译器|全世界最准确的翻译器\"",
-        "firstSeenAt": "2026-11-30T06:22:00.738Z",
-        "lastSeenAt": "2026-11-30T06:22:00.738Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-deepl-com-translator-intent-1796019708345.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-deepl-com-translator-outcome-1796019708345.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-11-30T06:22:00.738Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T02:43:11.527Z",
     "lastTitle": "DeepL翻译器|全世界最准确的翻译器",
     "lastSignals": [
       "title_changed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-01T02:43:11.527Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-01T02:43:11.527Z",
+      "closed": [
+        "title_changed"
+      ]
+    }
   },
   "desmos-com-calculator": {
     "openAnomalies": [],
@@ -1921,6 +1937,17 @@
     "lastScanAt": "2026-11-21T06:10:51.485Z",
     "lastTitle": "Free Private Image Converter — Convert, Compress & Resize",
     "lastSignals": []
+  },
+  "imagecolorremover-com": {
+    "lastDeepEvalAt": "2026-12-01T02:50:27.518Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-01T02:50:27.518Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T02:50:27.518Z"
   },
   "imagecompressortokb-com": {
     "openAnomalies": [],
@@ -2922,6 +2949,17 @@
       ]
     }
   },
+  "pdfmetadataremover-com": {
+    "lastDeepEvalAt": "2026-12-01T02:48:37.990Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-01T02:48:37.990Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T02:48:37.990Z"
+  },
   "pdfminto-com-merge-pdf": {
     "lastDeepEvalAt": "2026-11-22T02:48:18.693Z",
     "lastResolution": {
@@ -3128,6 +3166,17 @@
     "lastTitle": "A Neural Network Playground",
     "lastSignals": []
   },
+  "pokebonk-co-tools-fusion-finder": {
+    "lastDeepEvalAt": "2026-12-01T03:08:07.577Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 73, capable-utility)",
+      "at": "2026-12-01T03:08:07.577Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T03:08:07.577Z"
+  },
   "polymarketscan-org": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-26T06:11:29.501Z",
@@ -3333,29 +3382,19 @@
     "lastSignals": []
   },
   "ps-keepmot-com": {
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-11-29T06:07:30.971Z",
-        "lastSeenAt": "2026-11-29T06:07:30.971Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-29T06:07:30.971Z",
     "lastTitle": "免费在线拼图工具_免登录无水印_高清图片拼接网站",
     "lastSignals": [
       "probe_failed"
     ],
-    "lastDeepEvalAt": "2026-11-20T02:36:54.473Z",
+    "lastDeepEvalAt": "2026-12-01T02:39:25.628Z",
     "lastResolution": {
       "outcome": "cleared",
-      "note": "Verified /zh/design/ collage workspace loads and operates without login; filled custom watermark text, toggled watermark controls, and triggered 下载图片 export with zero auth wall (observed GA + Cloudflare RUM beacons only).",
-      "at": "2026-11-20T02:36:54.473Z",
+      "note": "Verified ps.keepmot.com/zh/design/ loads collage studio without login; tested 2K QHD preset, watermark text input, toggle checkbox, and download button (4 GA/Cloudflare RUM beacons, 0 auth traps).",
+      "at": "2026-12-01T02:39:25.628Z",
       "closed": [
-        "surface_lost"
+        "probe_failed"
       ]
     }
   },
@@ -4717,6 +4756,17 @@
     "lastScanAt": "2026-11-26T06:13:13.145Z",
     "lastTitle": "What the GIF: Frame-Perfect Video to GIF Maker. Zero Uploads.",
     "lastSignals": []
+  },
+  "wirecalcs-com": {
+    "lastDeepEvalAt": "2026-12-01T02:45:07.286Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 84, highly-recommended)",
+      "at": "2026-12-01T02:45:07.286Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-01T02:45:07.286Z"
   },
   "wise-com-gb-currency-converter": {
     "openAnomalies": [],
