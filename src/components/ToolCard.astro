@@ -1,6 +1,8 @@
 ---
 import HealthBadge from './HealthBadge.astro';
 import { sortTagsCategoryFirst } from '../lib/tags';
+import { DEFAULT_LOCALE, type Locale } from '../i18n/config';
+import { getLocalizedPath } from '../i18n/utils';
 import type { EffectiveStatus } from '../lib/health';
 
 interface Tag {
@@ -19,9 +21,10 @@ interface Props {
   tags: Tag[];
   archiveUrl: string | null;
   isFeatured?: boolean;
+  locale?: Locale;
 }
 
-const { slug, name, url, description, isVerified, healthStatus, lastCheckedAt, tags, archiveUrl, isFeatured = false } =
+const { slug, name, url, description, isVerified, healthStatus, lastCheckedAt, tags, archiveUrl, isFeatured = false, locale = DEFAULT_LOCALE } =
   Astro.props;
 const isOffline = healthStatus === 'offline';
 const sortedTags = sortTagsCategoryFirst(tags);
@@ -35,7 +38,7 @@ const initial = name.charAt(0).toUpperCase();
 ---
 
 <a
-  href={`/tool/${slug}`}
+  href={getLocalizedPath(`/tool/${slug}`, locale)}
   class:list={[
     'group block relative p-5 retro-card',
     isFeatured && 'border-yellow-500 bg-yellow-50/30',
@@ -72,7 +75,7 @@ const initial = name.charAt(0).toUpperCase();
         <p class="text-[10px] text-neutral-400 truncate font-mono uppercase tracking-tighter">{faviconHostname}</p>
       </div>
     </div>
-    <HealthBadge status={healthStatus} lastCheckedAt={lastCheckedAt} />
+    <HealthBadge status={healthStatus} lastCheckedAt={lastCheckedAt} locale={locale} />
   </div>
 
   {description && (
