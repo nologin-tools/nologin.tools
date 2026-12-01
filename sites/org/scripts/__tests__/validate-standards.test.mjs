@@ -98,4 +98,16 @@ describe('Ecosystem Integration & Cross-linking', () => {
     const llms = readFileSync(join(orgRoot, 'public/llms.txt'), 'utf-8');
     assert.match(llms, /https:\/\/nologintools\.org\/standards/);
   });
+
+  it('astro.config.mjs must pair trailingSlash: never with build.format: file to prevent Cloudflare Pages 308/301 redirect loops', () => {
+    const astroConfig = readFileSync(join(orgRoot, 'astro.config.mjs'), 'utf-8');
+    assert.match(astroConfig, /trailingSlash:\s*'never'/);
+    assert.match(astroConfig, /format:\s*'file'/);
+  });
+
+  it('index.astro must not declare a fake SearchAction on static /reports', () => {
+    const index = readFileSync(join(orgRoot, 'src/pages/index.astro'), 'utf-8');
+    assert.doesNotMatch(index, /SearchAction/);
+    assert.doesNotMatch(index, /search_term_string/);
+  });
 });

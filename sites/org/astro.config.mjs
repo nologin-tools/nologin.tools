@@ -6,6 +6,9 @@ export default defineConfig({
   site: 'https://nologintools.org',
   output: 'static',
   trailingSlash: 'never',
+  build: {
+    format: 'file',
+  },
   vite: {
     plugins: [tailwindcss()],
   },
