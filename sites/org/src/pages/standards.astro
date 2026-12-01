@@ -6,7 +6,7 @@ const standardMeta = {
   version: '1.2',
   status: 'Active / Adopted',
   publishedDate: '2026-03-01',
-  lastUpdated: '2026-03-15',
+  lastUpdated: '2026-12-01',
   issuer: 'NoLoginTools.org Standards Committee',
 };
 
@@ -126,10 +126,10 @@ const breadcrumbLd = {
           1. Abstract &amp; Scope
         </h2>
         <p>
-          The proliferation of mandatory authentication walls, opaque telemetry, and data extraction has degraded the fundamental accessibility of web software. Simple utilities&mdash;such as image compressors, SVG editors, regex analyzers, and markdown converters&mdash;frequently demand personal identifiers (email addresses, phone numbers, social credentials) as an artificial fee for entry.
+          The proliferation of mandatory authentication walls, opaque telemetry, and data extraction has degraded the fundamental accessibility of web software. Simple utilities&mdash;such as <a href="https://nologin.tools/category/design">browser image compressors and SVG editors</a>, <a href="https://nologin.tools/category/development">regex analyzers and developer sandboxes</a>, and <a href="https://nologin.tools/category/writing">markdown converters</a>&mdash;frequently demand personal identifiers (email addresses, phone numbers, social credentials) as an artificial fee for entry.
         </p>
         <p>
-          This document establishes <strong>NLW-STD-001</strong>, the definitive technical standard for the No-Login Web. It defines the architectural requirements a web service must fulfill to receive official certification from <strong>NoLoginTools.org</strong>, the mechanical rules governing automated uptime and compliance crawling, and the semantic specifications for embeddable trust badges.
+          This document establishes <strong>NLW-STD-001</strong>, the definitive technical standard for the No-Login Web. It defines the architectural requirements a web service must fulfill to receive official certification from <strong>NoLoginTools.org</strong>, powers empirical evaluations in the <a href="https://nologin.tools/lab">NoLogin Lab CADES 2.0 benchmark</a>, and underpins curated SaaS de-gating indexes such as <a href="https://nologin.tools/alternative/canva">no-login Canva alternatives</a>, <a href="https://nologin.tools/alternative/kapwing">watermark-free Kapwing alternatives</a>, and <a href="https://nologin.tools/alternative/devtoys">browser DevToys alternatives</a>.
         </p>
         <div class="bg-neutral-50 border-l-4 border-neutral-900 p-4 my-4 text-xs font-mono text-neutral-700">
           <strong>Terminology (RFC 2119):</strong> The key words "MUST", "MUST NOT", "REQUIRED", "SHOULD", and "MAY" in this document are to be interpreted as described in BCP 14, RFC 2119.
@@ -152,7 +152,7 @@ const breadcrumbLd = {
               <h3 class="font-black text-base text-neutral-900 text-retro-mono">Immediate Functional Utility</h3>
             </div>
             <p class="text-sm text-neutral-600 leading-relaxed">
-              The primary stated utility of the service <strong>MUST</strong> be usable immediately upon page load. The service <strong>MUST NOT</strong> block the primary action behind registration, login, phone verification, credit card input, or email confirmation modals.
+              The primary stated utility of the service <strong>MUST</strong> be usable immediately upon page load&mdash;whether across <a href="https://nologin.tools/category/ai" class="text-neutral-900 underline decoration-1 underline-offset-4 hover:decoration-2">account-free AI utilities</a> or utilities surfaced in the <a href="https://nologin.tools/finder" class="text-neutral-900 underline decoration-1 underline-offset-4 hover:decoration-2">No-Login Tool Finder</a>. The service <strong>MUST NOT</strong> block the primary action behind registration, login, phone verification, credit card input, or email confirmation modals.
             </p>
           </div>
 
@@ -162,7 +162,7 @@ const breadcrumbLd = {
               <h3 class="font-black text-base text-neutral-900 text-retro-mono">Zero Arbitrary Data Retention</h3>
             </div>
             <p class="text-sm text-neutral-600 leading-relaxed">
-              User input processed by the tool <strong>SHOULD</strong> remain client-side (leveraging WebAssembly, Web Workers, Web Crypto, Canvas, or LocalStorage). If transient server processing is computationally mandatory, the system <strong>MUST NOT</strong> persist user payload data beyond the immediate request-response lifecycle, and <strong>MUST NOT</strong> correlate payloads with persistent tracking fingerprints.
+              User input processed by the tool <strong>SHOULD</strong> remain client-side (leveraging WebAssembly, Web Workers, Web Crypto, Canvas, or LocalStorage), as exemplified in our <a href="https://nologin.tools/category/privacy" class="text-neutral-900 underline decoration-1 underline-offset-4 hover:decoration-2">privacy &amp; security tools index</a> and head-to-head engineering audits like <a href="https://nologin.tools/compare/it-tools-vs-cyberchef" class="text-neutral-900 underline decoration-1 underline-offset-4 hover:decoration-2">IT Tools vs CyberChef</a>. If transient server processing is computationally mandatory, the system <strong>MUST NOT</strong> persist user payload data beyond the immediate request-response lifecycle, and <strong>MUST NOT</strong> correlate payloads with persistent tracking fingerprints.
             </p>
           </div>
 
@@ -347,7 +347,7 @@ const breadcrumbLd = {
           Trust requires radical transparency. All evaluation states and health records maintained by NoLoginTools.org are permanently preserved across redundant public archives:
         </p>
         <ul class="text-sm space-y-2 my-4">
-          <li><strong>Open Data Feed:</strong> The complete directory database is synced every 6 hours to the public open-source repository <a href="https://github.com/nologin-tools/awesome-nologin-tools" target="_blank" rel="noopener noreferrer">awesome-nologin-tools</a> under the CC0 1.0 Universal license.</li>
+          <li><strong>Open Data Feed:</strong> The complete directory database is synced every 6 hours to the public open-source repository <a href="https://github.com/nologin-tools/awesome-nologin-tools" target="_blank" rel="nofollow noopener noreferrer">awesome-nologin-tools</a> under the CC0 1.0 Universal license.</li>
           <li><strong>Wayback Machine Integration:</strong> Every newly certified tool submission triggers an automated snapshot request to the Internet Archive Wayback Machine.</li>
           <li><strong>Transparent Certificate URIs:</strong> Every certified tool possesses an immutable certificate endpoint (<code class="font-mono">https://nologin.tools/badge/[slug]</code>) displaying verification timestamps, uptime records, and audit history.</li>
         </ul>

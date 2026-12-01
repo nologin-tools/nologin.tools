@@ -4,7 +4,7 @@
  * Push indexable URLs to the IndexNow protocol (Bing, Yandex, Seznam, Naver).
  *
  * Usage:
- *   node scripts/push-indexnow.mjs [--dry-run] [--key <key>] [--limit <n>]
+ *   node scripts/push-indexnow.mjs [--dry-run] [--local] [--remote] [--key <key>] [--limit <n>]
  */
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -18,7 +18,34 @@ export const DEFAULT_INDEXNOW_KEY = 'c8d3e2b14f6a7905182746359012abcd';
 export const HOST = 'nologin.tools';
 
 /**
- * Extracts all <loc> URLs from a sitemap XML string.
+ * Checks whether an XML string is a <sitemapindex> document.
+ * @param {string} xml
+ * @returns {boolean}
+ */
+export function isSitemapIndex(xml) {
+  return /<sitemapindex\b/i.test(xml);
+}
+
+/**
+ * Extracts child sitemap <loc> URLs from a <sitemapindex> XML string.
+ * @param {string} xml
+ * @returns {string[]}
+ */
+export function parseSitemapIndexUrls(xml) {
+  const urls = [];
+  const blockRegex = /<sitemap\b[^>]*>([\s\S]*?)<\/sitemap>/gi;
+  let blockMatch;
+  while ((blockMatch = blockRegex.exec(xml)) !== null) {
+    const locMatch = blockMatch[1].match(/<loc>(https?:\/\/[^<]+)<\/loc>/i);
+    if (locMatch) {
+      urls.push(locMatch[1].trim());
+    }
+  }
+  return urls;
+}
+
+/**
+ * Extracts all <loc> URLs from a sitemap <urlset> XML string.
  * @param {string} xml
  * @returns {string[]}
  */
@@ -30,6 +57,57 @@ export function extractUrlsFromSitemap(xml) {
     urls.push(match[1].trim());
   }
   return urls;
+}
+
+/**
+ * Expands a local sitemap XML string (either <urlset> or <sitemapindex>) using files in baseDir.
+ * @param {string} xml
+ * @param {string} baseDir
+ * @returns {string[]}
+ */
+export function expandLocalSitemapXml(xml, baseDir = resolve(ROOT, 'dist')) {
+  if (!isSitemapIndex(xml)) {
+    return Array.from(new Set(extractUrlsFromSitemap(xml)));
+  }
+
+  const seen = new Set();
+  for (const childUrl of parseSitemapIndexUrls(xml)) {
+    const childRel = new URL(childUrl).pathname.replace(/^\/+/, '');
+    const childPath = resolve(baseDir, childRel);
+    if (!existsSync(childPath)) {
+      throw new Error(`Missing local child sitemap file: ${childPath}`);
+    }
+    const childXml = readFileSync(childPath, 'utf-8');
+    for (const u of extractUrlsFromSitemap(childXml)) {
+      seen.add(u);
+    }
+  }
+  return Array.from(seen);
+}
+
+/**
+ * Expands a remote sitemap XML string (either <urlset> or <sitemapindex>) via fetchImpl.
+ * @param {string} xml
+ * @param {typeof fetch} fetchImpl
+ * @returns {Promise<string[]>}
+ */
+export async function expandRemoteSitemapXml(xml, fetchImpl = fetch) {
+  if (!isSitemapIndex(xml)) {
+    return Array.from(new Set(extractUrlsFromSitemap(xml)));
+  }
+
+  const seen = new Set();
+  for (const childUrl of parseSitemapIndexUrls(xml)) {
+    const childRes = await fetchImpl(childUrl);
+    if (!childRes.ok) {
+      throw new Error(`Failed to fetch child sitemap ${childUrl}: HTTP ${childRes.status}`);
+    }
+    const childXml = await childRes.text();
+    for (const u of extractUrlsFromSitemap(childXml)) {
+      seen.add(u);
+    }
+  }
+  return Array.from(seen);
 }
 
 /**
@@ -49,43 +127,75 @@ export function buildIndexNowPayload(urls, key = DEFAULT_INDEXNOW_KEY) {
 
 /**
  * Main execution function
+ * @param {{
+ *   dryRun?: boolean,
+ *   local?: boolean,
+ *   localDir?: string,
+ *   key?: string,
+ *   limit?: number,
+ *   sitemapXml?: string,
+ *   fetchImpl?: typeof fetch
+ * }} [options]
  */
 export async function pushIndexNow(options = {}) {
   const isDryRun = options.dryRun ?? process.argv.includes('--dry-run');
+  const preferLocal = options.local ?? (process.argv.includes('--local') && !process.argv.includes('--remote'));
   const key = options.key || DEFAULT_INDEXNOW_KEY;
   const fetchImpl = options.fetchImpl || fetch;
-
-  let xml = options.sitemapXml || '';
-  const distSitemap = resolve(ROOT, 'dist/sitemap.xml');
+  const distDir = options.localDir || resolve(ROOT, 'dist');
+  const distSitemap = resolve(distDir, 'sitemap.xml');
   const publicSitemap = resolve(ROOT, 'public/sitemap.xml');
 
-  if (!xml) {
-    try {
-      console.log(`[indexnow] Fetching live sitemap from https://${HOST}/sitemap.xml...`);
-      const res = await fetchImpl(`https://${HOST}/sitemap.xml`);
-      if (res.ok) {
-        xml = await res.text();
+  /** @type {string[]} */
+  let urls = [];
+
+  if (options.sitemapXml) {
+    if (isSitemapIndex(options.sitemapXml)) {
+      if (preferLocal && existsSync(distDir)) {
+        urls = expandLocalSitemapXml(options.sitemapXml, distDir);
+      } else {
+        try {
+          urls = await expandRemoteSitemapXml(options.sitemapXml, fetchImpl);
+        } catch (err) {
+          if (existsSync(distDir)) {
+            urls = expandLocalSitemapXml(options.sitemapXml, distDir);
+          } else {
+            console.warn('[indexnow] Failed to expand sitemapindex:', err.message);
+          }
+        }
       }
-    } catch (err) {
-      console.warn('[indexnow] Failed to fetch remote sitemap:', err.message);
+    } else {
+      urls = Array.from(new Set(extractUrlsFromSitemap(options.sitemapXml)));
+    }
+  } else {
+    if (!preferLocal) {
+      try {
+        console.log(`[indexnow] Fetching live sitemap from https://${HOST}/sitemap.xml...`);
+        const res = await fetchImpl(`https://${HOST}/sitemap.xml`);
+        if (res.ok) {
+          const remoteXml = await res.text();
+          urls = await expandRemoteSitemapXml(remoteXml, fetchImpl);
+        }
+      } catch (err) {
+        console.warn('[indexnow] Failed to fetch remote sitemap:', err.message);
+      }
+    }
+
+    if (urls.length === 0 && existsSync(distSitemap)) {
+      if (!preferLocal) {
+        console.warn('[indexnow] Falling back to dist/sitemap.xml because the live sitemap was unavailable.');
+      }
+      const localXml = readFileSync(distSitemap, 'utf-8');
+      urls = expandLocalSitemapXml(localXml, dirname(distSitemap));
+    } else if (urls.length === 0 && existsSync(publicSitemap)) {
+      console.warn('[indexnow] Falling back to public/sitemap.xml because the live sitemap was unavailable.');
+      const publicXml = readFileSync(publicSitemap, 'utf-8');
+      urls = expandLocalSitemapXml(publicXml, dirname(publicSitemap));
     }
   }
-  if (!xml && existsSync(distSitemap)) {
-    console.warn('[indexnow] Falling back to dist/sitemap.xml because the live sitemap was unavailable.');
-    xml = readFileSync(distSitemap, 'utf-8');
-  } else if (!xml && existsSync(publicSitemap)) {
-    console.warn('[indexnow] Falling back to public/sitemap.xml because the live sitemap was unavailable.');
-    xml = readFileSync(publicSitemap, 'utf-8');
-  }
 
-  if (!xml) {
-    console.error('[indexnow] Error: No sitemap.xml found. Run `pnpm build` first or ensure site is accessible.');
-    return { success: false, count: 0 };
-  }
-
-  const urls = extractUrlsFromSitemap(xml);
   if (urls.length === 0) {
-    console.error('[indexnow] Error: No URLs extracted from sitemap.');
+    console.error('[indexnow] Error: No URLs extracted from sitemap. Run `pnpm build` first or ensure site is accessible.');
     return { success: false, count: 0 };
   }
 
@@ -102,7 +212,7 @@ export async function pushIndexNow(options = {}) {
   if (isDryRun) {
     console.log('[indexnow] DRY RUN MODE: submission skipped.');
     console.log('[indexnow] Sample URLs:', targetUrls.slice(0, 5));
-    return { success: true, count: targetUrls.length, dryRun: true };
+    return { success: true, count: targetUrls.length, dryRun: true, urls: targetUrls };
   }
 
   const endpoints = [
@@ -136,7 +246,7 @@ export async function pushIndexNow(options = {}) {
     }
   }
 
-  const successCount = endpointResults.filter(result => result.ok).length;
+  const successCount = endpointResults.filter((result) => result.ok).length;
   return {
     success: successCount === endpoints.length,
     partial: successCount > 0 && successCount < endpoints.length,

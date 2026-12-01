@@ -1,0 +1,10 @@
+# Enforce HTTPS and non-www canonical origin for NoLoginTools.org
+http://nologintools.org/* https://nologintools.org/:splat 301
+http://www.nologintools.org/* https://nologintools.org/:splat 301
+https://www.nologintools.org/* https://nologintools.org/:splat 301
+
+# Canonicalize trailing slashes on subpages
+/about/ /about 301
+/standards/ /standards 301
+/reports/ /reports 301
+/reports/state-of-no-login-web-2026/ /reports/state-of-no-login-web-2026 301
