@@ -1,5 +1,5 @@
 ---
-import { getApprovedTools } from '../../data/loader';
+import { getApprovedTools, getAvailableToolLocales } from '../../data/loader';
 import BadgeDetailPage from '../../components/BadgeDetailPage.astro';
 
 export function getStaticPaths() {
@@ -13,6 +13,7 @@ export function getStaticPaths() {
 }
 
 const { tool } = Astro.props;
+const availableLocales = getAvailableToolLocales(tool);
 const siteUrl = import.meta.env.SITE || 'https://nologin.tools';
 
 // Convert build data to BadgeDetailPage prop format
@@ -46,4 +47,5 @@ const latestHealth = latestHealthRaw
   latestHealth={latestHealth}
   slug={tool.slug}
   siteUrl={siteUrl}
+  availableLocales={availableLocales}
 />

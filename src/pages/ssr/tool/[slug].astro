@@ -6,9 +6,12 @@ import { tools, tags, healthChecks, badgeDisplays } from '../../../db/schema';
 import { eq, desc, sql, and, inArray } from 'drizzle-orm';
 import { HEALTH_TOLERANCE } from '../../../lib/health';
 import ToolDetailPage from '../../../components/ToolDetailPage.astro';
+import { getAvailableToolLocales, type BuildDataTool } from '../../../data/loader';
+import type { Locale } from '../../../i18n/config';
 
 const { slug } = Astro.params;
 
+let availableLocales = new Set<Locale>(['en']);
 let tool: any;
 let toolTags: { tagKey: string; tagValue: string }[] = [];
 let recentChecks: any[] = [];
@@ -33,6 +36,8 @@ try {
       headers: { 'Content-Type': 'text/html; charset=utf-8' },
     });
   }
+
+  availableLocales = getAvailableToolLocales(tool as unknown as BuildDataTool);
 
   // Fetch tags
   toolTags = await db
@@ -108,5 +113,6 @@ try {
   recentChecks={recentChecks}
   healthHistory={healthHistory}
   slug={slug!}
+  availableLocales={availableLocales}
   relatedTools={relatedTools}
 />

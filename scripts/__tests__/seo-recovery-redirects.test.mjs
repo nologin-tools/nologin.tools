@@ -59,4 +59,31 @@ describe('SEO Recovery - Redirects & Content Pruning', () => {
     assert.ok(!content.includes('/about/ /about 301'), 'Must not create redirect loop on /about/');
     assert.ok(!content.includes('/blog/ /blog 301'), 'Must not create redirect loop on /blog/');
   });
+
+  it('generate-redirects-json.mjs preserves GSC 404 recovery rules idempotently', async () => {
+    const { EXTRA_TOOL_CATEGORY_REDIRECTS, generateRedirectsJson } = await import('../generate-redirects-json.mjs');
+    const before = readFileSync(resolve(ROOT, 'src/data/redirects.json'), 'utf-8');
+    const count = generateRedirectsJson();
+    const after = readFileSync(resolve(ROOT, 'src/data/redirects.json'), 'utf-8');
+    assert.ok(count > 1000, 'Should generate over 1000 static redirect rules');
+    assert.equal(after, before, 'Running generateRedirectsJson() must be idempotent and never wipe recovery entries');
+
+    const redirects = JSON.parse(after);
+    assert.equal(redirects['/tool/cleanvideotext-com'], '/category/media');
+    assert.equal(redirects['/badge/cleanvideotext-com'], '/category/media');
+    assert.equal(redirects['/zh/tool/cleanvideotext-com'], '/zh/category/media');
+    assert.equal(redirects['/zh/badge/cleanvideotext-com'], '/zh/category/media');
+    assert.equal(redirects['/tool/monkeetools-surge-sh'], '/tool/monkeetools-pages-dev');
+    assert.equal(redirects['/badge/huggingface-co-chat'], '/category/ai');
+
+    const validCategories = new Set([
+      'ai', 'design', 'writing', 'development', 'productivity',
+      'media', 'privacy', 'data', 'communication', 'education', 'finance',
+    ]);
+    for (const [slug, cat] of Object.entries(EXTRA_TOOL_CATEGORY_REDIRECTS)) {
+      assert.ok(validCategories.has(cat), `Category "${cat}" for ${slug} must be a valid canonical category`);
+      assert.equal(redirects[`/tool/${slug}`], `/category/${cat}`);
+      assert.equal(redirects[`/badge/${slug}`], `/category/${cat}`);
+    }
+  });
 });

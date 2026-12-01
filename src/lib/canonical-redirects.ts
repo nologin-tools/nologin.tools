@@ -1,4 +1,4 @@
-import staticRedirectsData from '../data/redirects.json';
+import staticRedirectsData from '../data/redirects.json' with { type: 'json' };
 
 const STATIC_REDIRECTS: Record<string, string> = staticRedirectsData as Record<string, string>;
 
@@ -21,11 +21,53 @@ export function resolveFinalTarget(initialTarget: string): string {
 }
 
 /**
+ * If a badge path (/badge/{slug} or /zh/badge/{slug}) lacks a direct static redirect entry
+ * (or chained to a delisted tool's badge), inherit the corresponding /tool/{slug} redirect target
+ * (localized to /zh/... when incoming was /zh/badge/{slug} and target supports /zh).
+ */
+function resolveBadgeFallbackTarget(path: string, redirects: Record<string, string> = STATIC_REDIRECTS): string | null {
+  const badgeMatch = path.match(/^(?:\/(zh))?\/badge\/([^/]+)$/);
+  if (!badgeMatch) return null;
+
+  const [, zhPrefix, slug] = badgeMatch;
+  const zhToolTarget = zhPrefix ? redirects[`/zh/tool/${slug}`] : undefined;
+  const enToolTarget = redirects[`/tool/${slug}`];
+  const fallbackRaw = zhToolTarget || enToolTarget;
+  if (!fallbackRaw) return null;
+
+  let resolved = fallbackRaw;
+  let hops = 0;
+  while (redirects[resolved] && hops < 5) {
+    resolved = redirects[resolved];
+    hops++;
+  }
+  if (resolved.length > 1 && resolved.endsWith('/')) {
+    resolved = resolved.replace(/\/+$/, '') || '/';
+  }
+
+  if (zhPrefix && !zhToolTarget && resolved.startsWith('/') && !SKIP_REDIRECT_REGEX.test(resolved)) {
+    resolved = resolved === '/'
+      ? '/zh'
+      : resolved === '/zh' || resolved.startsWith('/zh/')
+        ? resolved
+        : `/zh${resolved}`;
+  }
+
+  return resolved;
+}
+
+/**
  * Compute the final 1-hop canonical redirect target for any incoming URL and HTTP method.
  * Combines www -> non-www, trailing-slash removal, retired locale consolidation,
- * static dictionary redirects, and extraneous query parameter stripping into a single hop.
+ * static dictionary redirects (including automatic /badge/{slug} -> /tool/{slug} target inheritance),
+ * and extraneous query parameter stripping into a single hop.
  */
-export function resolveCanonicalRedirect(url: URL, method: string): string | null {
+export function resolveCanonicalRedirect(
+  url: URL,
+  method: string,
+  redirectsOverride?: Record<string, string>
+): string | null {
+  const redirects = redirectsOverride ?? STATIC_REDIRECTS;
   const { pathname, hostname, search } = url;
   const isSafeMethod = method === 'GET' || method === 'HEAD';
   const isWww = hostname === 'www.nologin.tools' && !pathname.startsWith('/api/');
@@ -56,12 +98,24 @@ export function resolveCanonicalRedirect(url: URL, method: string): string | nul
   }
 
   // 3. Resolve static 301 redirects (pruned blogs, delisted tools, renamed tools, legal)
-  const rawStaticTarget = STATIC_REDIRECTS[targetPath] || STATIC_REDIRECTS[pathname];
+  const rawStaticTarget = redirects[targetPath] || redirects[pathname];
   if (rawStaticTarget) {
-    targetPath = resolveFinalTarget(rawStaticTarget);
+    let resolved = rawStaticTarget;
+    let hops = 0;
+    while (redirects[resolved] && hops < 5) {
+      resolved = redirects[resolved];
+      hops++;
+    }
+    targetPath = resolved;
     if (targetPath.length > 1 && targetPath.endsWith('/')) {
       targetPath = targetPath.replace(/\/+$/, '') || '/';
     }
+  }
+
+  // 3b. Automatically resolve /badge/{slug} & /zh/badge/{slug} when /tool/{slug} is redirected
+  const badgeFallback = resolveBadgeFallbackTarget(targetPath, redirects);
+  if (badgeFallback) {
+    targetPath = badgeFallback;
   }
 
   // 4. Strip extraneous query parameters unless path explicitly allows them
