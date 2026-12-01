@@ -161,7 +161,7 @@ Verified tools are invited to display the official trust badge on their homepage
 ## 7. Machine-Readable Endpoints & Data Exports
 
 - Directory Homepage: `https://nologin.tools`
-- XML Multi-lingual Sitemap: `https://nologin.tools/sitemap.xml`
+- XML Multi-lingual Sitemap: `https://nologin.tools/sitemap.xml` (Sub-sitemaps: `https://nologin.tools/sitemap-hubs.xml`, `https://nologin.tools/sitemap-blog.xml`, `https://nologin.tools/sitemap-tools-en.xml`, `https://nologin.tools/sitemap-tools-zh.xml`)
 - Global RSS Feed: `https://nologin.tools/rss.xml`
 - GitHub Awesome List (daily synced): `https://github.com/nologin-tools/awesome-nologin-tools`
 - REST API (Tool List): `GET https://nologin.tools/api/v1/tools`

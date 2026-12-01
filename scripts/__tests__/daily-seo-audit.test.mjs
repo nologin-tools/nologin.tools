@@ -1,20 +1,32 @@
 // @ts-check
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
-import { resolve, dirname } from 'node:path';
+import { readFileSync, existsSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { resolve, dirname, join } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import {
   extractInternalPageLinks,
   isResolvableLocalLink,
+  isSitemapIndex,
   normalizeAuditUrl,
+  parseSitemapIndexUrls,
   parseStaticRedirects,
   parseSitemapUrls,
+  resolveLocalSitemapUrls,
+  resolveRemoteSitemapUrls,
   runDiscoveryAudit,
   urlToDistPath,
   validateHtmlSeo,
 } from '../daily-seo-audit.mjs';
-import { buildIndexNowPayload, extractUrlsFromSitemap, pushIndexNow, DEFAULT_INDEXNOW_KEY } from '../push-indexnow.mjs';
+import {
+  buildIndexNowPayload,
+  expandLocalSitemapXml,
+  expandRemoteSitemapXml,
+  extractUrlsFromSitemap,
+  pushIndexNow,
+  DEFAULT_INDEXNOW_KEY,
+} from '../push-indexnow.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
@@ -82,6 +94,70 @@ describe('Daily SEO Audit & IndexNow Scheduled Pipeline', () => {
     const sampleXml = `<urlset><url><loc>https://nologin.tools/tool/photopea-com</loc></url></urlset>`;
     const urls = parseSitemapUrls(sampleXml);
     assert.deepEqual(urls, ['https://nologin.tools/tool/photopea-com']);
+  });
+
+  it('expands <sitemapindex> transparently in both local and remote modes for audit & IndexNow', async () => {
+    const indexXml = `<?xml version="1.0" encoding="UTF-8"?>
+      <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+        <sitemap><loc>https://nologin.tools/sitemap-hubs.xml</loc><lastmod>2026-12-01</lastmod></sitemap>
+        <sitemap><loc>https://nologin.tools/sitemap-tools-en.xml</loc><lastmod>2026-12-01</lastmod></sitemap>
+      </sitemapindex>`;
+    const hubsXml = `<urlset><url><loc>https://nologin.tools/</loc></url><url><loc>https://nologin.tools/category/ai</loc></url></urlset>`;
+    const toolsXml = `<urlset><url><loc>https://nologin.tools/tool/excalidraw-com</loc></url><url><loc>https://nologin.tools/category/ai</loc></url></urlset>`;
+
+    assert.equal(isSitemapIndex(indexXml), true);
+    assert.equal(isSitemapIndex(hubsXml), false);
+    assert.deepEqual(parseSitemapIndexUrls(indexXml), [
+      'https://nologin.tools/sitemap-hubs.xml',
+      'https://nologin.tools/sitemap-tools-en.xml',
+    ]);
+
+    // 1. Local mode expansion on temporary dist directory
+    const tempDist = mkdtempSync(join(tmpdir(), 'nologin-sitemap-test-'));
+    try {
+      writeFileSync(join(tempDist, 'sitemap.xml'), indexXml, 'utf-8');
+      writeFileSync(join(tempDist, 'sitemap-hubs.xml'), hubsXml, 'utf-8');
+      writeFileSync(join(tempDist, 'sitemap-tools-en.xml'), toolsXml, 'utf-8');
+
+      const expectedDeduplicated = [
+        'https://nologin.tools/',
+        'https://nologin.tools/category/ai',
+        'https://nologin.tools/tool/excalidraw-com',
+      ];
+      assert.deepEqual(resolveLocalSitemapUrls(join(tempDist, 'sitemap.xml')), expectedDeduplicated);
+      assert.deepEqual(expandLocalSitemapXml(indexXml, tempDist), expectedDeduplicated);
+
+      const dryLocal = await pushIndexNow({ dryRun: true, local: true, localDir: tempDist });
+      assert.equal(dryLocal.success, true);
+      assert.equal(dryLocal.count, 3);
+      assert.deepEqual(dryLocal.urls, expectedDeduplicated);
+    } finally {
+      rmSync(tempDist, { recursive: true, force: true });
+    }
+
+    // 2. Remote mode expansion via mocked fetchImpl
+    const remoteMap = {
+      'https://nologin.tools/sitemap.xml': indexXml,
+      'https://nologin.tools/sitemap-hubs.xml': hubsXml,
+      'https://nologin.tools/sitemap-tools-en.xml': toolsXml,
+    };
+    const mockFetch = async (url) => {
+      const body = remoteMap[String(url)];
+      return body ? new Response(body, { status: 200 }) : new Response('not found', { status: 404 });
+    };
+
+    const remoteAuditUrls = await resolveRemoteSitemapUrls('https://nologin.tools/sitemap.xml', { fetchImpl: mockFetch });
+    assert.deepEqual(remoteAuditUrls, [
+      'https://nologin.tools/',
+      'https://nologin.tools/category/ai',
+      'https://nologin.tools/tool/excalidraw-com',
+    ]);
+    const remoteIndexNowUrls = await expandRemoteSitemapXml(indexXml, mockFetch);
+    assert.deepEqual(remoteIndexNowUrls, remoteAuditUrls);
+
+    const dryRemote = await pushIndexNow({ dryRun: true, local: false, fetchImpl: mockFetch });
+    assert.equal(dryRemote.success, true);
+    assert.equal(dryRemote.count, 3);
   });
 
   it('urlToDistPath resolves root and subpaths to index.html', () => {

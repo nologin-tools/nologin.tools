@@ -1,5 +1,8 @@
-import { LOCALES, DEFAULT_LOCALE, INDEXABLE_LOCALES, type Locale } from '../i18n/config';
+import { DEFAULT_LOCALE, INDEXABLE_LOCALES, type Locale } from '../i18n/config';
 import { getLocalizedPath } from '../i18n/utils';
+
+export const SITEMAP_PARTS = ['hubs', 'blog', 'tools-en', 'tools-zh'] as const;
+export type SitemapPart = (typeof SITEMAP_PARTS)[number];
 
 export interface SitemapPage {
   url: string;
@@ -11,7 +14,7 @@ export interface SitemapPage {
   availableLocales?: Set<Locale>;
   /** If true, this is a blog post page (locale availability may be limited) */
   isBlogPost?: boolean;
-  /** Optional image URL for image sitemap extension */
+  /** Optional real image URL for image sitemap extension (never synthetic OG text cards) */
   imageUrl?: string;
 }
 
@@ -24,8 +27,13 @@ export interface SitemapEntry {
   englishPath: string;
   /** Available locales for hreflang (undefined = all locales) */
   availableLocales?: Set<Locale>;
-  /** Optional image URL for image sitemap extension */
+  /** Optional real image URL for image sitemap extension */
   imageUrl?: string;
+}
+
+export interface SitemapIndexItem {
+  loc: string;
+  lastmod: string;
 }
 
 /**
@@ -141,4 +149,44 @@ export function generateHreflangLinks(
   );
 
   return links.join('\n');
+}
+
+/**
+ * Render a standard <urlset> XML string from expanded SitemapEntry items.
+ */
+export function renderSitemapUrlsetXml(entries: SitemapEntry[], siteUrl: string): string {
+  const hasImages = entries.some((entry) => Boolean(entry.imageUrl));
+  const imageNs = hasImages ? '\n        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : '';
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"${imageNs}>
+${entries
+  .map(
+    (entry) => `  <url>
+    <loc>${siteUrl}${entry.url}</loc>${entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : ''}
+    <changefreq>${entry.changefreq}</changefreq>
+    <priority>${entry.priority}</priority>
+${generateHreflangLinks(entry.englishPath, siteUrl, entry.availableLocales)}${entry.imageUrl ? `\n    <image:image>\n      <image:loc>${siteUrl}${entry.imageUrl}</image:loc>\n    </image:image>` : ''}
+  </url>`
+  )
+  .join('\n')}
+</urlset>`;
+}
+
+/**
+ * Render a standard <sitemapindex> XML string pointing to segmented child sitemaps.
+ */
+export function renderSitemapIndexXml(items: SitemapIndexItem[]): string {
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${items
+  .map(
+    (item) => `  <sitemap>
+    <loc>${item.loc}</loc>
+    <lastmod>${item.lastmod}</lastmod>
+  </sitemap>`
+  )
+  .join('\n')}
+</sitemapindex>`;
 }

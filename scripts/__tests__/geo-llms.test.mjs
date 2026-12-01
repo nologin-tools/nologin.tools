@@ -116,4 +116,46 @@ describe('GEO: llms.txt standard compliance', () => {
     assert.ok(content.includes('https://nologin.tools'), 'Must reference nologin.tools execution platform');
     assert.ok(content.includes('The State of No-Login Web 2026'), 'Must reference landmark whitepaper');
   });
+
+  it('sites/org enforces HTTPS hygiene and deep-links to nologin.tools inner hubs', () => {
+    const orgFiles = [
+      'sites/org/src/pages/index.astro',
+      'sites/org/src/pages/about.astro',
+      'sites/org/src/pages/standards.astro',
+      'sites/org/src/content/reports/state-of-no-login-web-2026.md',
+      'sites/org/src/components/Header.astro',
+      'sites/org/src/components/Footer.astro',
+      'sites/org/src/pages/sitemap.xml.ts',
+    ];
+    const combined = orgFiles.map((f) => readFileSync(resolve(ROOT, f), 'utf-8')).join('\n');
+
+    // No plain http:// links (excluding XML/SVG namespace declarations)
+    const nonNamespaceHttp = [...combined.matchAll(/http:\/\/[^\s"'<>]+/g)]
+      .map((m) => m[0])
+      .filter((u) => !u.startsWith('http://www.sitemaps.org/') && !u.startsWith('http://www.w3.org/'));
+    assert.deepEqual(nonNamespaceHttp, [], 'sites/org must contain zero non-HTTPS links');
+
+    // No trailing-slash hops on cross-domain nologin.tools inner links
+    const nologinUrls = [...combined.matchAll(/https:\/\/nologin\.tools\/[^\s"'<>)\]]+/gi)].map((m) =>
+      m[0].replace(/[.,;:]+$/, '')
+    );
+    const trailingSlashLinks = nologinUrls.filter((u) => u !== 'https://nologin.tools/' && u.endsWith('/'));
+    assert.deepEqual(trailingSlashLinks, [], 'Cross-domain nologin.tools hub links must not have trailing slashes');
+
+    // Must provide contextual deep links into high-intent inner hubs
+    for (const hubPath of [
+      'https://nologin.tools/finder',
+      'https://nologin.tools/lab',
+      'https://nologin.tools/category/ai',
+      'https://nologin.tools/category/privacy',
+      'https://nologin.tools/category/development',
+      'https://nologin.tools/category/design',
+      'https://nologin.tools/alternative/canva',
+      'https://nologin.tools/alternative/kapwing',
+      'https://nologin.tools/alternative/devtoys',
+      'https://nologin.tools/compare/it-tools-vs-cyberchef',
+    ]) {
+      assert.ok(combined.includes(hubPath), `sites/org must deep-link to ${hubPath}`);
+    }
+  });
 });

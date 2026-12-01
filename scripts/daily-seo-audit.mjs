@@ -23,7 +23,34 @@ const ROOT = resolve(__dirname, '..');
 const DIST = resolve(ROOT, 'dist');
 
 /**
- * Extracts all URLs from a sitemap XML string.
+ * Checks whether an XML string is a <sitemapindex> document.
+ * @param {string} xml
+ * @returns {boolean}
+ */
+export function isSitemapIndex(xml) {
+  return /<sitemapindex\b/i.test(xml);
+}
+
+/**
+ * Extracts child sitemap <loc> URLs from a <sitemapindex> XML string.
+ * @param {string} xml
+ * @returns {string[]}
+ */
+export function parseSitemapIndexUrls(xml) {
+  const urls = [];
+  const blockRegex = /<sitemap\b[^>]*>([\s\S]*?)<\/sitemap>/gi;
+  let blockMatch;
+  while ((blockMatch = blockRegex.exec(xml)) !== null) {
+    const locMatch = blockMatch[1].match(/<loc>(https?:\/\/[^<]+)<\/loc>/i);
+    if (locMatch) {
+      urls.push(locMatch[1].trim());
+    }
+  }
+  return urls;
+}
+
+/**
+ * Extracts all URLs from a sitemap <urlset> XML string.
  * @param {string} xml
  * @returns {string[]}
  */
@@ -35,6 +62,42 @@ export function parseSitemapUrls(xml) {
     urls.push(match[1].trim());
   }
   return urls;
+}
+
+/**
+ * Resolves all indexable page URLs from a local sitemap file (supports both <sitemapindex> and <urlset>).
+ * @param {string} [sitemapFile]
+ * @returns {string[]}
+ */
+export function resolveLocalSitemapUrls(sitemapFile = resolve(DIST, 'sitemap.xml')) {
+  const sitemapXml = readFileSync(sitemapFile, 'utf-8');
+  if (!isSitemapIndex(sitemapXml)) {
+    return Array.from(new Set(parseSitemapUrls(sitemapXml)));
+  }
+
+  const baseDir = dirname(sitemapFile);
+  const childSitemapUrls = parseSitemapIndexUrls(sitemapXml);
+  if (childSitemapUrls.length === 0) {
+    throw new Error(`Sitemap index ${sitemapFile} contains zero child <sitemap><loc> entries.`);
+  }
+
+  const seen = new Set();
+  for (const childUrl of childSitemapUrls) {
+    const childRel = new URL(childUrl).pathname.replace(/^\/+/, '');
+    const childFile = resolve(baseDir, childRel);
+    if (!existsSync(childFile)) {
+      throw new Error(`Missing child sitemap file referenced in sitemap.xml: ${childFile}`);
+    }
+    const childXml = readFileSync(childFile, 'utf-8');
+    const childUrls = parseSitemapUrls(childXml);
+    if (childUrls.length === 0) {
+      throw new Error(`Child sitemap ${childFile} contains zero <url><loc> entries.`);
+    }
+    for (const u of childUrls) {
+      seen.add(u);
+    }
+  }
+  return Array.from(seen);
 }
 
 /**
@@ -330,8 +393,7 @@ export async function runLocalAudit(limit) {
     throw new Error('dist/sitemap.xml not found. Please run `pnpm build` before running local audit.');
   }
 
-  const sitemapXml = readFileSync(sitemapFile, 'utf-8');
-  const urls = parseSitemapUrls(sitemapXml);
+  const urls = resolveLocalSitemapUrls(sitemapFile);
   const targetUrls = limit ? urls.slice(0, limit) : urls;
   const redirectsFile = resolve(DIST, '_redirects');
   const redirects = existsSync(redirectsFile)
@@ -426,10 +488,49 @@ async function fetchWithRetry(url, options = {}) {
 }
 
 /**
+ * Resolves all indexable page URLs from a remote sitemap URL (supports both <sitemapindex> and <urlset>).
+ * @param {string} [sitemapUrl]
+ * @param {{ fetchImpl?: typeof fetch, timeoutMs?: number }} [options]
+ * @returns {Promise<string[]>}
+ */
+export async function resolveRemoteSitemapUrls(sitemapUrl = 'https://nologin.tools/sitemap.xml', options = {}) {
+  const timeoutMs = options.timeoutMs || 10000;
+  const doFetch = options.fetchImpl
+    ? (url) => options.fetchImpl(url, { headers: { 'User-Agent': 'NoLoginTools-SEOAudit/1.0' } })
+    : (url) => fetchWithRetry(url, { headers: { 'User-Agent': 'NoLoginTools-SEOAudit/1.0' }, timeoutMs });
+
+  const res = await doFetch(sitemapUrl);
+  if (!res.ok) throw new Error(`Failed to fetch remote sitemap (${sitemapUrl}): HTTP ${res.status}`);
+  const xml = await res.text();
+
+  if (!isSitemapIndex(xml)) {
+    return Array.from(new Set(parseSitemapUrls(xml)));
+  }
+
+  const childSitemapUrls = parseSitemapIndexUrls(xml);
+  if (childSitemapUrls.length === 0) {
+    throw new Error(`Remote sitemap index (${sitemapUrl}) contains zero child <sitemap><loc> entries.`);
+  }
+
+  const seen = new Set();
+  for (const childUrl of childSitemapUrls) {
+    const childRes = await doFetch(childUrl);
+    if (!childRes.ok) {
+      throw new Error(`Failed to fetch child sitemap (${childUrl}): HTTP ${childRes.status}`);
+    }
+    const childXml = await childRes.text();
+    for (const u of parseSitemapUrls(childXml)) {
+      seen.add(u);
+    }
+  }
+  return Array.from(seen);
+}
+
+/**
  * Runs remote audit against live production site
  * @param {number} [limit]
  * @param {string[]} [customUrls]
- * @param {{ concurrency?: number, timeout?: number, auditDiscovery?: boolean }} [options]
+ * @param {{ concurrency?: number, timeout?: number, auditDiscovery?: boolean, fetchImpl?: typeof fetch }} [options]
  * @returns {Promise<{ success: boolean, totalAudited: number, errors: string[], warnings: string[], responseTimes: number[], avgResponseTimeMs: number, internalLinksChecked: number, cacheHeaderCoverage: number }>}
  */
 export async function runRemoteAudit(limit, customUrls, options = {}) {
@@ -438,11 +539,10 @@ export async function runRemoteAudit(limit, customUrls, options = {}) {
 
   let urls = customUrls;
   if (!urls || urls.length === 0) {
-    const res = await fetch('https://nologin.tools/sitemap.xml', {
-      headers: { 'User-Agent': 'NoLoginTools-SEOAudit/1.0' },
+    urls = await resolveRemoteSitemapUrls('https://nologin.tools/sitemap.xml', {
+      fetchImpl: options.fetchImpl,
+      timeoutMs,
     });
-    if (!res.ok) throw new Error(`Failed to fetch remote sitemap: HTTP ${res.status}`);
-    urls = parseSitemapUrls(await res.text());
   }
 
   const targetUrls = limit ? urls.slice(0, limit) : urls;
