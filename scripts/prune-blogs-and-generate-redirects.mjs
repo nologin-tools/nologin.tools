@@ -113,6 +113,14 @@ export const DELISTED_TOOLS_CATEGORY_MAP = {
   'section-16-deadline-calculator-vercel-app': 'finance',
   'www-quackbuilds-com-apps-oee-pulse-html': 'productivity',
   'quillbot-com': 'writing',
+  'cleanvideotext-com': 'media',
+  'airapmaker-app': 'media',
+  'cursiveaz-com': 'education',
+  'sqtlow7jjmgjdgncr4fhmf7pki-srv-us-tools-order-csv-check': 'data',
+  '7dstest-app': 'productivity',
+  'gridforart-com': 'design',
+  'getaskai-com': 'ai',
+  '2n9ht-com-text-checker': 'writing',
 };
 
 export const RENAMED_COMPARISONS_MAP = {
