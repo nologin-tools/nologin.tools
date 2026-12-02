@@ -5,6 +5,17 @@
     "lastTitle": "Free SAT Practice & Question Bank | 1600.now",
     "lastSignals": []
   },
+  "3dconverter-org": {
+    "lastDeepEvalAt": "2026-12-02T02:51:17.408Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-02T02:51:17.408Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T02:51:17.408Z"
+  },
   "aftertherelationship-com-no-contact": {
     "lastDeepEvalAt": "2026-11-28T02:48:57.100Z",
     "lastResolution": {
@@ -1736,6 +1747,17 @@
     "lastTitle": "Calculadora gratis de facturas pendientes y vencidas desde CSV",
     "lastSignals": []
   },
+  "gradebooktools-com": {
+    "lastDeepEvalAt": "2026-12-02T02:58:55.107Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-12-02T02:58:55.107Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T02:58:55.107Z"
+  },
   "graziechef-com-tools-qr-menu-generator": {
     "lastDeepEvalAt": "2026-11-04T03:40:53.659Z",
     "lastResolution": {
@@ -1865,6 +1887,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-11-15T02:56:00.388Z"
+  },
+  "howattractiveami-org": {
+    "lastDeepEvalAt": "2026-12-02T02:43:09.935Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 73, capable-utility)",
+      "at": "2026-12-02T02:43:09.935Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T02:43:09.935Z"
   },
   "howolddoilook-app": {
     "lastDeepEvalAt": "2026-11-14T03:10:27.005Z",
@@ -2015,24 +2048,16 @@
     "lastScanAt": "2026-11-28T02:59:46.611Z"
   },
   "invosmith-com-invoice-generator": {
-    "lastDeepEvalAt": "2026-11-11T03:44:59.591Z",
+    "lastDeepEvalAt": "2026-12-02T02:38:08.009Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 84, highly-recommended)",
-      "at": "2026-11-11T03:44:59.591Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified live in browser (probe_failed was transient): uploaded 325KB PNG logo, edited business name to Northwind Labs LLC, switched Classic/Trade layouts, and exported clean watermark-free 104,997-byte PDF without login. 19 telemetry/analytics beacons observed (GA4, Clarity, Cloudflare RUM, shelfcanvas).",
+      "at": "2026-12-02T02:38:08.009Z",
+      "closed": [
+        "probe_failed"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-12-01T06:07:43.969Z",
-        "lastSeenAt": "2026-12-01T06:07:43.969Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-01T06:07:43.969Z",
     "lastTitle": "Free Online Invoice Maker — No Sign-Up | Invosmith",
     "lastSignals": [
@@ -2296,6 +2321,17 @@
     "lastScanAt": "2026-11-28T06:06:04.220Z",
     "lastTitle": "Datasette",
     "lastSignals": []
+  },
+  "littlesuite-app-photo-gps-extractor": {
+    "lastDeepEvalAt": "2026-12-02T03:14:28.663Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-02T03:14:28.663Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T03:14:28.663Z"
   },
   "livnaro-cc": {
     "lastDeepEvalAt": "2026-11-21T03:17:37.244Z",
@@ -3027,25 +3063,21 @@
     "lastSignals": []
   },
   "perplexity-ai": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-30T06:19:48.823Z",
-        "lastSeenAt": "2026-11-30T06:19:48.823Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-perplexity-ai-intent-1796019579476.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-perplexity-ai-outcome-1796019579476.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-30T06:19:48.823Z",
     "lastSignals": [
       "surface_lost"
     ],
-    "lastTitle": "Perplexity"
+    "lastTitle": "Perplexity",
+    "lastDeepEvalAt": "2026-12-02T02:36:56.451Z",
+    "lastResolution": {
+      "outcome": "cleared",
+      "note": "Verified live in browser: surface_lost was false positive (contenteditable query box). Unauthenticated query 'capital of France' returned cited answer with 10 sources in 1s (first cold query showed transient sign-up prompt); 46 outgoing telemetry/API payloads observed.",
+      "at": "2026-12-02T02:36:56.451Z",
+      "closed": [
+        "surface_lost"
+      ]
+    }
   },
   "phet-colorado-edu": {
     "openAnomalies": [],
@@ -3194,29 +3226,17 @@
     "lastSignals": []
   },
   "pomofocus-io": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Pomodoro Timer Online - Pomofocus\" → \"25:00 - Time to focus!\"",
-        "firstSeenAt": "2026-12-01T06:08:17.519Z",
-        "lastSeenAt": "2026-12-01T06:08:17.519Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-pomofocus-io-intent-1796105293637.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-01T06:08:17.519Z",
     "lastSignals": [
       "title_changed"
     ],
     "lastTitle": "25:00 - Time to focus!",
-    "lastDeepEvalAt": "2026-11-21T02:40:18.719Z",
+    "lastDeepEvalAt": "2026-12-02T02:39:58.468Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 70, capable-utility)",
-      "at": "2026-11-21T02:40:18.719Z",
+      "outcome": "cleared",
+      "note": "Verified live in browser: title_changed ('25:00 - Time to focus!') is expected dynamic countdown title. Added task 'Draft release notes', opened Report modal, and triggered Download CSV export (10,329-byte download without login). Core Pomodoro timer and task list remain free without login; GA4/fullres telemetry beacons observed.",
+      "at": "2026-12-02T02:39:58.468Z",
       "closed": [
         "title_changed"
       ]
@@ -4013,6 +4033,17 @@
       ]
     }
   },
+  "squareimage-dev": {
+    "lastDeepEvalAt": "2026-12-02T02:56:14.866Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 71, capable-utility)",
+      "at": "2026-12-02T02:56:14.866Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T02:56:14.866Z"
+  },
   "squoosh-app": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-30T06:23:59.116Z",
@@ -4345,6 +4376,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-11-30T02:44:17.102Z"
+  },
+  "timelinevisualizer-co": {
+    "lastDeepEvalAt": "2026-12-02T03:05:39.337Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 87, highly-recommended)",
+      "at": "2026-12-02T03:05:39.337Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T03:05:39.337Z"
   },
   "timelinevisualizer-org": {
     "lastDeepEvalAt": "2026-11-19T03:24:02.192Z",
@@ -4729,6 +4771,17 @@
     "lastTitle": "Voltage Drop Calculator | Free NEC 2023 Wire Sizing Tool",
     "lastSignals": []
   },
+  "washcalculator-com-pressure-washing-profit-calculator": {
+    "lastDeepEvalAt": "2026-12-02T03:11:38.646Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 73, capable-utility)",
+      "at": "2026-12-02T03:11:38.646Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T03:11:38.646Z"
+  },
   "watermarklift-com": {
     "lastDeepEvalAt": "2026-10-28T03:42:51.182Z",
     "lastResolution": {
@@ -5043,6 +5096,17 @@
     ],
     "lastTitle": "Free AI Name Generator for Any Idea | NameIdeaBox"
   },
+  "www-nolyn-ai-tools-roas-calculator": {
+    "lastDeepEvalAt": "2026-12-02T03:09:02.005Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 70, capable-utility)",
+      "at": "2026-12-02T03:09:02.005Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T03:09:02.005Z"
+  },
   "www-ottopoll-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-26T06:14:04.960Z",
@@ -5160,6 +5224,17 @@
     "lastScanAt": "2026-11-26T06:13:00.831Z",
     "lastTitle": "Free Online Tools for PDFs, Images, Text & Calculations",
     "lastSignals": []
+  },
+  "www-transposeany-com": {
+    "lastDeepEvalAt": "2026-12-02T02:47:10.188Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
+      "at": "2026-12-02T02:47:10.188Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-02T02:47:10.188Z"
   },
   "www-videotoimagesequence-online": {
     "lastDeepEvalAt": "2026-10-29T03:37:53.124Z",

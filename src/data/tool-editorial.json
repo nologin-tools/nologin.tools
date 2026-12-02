@@ -85304,5 +85304,473 @@
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-01T03:19:03.156Z"
     }
+  },
+  "howattractiveami-org": {
+    "en": {
+      "bestFor": "Users who want an instant, account-free on-device facial proportion and symmetry reading from a portrait photo without uploading images to a remote server.",
+      "pros": [
+        "Runs 478-point on-device facial landmark measurement directly in the browser without requiring account creation",
+        "Breaks down the free reading across five weighted measures (Proportion, Eyes, Symmetry, Jawline, Nose and lips) plus PSL and golden ratio scales"
+      ],
+      "cons": [
+        "Initial model load caused a 4461 ms main-thread freeze during first analysis",
+        "Annotated full reading breakdown is gated behind a $9.99 paid tier and free tier lacks structured PDF or JSON export"
+      ],
+      "privacyVerdict": "No portrait image upload payload was observed during 478-point landmark measurement in this bounded test; 4 outgoing telemetry beacons were captured to www.google-analytics.com/g/collect and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded sample.png (rejected with 'No face found') then a 128x128 JPEG portrait; completed 478-point landmark analysis in-browser yielding 8.3/10 across 5 expandable measures, 0.01 CLS, 4461 ms peak main-thread task, and 4 analytics POST requests.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:43:09.905Z"
+    },
+    "zh": {
+      "bestFor": "希望免注册在浏览器本地对人像照片进行面部比例与对称度测评、且不愿将照片上传至服务器的用户。",
+      "pros": [
+        "无需注册账号即可在浏览器端直接运行 478 点人脸关键点测量",
+        "免费测评完整展示比例、眼部、对称度、下颌线与鼻唇五项加权指标及 PSL、黄金比例参考值"
+      ],
+      "cons": [
+        "首次加载分析模型时触发了 4461ms 的主线程卡顿",
+        "带标注的完整报告需支付 9.99 美元解锁，且免费版缺少结构化 PDF 或 JSON 导出"
+      ],
+      "privacyVerdict": "本次受限测试期间未观察到人像图片上传请求，关键点测量在本地完成；但捕获到 4 次发往 www.google-analytics.com/g/collect 与 /cdn-cgi/rum 的分析统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "先后上传 sample.png（准确提示未检测到人脸）与 128x128 JPEG 人像，浏览器端完成 478 点分析并输出 8.3/10 与五项可展开细分指标，CLS 0.01、主线程峰值阻塞 4461ms，观察到 4 次分析 POST 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:43:09.905Z"
+    }
+  },
+  "www-transposeany-com": {
+    "en": {
+      "bestFor": "Musicians and vocalists who want a free Chrome or Edge side-panel extension to transpose pitch, slow down tempo, loop sections, and inspect live chords on YouTube, Instagram Reels, and Spotify without an account.",
+      "pros": [
+        "Published free Chrome and Edge extension (Chrome Web Store) offering separate 25%-200% speed and pitch shifting, A-B looping, live chord/beat detection, and tone EQ with zero registration",
+        "Documents in-browser audio processing with saved loops and bookmarks stored locally instead of uploading media files to remote servers"
+      ],
+      "cons": [
+        "Core audio processing runs inside the installed Chromium browser extension rather than directly as an interactive web app on the homepage",
+        "Homepage fired 15 third-party analytics and ad-remarketing requests (GA4, Microsoft Clarity, Google Ads rmkt/ccm, DoubleClick) and privacy policy discloses anonymous extension usage telemetry"
+      ],
+      "privacyVerdict": "No account or audio upload is required by the extension per its privacy policy; during this bounded landing-page test, 15 outgoing telemetry and marketing beacons were observed to www.google-analytics.com/g/collect, q.clarity.ms/collect, www.google.com/rmkt/collect/947483548/, www.google.com/ccm/collect, and ad.doubleclick.net/ccm/s/collect.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 16,
+        "depth": 17,
+        "exportFreedom": 14,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Verified live Chrome Web Store listing (kflcnmmlinpcnfklgmblgkhddfhkjmba), inspected 1:01 demo player, product showcase panels, privacy policy, and feedback modal textarea/challenge controls with 94 ms max main-thread task, 0.00 CLS, and 15 observed analytics/ad POST requests.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:47:10.160Z"
+    },
+    "zh": {
+      "bestFor": "需要在 YouTube、Instagram Reels 或 Spotify 播放页旁通过免费 Chrome/Edge 侧边栏扩展实时变调、变速、循环片段与识别和弦的音乐练习者。",
+      "pros": [
+        "已上架 Chrome 应用商店的免费扩展，免注册即可在播放页侧边栏完成 25%-200% 变速、移调、A-B 循环、实时和弦与节拍识别及均衡器调节",
+        "官方隐私说明明确音频分析与循环书签均在浏览器本地处理与保存，无需上传音频文件"
+      ],
+      "cons": [
+        "核心音频变调与循环引擎需安装 Chromium 浏览器扩展后使用，官网首页本身不提供直接运行的在线音频处理台",
+        "官网实测发出 15 次第三方统计与广告再营销请求（GA4、Clarity、Google Ads、DoubleClick），且扩展声明收集匿名聚合使用信号"
+      ],
+      "privacyVerdict": "扩展无需账号登录且声明音频在本地浏览器内处理不上传；本次受限首页测试期间观察到 15 次外发统计与营销请求（GA4、Microsoft Clarity、Google Ads rmkt/ccm 及 DoubleClick）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 16,
+        "depth": 17,
+        "exportFreedom": 14,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "核验 Chrome 应用商店正式条目（kflcnmmlinpcnfklgmblgkhddfhkjmba），检查 1:01 实录演示、产品功能面板、隐私政策及反馈弹窗交互，主线程峰值 94ms、CLS 0.00，记录 15 次分析与广告 POST 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:47:10.161Z"
+    }
+  },
+  "3dconverter-org": {
+    "en": {
+      "bestFor": "3D printing hobbyists, game artists, and engineers needing browser-local mesh conversion across STL, OBJ, GLB, PLY, 3MF, and FBX with split-view visual diffing and geometry validation without sign-up.",
+      "pros": [
+        "Reopens converted meshes in-browser and validates bounding dimensions, triangle count, file size, and winding-order normals in a side-by-side split WebGL canvas",
+        "Supports unlimited browser-local mesh conversions up to 100 MB across STL, OBJ, GLB, PLY, 3MF, and FBX plus an integrated 3D viewer without requiring an account"
+      ],
+      "cons": [
+        "Cloud CAD formats (STEP and IGES) require an account and paid credits",
+        "Observed 430 ms peak main-thread task during initial WebGL setup and 0.13 CLS across converter route transitions"
+      ],
+      "privacyVerdict": "No 3D mesh file upload payload was observed during local STL-to-OBJ conversion in this bounded test; 15 analytics beacons were captured to /cdn-cgi/rum and plausible.jeremyym0612.work/api/event.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded 506 B ASCII test-tetra.stl (4 triangles), toggled Wireframe in WebGL canvas, converted locally to OBJ in 1090 ms, verified 1x1x1 bounds and 4-triangle match plus winding diagnostics, and downloaded clean 215 B OBJ with 430 ms max task, 0.13 CLS, and 15 analytics POSTs.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:51:17.379Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录在浏览器本地转换 STL、OBJ、GLB、PLY、3MF 与 FBX 3D 网格，并对比转换前后几何尺寸与法线质量的模型师与 3D 打印用户。",
+      "pros": [
+        "本地转换完成后自动重新加载目标网格，在分屏 WebGL 画布中对比源模型与输出模型，并核验包围盒尺寸、三角面数与法线朝向",
+        "免注册即可无限次在浏览器本地转换 100MB 以内的多种 3D 网格格式，并内置交互式 3D 查看器"
+      ],
+      "cons": [
+        "STEP 与 IGES 等云端 CAD 格式转换需要注册账号并消耗点数",
+        "初始化 WebGL 查看器时主线程峰值阻塞 430ms，路由切换时出现 0.13 布局偏移"
+      ],
+      "privacyVerdict": "本次本地 STL 转 OBJ 测试中未观察到模型文件外发上传，但捕获到 15 次发往 /cdn-cgi/rum 与 plausible.jeremyym0612.work/api/event 的分析请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 506 B ASCII test-tetra.stl（4 个三角面），在 WebGL 画布切换线框模式并在 1090ms 内完成本地转 OBJ，校验 1x1x1 尺寸与 4 面一致并给出法线绕序提示，无阻拦下载 215 B OBJ 文件，峰值阻塞 430ms、CLS 0.13，捕获 15 次统计请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:51:17.380Z"
+    }
+  },
+  "squareimage-dev": {
+    "en": {
+      "bestFor": "Users who need a quick browser-side tool to turn rectangular photos into 1:1 square images via blurred padding, solid-color fill, resizing, or cropping without creating an account.",
+      "pros": [
+        "Processes images directly on HTML5 Canvas with four square-framing modes (blur background, solid color, resize, crop) plus configurable output size and JPEG/PNG/WebP format without sign-up",
+        "Exports clean, watermark-free square images directly via browser download with 0.00 CLS and 66 ms peak main-thread task"
+      ],
+      "cons": [
+        "Displays large bottom sticky and right-rail Google AdSense overlays that obscure a significant portion of the viewport",
+        "Fires third-party analytics and advertising requests (GA4, Microsoft Clarity, and pagead2.googlesyndication.com)"
+      ],
+      "privacyVerdict": "No image file upload payload was observed during local Canvas square framing and download in this bounded test; 10 third-party ad and analytics payloads were observed to www.google-analytics.com/g/collect, p.clarity.ms/collect, and pagead2.googlesyndication.com/pagead/ping.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 9
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 325 KB 800x600 sample.png, verified live Canvas blur-padded preview, toggled 1200px and JPEG settings, and downloaded a clean watermark-free 1200x1200 JPEG (134361 bytes) with 66 ms max task, 0.00 CLS, and 10 ad/analytics POST beacons.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:56:14.840Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录在浏览器本地将矩形照片通过模糊背景填充、纯色留白、拉伸缩放或手动裁切转为 1:1 正方形图片的用户。",
+      "pros": [
+        "免注册即可在 HTML5 Canvas 上实时切换模糊背景、纯色填充、缩放与裁切四种正方形模式，并支持分辨率与 JPEG/PNG/WebP 输出设置",
+        "直接下载无水印成品图片，主线程峰值 66ms、CLS 0.00"
+      ],
+      "cons": [
+        "页面底部常驻大面积悬浮广告横幅及右侧边栏广告，遮挡明显视口空间",
+        "运行期间发出 GA4、Microsoft Clarity 及 Google AdSense 第三方广告与统计请求"
+      ],
+      "privacyVerdict": "本次受限测试期间未观察到源图片文件上传外发，处理在本地 Canvas 完成；但捕获到 10 次发往 www.google-analytics.com/g/collect、p.clarity.ms/collect 及 pagead2.googlesyndication.com/pagead/ping 的广告与统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 9
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 325KB 的 800x600 sample.png，实时渲染模糊背景正方形预览，切换 1200px 与 JPEG 选项并直接导出无水印 1200x1200 JPEG（134361 字节），峰值阻塞 66ms、CLS 0.00，记录 10 次广告与分析请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:56:14.840Z"
+    }
+  },
+  "gradebooktools-com": {
+    "en": {
+      "bestFor": "Students and teachers who want a fast, ad-free browser calculator for weighted assignment averages, customizable grading scales, local browser saves, and CSV export without an account.",
+      "pros": [
+        "Updates weighted percentages and letter grades live as scores or weights change, with dynamic assignment rows, extra-credit toggle, and configurable grading scales",
+        "Supports one-click local gradebook saving/restoring and clean CSV export without registration or ads"
+      ],
+      "cons": [
+        "Focused on single-course weighted averages rather than multi-student roster management or LMS grade sync",
+        "Lacks direct PDF report printing or JSON import alongside CSV export"
+      ],
+      "privacyVerdict": "No assignment or grade payload egress was observed during editing, local saving, or CSV export in this bounded test; 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was observed with zero ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Added a 5th assignment row, updated Homework earned input from 45 to 50 (live grade updated from 89.4% B to 91.4% A), saved gradebook locally, and downloaded a 121-byte CSV with 0 ms max task, 0.01 CLS, and 1 /cdn-cgi/rum POST.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:58:55.070Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、无广告在浏览器中计算加权课程成绩、自定义评分等级、本地保存并导出 CSV 的学生与教师。",
+      "pros": [
+        "修改分数或权重时实时更新加权总评与字母等级，支持动态增删作业项、额外加分开关及多种评分标准",
+        "免注册、无广告即可将成绩单保存到本地浏览器并一键导出干净的 CSV 文件"
+      ],
+      "cons": [
+        "面向单门课程的加权成绩计算，不提供多学生花名册管理或教学平台同步",
+        "仅提供 CSV 导出，缺少 PDF 成绩报告导出或 JSON 导入功能"
+      ],
+      "privacyVerdict": "本次受限测试期间编辑分数、本地保存与导出 CSV 均未观察到成绩数据上传，仅捕获 1 次 Cloudflare RUM 性能统计请求（POST /cdn-cgi/rum），无第三方广告追踪。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "新增第 5 条作业行，将 Homework 得分从 45 改为 50（总评实时从 89.4% B 变为 91.4% A），执行本地保存并下载 121 字节 CSV，主线程峰值 0ms、CLS 0.01，仅 1 次 /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T02:58:55.071Z"
+    }
+  },
+  "timelinevisualizer-co": {
+    "en": {
+      "bestFor": "Travelers and data-privacy-conscious users who want to convert Google Maps Timeline JSON exports or geotagged photos into animated H.264 MP4 travel videos locally in the browser without an account.",
+      "pros": [
+        "Renders watermark-free 720p and 1080p H.264 MP4 travel map animations locally in the browser across 9:16, 1:1, and 16:9 ratios with privacy masking for home areas and dates",
+        "Enforces explicit opt-in consent before loading Google Analytics or requesting external OpenFreeMap map tiles, keeping raw Timeline JSON files on-device"
+      ],
+      "cons": [
+        "1440p/4K resolution, 60 fps, multi-aspect batch rendering, and extra map themes require a $2.99 one-time Pro unlock",
+        "In-browser H.264 rendering produced a 397 ms main-thread spike and requires keeping the tab open during encoding"
+      ],
+      "privacyVerdict": "No Timeline JSON file upload payload was observed during parsing, route preview, or 11.4 MB MP4 rendering in this bounded test; declining the analytics prompt kept GA inactive and only 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was observed, while map tiles load from OpenFreeMap only after checking an explicit consent notice.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded synthetic Google Maps Timeline JSON (3 Tokyo-to-Kyoto points, ~230 mi), declined GA banner, selected 16:9 720p 24fps, confirmed OpenFreeMap notice, rendered locally in-browser on Canvas/WebCodecs, and downloaded a clean watermark-free 11419091-byte H.264 MP4 with 397 ms max task, 0.07 CLS, and 1 /cdn-cgi/rum POST.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:05:39.299Z"
+    },
+    "zh": {
+      "bestFor": "希望免登录在浏览器本地将 Google 地图时间轴 JSON 或带地理坐标的照片渲染为 H.264 MP4 动画旅行视频、并重视行程隐私保护的用户。",
+      "pros": [
+        "免注册即可在浏览器本地渲染无水印 720p/1080p H.264 MP4 旅行路线视频，支持 9:16、1:1、16:9 比例及常去地点/日期隐私遮蔽",
+        "对 Google Analytics 与 OpenFreeMap 地图瓦片均采用显式用户同意机制，原始时间轴 JSON 始终留在本地设备"
+      ],
+      "cons": [
+        "1440p/4K 分辨率、60fps、多比例批量导出及更多地图主题需一次性付费 2.99 美元解锁 Pro",
+        "浏览器端 H.264 编码期间出现 397ms 主线程峰值，且渲染过程中需保持标签页处于前台"
+      ],
+      "privacyVerdict": "本次受限测试期间解析时间轴、预览路线与渲染 11.4MB MP4 均未观察到时间轴数据上传；拒绝统计弹窗后 GA 未触发，仅观察到 1 次 Cloudflare RUM 请求（POST /cdn-cgi/rum），地图瓦片亦仅在勾选确认后向 OpenFreeMap 请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传自定义 Google 时间轴 JSON（东京至京都 3 个坐标点约 230 英里），拒绝分析弹窗、切换 16:9 720p 24fps 并勾选 OpenFreeMap 隐私确认后本地渲染，直接导出无水印 11419091 字节 H.264 MP4，峰值阻塞 397ms、CLS 0.07，仅 1 次 /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:05:39.300Z"
+    }
+  },
+  "www-nolyn-ai-tools-roas-calculator": {
+    "en": {
+      "bestFor": "E-commerce sellers and performance marketers who want a fast, ad-free browser calculator for ROAS, ACOS, CPA, break-even ROAS, and net profit after ad spend without signing in.",
+      "pros": [
+        "Calculates ROAS multiple, percentage ROAS, ACOS, cost per order, break-even ROAS, and profit after ad spend live as inputs change with zero registration or ads",
+        "Delivers clean typography and immediate DOM recalculation with 0 ms peak main-thread task and 0.00 CLS"
+      ],
+      "cons": [
+        "Single-campaign calculator with no multi-scenario comparison table, charts, or CSV/clipboard export controls",
+        "Sends site analytics requests to /api/analytics/journey, api.openpanel.dev/track, and www.google-analytics.com/g/collect"
+      ],
+      "privacyVerdict": "No calculator form values were observed leaving the browser during live recalculation in this bounded test; 5 outgoing analytics payloads were observed to /api/analytics/journey, api.openpanel.dev/track, and www.google-analytics.com/g/collect.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 12,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filled 4 inputs (revenue 12000, ad spend 2000, orders 150, margin 35%) and verified live DOM output (6x ROAS, 600%, 16.7% ACOS, $13.33 CPA, 2.86x break-even ROAS, $2200.00 profit) with 0 ms max task, 0.00 CLS, and 5 analytics POST requests.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:09:01.976Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、无广告在浏览器中即时核算广告投资回报率（ROAS）、ACOS、单次获客成本（CPA）、盈亏平衡 ROAS 与广告后净利润的电商卖家与投放人员。",
+      "pros": [
+        "免注册、无广告，输入数字即可实时计算 ROAS 倍数与百分比、ACOS、CPA、盈亏平衡 ROAS 及广告后净利润",
+        "排版清晰且响应迅速，主线程峰值阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "仅支持单组广告数据测算，缺少多方案对比、图表及 CSV 或一键复制导出按钮",
+        "页面发出 5 次发往 /api/analytics/journey、api.openpanel.dev/track 与 GA4 的统计请求"
+      ],
+      "privacyVerdict": "本次受限测试期间未观察到输入的投放财务数据上传，计算在浏览器本地完成；但捕获到 5 次发往 /api/analytics/journey、api.openpanel.dev/track 与 www.google-analytics.com/g/collect 的分析请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 12,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "依次填入收入 12000、广告费 2000、订单 150 与毛利率 35%，核验实时计算结果（6x ROAS、600%、16.7% ACOS、$13.33 CPA、2.86x 保本 ROAS、$2200.00 利润），峰值阻塞 0ms、CLS 0.00，捕获 5 次统计请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:09:01.976Z"
+    }
+  },
+  "washcalculator-com-pressure-washing-profit-calculator": {
+    "en": {
+      "bestFor": "Pressure washing contractors and exterior cleaning operators who want an ad-free browser calculator for job cost, gross profit, margin, profit per labor hour, and break-even pricing without an account.",
+      "pros": [
+        "Computes total job cost, gross profit, gross margin, profit per person-hour, and break-even price live across seven cost inputs and multiple currencies without sign-up",
+        "Honors opt-in consent for Google Analytics and Microsoft Clarity when declined, running smoothly with 0 ms max task freeze and 0.00 CLS"
+      ],
+      "cons": [
+        "Lacks CSV, PDF quote, or clipboard export controls for saving or sharing completed job estimates",
+        "Single-job calculator without multi-job comparison or saved cost templates"
+      ],
+      "privacyVerdict": "No job cost inputs were observed leaving the browser during calculation in this bounded test; declining the optional analytics prompt prevented GA4 and Clarity beacons, leaving only 1 Cloudflare RUM beacon (POST cloudflareinsights.com/cdn-cgi/rum) observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 12,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Declined optional analytics prompt, filled #price (650), #hours (6), #labour (38), and #materials (45), clicked Calculate, and verified live DOM output ($273.00 cost, $377.00 gross profit, 58.00% margin, $62.83/hr, $273.00 break-even) with 0 ms max task, 0.00 CLS, and 1 Cloudflare RUM POST.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:11:38.621Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、无广告在浏览器中核算单次高压清洗项目成本、毛利润、毛利率、单人时利润与保本报价的保洁及工程承包商。",
+      "pros": [
+        "免注册即可结合报价、总工时、人力成本、耗材、燃油与设备等 7 项输入及多币种，实时计算总成本、毛利、毛利率、人时利润与保本价",
+        "尊重可选统计弹窗拒绝操作（未触发 GA4 与 Clarity），主线程峰值 0ms、CLS 0.00 且无广告干扰"
+      ],
+      "cons": [
+        "未提供 CSV、PDF 报价单或一键复制等结果导出功能",
+        "仅支持单笔订单测算，不支持多项目对比或本地保存成本模板"
+      ],
+      "privacyVerdict": "本次受限测试期间未观察到输入的项目报价与成本数据上传，拒绝可选分析弹窗后 GA4 与 Clarity 均未外发，仅观察到 1 次 Cloudflare RUM 请求（POST cloudflareinsights.com/cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 12,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "拒绝分析弹窗后依次填入报价 650、工时 6、人力单价 38 与耗材 45 并点击 Calculate，核验输出总成本 $273.00、毛利 $377.00、毛利率 58.00%、人时利润 $62.83 与保本价 $273.00，峰值阻塞 0ms、CLS 0.00，仅 1 次 Cloudflare RUM POST。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:11:38.622Z"
+    }
+  },
+  "littlesuite-app-photo-gps-extractor": {
+    "en": {
+      "bestFor": "Photographers, journalists, and privacy-conscious users who want to inspect embedded EXIF GPS coordinates from JPEG, PNG, TIFF, HEIC, or AVIF photos locally in the browser without uploading files or creating an account.",
+      "pros": [
+        "Reads EXIF GPS metadata locally across JPEG, PNG, TIFF, HEIC, and AVIF files up to 20 MB (plus direct URL lookup), plotting coordinates on an interactive OpenStreetMap pin with one-click clipboard copy",
+        "Provides an explicit Show map toggle before file selection so users can extract coordinates without sending map tile requests to OpenStreetMap, with zero ads and 0.00 CLS"
+      ],
+      "cons": [
+        "Exports coordinates only via clipboard copy or external map link without GeoJSON/GPX export or batch multi-photo inspection",
+        "Does not include an inline EXIF GPS scrubber to download a stripped copy of the photo"
+      ],
+      "privacyVerdict": "No photo upload payload was observed during local EXIF GPS extraction in this bounded test; 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was observed, and OpenStreetMap tiles are loaded only when the Show map toggle remains enabled.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 3677-byte JPEG with embedded EXIF GPS IFD (35.658611 N, 139.745556 E), verified exact decimal readout and Tokyo Tower OpenStreetMap pin, captured clean clipboard copy via Copy coordinates button, toggled light theme, with 93 ms max task, 0.00 CLS, and 1 /cdn-cgi/rum POST.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:14:28.632Z"
+    },
+    "zh": {
+      "bestFor": "希望免登录在浏览器本地读取 JPEG、PNG、TIFF、HEIC 或 AVIF 照片中的 EXIF GPS 坐标、且避免上传原图的摄影师与隐私检查用户。",
+      "pros": [
+        "免注册即可在本地解析 20MB 以内多种格式照片（及图片直链）的 EXIF GPS 经纬度，支持 OpenStreetMap 交互标点与一键复制坐标",
+        "内置上传前可关闭的地图开关以避免向 OpenStreetMap 发送坐标，无广告、CLS 0.00"
+      ],
+      "cons": [
+        "仅支持单张照片提取及剪贴板复制/地图跳转，不支持批量导入或导出 GPX/GeoJSON",
+        "未内置一键擦除 EXIF 定位并重新下载洁净照片的功能"
+      ],
+      "privacyVerdict": "本次受限测试期间未观察到照片文件外发上传，EXIF 解析在本地完成；仅捕获 1 次 Cloudflare RUM 请求（POST /cdn-cgi/rum），且仅在开启 Show map 时向 OpenStreetMap 请求地图瓦片。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传嵌入 EXIF GPS（35.658611 N, 139.745556 E）的 3677 字节 JPEG，准确解析经纬度并在 OpenStreetMap 标出东京塔位置，点击 Copy coordinates 成功写入剪贴板并切换浅色主题，峰值阻塞 93ms、CLS 0.00，仅 1 次 /cdn-cgi/rum POST。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-02T03:14:28.633Z"
+    }
   }
 }

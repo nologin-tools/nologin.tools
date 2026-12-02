@@ -3,6 +3,12 @@
     "description": "面向高中生的免费 SAT 备考题库平台：支持按科目、考点和难度筛选题目，配备详尽解析、限时模考、词汇练习以及数学难题视频讲解。免登录即可直接刷题（可自选注册以保存进度）。",
     "coreTask": "无需账号即可练习 SAT 真题、查看解析、参加限时模考及背记词汇"
   },
+  "3dconverter-org": {
+    "_hash": "ddf6d9fa5d9ff1ce",
+    "description": "支持浏览器本地运行的 3D 模型转换与 WebGL 查看工具，免登录即可处理 100MB 以内的 STL、OBJ、GLB、PLY、3MF 与 FBX 网格，并提供分屏对比、三角面数校验与法线诊断。",
+    "coreTask": "上传 STL、OBJ 或 GLB 等 3D 网格文件，在 WebGL 查看器中检查模型，免账号在本地转换为目标格式并验证后直接下载。",
+    "contentUpdatedAt": "2026-12-02T02:51:17.547Z"
+  },
   "aftertherelationship-com-no-contact": {
     "_hash": "dda20d2d50d124ca",
     "description": "免登录断联期“未发送消息”草稿箱与情绪缓冲工具，本地暂存倾诉文本并支持导出 1080x1920 PNG 打卡卡片。",
@@ -1034,6 +1040,12 @@
     "coreTask": "基于 CSV 数据在本地即时核算已开票、已收款与逾期发票余额，完全免注册。",
     "contentUpdatedAt": "2026-10-28T03:53:28.167Z"
   },
+  "gradebooktools-com": {
+    "_hash": "196ba9ac2f1f6f78",
+    "description": "无广告的在线加权成绩单计算器与教师辅助工具集，免登录即可动态添加作业权重、开启额外加分、切换等级换算标准、本地保存记录并导出 CSV。",
+    "coreTask": "输入各项作业得分、满分与权重比例，实时核算加权课程总评并本地保存或导出 CSV 成绩单。",
+    "contentUpdatedAt": "2026-12-02T02:58:55.232Z"
+  },
   "graziechef-com-tools-qr-menu-generator": {
     "_source": {
       "description": "Free menu page and QR code generator for restaurants without signup or email requirements.",
@@ -1123,6 +1135,12 @@
     "description": "交互式主机与 VPS 方案比价工具，横向对比硬件规格、续费条款及多年综合持有成本。",
     "coreTask": "按 CPU、内存及续费价格筛选并多列对比 VPS 主机方案，全程免注册。",
     "contentUpdatedAt": "2026-11-15T02:56:49.173Z"
+  },
+  "howattractiveami-org": {
+    "_hash": "cee05d61fa3803e9",
+    "description": "基于浏览器本地运行的面部比例与颜值分析工具，免登录即可检测 478 个人脸关键点并输出五维比例评分、黄金比例匹配度及 PSL 指标。",
+    "coreTask": "上传人像照片或调用摄像头，在设备本地完成 478 点面部比例与对称度测评。",
+    "contentUpdatedAt": "2026-12-02T02:43:10.090Z"
   },
   "howolddoilook-app": {
     "_hash": "1d349a17abae0741",
@@ -1387,6 +1405,12 @@
     "_hash": "c14de1e6cf05bccf",
     "description": "通过 WebAssembly（Pyodide）完全在浏览器中运行的 Datasette。上传 SQLite 数据库或 CSV 文件，用完整的 SQL 界面直接探索数据——无需服务器，无需账号，数据始终留在你的设备上。基于 Simon Willison 开发的知名 Datasette 数据探索框架。",
     "coreTask": "无需安装或注册，直接在浏览器中用 SQL 查询和探索 SQLite 数据库与 CSV 文件"
+  },
+  "littlesuite-app-photo-gps-extractor": {
+    "_hash": "bb54fe42a984a7c6",
+    "description": "无广告的在线照片 GPS 信息提取器，免登录即可在浏览器本地解析 JPEG、PNG、TIFF、HEIC 与 AVIF 的 EXIF 经纬度，支持可选 OpenStreetMap 地图定位预览与一键复制坐标。",
+    "coreTask": "选择本地照片或输入图片直链，在浏览器本地读取内嵌 EXIF GPS 经纬度、按需在地图查看位置并一键复制坐标。",
+    "contentUpdatedAt": "2026-12-02T03:14:28.814Z"
   },
   "livnaro-cc": {
     "_hash": "77b8791f1b3251b6",
@@ -2290,6 +2314,12 @@
     "description": "无需登录的免费浏览器工具集，支持本地拼合现有精灵图帧、拆分图集或 GIF、预览动画并导出资源。另设的 AI RPG 行走图生成功能需云端处理、登录账户与消耗点数。",
     "coreTask": "无需创建账号，即可使用免费浏览器编辑器排布现有精灵帧、拆分精灵图集、预览动画并导出资源。"
   },
+  "squareimage-dev": {
+    "_hash": "75433040afd9a36a",
+    "description": "基于浏览器本地 Canvas 的正方形图片制作工具，免登录即可通过模糊背景、纯色填充、缩放或裁切将图片转为 1:1 比例，并自定义像素尺寸导出 PNG、JPEG 或 WebP。",
+    "coreTask": "上传或粘贴图片，选择模糊填充、纯色、缩放或裁切模式并设置尺寸与格式，本地生成并下载无水印 1:1 正方形图片。",
+    "contentUpdatedAt": "2026-12-02T02:56:15.016Z"
+  },
   "squoosh-app": {
     "_hash": "0b0143efc81e2e27",
     "description": "谷歌开发的图像压缩工具，完全在浏览器中运行。并排对比原图与压缩图，支持 WebP、AVIF、MozJPEG 等格式。",
@@ -2497,6 +2527,12 @@
     "description": "美国 FLSA 加班与双倍工资计算器，支持多方案对比、2026 年加班税扣除估算及免登录工资条摘要导出。",
     "coreTask": "输入时薪与常规/加班/双倍工时，实时计算明细总薪资、对比方案并复制或打印工资条摘要。",
     "contentUpdatedAt": "2026-11-30T02:44:17.225Z"
+  },
+  "timelinevisualizer-co": {
+    "_hash": "fb61f61c15136959",
+    "description": "注重隐私的浏览器端旅行视频渲染工具，免登录即可将 Google 地图时间轴 JSON 或带定位的照片在本地转换为无水印 720p/1080p H.264 MP4 动画路线视频与 PNG 概览图。",
+    "coreTask": "导入 Google 地图时间轴 JSON 或地理定位照片，配置时间段、画幅比例与隐私遮蔽，在浏览器本地渲染并下载无水印 H.264 MP4 旅行视频。",
+    "contentUpdatedAt": "2026-12-02T03:06:39.006Z"
   },
   "timelinevisualizer-org": {
     "_hash": "0f13393ef0973ca6",
@@ -2710,6 +2746,12 @@
     "coreTask": "配置电路负载电流、电压与导线长度，实时计算压降百分比或反向推荐最小线规，并直接生成 PDF 报告。",
     "contentUpdatedAt": "2026-10-31T02:53:13.358Z"
   },
+  "washcalculator-com-pressure-washing-profit-calculator": {
+    "_hash": "c737f36032d2fc25",
+    "description": "无广告的在线高压清洗利润计算器，免登录即可结合报价、人时、人力单价及耗材燃油等 7 项成本，实时核算总成本、毛利润、毛利率、人时收益与保本价格。",
+    "coreTask": "输入客户报价、总人时、综合人工费率与耗材差旅成本，在浏览器本地实时计算高压清洗作业成本、毛利、毛利率与保本价。",
+    "contentUpdatedAt": "2026-12-02T03:11:38.768Z"
+  },
   "watermarklift-com": {
     "_hash": "9e0b82323d36af70",
     "description": "基于浏览器的免费本地 Gemini 水印去除工具，图片无需上传至云端服务器。",
@@ -2884,6 +2926,12 @@
     "coreTask": "根据提示词生成带有音标读音与一键复制功能的主题命名候选。",
     "contentUpdatedAt": "2026-10-29T02:49:10.779Z"
   },
+  "www-nolyn-ai-tools-roas-calculator": {
+    "_hash": "c1c6b23f1095a64a",
+    "description": "无广告的在线 ROAS 广告回报计算器，免登录即可实时计算广告投入产出比（ROAS）、ACOS、单笔订单成本（CPA）、盈亏平衡 ROAS 与广告后净利润。",
+    "coreTask": "输入广告归因销售额、广告支出、订单数与广告前毛利率，实时核算 ROAS、ACOS、CPA、保本 ROAS 与净利。",
+    "contentUpdatedAt": "2026-12-02T03:09:02.140Z"
+  },
   "www-ottopoll-com": {
     "description": "Otto 是一款免费在线投票工具，可在 2 分钟内与朋友或团队发起投票，免登录、无需注册。选择日期、地点或时间段并分享链接，所有人均可实时投票，无需邮箱或创建账号。",
     "coreTask": "创建投票并分享链接，所有人实时参与投票并查看结果，无需注册账号"
@@ -2945,6 +2993,12 @@
     "description": "包含 400 多款在线实用工具的综合工具箱，支持 PDF 处理、二维码生成、开发者数据转换及日常计算。",
     "coreTask": "在浏览器中生成矢量二维码及运行常用计算转换工具，支持无水印直接下载。",
     "contentUpdatedAt": "2026-10-29T03:59:58.090Z"
+  },
+  "www-transposeany-com": {
+    "_hash": "b15dd4dd0730a722",
+    "description": "免费的 Chrome 与 Microsoft Edge 浏览器扩展，为 YouTube、Instagram Reels 和 Spotify 提供音乐练习侧边栏，免登录即可实时移调、变速、A-B 循环、识别和弦并调节均衡器。",
+    "coreTask": "安装免费 Chromium 浏览器扩展，免注册直接在视频播放页旁进行实时移调、慢放循环与和弦检测。",
+    "contentUpdatedAt": "2026-12-02T02:47:10.317Z"
   },
   "www-videotoimagesequence-online": {
     "_hash": "00d4b6b6c1014628",
