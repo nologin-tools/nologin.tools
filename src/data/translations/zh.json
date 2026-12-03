@@ -675,6 +675,12 @@
     "coreTask": "粘贴 HTML 或 Markdown 实时预览，无需账号即可一键发布为可分享的托管网址",
     "description": "直接粘贴 HTML 或 Markdown 代码，即可生成可立即对外分享的简洁网页链接。无需注册账号，无需构建步骤，输入时支持 Markdown 实时预览。还支持直接从命令行快速发布。"
   },
+  "dopic-app": {
+    "_hash": "79a4c5d33a2057d5",
+    "description": "免注册的护照、签证与官方证件照制作工具，内置多国证件规格、交互式参考线裁剪与服务端 AI 抠图换底，支持无水印 PNG 下载。",
+    "coreTask": "选择官方证件照或护照规格，上传图片并在参考线框内对齐裁剪，生成合规证件照并直接下载无水印 PNG。",
+    "contentUpdatedAt": "2026-12-03T02:53:33.539Z"
+  },
   "drunkcalc-org": {
     "coreTask": "无需注册即可估算血液酒精浓度（BAC）与预计代谢归零时间、对比标准酒饮单位并查阅 BAC 参考指南。",
     "description": "基于改良 Widmark 公式打造的免费血液酒精浓度（BAC）估算工具。输入体重、标准饮酒量或饮品规格与酒精度（ABV），以及距首次饮酒的时间，即可实时估算当前浓度及代谢归零的大致时间。计算完全在浏览器本地完成，免登录。内置 BAC 参考指南。仅供教育参考，并非专业医学测量，不能作为是否适合驾驶的依据。"
@@ -1200,6 +1206,12 @@
     "coreTask": "免登录即可转换、压缩、缩放、裁剪、添加水印或将支持的图片合并为 PDF，并下载处理结果。",
     "description": "Image Convert 是一款免费的浏览器端图像处理套件，涵盖七大常用图片功能：将 HEIC 或 HEIF 转换为 JPG 或 PDF，转换 JPEG、PNG 与 WebP 格式，按目标大小压缩、调整分辨率、裁剪以及添加文字水印。选中的文件及生成的结果均在本地设备上处理，不会上传到服务器。无需登录即可使用。"
   },
+  "imagepdf-me": {
+    "_hash": "60a52353fd9e316b",
+    "description": "无需注册的浏览器端 JPG/PNG 转 PDF 工具，支持自动裁边、页面排序、实时清晰度预览及按目标 KB/MB 体积上限压缩导出。",
+    "coreTask": "上传 JPG 或 PNG 图片，按需自动裁边并设置目标 PDF 体积上限，检查压缩后的实时预览并直接下载生成的 PDF 文件。",
+    "contentUpdatedAt": "2026-12-03T02:48:56.663Z"
+  },
   "imagetoascii-art": {
     "_hash": "402511cd1318505e",
     "description": "一款基于浏览器的 ASCII 字符画生成器与图片转换工具，可将 JPG、PNG、GIF 和 WebP 图像转为可自定样式的字符艺术，支持实时分屏对照与高分辨率文件导出。",
@@ -1434,6 +1446,12 @@
     "_hash": "c5d2032cbde99c56",
     "description": "提供低风险投资策略、ETF、分红股票及智能投资组合管理的专家指南。内容支持三种语言，面向稳健型投资者，助力财富稳步增长。",
     "coreTask": "阅读投资指南、浏览 ETF 对比分析、使用金融计算器"
+  },
+  "lrcworkbench-com": {
+    "_hash": "299c5890d7ac9af2",
+    "description": "无追踪器的浏览器端 LRC 转 SRT 字幕转换工具，支持上传或粘贴 .lrc 歌词、解析 offset 标签、毫秒偏移调整、末行时长设置与直接导出 .srt 文件。",
+    "coreTask": "上传或粘贴带时间戳的 LRC 歌词，按需设置毫秒偏移和末行显示秒数，转换为 SRT 字幕并下载 .srt 文件或复制文本。",
+    "contentUpdatedAt": "2026-12-03T02:59:21.487Z"
   },
   "ltlfreightcalc-com": {
     "_hash": "285d060e6a8e58d7",
@@ -1885,6 +1903,12 @@
     "coreTask": "在浏览器中一站式完成图片压缩、调整大小、格式转换、裁剪、抠图去背景及添加水印",
     "description": "纯前端多合一图片优化工具。在单一工作流中连续进行压缩、缩放、格式转换、裁剪、AI去背景和水印添加——零上传等待，无需注册。基于 WebAssembly 浏览器本地运行，支持 15+ 种格式与批量处理，即刻呈现结果。"
   },
+  "plainraster-com": {
+    "_hash": "0a4bbe303f21f883",
+    "description": "零追踪器的浏览器端 SVG 转 PNG 工具，支持文件上传或粘贴 XML 源码、最高 8,192 px 的 1x/2x/3x 缩放以及透明或纯色背景导出。",
+    "coreTask": "上传 SVG 文件或粘贴 SVG 代码，设置目标像素尺寸或缩放倍率及背景模式，生成预览并下载无水印 PNG 图片。",
+    "contentUpdatedAt": "2026-12-03T02:56:45.357Z"
+  },
   "play-rust-lang-org": {
     "_hash": "5da5b01db33288e8",
     "description": "官方 Rust 在线编译器和执行环境。直接在浏览器中编写、编译和运行 Rust 代码。",
@@ -2033,6 +2057,12 @@
     "_hash": "95f88bc1344eb99b",
     "description": "创建带有 Logo、颜色和形状的自定义二维码。以 PNG、SVG、PDF 和 EPS 格式输出高分辨率结果。",
     "coreTask": "生成自定义二维码"
+  },
+  "qrstatic-app": {
+    "_hash": "fb747fc6e95edf20",
+    "description": "含广告支持的免登录浏览器端静态二维码生成器，支持网址、文本、WiFi、邮箱与电话类型，提供尺寸、容错率、配色设置及 PNG/SVG 导出。",
+    "coreTask": "选择内容类型（URL、文本、WiFi、邮箱或电话），填写内容并调整样式参数，生成静态二维码并下载 PNG 或 SVG 文件。",
+    "contentUpdatedAt": "2026-12-03T03:10:41.411Z"
   },
   "questionsgenerator-com": {
     "description": "免费话题与问题生成器，涵盖深度交谈、搞笑幽默、约会恋爱、聚会破冰（二选一、真心话大冒险、我从来没有）及团队建设等 34 个分类、超过 3750 个破冰话题。纯前端运行，即选即生，无需注册或登录。",
@@ -2546,6 +2576,12 @@
     "coreTask": "输入课程学分与成绩计算4分制与10分制加权GPA并规划目标分数。",
     "contentUpdatedAt": "2026-11-14T02:57:22.781Z"
   },
+  "tinyaudiokit-com": {
+    "_hash": "845dd54d0fc75309",
+    "description": "零追踪器的浏览器端音频倒放工具，本地处理最长 60 秒 / 12 MiB 的 MP3、WAV 或 M4A 音频，免登录即时试听并下载 16-bit PCM WAV。",
+    "coreTask": "选择 MP3、WAV 或 M4A 音频片段，在内嵌播放器中试听倒放效果，并直接下载倒放后的 16-bit PCM WAV 文件。",
+    "contentUpdatedAt": "2026-12-03T03:01:47.902Z"
+  },
   "tinypng-com": {
     "_hash": "a192b0dd7649433b",
     "description": "针对 PNG、JPEG 和 WebP 图像的智能有损压缩。在保持视觉质量的同时大幅缩减文件体积。",
@@ -2619,6 +2655,12 @@
     "_hash": "52c555641aea06cb",
     "description": "多格式代码和数据转换工具。即时在 JSON、YAML、CSV、TypeScript、GraphQL 等众多格式之间转换。",
     "coreTask": "在各种数据格式之间转换"
+  },
+  "trellis2-com-glb-to-stl": {
+    "_hash": "d06afa61d1fd1c4a",
+    "description": "无需注册的浏览器端 GLB 转 STL 3D 模型转换器，支持最大 50 MB 文件、WebGL 实时预览及 Binary/ASCII STL 导出。",
+    "coreTask": "上传 GLB 3D 模型文件，在 WebGL 中预览几何网格，选择 Binary 或 ASCII STL 格式并直接下载转换后的 STL 文件。",
+    "contentUpdatedAt": "2026-12-03T02:45:54.621Z"
   },
   "tryink-me": {
     "description": "TryInk 是一款纹身虚拟试戴工具：上传身体部位照片，放置设计图案，即可在预约纹身前在真实皮肤效果上预览大小与位置，免注册即用。",
@@ -2855,6 +2897,12 @@
     "coreTask": "无需创建账号，直接在浏览器中进行实用数值计算与单位换算",
     "description": "Calculator Campus 是一个免费的实用浏览器计算器合集。每个工具都结合了直观的输入流程、计算公式、前提假设、详细步骤示例、常见问题及权威数据来源。核心计算器均无需账号即可使用。"
   },
+  "www-cpm-calculator-xyz": {
+    "_hash": "7901ab86e8165438",
+    "description": "无追踪器的浏览器端 CPM 广告成本计算器，支持千次展示成本、投放预算与目标曝光量三向互算、实时公式展示、一键复制结果及投放规划参数联动。",
+    "coreTask": "选择计算 CPM、预算或曝光量模式，输入两项投放数值，查看实时公式结果并一键复制到剪贴板。",
+    "contentUpdatedAt": "2026-12-03T03:15:27.926Z"
+  },
   "www-dblqr-xyz": {
     "_hash": "9de615835fb3ca5b",
     "description": "免费的《龙珠激战传说》二维码生成器，支持活动二维码与好友码生成及批量 PNG 下载。",
@@ -3049,6 +3097,12 @@
     "seoDescription": "获取 300 多种货币和贵金属的实时中间市场汇率，每分钟更新。全球最受信赖的汇率参考——无需注册账号。",
     "seoFocusKeyword": "实时货币转换无需注册",
     "seoTaskPhrase": "无需登录以实时汇率转换货币"
+  },
+  "xiaohongshudownloader-com": {
+    "_hash": "9e68832a27ea3a82",
+    "description": "免登录的小红书（RedNote）公开视频、图文合集与实况照片下载工具，支持批量粘贴链接、单图勾选预览及打包 ZIP 导出。",
+    "coreTask": "粘贴公开小红书或 RedNote 分享链接，预览解析出的视频或图集内容，勾选目标图片并下载单文件或 ZIP 压缩包。",
+    "contentUpdatedAt": "2026-12-03T03:05:41.824Z"
   },
   "xueboyang1985-github-io-kindle-exporter": {
     "coreTask": "无需上传文件，本地将 Kindle 标注和笔记导出为 Markdown、CSV 或 JSON",

@@ -202,25 +202,21 @@
     "lastSignals": []
   },
   "articleformatter-com": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Remove special characters from your articles - Article Formatter\" → \"articleformatter.com | 521: Web server is down\"",
-        "firstSeenAt": "2026-11-24T06:29:18.943Z",
-        "lastSeenAt": "2026-11-24T06:29:18.943Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-intent-1795501748673.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-outcome-1795501748673.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-11-24T06:29:18.943Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:42:39.287Z",
     "lastTitle": "articleformatter.com | 521: Web server is down",
     "lastSignals": [
       "title_changed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-03T02:42:39.287Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
+      "at": "2026-12-03T02:42:39.287Z",
+      "closed": [
+        "title_changed"
+      ]
+    }
   },
   "askmeanythi-ng": {
     "openAnomalies": [],
@@ -1108,6 +1104,17 @@
       ]
     }
   },
+  "dopic-app": {
+    "lastDeepEvalAt": "2026-12-03T02:53:33.422Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 77, capable-utility)",
+      "at": "2026-12-03T02:53:33.422Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:53:33.422Z"
+  },
   "drunkcalc-org": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-02T06:30:40.609Z",
@@ -1994,6 +2001,17 @@
     "lastTitle": "Free online image converter and editing tools",
     "lastSignals": []
   },
+  "imagepdf-me": {
+    "lastDeepEvalAt": "2026-12-03T02:48:56.537Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 86, highly-recommended)",
+      "at": "2026-12-03T02:48:56.537Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:48:56.537Z"
+  },
   "imagetoascii-art": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-26T06:10:26.879Z",
@@ -2367,6 +2385,17 @@
     "lastScanAt": "2026-11-29T06:08:08.122Z",
     "lastTitle": "Crochet Pattern Generator — Photo to Chart, Free | Looprel",
     "lastSignals": []
+  },
+  "lrcworkbench-com": {
+    "lastDeepEvalAt": "2026-12-03T02:59:21.363Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-03T02:59:21.363Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:59:21.363Z"
   },
   "ltlfreightcalc-com": {
     "lastDeepEvalAt": "2026-11-30T02:45:39.026Z",
@@ -3184,6 +3213,17 @@
     "lastTitle": "Free Online Image Compressor, Resizer & Converter | Pixotter",
     "lastSignals": []
   },
+  "plainraster-com": {
+    "lastDeepEvalAt": "2026-12-03T02:56:45.226Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 84, highly-recommended)",
+      "at": "2026-12-03T02:56:45.226Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:56:45.226Z"
+  },
   "play-rust-lang-org": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-28T06:05:33.352Z",
@@ -3492,6 +3532,17 @@
     "lastScanAt": "2026-11-29T06:06:47.860Z",
     "lastTitle": "QRCode Monkey - The free QR Code Generator to create custom QR Codes with Logo",
     "lastSignals": []
+  },
+  "qrstatic-app": {
+    "lastDeepEvalAt": "2026-12-03T03:10:41.278Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 70, capable-utility)",
+      "at": "2026-12-03T03:10:41.278Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T03:10:41.278Z"
   },
   "questionsgenerator-com": {
     "openAnomalies": [],
@@ -4410,6 +4461,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-11-14T02:56:27.962Z"
   },
+  "tinyaudiokit-com": {
+    "lastDeepEvalAt": "2026-12-03T03:01:47.774Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 78, capable-utility)",
+      "at": "2026-12-03T03:01:47.774Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T03:01:47.774Z"
+  },
   "tinypng-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-11-24T06:20:20.922Z",
@@ -4497,30 +4559,17 @@
     "lastSignals": []
   },
   "toolsphare-tech-en": {
-    "openAnomalies": [
-      {
-        "code": "login_to_continue_copy",
-        "severity": "high",
-        "evidence": "Visible copy: \"sign up to use\"",
-        "firstSeenAt": "2026-12-02T06:30:19.542Z",
-        "lastSeenAt": "2026-12-02T06:30:19.542Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-intent-1796193008191.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-outcome-1796193008191.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-12-02T06:30:19.542Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:35:11.486Z",
     "lastTitle": "718+ Free Online Tools — PDF, Image & Text | ToolSphare",
     "lastSignals": [
       "login_to_continue_copy"
     ],
-    "lastDeepEvalAt": "2026-11-22T02:34:10.909Z",
+    "lastDeepEvalAt": "2026-12-03T02:35:11.486Z",
     "lastResolution": {
       "outcome": "editorial-updated",
       "note": "CADES deep evaluation synced (overall 91, editors-choice)",
-      "at": "2026-11-22T02:34:10.909Z",
+      "at": "2026-12-03T02:35:11.486Z",
       "closed": [
         "login_to_continue_copy"
       ]
@@ -4544,6 +4593,17 @@
     "lastScanAt": "2026-12-01T06:07:19.443Z",
     "lastTitle": "Treadmill Pace Calculator: MPH & km/h to Pace",
     "lastSignals": []
+  },
+  "trellis2-com-glb-to-stl": {
+    "lastDeepEvalAt": "2026-12-03T02:45:54.473Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-03T02:45:54.473Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:45:54.473Z"
   },
   "tryink-me": {
     "openAnomalies": [],
@@ -4619,30 +4679,17 @@
     ]
   },
   "uicolors-app": {
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2026-12-02T06:30:33.591Z",
-        "lastSeenAt": "2026-12-02T06:30:33.591Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-intent-1796193019679.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-outcome-1796193019679.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-12-02T06:30:33.591Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T02:37:51.943Z",
     "lastTitle": "Tailwind CSS Colors - All colors + Custom color generator",
     "lastSignals": [
       "paywall_copy"
     ],
-    "lastDeepEvalAt": "2026-11-22T02:36:44.958Z",
+    "lastDeepEvalAt": "2026-12-03T02:37:51.943Z",
     "lastResolution": {
       "outcome": "editorial-updated",
       "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
-      "at": "2026-11-22T02:36:44.958Z",
+      "at": "2026-12-03T02:37:51.943Z",
       "closed": [
         "paywall_copy"
       ]
@@ -4978,6 +5025,17 @@
     "lastScanAt": "2026-12-02T06:34:43.865Z",
     "lastTitle": "Calculator Campus | Practical Online Calculators",
     "lastSignals": []
+  },
+  "www-cpm-calculator-xyz": {
+    "lastDeepEvalAt": "2026-12-03T03:15:27.786Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-03T03:15:27.786Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T03:15:27.786Z"
   },
   "www-dblqr-xyz": {
     "lastDeepEvalAt": "2026-11-19T02:48:35.702Z",
@@ -5341,6 +5399,17 @@
     "lastScanAt": "2026-11-23T06:12:37.524Z",
     "lastTitle": "Currency Converter - Currency Exchange | Xe",
     "lastSignals": []
+  },
+  "xiaohongshudownloader-com": {
+    "lastDeepEvalAt": "2026-12-03T03:05:41.701Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
+      "at": "2026-12-03T03:05:41.701Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-03T03:05:41.701Z"
   },
   "xueboyang1985-github-io-kindle-exporter": {
     "openAnomalies": [],
