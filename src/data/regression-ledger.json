@@ -122,7 +122,7 @@
   },
   "animista-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:00.427Z",
+    "lastScanAt": "2026-12-06T06:26:14.005Z",
     "lastTitle": "Animista - On-Demand CSS Animations Library",
     "lastSignals": []
   },
@@ -277,8 +277,21 @@
     "lastSignals": []
   },
   "aup4-aivismonitor-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-26T02:34:22.292Z",
+    "openAnomalies": [
+      {
+        "code": "cross_host_redirect",
+        "severity": "medium",
+        "evidence": "aup4.aivismonitor.com → waveward.app",
+        "firstSeenAt": "2026-12-06T06:24:28.085Z",
+        "lastSeenAt": "2026-12-06T06:24:28.085Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-aup4-aivismonitor-com-intent-1796538256275.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-aup4-aivismonitor-com-outcome-1796538256275.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-06T06:24:28.085Z",
     "lastTitle": "Waveward — Browser Tools for Audacity Project Files",
     "lastSignals": [
       "cross_host_redirect"
@@ -444,7 +457,7 @@
   },
   "blur-face-com-blur-face": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:59.666Z",
+    "lastScanAt": "2026-12-06T06:29:06.373Z",
     "lastTitle": "Face Blur Effect Online — Blur Faces in Photos | Blur Face",
     "lastSignals": []
   },
@@ -575,7 +588,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:10:04.966Z",
+    "lastScanAt": "2026-12-06T06:25:17.646Z",
     "lastTitle": "Free Custom Calendar Maker — Print & Export · Calendar Forge",
     "lastSignals": []
   },
@@ -718,7 +731,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-25T06:09:12.202Z",
+    "lastScanAt": "2026-12-06T06:24:16.136Z",
     "lastTitle": "Claude Plugins: Skills, Hooks, Agents & MCP Servers",
     "lastSignals": []
   },
@@ -836,7 +849,7 @@
   },
   "convertio-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:10:37.835Z",
+    "lastScanAt": "2026-12-06T06:25:49.902Z",
     "lastTitle": "Convertio — 文件转换器",
     "lastSignals": []
   },
@@ -883,7 +896,7 @@
   },
   "coveryourtracks-eff-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:10:43.440Z",
+    "lastScanAt": "2026-12-06T06:25:56.552Z",
     "lastTitle": "Cover Your Tracks",
     "lastSignals": []
   },
@@ -1067,7 +1080,7 @@
   },
   "desmos-com-calculator": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:24.612Z",
+    "lastScanAt": "2026-12-06T06:28:29.037Z",
     "lastTitle": "Desmos | 图形计算器",
     "lastSignals": []
   },
@@ -1343,7 +1356,7 @@
   },
   "explainshell-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:23.048Z",
+    "lastScanAt": "2026-12-06T06:26:36.342Z",
     "lastTitle": "explainshell.com - match command-line arguments to their help text",
     "lastSignals": []
   },
@@ -1354,12 +1367,12 @@
         "severity": "medium",
         "evidence": "Rolling probe produced no inspection result",
         "firstSeenAt": "2026-11-16T06:14:23.342Z",
-        "lastSeenAt": "2026-11-26T06:10:16.909Z",
-        "seenCount": 2,
+        "lastSeenAt": "2026-12-06T06:25:28.886Z",
+        "seenCount": 3,
         "evidencePaths": []
       }
     ],
-    "lastScanAt": "2026-11-26T06:10:16.909Z",
+    "lastScanAt": "2026-12-06T06:25:28.886Z",
     "lastTitle": "Extractor — Video and Audio Downloader",
     "lastSignals": [
       "probe_failed"
@@ -1367,7 +1380,7 @@
   },
   "ezgif-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:17.634Z",
+    "lastScanAt": "2026-12-06T06:26:30.104Z",
     "lastTitle": "Ezgif - free online animated GIF editor",
     "lastSignals": []
   },
@@ -1614,7 +1627,7 @@
   },
   "free-qr-codes-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:38.180Z",
+    "lastScanAt": "2026-12-06T06:29:54.926Z",
     "lastTitle": "Free QR Code Generator | Free QR Codes",
     "lastSignals": []
   },
@@ -1721,7 +1734,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-25T06:09:05.941Z",
+    "lastScanAt": "2026-12-06T06:24:11.418Z",
     "lastTitle": "Gesture Synth Online: Play Music with Your Hands",
     "lastSignals": []
   },
@@ -2122,7 +2135,7 @@
   },
   "imagetoascii-art": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:10:26.879Z",
+    "lastScanAt": "2026-12-06T06:25:39.806Z",
     "lastTitle": "Image to ASCII Converter - Free, Private ASCII Art Generator",
     "lastSignals": []
   },
@@ -2285,7 +2298,7 @@
   },
   "jwt-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:45.486Z",
+    "lastScanAt": "2026-12-06T06:28:50.025Z",
     "lastTitle": "JSON Web Tokens - jwt.io",
     "lastSignals": []
   },
@@ -2644,8 +2657,18 @@
     "lastScanAt": "2026-12-04T02:55:25.351Z"
   },
   "mdconvert-net-zh-markdown-to-word": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-26T02:37:16.982Z",
+    "openAnomalies": [
+      {
+        "code": "probe_failed",
+        "severity": "medium",
+        "evidence": "Rolling probe produced no inspection result",
+        "firstSeenAt": "2026-12-06T06:24:38.891Z",
+        "lastSeenAt": "2026-12-06T06:24:38.891Z",
+        "seenCount": 1,
+        "evidencePaths": []
+      }
+    ],
+    "lastScanAt": "2026-12-06T06:24:38.891Z",
     "lastSignals": [
       "probe_failed"
     ],
@@ -2911,7 +2934,7 @@
   },
   "mystery-knightlab-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:22.198Z",
+    "lastScanAt": "2026-12-06T06:29:32.508Z",
     "lastTitle": "The SQL Murder Mystery",
     "lastSignals": []
   },
@@ -3179,7 +3202,7 @@
   },
   "pdfandimagetools-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:27.843Z",
+    "lastScanAt": "2026-12-06T06:29:44.592Z",
     "lastTitle": "PDF & Image Tools | Free, Private, No Watermarks",
     "lastSignals": []
   },
@@ -3319,7 +3342,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:09:31.813Z",
+    "lastScanAt": "2026-12-06T06:25:02.083Z",
     "lastTitle": "PSD & PSB Header Inspector — Free, Local File Check",
     "lastSignals": []
   },
@@ -3457,7 +3480,7 @@
   },
   "polymarketscan-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:29.501Z",
+    "lastScanAt": "2026-12-06T06:26:44.836Z",
     "lastTitle": "PolymarketScan - Polymarket 扫描器和浏览器",
     "lastSignals": []
   },
@@ -3547,7 +3570,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-25T06:08:55.156Z",
+    "lastScanAt": "2026-12-06T06:24:00.089Z",
     "lastTitle": "Free Printable PDF Tools | Worksheets & Planners",
     "lastSignals": []
   },
@@ -3765,7 +3788,7 @@
   },
   "quicktinyv2-vercel-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:11.977Z",
+    "lastScanAt": "2026-12-06T06:26:25.603Z",
     "lastTitle": "QuickTiny — Paste Anything. Find the Right Tool.",
     "lastSignals": []
   },
@@ -3869,7 +3892,7 @@
   },
   "rawgraphs-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:15:07.472Z",
+    "lastScanAt": "2026-12-06T06:30:27.880Z",
     "lastTitle": "RAWGraphs",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-13T03:00:24.915Z",
@@ -4030,7 +4053,7 @@
   },
   "roascompare-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:15:01.680Z",
+    "lastScanAt": "2026-12-06T06:30:21.366Z",
     "lastTitle": "Break-Even ROAS Calculator & Comparison | ROAS Compare",
     "lastSignals": []
   },
@@ -4056,7 +4079,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:09:17.512Z",
+    "lastScanAt": "2026-12-06T06:24:48.853Z",
     "lastTitle": "Find RV dump stations and mobile repair | RV Stop Guide",
     "lastSignals": []
   },
@@ -4079,7 +4102,7 @@
   },
   "seatsolver-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:48.454Z",
+    "lastScanAt": "2026-12-06T06:27:01.255Z",
     "lastTitle": "Seating Chart Maker - Import Your Guest List, Free PDF, No Signup",
     "lastSignals": []
   },
@@ -4172,7 +4195,7 @@
   },
   "signaturefont-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:15.106Z",
+    "lastScanAt": "2026-12-06T06:29:22.964Z",
     "lastTitle": "Signature Fonts Generator - Free Signature Font Download",
     "lastSignals": []
   },
@@ -4208,7 +4231,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:12:10.145Z",
+    "lastScanAt": "2026-12-06T06:27:11.971Z",
     "lastTitle": "Free Website Check: Launch Readiness Score | Sitelemetry",
     "lastSignals": []
   },
@@ -4394,7 +4417,7 @@
   },
   "subsuperscript-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:11:39.802Z",
+    "lastScanAt": "2026-12-06T06:26:53.920Z",
     "lastTitle": "Subscript and Superscript Generator — Copy & Paste ¹²³",
     "lastSignals": []
   },
@@ -4903,11 +4926,24 @@
         "title_changed"
       ]
     },
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:12:16.629Z",
-    "lastTitle": "请稍候…",
+    "openAnomalies": [
+      {
+        "code": "title_changed",
+        "severity": "medium",
+        "evidence": "\"请稍候…\" → \"U2C.app - Free Online Unit Converter\"",
+        "firstSeenAt": "2026-12-06T06:27:17.170Z",
+        "lastSeenAt": "2026-12-06T06:27:17.170Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-intent-1796538432119.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-u2c-app-outcome-1796538432119.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-06T06:27:17.170Z",
+    "lastTitle": "U2C.app - Free Online Unit Converter",
     "lastSignals": [
-      "surface_lost"
+      "title_changed"
     ]
   },
   "uicolors-app": {
@@ -4953,7 +4989,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:12:32.574Z",
+    "lastScanAt": "2026-12-06T06:27:27.553Z",
     "lastTitle": "IRS Substantial Presence Test & Travel Planner",
     "lastSignals": []
   },
@@ -5143,7 +5179,7 @@
   },
   "whatthegif-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:13.145Z",
+    "lastScanAt": "2026-12-06T06:28:15.538Z",
     "lastTitle": "What the GIF: Frame-Perfect Video to GIF Maker. Zero Uploads.",
     "lastSignals": []
   },
@@ -5211,11 +5247,24 @@
     "lastSignals": []
   },
   "write-as": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-26T02:39:48.780Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"14-day trial\"",
+        "firstSeenAt": "2026-12-06T06:24:44.120Z",
+        "lastSeenAt": "2026-12-06T06:24:44.120Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-write-as-intent-1796538279023.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-write-as-outcome-1796538279023.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-06T06:24:44.120Z",
     "lastTitle": "Write.as — A place for focused writing.",
     "lastSignals": [
-      "probe_failed"
+      "paywall_copy"
     ],
     "lastDeepEvalAt": "2026-11-26T02:39:48.780Z",
     "lastResolution": {
@@ -5302,7 +5351,7 @@
   },
   "www-freedominvoice-com-tools-invoice-generator": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:51.170Z",
+    "lastScanAt": "2026-12-06T06:30:09.563Z",
     "lastTitle": "Free Online Invoice Generator | Pocket Invoice",
     "lastSignals": []
   },
@@ -5376,7 +5425,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:09:36.952Z",
+    "lastScanAt": "2026-12-06T06:25:07.236Z",
     "lastTitle": "カラーコード・色見本・配色ツール | いろレシピ",
     "lastSignals": []
   },
@@ -5388,10 +5437,22 @@
       "at": "2026-10-29T03:44:09.682Z",
       "closed": []
     },
-    "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:12:50.100Z",
+    "openAnomalies": [
+      {
+        "code": "probe_failed",
+        "severity": "medium",
+        "evidence": "Rolling probe produced no inspection result",
+        "firstSeenAt": "2026-12-06T06:27:50.595Z",
+        "lastSeenAt": "2026-12-06T06:27:50.595Z",
+        "seenCount": 1,
+        "evidencePaths": []
+      }
+    ],
+    "lastScanAt": "2026-12-06T06:27:50.595Z",
     "lastTitle": "Online Keyboard Tester - Test Every Key | KeyboardAnalyzer",
-    "lastSignals": []
+    "lastSignals": [
+      "probe_failed"
+    ]
   },
   "www-markstudios-com-tools-caption-checker": {
     "lastDeepEvalAt": "2026-11-15T02:48:58.580Z",
@@ -5434,7 +5495,7 @@
   },
   "www-ottopoll-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:14:04.960Z",
+    "lastScanAt": "2026-12-06T06:29:11.924Z",
     "lastTitle": "Otto · Create a free poll with friends, no account",
     "lastSignals": []
   },
@@ -5453,7 +5514,7 @@
   },
   "www-pastecurl-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:35.926Z",
+    "lastScanAt": "2026-12-06T06:28:39.475Z",
     "lastTitle": "cURL to Code Converter | Python, JavaScript & More | PasteCurl",
     "lastSignals": []
   },
@@ -5557,7 +5618,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:13:00.831Z",
+    "lastScanAt": "2026-12-06T06:28:02.504Z",
     "lastTitle": "Free Online Tools for PDFs, Images, Text & Calculations",
     "lastSignals": []
   },
@@ -5581,7 +5642,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-11-26T06:12:42.295Z",
+    "lastScanAt": "2026-12-06T06:27:40.370Z",
     "lastTitle": "Video to Image Sequence Converter — Extract Frames Online, Free",
     "lastSignals": []
   },
