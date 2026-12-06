@@ -2101,62 +2101,66 @@
   },
   "regex101-com": {
     "en": {
-      "bestFor": "Designing, testing, and debugging complex regular expressions with real-time AST syntax explanations and multi-flavor engine support",
+      "bestFor": "Testing, explaining, and exporting complex regular expressions across PCRE2, JavaScript, Python, Go, Java, .NET, and Rust flavors without signing up",
       "pros": [
-        "Zero registration required with instantaneous dual-editor matching and syntax highlighting",
-        "Comprehensive regex engine support covering PCRE2, JavaScript, Python, Golang, and Rust",
-        "Deep AST explanation tree, visual step-by-step regex debugger, and structured JSON match export"
+        "Immediate zero-login dual CodeMirror editor with real-time match highlighting, named capture groups, and sub-millisecond PCRE2 execution",
+        "Deep token-by-token AST syntax explanation tree, multi-flavor support (8+ engines), Substitution, Extraction, Unit Tests, and Code Generator available free",
+        "Structured match export downloads clean JSON, CSV, or plain text directly in the browser with no account wall or watermark"
       ],
       "cons": [
-        "Saving persistent permalinks or creating team regex libraries requires creating an account",
-        "Left sidebar includes a small sponsor display banner"
+        "Regex Debugger now limits free sessions to the first 50 events and 4 attempts, while Benchmark Regex, Format Regex, and railroad diagrams require Regex101 Pro",
+        "Header and sidebar display Upgrade to Pro prompts and a sponsor placeholder",
+        "Persistent workspace sharing and library publishing require creating an account"
       ],
-      "privacyVerdict": "Client-side regex execution verified in local browser memory; single self-hosted telemetry event observed without regex string exfiltration",
+      "privacyVerdict": "During matching, debugging, and JSON export, no regex or test-string payload was sent to a processing backend; 4 first-party analytics events to POST analytics.regex101.com/api/event were observed.",
       "alternativeTo": [
         "RegexBuddy",
         "RegExr",
         "Local terminal grep/sed"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Executed email pattern evaluation in 5.8ms across 140 steps with 2 capture groups and exported clean JSON matches.",
-      "testedAt": "2026-11"
+      "benchmarkNotes": "Evaluated a named-group email pattern in CodeMirror against a 70-char test string (2 matches, 82 steps, 300 us) with AST explanation, opened Regex Debugger (50-event preview cap), and downloaded a clean 968-byte JSON artifact via Download all matches.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:35:04.956Z"
     },
     "zh": {
-      "bestFor": "在无需注册登录的前提下构建、调试复杂正则表达式，查看实时语法树解析与多语言正则引擎匹配结果",
+      "bestFor": "无需注册即可在 PCRE2、JavaScript、Python、Go、Java、.NET 与 Rust 等多引擎下实时测试、解析并导出复杂正则表达式匹配结果",
       "pros": [
-        "打开即用，无需登录即可享受双栏代码编辑器带来的实时正则匹配与色彩高亮",
-        "全面支持 PCRE2、JavaScript、Python、Golang 与 Rust 等多种核心正则方言",
-        "内置深度的语法树逐词解释、可视化单步执行调试器与结构化 JSON 匹配项导出"
+        "打开即用，双栏 CodeMirror 编辑器支持毫秒级实时匹配高亮、命名捕获组与步数统计，核心功能免登录",
+        "免费提供逐词 AST 语法树解释、8 种以上正则引擎方言、替换、提取、单元测试与代码生成器",
+        "支持一键导出结构化 JSON/CSV/纯文本匹配结果，实测下载无账号拦截、无水印"
       ],
       "cons": [
-        "保存云端永久短链接或建立团队正则库需要注册账号",
-        "左下角包含轻量赞助商广告展示区"
+        "Regex Debugger 免费版目前限制仅预览前 50 个事件与 4 次尝试，Benchmark Regex、Format Regex 与铁路图需升级 Regex101 Pro",
+        "顶部与左侧边栏展示 Upgrade to Pro 升级入口及赞助商占位",
+        "云端保存工作区链接或发布至社区库需要注册账号"
       ],
-      "privacyVerdict": "验证为纯客户端执行。正则匹配与语法树解析在本地内存中完成，会话期间仅记录 1 次自建统计事件，无表达式回传",
+      "privacyVerdict": "实测匹配、调试与导出期间未观察到正则或测试文本上传至服务端处理，但捕获到 4 次发往 POST analytics.regex101.com/api/event 的第一方统计上报。",
       "alternativeTo": [
         "RegexBuddy (桌面收费软件)",
         "RegExr",
         "终端反复调试"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "实测邮箱正则模式耗时 5.8ms、经历 140 个解析步骤完成双匹配项捕获，结构化 JSON 导出结果完整。",
-      "testedAt": "2026-11"
+      "benchmarkNotes": "在 CodeMirror 中测试含命名捕获组的邮箱正则（2 个匹配、82 步、300 微秒），验证了 AST 语法树解释、50 步预览限制的 Regex Debugger，并成功通过 Download all matches 下载 968 字节纯净 JSON 文件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:35:04.957Z"
     },
     "ja": {
       "bestFor": "リアルタイムの AST 構文説明とマルチフレーバー エンジンのサポートによる複雑な正規表現の設計、テスト、デバッグ",
@@ -2172,11 +2176,11 @@
       "privacyVerdict": "クライアント側の正規表現の実行はローカル ブラウザのメモリで検証されます。単一の自己ホスト型テレメトリ イベントが正規表現文字列の漏洩なしで観察される",
       "benchmarkNotes": "2 つのキャプチャ グループを使用して 140 ステップにわたる電子メール パターン評価を 5.8 ミリ秒で実行し、クリーンな JSON 一致をエクスポートしました。",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2185,7 +2189,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "실시간 AST 구문 설명 및 다양한 엔진 지원을 통해 복잡한 정규식 설계, 테스트 및 디버깅",
@@ -2201,11 +2205,11 @@
       "privacyVerdict": "로컬 브라우저 메모리에서 클라이언트 측 정규식 실행이 확인되었습니다. 정규식 문자열 유출 없이 관찰된 단일 자체 호스팅 원격 분석 이벤트",
       "benchmarkNotes": "2개의 캡처 그룹을 사용하여 140단계에 걸쳐 5.8ms 내에 이메일 패턴 평가를 실행하고 깨끗한 JSON 일치 항목을 내보냈습니다.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2214,7 +2218,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Diseño, prueba y depuración de expresiones regulares complejas con explicaciones de sintaxis AST en tiempo real y compatibilidad con motores de múltiples sabores.",
@@ -2230,11 +2234,11 @@
       "privacyVerdict": "Ejecución de expresiones regulares del lado del cliente verificada en la memoria del navegador local; único evento de telemetría autohospedado observado sin exfiltración de cadenas de expresiones regulares",
       "benchmarkNotes": "Ejecuté la evaluación de patrones de correo electrónico en 5,8 ms en 140 pasos con 2 grupos de captura y exporté coincidencias JSON limpias.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2243,7 +2247,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Concevoir, tester et déboguer des expressions régulières complexes avec des explications de syntaxe AST en temps réel et une prise en charge de moteurs multi-saveurs",
@@ -2259,11 +2263,11 @@
       "privacyVerdict": "Exécution d'expressions régulières côté client vérifiée dans la mémoire du navigateur local ; un seul événement de télémétrie auto-hébergé observé sans exfiltration de chaîne d'expression régulière",
       "benchmarkNotes": "Évaluation du modèle d'e-mail exécutée en 5,8 ms sur 140 étapes avec 2 groupes de capture et exportation de correspondances JSON propres.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2272,7 +2276,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Entwerfen, Testen und Debuggen komplexer regulärer Ausdrücke mit Echtzeit-AST-Syntaxerklärungen und Unterstützung für Multi-Flavor-Engines",
@@ -2288,11 +2292,11 @@
       "privacyVerdict": "Clientseitige Regex-Ausführung im lokalen Browserspeicher überprüft; Einzelnes selbstgehostetes Telemetrieereignis, das ohne Exfiltration von Regex-Strings beobachtet wurde",
       "benchmarkNotes": "E-Mail-Musterauswertung in 5,8 ms über 140 Schritte mit 2 Erfassungsgruppen durchgeführt und saubere JSON-Übereinstimmungen exportiert.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2301,7 +2305,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Projetar, testar e depurar expressões regulares complexas com explicações de sintaxe AST em tempo real e suporte a mecanismos multivariados",
@@ -2317,11 +2321,11 @@
       "privacyVerdict": "Execução de regex do lado do cliente verificada na memória local do navegador; único evento de telemetria auto-hospedado observado sem exfiltração de string regex",
       "benchmarkNotes": "Avaliação de padrão de e-mail executada em 5,8 ms em 140 etapas com 2 grupos de captura e exportações de correspondências JSON limpas.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
+        "overall": 91,
+        "frictionless": 18,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 17,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -2330,7 +2334,7 @@
         "RegExr",
         "Local terminal grep/sed"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "carbon-now-sh": {
@@ -7611,62 +7615,66 @@
   },
   "tinywow-com": {
     "en": {
-      "bestFor": "Multi-category quick file utilities (PDF, image background removal, video edits) when occasional captchas and ads are acceptable.",
+      "bestFor": "Quick ad-supported PDF, image, video, and file conversions (200+ utilities) without signing up when server-side processing is acceptable",
       "pros": [
-        "Wide catalog of 200+ utility tools covering PDF, video, and image processing without sign-in",
-        "Generates clean unwatermarked outputs (800x600 PNG artifact verified) preserving original dimensions",
-        "Automatic file deletion policy after 1 hour"
+        "Broad 200+ tool catalog covering PDF, image background removal, video, and file conversions accessible without login",
+        "Remove Background processed an 800x600 PNG and exported a clean 2,539-byte transparent PNG via Save to device with no watermark or account gate",
+        "Result view offers optional background color/image replacement, QR phone transfer, and chaining into another tool"
       ],
       "cons": [
-        "Export triggers bot verification and reCAPTCHA modals that can interrupt workflows",
-        "Heavy ad monetization with 110+ telemetry requests to third-party ad-tech networks"
+        "Heavy ad-tech and analytics footprint: 107 outgoing payloads observed including PostHog, Google Analytics, DoubleClick, Pub.Network, and ID5 prebid trackers",
+        "Persistent bottom display ad banner and an optional 7-day free trial upsell card below the download button",
+        "Files are uploaded to remote servers for processing (stated 1-hour auto-deletion)"
       ],
-      "privacyVerdict": "Files are uploaded to remote backend servers for processing with a stated 1-hour deletion window; 117 network payloads were observed including PostHog, Criteo, and Google ad-tech trackers.",
+      "privacyVerdict": "Server-side processing confirmed: the uploaded PNG was processed on TinyWow's backend (stated 1-hour deletion window), and 107 outgoing payloads were captured across PostHog (us.i.posthog.com), Google Analytics, DoubleClick, c.pub.network, and id5-sync.com.",
       "alternativeTo": [
         "Smallpdf",
         "ILovePDF",
         "Kapwing"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Executed background removal on 332 kB PNG fixture; verified clean 2,539-byte PNG artifact download at 800x600 resolution without watermark. Observed 117 ad-tech payloads and an export reCAPTCHA modal challenge.",
-      "testedAt": "2026-11"
+      "benchmarkNotes": "Uploaded an 800x600 PNG fixture into Remove Background from Image, completed server-side cutout on /image/app/remove-bg, bypassed the non-blocking 7-day trial card, and downloaded a clean 2,539-byte 800x600 PNG via Download -> Save to device with 0 ms max freeze and CLS 0.10.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:39:21.181Z"
     },
     "zh": {
-      "bestFor": "在可接受偶发验证码与展示广告的前提下，进行多品类快捷文件处理（PDF、图像抠图去背景、视频剪辑）。",
+      "bestFor": "适合可接受云端处理与展示广告的用户，免登录快速完成 PDF、图像去背景、视频与格式转换（200+ 工具）",
       "pros": [
-        "涵盖 200 多种跨品类实用工具（PDF、音视频、图像处理），完全免登录使用",
-        "生成完整分辨率且未添加水印的成品（实测 800x600 PNG 文件），保持原始宽高比",
-        "具备服务器端文件 1 小时自动清理机制"
+        "覆盖 200+ 款 PDF、图像、视频与文件实用工具，核心流程免注册登录",
+        "实测 Remove Background 处理 800x600 PNG 并通过 Save to device 下载 2,539 字节透明 PNG，无水印、无账号拦截",
+        "结果页支持更换背景色/背景图、二维码传手机以及一键流转到其他工具继续编辑"
       ],
       "cons": [
-        "导出环节会触发人机验证或 reCAPTCHA 弹窗，打断操作流程",
-        "广告商业化痕迹明显，包含向第三方广告技术网络发起的 110 多个分析与追踪请求"
+        "第三方广告与追踪载荷偏重：测试全程捕获 107 条外发请求，涵盖 PostHog、Google Analytics、DoubleClick、Pub.Network 与 ID5",
+        "页面底部常驻展示广告条，下载区下方带有 7 天免费试用推广卡片（不阻断免费下载）",
+        "文件需上传至远程服务器处理（站点声明 1 小时后自动删除）"
       ],
-      "privacyVerdict": "文件需上传至云端服务器进行后端处理，官方声明 1 小时后自动销毁；交互全程监测到 117 个网络请求（包含 PostHog、Criteo 及 Google 等第三方广告追踪技术）。",
+      "privacyVerdict": "确认采用服务端上传处理（页面声明文件 1 小时后删除）；测试期间共捕获 107 条外发网络载荷，发往 us.i.posthog.com、analytics.google.com、stats.g.doubleclick.net、c.pub.network 及 id5-sync.com 等分析与广告追踪端点。",
       "alternativeTo": [
         "Smallpdf",
         "ILovePDF",
         "Kapwing"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "对 332 kB PNG 样本执行抠图去背景，成功下载并验证 2,539 字节 800x600 分辨率无水印 PNG 文件。交互期间记录到 117 次广告技术网络载荷及导出阶段的 reCAPTCHA 验证弹窗。",
-      "testedAt": "2026-11"
+      "benchmarkNotes": "向 Remove Background 上传 800x600 PNG 样本并在 /image/app/remove-bg 完成服务端抠图，确认 7 天试用卡片不阻断导出，通过 Download -> Save to device 下载 2,539 字节无水印 800x600 PNG（CLS 0.10）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:39:21.181Z"
     },
     "ja": {
       "bestFor": "時折のキャプチャや広告が許容される場合の、複数カテゴリのクイック ファイル ユーティリティ (PDF、画像の背景の削除、ビデオ編集)。",
@@ -7682,11 +7690,11 @@
       "privacyVerdict": "ファイルはリモート バックエンド サーバーにアップロードされ、指定された 1 時間の削除ウィンドウで処理されます。 PostHog、Criteo、Google のアドテク トラッカーを含む 117 のネットワーク ペイロードが観察されました。",
       "benchmarkNotes": "332 kB PNG フィクスチャで背景の削除を実行しました。透かしなしの 800x600 解像度でクリーンな 2,539 バイトの PNG アーティファクトがダウンロードされることを確認しました。 117 個のアドテク ペイロードとエクスポート reCAPTCHA モーダル チャレンジを観察しました。",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7695,7 +7703,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "가끔 보안 문자와 광고가 허용되는 경우 다중 카테고리 빠른 파일 유틸리티(PDF, 이미지 배경 제거, 비디오 편집).",
@@ -7711,11 +7719,11 @@
       "privacyVerdict": "파일은 명시된 1시간 삭제 기간에 처리하기 위해 원격 백엔드 서버에 업로드됩니다. PostHog, Criteo 및 Google 광고 기술 추적기를 포함하여 117개의 네트워크 페이로드가 관찰되었습니다.",
       "benchmarkNotes": "332kB PNG 고정 장치에서 배경 제거를 실행했습니다. 워터마크 없이 800x600 해상도로 깨끗한 2,539바이트 PNG 아티팩트 다운로드가 확인되었습니다. 117개의 광고 기술 페이로드와 reCAPTCHA 모달 내보내기 챌린지를 관찰했습니다.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7724,7 +7732,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Utilidades de archivos rápidos de múltiples categorías (PDF, eliminación de fondo de imágenes, ediciones de videos) cuando se aceptan captchas y anuncios ocasionales.",
@@ -7740,11 +7748,11 @@
       "privacyVerdict": "Los archivos se cargan en servidores backend remotos para su procesamiento con un período de eliminación establecido de 1 hora; Se observaron 117 cargas útiles de la red, incluidos los rastreadores de tecnología publicitaria de PostHog, Criteo y Google.",
       "benchmarkNotes": "Eliminación de fondo ejecutada en un dispositivo PNG de 332 kB; Descarga de artefactos PNG limpios y verificados de 2539 bytes con una resolución de 800 x 600 sin marca de agua. Se observaron 117 cargas útiles de tecnología publicitaria y un desafío modal de exportación reCAPTCHA.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7753,7 +7761,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Utilitaires de fichiers rapides multicatégories (PDF, suppression de l'arrière-plan de l'image, modifications vidéo) lorsque des captchas et des publicités occasionnels sont acceptables.",
@@ -7769,11 +7777,11 @@
       "privacyVerdict": "Les fichiers sont téléchargés sur des serveurs backend distants pour être traités avec une fenêtre de suppression indiquée d'une heure ; 117 charges utiles réseau ont été observées, notamment les trackers PostHog, Criteo et Google ad-tech.",
       "benchmarkNotes": "Suppression de l'arrière-plan exécutée sur un appareil PNG de 332 Ko ; Téléchargement d'artefacts PNG propres et vérifiés de 2 539 octets à une résolution de 800 x 600 sans filigrane. Observation de 117 charges utiles ad-tech et d'un défi modal d'exportation reCAPTCHA.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7782,7 +7790,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Schnelle Dateidienstprogramme für mehrere Kategorien (PDF, Bildhintergrundentfernung, Videobearbeitung), wenn gelegentliche Captchas und Werbung akzeptabel sind.",
@@ -7798,11 +7806,11 @@
       "privacyVerdict": "Dateien werden zur Verarbeitung mit einem angegebenen Löschfenster von einer Stunde auf Remote-Backend-Server hochgeladen. Es wurden 117 Netzwerknutzlasten beobachtet, darunter PostHog-, Criteo- und Google-Ad-Tech-Tracker.",
       "benchmarkNotes": "Hintergrundentfernung auf 332-kB-PNG-Gerät ausgeführt; Verifizierter sauberer 2.539-Byte-PNG-Artefakt-Download mit einer Auflösung von 800 x 600 ohne Wasserzeichen. Beobachtete 117 Ad-Tech-Payloads und eine modale Export-reCAPTCHA-Challenge.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7811,7 +7819,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Utilitários de arquivo rápido de várias categorias (PDF, remoção de fundo de imagem, edições de vídeo) quando captchas e anúncios ocasionais são aceitáveis.",
@@ -7827,11 +7835,11 @@
       "privacyVerdict": "Os arquivos são carregados em servidores back-end remotos para processamento com uma janela de exclusão declarada de 1 hora; Foram observadas 117 cargas úteis de rede, incluindo PostHog, Criteo e rastreadores de tecnologia de publicidade do Google.",
       "benchmarkNotes": "Executada remoção de fundo em fixture PNG de 332 kB; download verificado de artefato PNG limpo de 2.539 bytes em resolução de 800x600 sem marca d'água. Foram observadas 117 cargas úteis de tecnologia de publicidade e um desafio modal reCAPTCHA de exportação.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 10,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -7840,7 +7848,7 @@
         "ILovePDF",
         "Kapwing"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "omnicalculator-com": {
@@ -26357,54 +26365,58 @@
   },
   "svgrepo-com": {
     "en": {
-      "bestFor": "Searching and downloading open-licensed SVG vector icons across multiple visual styles for web and UI design projects.",
+      "bestFor": "Searching, customizing colors/padding/rotation in-browser, and downloading open-licensed SVG icons across 500,000+ vectors without signing up",
       "pros": [
-        "Directory of over 500,000 open-licensed vector icons categorized by styles (Monocolor, Multicolor, Duotone, Outlined, and Glyph)",
-        "Direct one-click vector download with zero login, zero daily download quotas, and transparent CC0/MIT licensing",
-        "Vectors are pre-optimized via TinySVG compressor for lightweight production web delivery"
+        "Over 500,000 open-licensed SVG vectors searchable with 9 style filters (Monocolor, Multicolor, Duotone, Outlined, Filled, Glyph, Rounded, Sharp) and zero login",
+        "Built-in Edit Vector modal supports live palette recoloring, size/padding/thickness sliders, flip/rotation, background shapes, and Copy as code",
+        "Direct one-click DOWNLOAD SVG VECTOR delivers clean, unwatermarked SVG files with explicit license attribution"
       ],
       "cons": [
-        "Initial page visit encounters automated Vercel security checkpoint and displays third-party Google AdSense banners"
+        "Large bottom-anchored Google AdSense display ad overlaps the lower viewport on search and icon pages (CLS 0.16)",
+        "Loads third-party analytics and ad-tech scripts (15 observed payloads to Google Analytics, DoubleClick, and pagead2.googlesyndication.com)"
       ],
-      "privacyVerdict": "Observed network egress includes 4 telemetry payloads sent to Google Analytics (analytics.google.com) and DoubleClick ad networks (stats.g.doubleclick.net). SVG vector retrieval, icon previews, and file downloads execute directly over HTTPS without user account creation or data submission.",
+      "privacyVerdict": "Browsing, vector editing, and SVG downloading require no account or user file uploads, but 15 outgoing requests were observed including analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and pagead2.googlesyndication.com/pagead/ping.",
       "alternativeTo": [
         "feathericons-com"
       ],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Navigated vector search and icon detail in 110 ms max long task and 0.00 CLS; downloaded a clean 394-byte unwatermarked 16x16 SVG icon with 4 Google Analytics and DoubleClick beacons observed.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Searched 'rocket' in the header input, filtered by Duotone, opened /svg/490921/rocket, launched the Edit Vector editor (palette, size, padding, flip/rotate controls), and downloaded a clean 2,164-byte 1024x1024 SVG file with 0 ms max freeze and CLS 0.16.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:43:00.412Z"
     },
     "zh": {
-      "bestFor": "为网页与 UI 设计项目检索并免登录下载多种视觉风格的开源授权 SVG 矢量图标素材。",
+      "bestFor": "免登录检索 50 万+ 开源授权 SVG 矢量图标，并在浏览器内直接调整配色、边距与旋转后导出纯净 SVG",
       "pros": [
-        "收录超过 50 万个开源授权矢量图标，支持按单色、多色、双色调、描边与字形等多维度风格筛选",
-        "免登录一键直接下载原始 SVG 文件，无每日下载配额限制，并清晰标注 CC0/MIT 等商业开源许可",
-        "矢量资源内置 TinySVG 压缩优化，体积轻巧可直接用于生产环境页面排版"
+        "收录 50 万+ 开源授权 SVG 图标，支持单色、多色、双色调、描边、填充等 9 种风格筛选，全程免注册",
+        "内置 Edit Vector 在线矢量编辑器，支持调色板换色、尺寸/内边距/线宽调节、翻转旋转、背景形状与代码复制",
+        "一键 DOWNLOAD SVG VECTOR 直接下载纯净无水印 SVG 文件，并清晰标明授权协议"
       ],
       "cons": [
-        "初次访问可能触发 Vercel 浏览器安全检查质询，且页面穿插展示第三方 Google AdSense 广告横幅"
+        "搜索与详情页底部出现较大面积的 Google AdSense 悬浮广告条，遮挡下方内容（CLS 0.16）",
+        "接入第三方统计与广告追踪脚本（实测捕获 15 条发往 Google Analytics、DoubleClick 与 Google AdSense 的请求）"
       ],
-      "privacyVerdict": "实测监测到 4 次发往 Google Analytics（analytics.google.com）与 DoubleClick 广告网络的遥测请求。矢量图标检索、预览与 SVG 物理下载均通过 HTTPS 直接完成，无需注册任何账户，无私有数据上传。",
+      "privacyVerdict": "检索、在线微调与下载 SVG 均无需登录或上传私有文件，但测试期间观测到 15 条外发网络载荷，包括 analytics.google.com、stats.g.doubleclick.net 与 pagead2.googlesyndication.com。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 110ms 最大任务耗时与 0.00 CLS 下完成图标搜索与详情浏览；成功直接下载 394 字节 16x16 纯净无水印 SVG 矢量文件，观测到 4 条发往 Google Analytics 与 DoubleClick 的遥测记录。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "在搜索栏检索 rocket、切换 Duotone 双色调筛选并打开 /svg/490921/rocket，启动 Edit Vector 编辑器验证调色板与几何参数控制，最终通过 DOWNLOAD SVG VECTOR 下载 2,164 字节 1024x1024 无水印 SVG（最大冻结 0ms，CLS 0.16）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:43:00.413Z"
     },
     "ja": {
       "bestFor": "Web および UI デザイン プロジェクト用の複数のビジュアル スタイルにわたるオープン ライセンスの SVG ベクター アイコンを検索してダウンロードします。",
@@ -26419,18 +26431,18 @@
       "privacyVerdict": "観察されたネットワーク下りには、Google アナリティクス (analytics.google.com) と DoubleClick 広告ネットワーク (stats.g.doubleclick.net) に送信された 4 つのテレメトリ ペイロードが含まれています。 SVG ベクターの取得、アイコンのプレビュー、ファイルのダウンロードは、ユーザー アカウントの作成やデータの送信を行わずに、HTTPS 経由で直接実行されます。",
       "benchmarkNotes": "最大 110 ミリ秒の長いタスクと 0.00 CLS でのベクトル検索とアイコンの詳細のナビゲーション。 4 つの Google Analytics ビーコンと DoubleClick ビーコンが観察された、透かしのないきれいな 394 バイトの 16x16 SVG アイコンをダウンロードしました。",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "웹 및 UI 디자인 프로젝트를 위한 다양한 시각적 스타일에 걸쳐 오픈 라이선스 SVG 벡터 아이콘을 검색하고 다운로드합니다.",
@@ -26445,18 +26457,18 @@
       "privacyVerdict": "관찰된 네트워크 송신에는 Google Analytics(analytics.google.com) 및 DoubleClick 광고 네트워크(stats.g.doubleclick.net)로 전송된 4개의 원격 측정 페이로드가 포함됩니다. SVG 벡터 검색, 아이콘 미리보기 및 파일 다운로드는 사용자 계정 생성이나 데이터 제출 없이 HTTPS를 통해 직접 실행됩니다.",
       "benchmarkNotes": "최대 110ms의 긴 작업 및 0.00 CLS에서 벡터 검색 및 아이콘 세부 정보를 탐색했습니다. 4개의 Google Analytics 및 DoubleClick 비콘이 관찰된 깨끗한 394바이트 워터마크가 없는 16x16 SVG 아이콘을 다운로드했습니다.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Búsqueda y descarga de íconos vectoriales SVG con licencia abierta en múltiples estilos visuales para proyectos de diseño web y de interfaz de usuario.",
@@ -26471,18 +26483,18 @@
       "privacyVerdict": "La salida de red observada incluye cuatro cargas útiles de telemetría enviadas a Google Analytics (analytics.google.com) y a las redes publicitarias de DoubleClick (stats.g.doubleclick.net). La recuperación de vectores SVG, las vistas previas de iconos y las descargas de archivos se ejecutan directamente a través de HTTPS sin necesidad de crear una cuenta de usuario ni enviar datos.",
       "benchmarkNotes": "Búsqueda de vectores navegados y detalle de iconos en una tarea de duración máxima de 110 ms y 0,00 CLS; descargué un ícono SVG limpio de 394 bytes y sin marca de agua de 16x16 con 4 balizas de Google Analytics y DoubleClick observadas.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Recherche et téléchargement d'icônes vectorielles SVG sous licence ouverte dans plusieurs styles visuels pour les projets de conception Web et d'interface utilisateur.",
@@ -26497,18 +26509,18 @@
       "privacyVerdict": "La sortie réseau observée inclut 4 charges utiles de télémétrie envoyées aux réseaux publicitaires Google Analytics (analytics.google.com) et DoubleClick (stats.g.doubleclick.net). La récupération de vecteurs SVG, les aperçus d'icônes et les téléchargements de fichiers s'exécutent directement via HTTPS sans création de compte utilisateur ni soumission de données.",
       "benchmarkNotes": "Recherche de vecteurs parcourus et détails des icônes dans une tâche longue de 110 ms maximum et 0,00 CLS ; téléchargé une icône SVG 16x16 propre et sans filigrane de 394 octets avec 4 balises Google Analytics et DoubleClick observées.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Suchen und Herunterladen offen lizenzierter SVG-Vektorsymbole in verschiedenen visuellen Stilen für Web- und UI-Designprojekte.",
@@ -26523,18 +26535,18 @@
       "privacyVerdict": "Der beobachtete Netzwerkausgang umfasst vier Telemetrie-Nutzlasten, die an Google Analytics (analytics.google.com) und DoubleClick-Werbenetzwerke (stats.g.doubleclick.net) gesendet werden. SVG-Vektorabruf, Symbolvorschauen und Dateidownloads werden direkt über HTTPS ausgeführt, ohne dass ein Benutzerkonto erstellt oder Daten übermittelt werden müssen.",
       "benchmarkNotes": "Navigierte Vektorsuche und Symboldetails in einer maximal 110 ms langen Aufgabe und 0,00 CLS; hat ein sauberes 394-Byte-SVG-Symbol im Format 16x16 ohne Wasserzeichen mit 4 beobachteten Google Analytics- und DoubleClick-Beacons heruntergeladen.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Pesquisa e download de ícones vetoriais SVG de licença aberta em vários estilos visuais para projetos de web e design de interface do usuário.",
@@ -26549,18 +26561,18 @@
       "privacyVerdict": "A saída de rede observada inclui quatro cargas de telemetria enviadas ao Google Analytics (analytics.google.com) e às redes de anúncios da DoubleClick (stats.g.doubleclick.net). A recuperação de vetores SVG, visualizações de ícones e downloads de arquivos são executados diretamente por HTTPS, sem criação de conta de usuário ou envio de dados.",
       "benchmarkNotes": "Pesquisa de vetor navegado e detalhes de ícones em tarefa de duração máxima de 110 ms e 0,00 CLS; baixou um ícone SVG 16x16 limpo de 394 bytes sem marca d'água com 4 beacons do Google Analytics e DoubleClick observados.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 80,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "feathericons-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "speed-cloudflare-com": {
@@ -87047,6 +87059,442 @@
       "benchmarkNotes": "点击 Reject optional cookies 后将 #vialAmount 设为 5 mg、#doseAmount 设为 500 mcg（溶剂 2 mL，实时更新为 U-100 刻度 20 units、2.5 mg/mL、0.2 mL/次、10 剂/瓶），点击 Save result locally 保存后点击 Export Excel 导出 9,462 B 合法 OOXML .xlsx（含 xl/worksheets/sheet1.xml；最长任务 0 ms，CLS 0.00，0 次外发载荷）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-05T03:05:49.610Z"
+    }
+  },
+  "parosmediahub-com-tools": {
+    "en": {
+      "bestFor": "Running quick client-side image conversions, resizing, redaction, signatures, PDF utilities, and Korean freelance tax calculators in one zero-login suite",
+      "pros": [
+        "Bundles 28 browser-based utilities spanning image editing (9 tools), signatures/stamps, PDF/text tools, and business calculators with zero login",
+        "Image Format Converter processed an 800x600 PNG locally via HTML5 Canvas and downloaded a clean 173,809-byte unwatermarked PNG with zero file upload",
+        "Includes an English index (/en/tools) with 5 inline interactive calculators and instant light/dark theme toggle (0 ms max freeze, 0.00 CLS)"
+      ],
+      "cons": [
+        "Most individual tool screens remain labeled in Korean even after switching to the English index",
+        "Includes promotional cards for PAROS print/merchandise services and a floating Lo-Fi audio bar"
+      ],
+      "privacyVerdict": "No uploaded image or form payload left the browser during canvas image conversion and export; 1 first-party telemetry request (POST /api/visit) was observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded a 324.8 KB 800x600 PNG fixture into the Image Format Converter canvas tool, clicked Convert, and downloaded a clean 173,809-byte 800x600 PNG without login or watermark (0 ms max freeze, 0.00 CLS); verified English index at /en/tools.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:45:24.799Z"
+    },
+    "zh": {
+      "bestFor": "适合免登录在浏览器内一站式处理图片格式转换、压缩裁剪、手写签名与图章、文本处理及韩国自由职业税费计算的用户",
+      "pros": [
+        "集成 28 款免费在线工具（含 9 款图片处理、手写签名与印章、PDF/文本及个税合同计算器），全程免注册",
+        "实测图片格式转换在本地 HTML5 Canvas 完成，处理 800x600 PNG 并直接下载 173,809 字节纯净无水印文件，无文件上传",
+        "提供 /en/tools 英文索引与 5 个内联互动计算器，页面流畅无卡顿（最大冻结 0ms，CLS 0.00）"
+      ],
+      "cons": [
+        "切换至英文索引后，绝大多数独立工具子页面仍仅提供韩文界面",
+        "页面内嵌 PAROS 印刷与付费方案推广卡片及悬浮 Lo-Fi 音乐条"
+      ],
+      "privacyVerdict": "实测图片转换与下载均在浏览器本地完成，未观测到用户图片外传；会话期间仅捕获到 1 次发往第一方 POST /api/visit 的访问统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "向图片格式转换工具上传 324.8KB 800x600 PNG 样本，点击转换并通过 Canvas 导出 173,809 字节无水印 800x600 PNG（最大冻结 0ms，CLS 0.00），并验证 /en/tools 英文工具页可用。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:45:24.799Z"
+    }
+  },
+  "dynamicposes-art": {
+    "en": {
+      "bestFor": "Artists practicing timed figure drawing and gesture warm-ups with searchable pose references, horizontal flip, and grayscale value study overlays without an account",
+      "pros": [
+        "383 drawing pose references searchable by keyword and 7 filter controls (theme, figure, clothing, viewpoint, difficulty, sort) with immediate Start Session launch and zero login",
+        "Full-screen timed practice studio supports 5-minute warm-up presets, +30 s timer extension, live horizontal Flip, grayscale Values study toggle, and additional study overlays",
+        "Clean typography, transparent disclosure of AI-generated reference imagery, and stable rendering (0.00 CLS, <= 88 ms max long task)"
+      ],
+      "cons": [
+        "Loads multiple analytics services: 36 outgoing payloads observed including Google Analytics, Microsoft Clarity (u.clarity.ms), Umami, and first-party vitals",
+        "Full 3D rotatable hand library (19 models) requires free sign-in beyond the 1 public demo hand",
+        "Reference images are AI-generated rather than live photography and carry a corner dynamicposes.art label"
+      ],
+      "privacyVerdict": "Practice sessions, search filtering, and Flip/Values toggles require no account or user uploads; however, 36 telemetry payloads were observed going to www.google-analytics.com/g/collect, u.clarity.ms/collect, gateway.umami.is/api/send, and /a40e44b4bf25600e/vitals.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched 'running' in the /poses input (returning 18 matching references), navigated to /practice, started the 5-minute warm-up timed session (/session), and toggled Flip and grayscale Values mode on live poses with 0.00 CLS and 88 ms max freeze.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:48:34.953Z"
+    },
+    "zh": {
+      "bestFor": "适合绘画与速写练习者免登录开展定时动态人体速写，支持关键词与多维筛选、水平镜像翻转及灰度明度观察模式",
+      "pros": [
+        "收录 383 张动态速写参考图，支持关键词搜索与主题、人物、服饰、视角等 7 项筛选，免登录即可一键开启定时练习",
+        "全屏定时练习模式内置 5 分钟热身预设、单张延长 30 秒、实时水平镜像（Flip）、灰度明度（Values）及更多辅助观察工具",
+        "界面排版克制清晰，明确标注参考图为 AI 生成，页面零布局偏移（CLS 0.00，最大任务冻结 88ms）"
+      ],
+      "cons": [
+        "接入多家第三方行为分析服务：测试期间捕获 36 条外发载荷，包含 Google Analytics、Microsoft Clarity、Umami 与站点 vitals 上报",
+        "19 套可旋转 3D 手部模型除 1 个公开示例外需免费登录后解锁",
+        "参考素材均为 AI 生成图像而非实拍照片，且角落带有 dynamicposes.art 站点署名"
+      ],
+      "privacyVerdict": "检索筛选、定时速写及翻转/灰度模式均无需登录或上传个人文件；但测试期间观测到 36 条分析遥测请求，发往 www.google-analytics.com、u.clarity.ms、gateway.umami.is 与站点第一方 vitals 端点。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 /poses 搜索框输入 running 命中 18 条参考图，进入 /practice 启动 5 分钟定时热身（/session），实测开启水平翻转（Flip）与灰度明度（Values）切换顺畅（CLS 0.00，最大冻结 88ms）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:48:34.953Z"
+    }
+  },
+  "nivparo-com": {
+    "en": {
+      "bestFor": "Teachers, event organizers, and teams batch-generating print-ready personalized certificates for lists of names as combined PDF, ZIP, or PNG without signing up",
+      "pros": [
+        "Parses multi-line recipient lists and CSV/TXT imports with optional per-person custom awards (tab, pipe, or comma separated) and live thumbnail previews for every page",
+        "Offers 24 certificate templates, paper/orientation controls, custom dates/signatures, and a Show longest name fit check to catch overflow before printing",
+        "Exports combined multi-page PDF (1,009,187 bytes verified for 4 certificates), per-name ZIP of PDFs, PNG, or direct print with zero login, ads, or watermarks"
+      ],
+      "cons": [
+        "Layouts follow fixed template grids rather than freeform drag-and-drop vector positioning",
+        "Opt-in browser persistence is limited to the current device without cloud sync"
+      ],
+      "privacyVerdict": "Batch certificate rendering and multi-page PDF generation completed in the browser with no recipient names transmitted to a backend; 1 Cloudflare performance beacon (POST /cdn-cgi/rum) was observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 89,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 20,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Entered 4 recipients with per-person award overrides into #names, switched to Navy laurel, verified overflow via Show longest name (4/4 fit), and exported a clean 1,009,187-byte multi-page PDF via #dlPdf (56 ms max freeze, 0.07 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:51:08.173Z"
+    },
+    "zh": {
+      "bestFor": "适合教师、活动主办方与团队免登录批量导入名单，一键生成并导出无水印多页 PDF、按人拆分的 ZIP 或 PNG 荣誉证书",
+      "pros": [
+        "支持粘贴多行名单或导入 CSV/TXT，可用分隔符为每位获奖者定制专属颁奖词，并实时渲染全部页面缩略图",
+        "内置 24 套证书模板、纸张与方向设置、自定义日期/签名，以及 Show longest name 最长姓名溢出检测",
+        "支持一键导出合并多页 PDF（实测 4 页 1,009,187 字节纯净文件）、每人独立 PDF 的 ZIP 压缩包、单张 PNG 与直接打印，全程免登录无广告无水印"
+      ],
+      "cons": [
+        "版式基于预设模板网格，不支持自由拖拽调整元素坐标",
+        "名单本地记忆为纯本机可选存储，不支持跨设备同步"
+      ],
+      "privacyVerdict": "批量排版与多页 PDF 生成均在浏览器本地完成，未观测到获奖者名单上传至服务器；测试全程仅记录 1 次 Cloudflare 性能遥测（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 89,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 20,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 #names 输入 4 位含个性化颁奖词的名单，切换 Navy laurel 模板并通过 Show longest name 确认全部排版不溢出，点击 #dlPdf 成功导出 1,009,187 字节无水印多页 PDF（最大冻结 56ms，CLS 0.07）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:51:08.174Z"
+    }
+  },
+  "scormmaker-com": {
+    "en": {
+      "bestFor": "Instructional designers and educators converting PowerPoint (.pptx) decks into LMS-ready SCORM 1.2 ZIP packages locally in the browser without uploading files",
+      "pros": [
+        "Converts .pptx presentations to SCORM 1.2 locally in the browser with zero sign-up and automatically opens an interactive slide-by-slide preview player",
+        "Generated a valid 519,354-byte SCORM ZIP containing imsmanifest.xml, index.html, viewer-runtime.js/css, and presentation.config.json with no watermark",
+        "Clean interface with zero display ads, 0 ms max freeze, and 0.04 CLS"
+      ],
+      "cons": [
+        "Only outputs SCORM 1.2 without SCORM 2004, xAPI, or custom completion-rule/quiz configuration controls",
+        "Loads Google Analytics and Cloudflare RUM telemetry (2 outgoing requests observed)"
+      ],
+      "privacyVerdict": "No uploaded .pptx file payload left the browser during conversion or ZIP packaging; 2 analytics requests (POST /cdn-cgi/rum and POST www.google-analytics.com/g/collect) were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded a 4,316-byte 2-slide .pptx fixture, verified slide 2 rendering in the built-in preview player via Next (2/2), and downloaded a clean 519,354-byte SCORM 1.2 ZIP archive verified to contain imsmanifest.xml and viewer-runtime.js (0 ms max freeze, 0.04 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:53:27.320Z"
+    },
+    "zh": {
+      "bestFor": "适合教研人员、培训师与课程设计师免登录在浏览器本地将 PowerPoint (.pptx) 幻灯片直接打包为可导入 LMS 的 SCORM 1.2 ZIP 课件包",
+      "pros": [
+        "浏览器本地将 .pptx 转换为 SCORM 1.2，免注册且转换完成后自动弹出可翻页预览播放器",
+        "实测生成 519,354 字节完整 SCORM ZIP 包，内含 imsmanifest.xml、index.html 与 viewer-runtime.js/css，无水印无账号拦截",
+        "界面简洁无展示广告，响应流畅（最大冻结 0ms，CLS 0.04）"
+      ],
+      "cons": [
+        "仅支持导出 SCORM 1.2，暂不提供 SCORM 2004/xAPI 选项或自定义完课条件配置",
+        "接入了 Google Analytics 与 Cloudflare RUM 统计（实测捕获 2 条上报请求）"
+      ],
+      "privacyVerdict": "实测 .pptx 解析、预览与 SCORM ZIP 打包均在浏览器本地完成，未观测到演示文稿上传至服务器；会话期间仅记录 2 条发往 POST /cdn-cgi/rum 与 www.google-analytics.com 的统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 4,316 字节 2 页 .pptx 样本，在预览弹窗点击 Next 验证第 2 页完整渲染（2/2），通过 Download SCORM Package 下载 519,354 字节无水印 ZIP 包并校验内含 imsmanifest.xml 与运行脚本（最大冻结 0ms，CLS 0.04）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:53:27.321Z"
+    }
+  },
+  "doctomd-com": {
+    "en": {
+      "bestFor": "Quickly converting occasional Word (.doc/.docx), short PDF, EPUB, or webpage files into clean Markdown without signing up",
+      "pros": [
+        "Supports wide multi-format conversion (PDF, DOC/DOCX, PPTX, XLSX, ODT, RTF, HTML, EPUB, CSV/JSON, and public URLs) into Markdown with zero signup",
+        "Converted a PDF fixture to clean Markdown in seconds with one-click Copy, Download .md (36 bytes verified), and Download .txt exports without watermarks",
+        "Transparently states free-tier allowances upfront (3 daily conversions, 3 PDF pages, 10 MB limit) with no bait-and-switch account gate"
+      ],
+      "cons": [
+        "Files are uploaded to a remote server (POST doctomd.com/convert) and accompanied by third-party analytics (Google Analytics, Ahrefs, stat.st, Cloudflare RUM)",
+        "Free tier is capped at 3 conversions per day and 3 PDF pages per file; OCR, ZIP archives, and batch upload require a paid license",
+        "Result card insertion triggers noticeable layout shift (CLS 0.33)"
+      ],
+      "privacyVerdict": "Server-side processing confirmed: the uploaded PDF was submitted to POST doctomd.com/convert for conversion, and 5 additional telemetry requests were observed across POST /cdn-cgi/rum, analytics.ahrefs.com/api/event, www.google-analytics.com/g/collect, and stat.st/api/event.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded sample.pdf to #document-upload, completed server-side conversion via POST doctomd.com/convert (decrementing daily quota from 3 to 2), clicked Copy, and downloaded a clean 36-byte .md artifact via Download .md (0 ms max freeze, 0.33 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:55:44.138Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册快速将零散的 Word (.doc/.docx)、短篇 PDF、EPUB 或网页链接转换为整洁 Markdown 文档",
+      "pros": [
+        "支持 PDF、Word、PPT、Excel、ODT、RTF、HTML、EPUB 及公开网页链接等多种格式转 Markdown，免费额度免登录",
+        "实测上传 PDF 样本数秒内输出干净 Markdown，提供一键 Copy、Download .md（实测 36 字节纯净文件）与 Download .txt，无水印",
+        "页面清晰透明标注免费限额（每日 3 次、单 PDF 限 3 页、10MB 上限），导出环节无登录诱导"
+      ],
+      "cons": [
+        "文档需上传至远端服务器转换（POST doctomd.com/convert），且接入 Google Analytics、Ahrefs、stat.st 与 Cloudflare RUM 统计",
+        "免费版限制每日 3 次转换且 PDF 限 3 页，扫描件 OCR、ZIP 打包与批量上传需付费许可",
+        "转换结果卡片插入引起一定布局偏移（CLS 0.33）"
+      ],
+      "privacyVerdict": "确认采用服务端处理：测试上传的 PDF 通过 POST doctomd.com/convert 提交至远端转换；同时捕获到发往 /cdn-cgi/rum、analytics.ahrefs.com、www.google-analytics.com 与 stat.st 的 5 条遥测上报。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "向 #document-upload 上传 sample.pdf 并经由 POST doctomd.com/convert 完成转换（免费余量由 3 变为 2），测试 Copy 并通过 Download .md 下载 36 字节无水印 Markdown 文件（最大冻结 0ms，CLS 0.33）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T02:55:44.138Z"
+    }
+  },
+  "loopengineering-app": {
+    "en": {
+      "bestFor": "Software engineers drafting structured AI coding-agent goals, stop rules, RALPH.md specs, and token-budget estimates for Claude Code, Codex, Cursor, and GitHub Actions without signing up",
+      "pros": [
+        "Interactive browser-only workflow generator converts hypothesis, objective, validation command, evidence, and independent-checker fields into 6 target formats (Claude /goal, Codex /goal, Generic, continuous-claude, RALPH.md, Actions)",
+        "One-click Copy produced a clean 2,367-character (66-line) RALPH.md specification with zero watermarks or login gates",
+        "Includes a live token-budget estimator calculating per-run, monthly, and worst-case loop costs alongside dedicated Readiness Doctor and template sub-tools (0 ms max freeze, 0.01 CLS)"
+      ],
+      "cons": [
+        "Inline workbench only provides clipboard Copy rather than direct .md or .yml file downloads",
+        "Loads Google Analytics and Cloudflare RUM telemetry (2 outgoing requests observed)"
+      ],
+      "privacyVerdict": "Workflow generation and cost calculations ran locally in the browser with no prompt or objective text uploaded to a server; 2 analytics requests (POST /cdn-cgi/rum and POST www.google-analytics.com/g/collect) were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Edited the Objective textarea with a Vitest CI fix goal, switched output to RALPH.md, copied a clean 2,367-char (66-line) Markdown payload to clipboard via Copy, and toggled Estimate Cost to verify live per-run ($0.4836) and monthly ($58.03) projections (0 ms max freeze, 0.01 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:04:31.020Z"
+    },
+    "zh": {
+      "bestFor": "适合软件工程师免登录构建结构化 AI 编程代理工作流、停止条件、RALPH.md 规范，并估算 Claude Code/Codex/GitHub Actions 的 Token 预算",
+      "pros": [
+        "纯浏览器内工作流生成器，支持填写假设、目标、验证命令、证据要求与独立审查项，一键输出 Claude /goal、Codex /goal、RALPH.md、GitHub Actions 等 6 种格式",
+        "实测一键 Copy 输出 2,367 字符（66 行）完整无水印 RALPH.md 规范，零注册零弹窗",
+        "内置实时 Token 成本估算器（单次/月度/最坏情况费用与风险等级）及就绪度诊断工具，交互流畅（最大冻结 0ms，CLS 0.01）"
+      ],
+      "cons": [
+        "首页工作台仅提供剪贴板 Copy，未提供 .md/.yml 文件直接下载按钮",
+        "接入了 Google Analytics 与 Cloudflare RUM 统计（实测捕获 2 条上报请求）"
+      ],
+      "privacyVerdict": "实测工作流文本生成与成本计算均在浏览器本地完成，未观测到用户输入的任务目标上传至服务端；会话期间捕获 2 条发往 /cdn-cgi/rum 与 www.google-analytics.com 的统计上报。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 Objective 文本框填入 Vitest 集成测试修复目标，切换至 RALPH.md 标签页通过 Copy 捕获 2,367 字符（66 行）纯净 Markdown，并切换至 Estimate Cost 验证单次 $0.4836 / 月度 $58.03 实时计算（最大冻结 0ms，CLS 0.01）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:04:31.021Z"
+    }
+  },
+  "editaha-com": {
+    "en": {
+      "bestFor": "Designers and creators needing zero-login, desktop-class browser editors (PhotoCraft, VectorCraft, PdfCraft, CADCraft, and 8 more ArtCraft apps) for PSD/PNG, SVG, PDF, and media workflows",
+      "pros": [
+        "Hosts 12 full-featured open-source ArtCraft browser editors directly under editaha.com/editor/ (including PhotoCraft, PdfCraft, VectorCraft, CADCraft, and DeckCraft) with zero account required",
+        "PhotoCraft delivers a multi-layer canvas workstation with 1920x1080 RGB/8-bit document presets, brush/pen/selection tools, Layers/Channels/Paths/Adjustments panels, and full File -> Export menus",
+        "Quick Export as PNG generated a clean 24,404-byte PNG blob locally in the browser ('Exported Untitled-1.png (24K)') with zero watermarks or ads"
+      ],
+      "cons": [
+        "Homepage file detector only identifies the file header and routes to the matching editor; users must re-open the file once inside the editor",
+        "Portal pages send analytics beacons to Google Analytics, analytics.nitortian.com, and Cloudflare RUM (4 outgoing payloads observed)"
+      ],
+      "privacyVerdict": "Homepage header detection and PhotoCraft canvas editing/PNG export ran locally in the browser with no image data uploaded; 4 telemetry payloads were observed on portal pages (POST analytics.nitortian.com/api/event, POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 18,
+        "depth": 22,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Dropped sample.png into the homepage detector (matched PhotoCraft), opened /editor/photocraft/, created a 1920x1080 RGB/8 canvas document, painted a brush stroke (b key), and triggered File -> Export -> Quick Export as PNG producing a clean 24,404-byte image/png blob (0.00 CLS, 106 ms max freeze).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:11:48.402Z"
+    },
+    "zh": {
+      "bestFor": "适合设计师与创作者免登录直接使用 12 款托管于浏览器内的开源 ArtCraft 桌面级编辑器（PhotoCraft、VectorCraft、PdfCraft、CADCraft 等）处理图像、矢量与文档",
+      "pros": [
+        "在 editaha.com/editor/ 下完整托管 12 款开源 ArtCraft 浏览器编辑器（含 PhotoCraft、PdfCraft、VectorCraft、CADCraft 与 DeckCraft），全部免登录无广告",
+        "实测 PhotoCraft 具备完整多图层 Canvas 工作站体验，提供 1920x1080 RGB/8-bit 新建预设、画笔/钢笔/选区工具、图层/通道/路径/调整面板及完整 File -> Export 菜单",
+        "实测 Quick Export as PNG 在本地直接导出 24,404 字节纯净 PNG 文件（状态栏确认 Exported Untitled-1.png (24K)），无水印无登录墙"
+      ],
+      "cons": [
+        "首页文件识别仅读取文件头并推荐对应编辑器，进入编辑器后需重新打开本地文件",
+        "门户页接入 Google Analytics、analytics.nitortian.com 与 Cloudflare RUM 统计（实测捕获 4 条遥测上报）"
+      ],
+      "privacyVerdict": "首页文件头识别及 PhotoCraft 画布编辑与 PNG 导出均在本地完成，未观测到图片数据上传；门户页共捕获 4 条发往 analytics.nitortian.com、www.google-analytics.com 与 /cdn-cgi/rum 的统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 18,
+        "depth": 22,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "向首页识别框传入 sample.png 匹配 PhotoCraft，进入 /editor/photocraft/ 创建 1920x1080 RGB/8 画布，使用画笔绘制笔触并执行 File -> Export -> Quick Export as PNG，本地生成 24,404 字节纯净 PNG Blob（CLS 0.00，最大冻结 106ms）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:11:48.402Z"
+    }
+  },
+  "postrai-app": {
+    "en": {
+      "bestFor": "Small businesses quickly generating unwatermarked 1080x1080 promotional flyers and discount graphics from structured fields without signing up",
+      "pros": [
+        "Free Quick Generator mode ('Template preview and PNG: 0 credits') supports 8 flyer purposes, 7 export sizes (Square, Story, A4 Print, Landscape), product photo/logo upload slots, and 4 layout styles without login",
+        "Exported a clean, unwatermarked 1,103,901-byte 1080x1080 PNG via Download PNG with zero account gate or credit deduction",
+        "Responsive dark editor with zero layout shift (0.00 CLS, 98 ms max task)"
+      ],
+      "cons": [
+        "Exported free browser PNG uses a simpler gradient and system-font layout than the styled in-page preview card, while AI reference generation requires signing in with credits",
+        "Heavy telemetry footprint: 22 outgoing payloads observed including POST /api/marketing-graphics/history, /events, Google Analytics, Microsoft Clarity, Ahrefs, and Cloudflare RUM"
+      ],
+      "privacyVerdict": "Creating the free browser flyer and downloading PNG required no account, but 22 outgoing payloads were observed including POST /api/marketing-graphics/history, POST /api/marketing-graphics/events, www.google-analytics.com/g/collect, l.clarity.ms/collect, analytics.ahrefs.com/api/event, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Submitted a coffee promotion brief from the hero textarea to /create, updated Business name to Harbor Roasters, selected Clean Discount Flyer, clicked Create free browser preview, and downloaded a verified unwatermarked 1,103,901-byte 1080x1080 PNG via Download PNG (98 ms max freeze, 0.00 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:16:04.938Z"
+    },
+    "zh": {
+      "bestFor": "适合小微商家免登录通过表单快速生成并下载 1080x1080 无水印促销传单与社交媒体折扣海报",
+      "pros": [
+        "免费 Quick Generator 模式（0 积分预览与 PNG 导出）支持 8 种营销用途、7 种导出尺寸（方图、Story、A4 打印等）、商品图/Logo 上传及 4 种版式，全程免登录",
+        "实测点击 Download PNG 直接下载 1,103,901 字节 1080x1080 无水印 PNG，无账号拦截或扣费",
+        "暗色编辑器布局稳定流畅（CLS 0.00，最大冻结 98ms）"
+      ],
+      "cons": [
+        "免费浏览器导出的 PNG 采用较朴素的渐变与系统字体排版，视觉精致度弱于页面预览卡片；AI 生图与参考图风格迁移需登录消耗积分",
+        "数据与追踪请求较多：测试全程捕获 22 条外发请求，含 POST /api/marketing-graphics/history、/events、Google Analytics、Microsoft Clarity、Ahrefs 与 Cloudflare RUM"
+      ],
+      "privacyVerdict": "免费模板生成与 PNG 导出无需账号，但测试期间观测到 22 条外发请求，涵盖 POST /api/marketing-graphics/history、POST /api/marketing-graphics/events 及 Google Analytics、Microsoft Clarity、Ahrefs 与 /cdn-cgi/rum 遥测。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页输入咖啡促销文案进入 /create，将商家名改为 Harbor Roasters，切换 Clean Discount Flyer 模板并点击 Create free browser preview，通过 Download PNG 导出并视觉核验 1,103,901 字节 1080x1080 无水印 PNG（最大冻结 98ms，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-06T03:16:04.938Z"
     }
   }
 }
