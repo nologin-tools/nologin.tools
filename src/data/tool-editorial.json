@@ -32367,17 +32367,17 @@
   },
   "write-as": {
     "en": {
-      "bestFor": "Writers, journalists, and thinkers wanting an instant, distraction-free markdown publishing platform without accounts, cookies, or ad trackers.",
+      "bestFor": "Writers, journalists, and thinkers wanting an instant, distraction-free Markdown publishing platform without accounts, cookies, or ad trackers.",
       "pros": [
-        "Zero account creation required to write, publish, and edit live Markdown posts anonymously",
-        "Clean privacy posture with zero third-party analytics or ad scripts observed (only functional POST /api/posts dispatch)",
+        "Zero account creation required to write, publish, and edit live Markdown posts anonymously via Start writing",
+        "Clean privacy posture with zero third-party analytics or ad scripts observed during editing and publishing",
         "Direct raw Markdown access via .md URL suffix and distraction-free serif typography"
       ],
       "cons": [
         "Anonymous trial posts automatically unpublish after 1 hour without a paid account",
         "Limited rich formatting controls compared to full WYSIWYG editors"
       ],
-      "privacyVerdict": "Observed 1 functional first-party request (POST /api/posts) to publish the anonymous Markdown post, with zero third-party trackers, analytics beacons, or advertising scripts captured during editing, publishing, and re-editing.",
+      "privacyVerdict": "Server-hosted publishing platform that stores published Markdown posts on write.as; zero third-party analytics beacons, advertising scripts, or external payload egress were observed during anonymous editing, publishing, and re-editing.",
       "alternativeTo": [
         "Medium",
         "Substack",
@@ -32393,22 +32393,22 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Re-evaluated write.as end-to-end. Entered anonymous editor via Start writing, filled Markdown in textarea, published live post (write.as/34j2c3g9gjknm.md), re-opened Edit view, updated content, and republished with 0ms max freeze and 0.00 CLS.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:39:48.752Z"
+      "benchmarkNotes": "Re-evaluated write.as to verify paywall_copy alert (14-day trial copy applies only to optional paid Pro plans). Clicked Start writing, filled Markdown in textarea, published anonymously to write.as/xvmzj817feuro.md, clicked Edit, updated content, and republished with 0ms max freeze and 0.03 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:36:34.325Z"
     },
     "zh": {
-      "bestFor": "希望免注册、无 Cookie 与无广告追踪，即开即写并发布简洁 Markdown 文章的写作者与技术作者。",
+      "bestFor": "希望免注册、无 Cookie 与无广告追踪，即开即写并发布简洁 Markdown 文章的写作者、记者与技术作者。",
       "pros": [
-        "完全免注册即可匿名撰写、发布并二次编辑在线 Markdown 文章",
-        "实测未捕获第三方统计或广告脚本，仅产生功能所需的 POST /api/posts 发布请求",
-        "支持通过 .md 后缀直出原始 Markdown 文本，排版克制专注"
+        "点击 Start writing 即可免注册匿名撰写、发布并二次编辑在线 Markdown 文章",
+        "撰写与发布全流程实测未捕获第三方统计信标或广告追踪脚本",
+        "支持通过 .md 后缀直出原始 Markdown 文本，衬线排版克制专注"
       ],
       "cons": [
-        "未登录的匿名试用文章会在发布 1 小时后自动下线",
+        "未登录的匿名发布文章会在 1 小时后自动下线",
         "相比完整富文本编辑器，可视化排版选项较少"
       ],
-      "privacyVerdict": "仅观测到 1 次第一方功能请求（POST /api/posts）用于发布文章；在撰写、发布与重新编辑全过程中均未捕获第三方追踪器、统计信标或广告脚本。",
+      "privacyVerdict": "服务端托管的写作发布平台，发布的 Markdown 正文存储于 write.as 服务器；在匿名撰写、发布与二次编辑测试期间未观测到第三方统计信标、广告脚本或额外数据外发。",
       "alternativeTo": [],
       "productScore": {
         "overall": 81,
@@ -32419,9 +32419,9 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "完成 write.as 端到端复测。点击 Start writing 进入匿名编辑器并输入 Markdown，成功发布至 write.as/34j2c3g9gjknm.md，随后点击 Edit 修改正文并重新发布，全程主线程阻塞 0ms、CLS 0.00。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:39:48.752Z"
+      "benchmarkNotes": "针对首页 14-day trial 文案告警复测 write.as（确认该试用仅针对可选 Pro 付费套餐）。点击 Start writing 进入匿名编辑器输入 Markdown，成功免登录发布至 write.as/xvmzj817feuro.md，随后点击 Edit 修改正文并重新发布，最大主线程阻塞 0ms、CLS 0.03。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:36:34.325Z"
     },
     "ja": {
       "bestFor": "作家、ジャーナリスト、思想家は、アカウント、Cookie、広告トラッカーを必要とせず、気を散らすことのない即時マークダウン出版プラットフォームを望んでいます。",
@@ -32452,7 +32452,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정, 쿠키 또는 광고 추적기 없이 즉각적이고 산만하지 않은 마크다운 게시 플랫폼을 원하는 작가, 언론인 및 사상가",
@@ -32483,7 +32483,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Escritores, periodistas y pensadores que desean una plataforma de publicación de rebajas instantánea y sin distracciones, sin cuentas, cookies ni rastreadores de anuncios.",
@@ -32514,7 +32514,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Écrivains, journalistes et penseurs souhaitant une plate-forme de publication de démarques instantanée et sans distraction, sans comptes, cookies ou trackers publicitaires",
@@ -32545,7 +32545,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Autoren, Journalisten und Denker, die eine sofortige, ablenkungsfreie Markdown-Publishing-Plattform ohne Konten, Cookies oder Werbetracker wünschen",
@@ -32576,7 +32576,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Escritores, jornalistas e pensadores que desejam uma plataforma de publicação de descontos instantânea e sem distrações, sem contas, cookies ou rastreadores de anúncios",
@@ -32607,7 +32607,7 @@
         "Telegra.ph",
         "Ghost"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "www-when2meet-com": {
@@ -66343,17 +66343,17 @@
   },
   "aup4-aivismonitor-com": {
     "en": {
-      "bestFor": "Podcasters, audio engineers, journalists, and sound designers who need to preview Audacity (.aup4/.aup3/.aup) projects, recover corrupted recordings, or measure ITU-R BS.1770 LUFS loudness directly in the browser without installing Audacity or uploading confidential audio.",
+      "bestFor": "Podcasters, audio engineers, journalists, and sound designers who need to preview Audacity (.aup4/.aup3/.aup) projects, recover corrupted recordings, or measure ITU-R BS.1770 LUFS loudness directly in the browser without installing Audacity or uploading audio.",
       "pros": [
         "Zero registration required with instant in-browser inspection for Audacity .aup4, .aup3, and .aup projects plus a free ITU-R BS.1770 LUFS loudness meter",
-        "Client-side architecture using SQLite compiled to WebAssembly in a Web Worker with explicit 0-byte upload status",
-        "Deep forensic recovery and downgrade modules alongside WAV/MP3 mix export up to 256 MB free"
+        "Client-side processing architecture using File API, Web Workers, and SQLite compiled to WebAssembly with explicit 0 bytes uploaded telemetry",
+        "Deep forensic recovery and downgrade modules alongside free WAV/MP3 mix export for projects up to 256 MB"
       ],
       "cons": [
-        "Emits background telemetry beacons to analytics.google.com and stats.g.doubleclick.net",
-        "Normalised LUFS download, stem extraction, and >256 MB project exports require a $9.90 Waveward Pro license"
+        "Emits third-party analytics and conversion beacons to analytics.google.com, stats.g.doubleclick.net, and www.google.com/measurement/conversion",
+        "Normalised LUFS file download, stem extraction, and exports over 256 MB require a $9.90 one-time Waveward Pro license"
       ],
-      "privacyVerdict": "Observed 2 background telemetry beacons (POST analytics.google.com/g/collect and POST stats.g.doubleclick.net/g/collect). Audio loudness measurement and SQLite Audacity project parsing execute client-side via File API, Web Workers, and SQLite WebAssembly with zero audio payload egress observed.",
+      "privacyVerdict": "Observed 5 background analytics and conversion telemetry beacons (POST analytics.google.com/g/collect, POST stats.g.doubleclick.net/g/collect, and POST www.google.com/measurement/conversion). No audio payload egress was observed during LUFS loudness measurement of sample.wav; project parsing uses File API, Web Workers, and SQLite WebAssembly in the tab.",
       "alternativeTo": [
         "Audacity Desktop",
         "Tenacity Audio Editor",
@@ -66365,26 +66365,26 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Re-evaluated after cross-host redirect from aup4.aivismonitor.com to waveward.app. Tested LUFS Meter with sample.wav (measured -3.7 LUFS integrated, -0.0 dBFS peak with -14/-16/-23 LUFS gain table), verified dark theme toggle, probed Download normalised file (Pro $9.90 modal, no forced login for free features), and inspected Recover route showing Ready — 0 bytes uploaded.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:34:22.262Z"
+      "benchmarkNotes": "Re-evaluated after cross-host redirect from aup4.aivismonitor.com to waveward.app. Uploaded sample.wav in LUFS Meter (measured -3.7 LUFS integrated loudness and -0.0 dBFS sample peak with -14/-16/-23 LUFS gain table, 0ms jank, 0.00 CLS), clicked Download normalised file (confirmed $9.90 Pro license modal with no forced login for free measurement), inspected Recover module (Ready — 0 bytes uploaded), and verified dark/light theme toggle.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:34:41.252Z"
     },
     "zh": {
-      "bestFor": "需要在未安装 Audacity 时于浏览器中直接试听 Audacity（.aup4/.aup3/.aup）工程、抢救损坏录音或测量 ITU-R BS.1770 LUFS 响度，同时避免敏感音频上传云端的播客主播、音频工程师与记者。",
+      "bestFor": "需要在未安装 Audacity 时于浏览器中直接试听 Audacity（.aup4/.aup3/.aup）工程、修复损坏录音或测量 ITU-R BS.1770 LUFS 响度，且不愿上传音频文件的播客主播、音频工程师与记者。",
       "pros": [
-        "免注册免登录即开即用，支持 Audacity .aup4/.aup3/.aup 工程解析及免费 ITU-R BS.1770 LUFS 响度计",
-        "基于 File API、Web Worker 与 WebAssembly 编译版 SQLite 在本地解析，界面明确标注 0 字节上传",
-        "提供崩溃修复与降级转换模块，256 MB 以内工程试听与混音导出免费可用"
+        "免注册免登录即开即用，支持 Audacity .aup4/.aup3/.aup 工程解析以及免费的 ITU-R BS.1770 LUFS 响度计",
+        "采用 File API、Web Worker 与 WebAssembly 编译版 SQLite 在浏览器标签页内解析，明确标示 0 bytes uploaded",
+        "提供损坏工程修复与版本降级模块，256 MB 以内工程的试听与混音导出免费可用"
       ],
       "cons": [
-        "页面会发送至 analytics.google.com 与 stats.g.doubleclick.net 的后台统计信标",
-        "响度归一化文件下载、分轨导出及超过 256 MB 的大型工程导出需付费解锁 Waveward Pro（9.90 美元）"
+        "页面会发送至 analytics.google.com、stats.g.doubleclick.net 与 www.google.com/measurement/conversion 的第三方统计与转化信标",
+        "响度归一化文件下载、分轨提取及超过 256 MB 的工程导出需要一次性购买 9.90 美元的 Waveward Pro 授权"
       ],
-      "privacyVerdict": "实测捕获 2 次后台统计信标请求（POST analytics.google.com/g/collect 与 POST stats.g.doubleclick.net/g/collect）。音频响度测量与 Audacity SQLite 工程解析均在浏览器本地 File API、Web Worker 与 SQLite WebAssembly 中运行，未观测到音频数据外发。",
+      "privacyVerdict": "实测捕获 5 次后台统计与转化信标请求（POST analytics.google.com/g/collect、POST stats.g.doubleclick.net/g/collect 与 POST www.google.com/measurement/conversion）。上传 sample.wav 进行 LUFS 响度测量期间未观测到音频数据外发，工程解析依赖本地 File API、Web Worker 与 SQLite WebAssembly。",
       "alternativeTo": [
         "Audacity 桌面端",
         "Tenacity 音频编辑",
@@ -66396,13 +66396,13 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "针对 aup4.aivismonitor.com 跳转至 waveward.app 的域名迁移进行复测。上传 sample.wav 实测 LUFS Meter（测得 -3.7 LUFS 综合响度与 -0.0 dBFS 采样峰值并输出 -14/-16/-23 LUFS 增益表），验证暗色主题切换，点击归一化下载按钮确认其为 Pro 付费提示弹窗（核心免费功能无需登录），并核查 Recover 页面明确显示 0 bytes uploaded。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:34:22.263Z"
+      "benchmarkNotes": "针对 aup4.aivismonitor.com 重定向至 waveward.app 的域名迁移进行复测。在 LUFS Meter 上传 sample.wav 实测测得 -3.7 LUFS 综合响度与 -0.0 dBFS 采样峰值并生成 -14/-16/-23 LUFS 增益表（0 帧卡顿，CLS 0.00）；点击 Download normalised file 确认为 9.90 美元 Pro 付费提示弹窗（免费测算无需登录）；核查 Recover 页面显示 Ready — 0 bytes uploaded 并验证暗色/亮色主题切换。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:34:41.252Z"
     },
     "ja": {
       "bestFor": "Audacity をインストールしたり機密オーディオをアップロードしたりせずに、ブラウザで直接トラックのプレビュー、WAV/MP3 ミックスのエクスポート、クラッシュした録音の回復、または Audacity 4 (.aup4) プロジェクトを Audacity 3 (.aup3) にダウングレードする必要があるポッドキャスター、オーディオ エンジニア、ジャーナリスト、サウンド デザイナー。",
@@ -66423,8 +66423,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66433,7 +66433,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "Audacity를 설치하거나 기밀 오디오를 업로드하지 않고 브라우저에서 직접 트랙을 미리 보고, WAV/MP3 믹스를 내보내고, 충돌한 녹음을 복구하거나, Audacity 4(.aup4) 프로젝트를 Audacity 3(.aup3)으로 다운그레이드해야 하는 팟캐스터, 오디오 엔지니어, 언론인 및 사운드 디자이너.",
@@ -66454,8 +66454,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66464,7 +66464,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Podcasters, ingenieros de audio, periodistas y diseñadores de sonido que necesitan obtener una vista previa de las pistas, exportar mezclas WAV/MP3, recuperar grabaciones fallidas o degradar proyectos de Audacity 4 (.aup4) a Audacity 3 (.aup3) directamente en el navegador sin instalar Audacity ni cargar audio confidencial.",
@@ -66485,8 +66485,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66495,7 +66495,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Podcasters, ingénieurs du son, journalistes et concepteurs sonores qui ont besoin de prévisualiser des pistes, d'exporter des mixages WAV/MP3, de récupérer des enregistrements en panne ou de rétrograder des projets Audacity 4 (.aup4) vers Audacity 3 (.aup3) directement dans le navigateur sans installer Audacity ni télécharger de l'audio confidentiel.",
@@ -66516,8 +66516,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66526,7 +66526,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Podcaster, Audioingenieure, Journalisten und Sounddesigner, die direkt im Browser eine Vorschau von Titeln, den Export von WAV/MP3-Mischungen, die Wiederherstellung abgestürzter Aufnahmen oder ein Downgrade von Audacity 4-Projekten (.aup4) auf Audacity 3 (.aup3) benötigen, ohne Audacity zu installieren oder vertrauliche Audiodaten hochzuladen.",
@@ -66547,8 +66547,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66557,7 +66557,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Podcasters, engenheiros de áudio, jornalistas e designers de som que precisam visualizar faixas, exportar mixagens WAV/MP3, recuperar gravações travadas ou fazer downgrade de projetos do Audacity 4 (.aup4) para Audacity 3 (.aup3) diretamente no navegador, sem instalar o Audacity ou fazer upload de áudio confidencial.",
@@ -66578,8 +66578,8 @@
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -66588,7 +66588,7 @@
         "AudioMass Web Audio",
         "Sodaphonic"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "dataformatkit-com": {
@@ -74502,54 +74502,56 @@
   },
   "u2c-app": {
     "en": {
-      "bestFor": "Engineers, students, and professionals needing instant high-precision unit conversions across dozens of metric and imperial categories.",
+      "bestFor": "Engineers, students, and everyday users needing fast high-precision unit conversions across 20+ metric, imperial, and scientific categories without accounts or ads.",
       "pros": [
-        "Supports dozens of unit categories including length, mass, temperature, data, pressure, and energy with exact formulas",
-        "Instant real-time in-browser calculation with zero account requirements and zero ads",
-        "Clean one-click clipboard copy of exact high-precision conversion results"
+        "Covers 21 unit categories including length, weight, volume, pressure, energy, data rate, and magnetic field with explicit conversion formulas and mixed imperial breakdowns",
+        "Instant browser-side calculation with live quick-converter tabs, searchable unit comboboxes, and local recent conversion history without registration",
+        "Clean one-click clipboard copy and shareable conversion links with zero watermarks or export prompts"
       ],
       "cons": [
-        "Does not include bulk CSV file conversion for tabular datasets"
+        "Sends background Google Analytics beacons (www.google-analytics.com/g/collect) during browsing",
+        "Does not support batch CSV or multi-row tabular unit conversion"
       ],
-      "privacyVerdict": "Pure client-side mathematical conversion execution with zero network payload egress observed during testing. Calculations occur strictly within local browser memory.",
+      "privacyVerdict": "Observed 2 third-party Google Analytics telemetry beacons (POST www.google-analytics.com/g/collect). Unit conversion calculations executed locally in the browser with no conversion input payloads sent to an API.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 19,
-        "depth": 16,
+        "depth": 17,
         "exportFreedom": 16,
-        "privacy": 18,
+        "privacy": 14,
         "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Executed live weight and length conversions in 0 ms without server requests; copied 32-character high-precision result to clipboard with zero watermark or auth trap.",
-      "testedAt": "2026-10",
-      "contentUpdatedAt": "2026-10-29T03:19:06.989Z"
+      "benchmarkNotes": "Re-evaluated u2c.app after title_changed alert (previous Cloudflare interstitial cleared). Entered 42.5 in quick converter (42.5 kg = 93.69646143 lb), opened Full Converter for kg-to-lb, converted 100 kg to 220.4622622 lb (15 st 10.5 lb), and verified clean 29-char clipboard copy via Copy result with 53ms max task and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:42:46.153Z"
     },
     "zh": {
-      "bestFor": "需要在公制与英制单位之间进行高精度换算，且追求即开即用、零数据上传的工程师、科研人员与学生。",
+      "bestFor": "需要在 20 余种公制、英制与科学度量衡分类间进行高精度即时换算，且希望免注册、无广告的工程师、学生与日常用户。",
       "pros": [
-        "覆盖长度、重量、温度、数据、压强与能量等数十种度量衡分类，并提供精确换算公式",
-        "纯浏览器端即时响应换算，无需登录注册且无广告侵扰",
-        "支持一键免登录复制高精度换算结果至剪贴板"
+        "覆盖长度、重量、体积、压强、能量、数据速率与磁场等 21 类单位，展示完整换算公式及复合英制结果（如英石与磅）",
+        "免登录即开即算，支持首页快捷换算、可搜索单位下拉框与本地历史记录",
+        "支持一键复制纯净换算结果与生成分享链接，无水印或导出门槛"
       ],
       "cons": [
-        "暂不支持表格批量上传与 CSV 文件换算"
+        "页面加载与交互期间会发送 Google Analytics 后台统计信标（www.google-analytics.com/g/collect）",
+        "暂不支持批量 CSV 或多行表格单位换算"
       ],
-      "privacyVerdict": "测试期间未监测到任何网络发包（0 负载），换算数学计算完全在浏览器本地内存中完成，具有出色的隐私隔离性。",
+      "privacyVerdict": "实测捕获 2 次第三方 Google Analytics 统计信标（POST www.google-analytics.com/g/collect）。单位换算本身在浏览器本地执行，未观测到换算输入数值向服务端 API 上传。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 19,
-        "depth": 16,
+        "depth": 17,
         "exportFreedom": 16,
-        "privacy": 18,
+        "privacy": 14,
         "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 0 毫秒内完成重量与长度换算，一键复制 32 字符高精度数值到剪贴板，全流程零网络发包、零鉴权拦截。",
-      "testedAt": "2026-10",
-      "contentUpdatedAt": "2026-10-29T03:19:06.990Z"
+      "benchmarkNotes": "针对此前 Cloudflare 临时拦截导致的 title_changed 告警复测 u2c.app。在首页快捷换算器输入 42.5 kg 实时得到 93.69646143 lb，进入完整换算页输入 100 kg 输出 220.4622622 lb（15 st 10.5 lb），点击 Copy result 验证剪贴板纯净复制 29 字符，最大任务耗时 53ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:42:46.153Z"
     }
   },
   "uslawexplained-com-tools-substantial-presence-test": {
@@ -87495,6 +87497,492 @@
       "benchmarkNotes": "在首页输入咖啡促销文案进入 /create，将商家名改为 Harbor Roasters，切换 Clean Discount Flyer 模板并点击 Create free browser preview，通过 Download PNG 导出并视觉核验 1,103,901 字节 1080x1080 无水印 PNG（最大冻结 98ms，CLS 0.00）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-06T03:16:04.938Z"
+    }
+  },
+  "askpetitplanet-com": {
+    "en": {
+      "bestFor": "Petit Planet players who need an instant, no-login Flower Breeding Calculator and searchable ingredient-to-recipe database across 10 languages.",
+      "pros": [
+        "Interactive Flower Breeding Calculator supports both parent-pair outcome lookup and reverse target-color lineage tracing without an account",
+        "Live ingredient-based recipe filter and searchable wiki database covering Neighbors, Fish, Insects, Crops, and Gift Codes in 10 locales",
+        "Custom illustrated presentation with zero mandatory registration or paywalls"
+      ],
+      "cons": [
+        "Loads multiple third-party analytics and session-replay scripts (Google Analytics, Microsoft Clarity, Plausible, Cloudflare RUM, and pvuv.ai)",
+        "No structured CSV or JSON export for recipe or flower breeding tables, and 0.21 CLS observed when filtering recipes"
+      ],
+      "privacyVerdict": "Observed 32 background telemetry and analytics beacons across plausible.hsawana9.com/api/event, www.google-analytics.com/g/collect, p.clarity.ms/collect, u.clarity.ms/collect, /cdn-cgi/rum, and in.pvuv.ai/in. Recipe filtering and flower breeding calculations ran locally in the browser without requiring sign-in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested Cooking recipe filter by typing Mushroom into input[type=search] (filtered live to Mushroom Soup, Mushroom & Fish Broth, and Forager's Salad), navigated Wiki -> Crops -> Flower Atlas & Breeding Calculator (/wiki/crops/flower-breeding), and switched between By parents and By target color modes (Yellow Canna + Yellow Canna -> Saffron Canna) with 0ms max freeze and 0.21 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:48:05.395Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录查询《星布谷地（Petit Planet）》花卉杂交配方计算器及按食材检索料理配方的游戏玩家，支持 10 种语言切换。",
+      "pros": [
+        "内置交互式花卉杂交计算器，免账号即可按亲本推演结果或按目标花色反查培育路径",
+        "支持按菜名或手头食材实时筛选烹饪配方，并收录邻居、鱼类、昆虫、作物与兑换码多语言数据库",
+        "手绘风格界面清晰统一，全站免登录且无付费墙拦截"
+      ],
+      "cons": [
+        "加载了较多第三方统计与会话分析脚本（Google Analytics、Microsoft Clarity、Plausible、Cloudflare RUM 与 pvuv.ai）",
+        "不提供配方表或杂交数据的 CSV/JSON 导出功能，且菜谱筛选时出现 0.21 布局偏移（CLS）"
+      ],
+      "privacyVerdict": "实测捕获 32 次后台统计与遥测信标请求，目标包含 plausible.hsawana9.com/api/event、www.google-analytics.com/g/collect、p.clarity.ms/collect、u.clarity.ms/collect、/cdn-cgi/rum 及 in.pvuv.ai/in。菜谱筛选与花卉杂交计算在浏览器端本地运行，无需登录。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 Cooking 页面的 search 输入框输入 Mushroom 实时筛选出 Mushroom Soup、Mushroom & Fish Broth 与 Forager's Salad；随后进入 Wiki -> Crops -> Flower Atlas & Breeding Calculator（/wiki/crops/flower-breeding）切换 By parents 与 By target color 模式验证花卉杂交计算（Yellow Canna + Yellow Canna -> Saffron Canna），主线程最大阻塞 0ms、CLS 0.21。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:48:05.396Z"
+    }
+  },
+  "trailgearpicks-com-pack": {
+    "en": {
+      "bestFor": "Ultralight backpackers and thru-hikers planning multi-day pack lists with live base-weight breakdowns, LighterPack CSV migration, and local browser backups without creating an account.",
+      "pros": [
+        "Pre-populated 285-product gear catalog with verified weights, worn/consumable flags, four unit systems (lb/oz/kg/g), and live category donut chart",
+        "Direct LighterPack CSV import, clean CSV export, and full multi-list backup/restore files without registration",
+        "Instant editing via preloaded sample kit or blank lists with optional account-free share links"
+      ],
+      "cons": [
+        "Sends Google Analytics and first-party pageview telemetry beacons during use and includes optional Amazon affiliate links in catalog results",
+        "Noticeable 0.16 CLS layout shift when catalog search results expand above the category list"
+      ],
+      "privacyVerdict": "Observed 3 background analytics beacons (POST /20edfe563c6eb0b2/view and POST www.google-analytics.com/g/collect). Pack editing, weight calculations, and CSV export ran locally in browser storage with zero user gear payload egress observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Clicked Edit the sample on /pack, switched units from lb to kg (4.92 kg base weight), searched 285-product catalog for stove, exported clean 843-byte CSV via List actions -> Export this list as CSV (zero auth trap), and clicked Add on MSR PocketRocket 2 (74 g) confirming live update to 4.99 kg base weight and 10.71 kg total (104ms max task, 0.16 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:50:42.967Z"
+    },
+    "zh": {
+      "bestFor": "希望免注册规划多日徒步装备清单、实时查看基础负重分类占比、兼容 LighterPack CSV 导入导出并进行本地备份的轻量化徒步爱好者。",
+      "pros": [
+        "内置 285 款含实测重量的户外装备数据库，支持穿戴/消耗品标记、四种重量单位（lb/oz/kg/g）切换及实时环形占比图",
+        "免登录直接支持 LighterPack CSV 导入、纯净 CSV 导出以及全清单备份与恢复文件",
+        "自带可编辑示例装备清单，开箱即可上手调整并按需生成免账号分享链接"
+      ],
+      "cons": [
+        "加载了 Google Analytics 与站点访问统计信标，且装备检索结果附带可选的亚马逊联盟链接",
+        "搜索装备下拉列表展开时会触发 0.16 的页面布局偏移（CLS）"
+      ],
+      "privacyVerdict": "实测捕获 3 次后台统计信标请求（POST /20edfe563c6eb0b2/view 与 POST www.google-analytics.com/g/collect）。清单编辑、重量实时计算与 CSV 导出均在浏览器本地存储执行，未观测到装备数据外发。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 /pack 页面点击 Edit the sample 并切换单位至 kg（基础负重 4.92 kg），在 285 款装备库搜索 stove，通过 List actions -> Export this list as CSV 导出 843 字节纯净 CSV 文件（无登录拦截），随后点击 Add 添加 MSR PocketRocket 2（74 g）验证基础负重实时更新为 4.99 kg、总重 10.71 kg（最大任务 104ms，CLS 0.16）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T02:50:42.967Z"
+    }
+  },
+  "japanesefortravel-com": {
+    "en": {
+      "bestFor": "Travelers visiting Japan who need a free, no-login Japanese allergy and dietary card generator with two-way restaurant staff reply buttons and situational phrase guides.",
+      "pros": [
+        "Interactive Japanese Allergy & Diet Card supports 16 allergens, 6 dietary rules, severe/cross-contamination toggles, TTS read-aloud, and full-screen Show to staff mode with tappable Japanese-to-English staff replies",
+        "Interactive situational phrase guides mapped as a transit diagram with polite Japanese, kana, romaji, and slow audio playback",
+        "Allergy selections persist locally in browser storage with clean clipboard copy and print output, requiring zero registration"
+      ],
+      "cons": [
+        "Homepage prioritizes iOS/Android mobile app downloads, requiring navigation to /japanese-allergy-card/ or /japanese-phrases/ for the browser tools",
+        "Loads Google Analytics and Cloudflare RUM telemetry beacons during browsing"
+      ],
+      "privacyVerdict": "Observed 8 background analytics beacons (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum). Allergy and dietary card selections are persisted locally in the browser with no user dietary payloads uploaded to an API.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Navigated to /japanese-allergy-card/, selected Peanuts and Shrimp plus severity and shared-utensils checkboxes, verified full-screen Show to staff mode and tapped staff reply 入っていません (rendered English reply 'No, it doesn't contain that.'), and copied 100-char (6-line) Japanese card to clipboard with zero watermark, 0.00 CLS, and 81ms max task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:05:28.194Z"
+    },
+    "zh": {
+      "bestFor": "计划赴日旅行、需要免登录生成礼貌日语过敏/忌口饮食卡（支持餐厅店员点击双向回复）及分场景日语短语音频指南的游客。",
+      "pros": [
+        "交互式日语过敏与忌口卡涵盖 16 种常见过敏原、6 种饮食限制与微量/共用厨具风险开关，支持全屏 Show to staff 展示与店员日英双向点击回复",
+        "提供以地铁线路图组织的分场景旅游日语短语指南，附带假名、罗马音与慢速语音朗读",
+        "过敏勾选状态保存在本地浏览器，支持纯净剪贴板复制与打印，全程免注册"
+      ],
+      "cons": [
+        "首页主打移动端 App 下载引导，需通过顶部导航进入 Allergy card 或 Phrase guides 使用网页工具",
+        "浏览与使用过程中会发送 Google Analytics 与 Cloudflare RUM 统计信标"
+      ],
+      "privacyVerdict": "实测捕获 8 次后台统计信标请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。过敏原与饮食选项保存在本地浏览器中，未观测到个人饮食数据向服务端 API 上传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "进入 /japanese-allergy-card/ 勾选 Peanuts、Shrimp 及两项交叉污染警告开关，打开全屏 Show to staff 模式并模拟店员点击「入っていません」验证实时英文回复提示，点击 Copy Japanese 复制 100 字符（6 行）纯净日语卡片至剪贴板，全程 CLS 0.00、最大任务耗时 81ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:05:28.195Z"
+    }
+  },
+  "ubnas-com-en": {
+    "en": {
+      "bestFor": "Homelab builders, NAS buyers, and sysadmins planning equal or mixed-size drive arrays across RAID, ZFS RAIDZ, Synology SHR, and Unraid before purchasing hardware.",
+      "pros": [
+        "Covers 13 array layouts (RAID 0/1/5/6/10, ZFS RAIDZ1-3 and mirrors, Synology SHR-1/2, Unraid 1-2 parity) with per-bay mixed drive sizing up to 60 bays",
+        "Visualizes data, parity, and wasted capacity per bay while reporting TB vs TiB usable space, drive-failure tolerance, efficiency, and 80% fill ceiling",
+        "Stateful query-string permalinks via SHARE THIS RESULT with zero account requirements or ads"
+      ],
+      "cons": [
+        "Emits Google Analytics and Cloudflare RUM telemetry beacons during page navigation",
+        "Exports configuration via shareable URL only, without CSV or Markdown spec-sheet download"
+      ],
+      "privacyVerdict": "Observed 5 background telemetry beacons (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum). All RAID, ZFS, and SHR storage math runs locally in the browser with no user configuration payloads uploaded to a server.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Switched homepage widget to RAIDZ2, opened full calculator (/en/posts/raid-capacity-calculator/), edited Bay 1 and Bay 2 inputs to 16 TB (verifying 8 TB unusable space hatching on RAIDZ2), switched to SHR-1 (48 TB / 43.7 TiB usable, 0 TB unusable, 75% efficiency), and copied clean 85-char permalink via SHARE THIS RESULT with 0.00 CLS and 239ms max task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:09:53.132Z"
+    },
+    "zh": {
+      "bestFor": "在采购硬盘前需要核算等容或混插磁盘阵列实际可用空间（涵盖 RAID、ZFS RAIDZ、群晖 SHR 与 Unraid）的 NAS 玩家、Homelab 搭建者与运维工程师。",
+      "pros": [
+        "支持 13 种阵列模式（RAID 0/1/5/6/10、ZFS RAIDZ1-3 与镜像、群晖 SHR-1/2、Unraid 单/双校验），可逐盘自定义混插容量（最高 60 盘位）",
+        "按盘位条形图直观展示数据、校验与浪费空间，同步输出 TB/TiB 可用容量、容错盘数、利用率与 80% 安全水位线",
+        "免登录无广告，通过 SHARE THIS RESULT 一键复制包含阵列参数的分享链接"
+      ],
+      "cons": [
+        "浏览页面时会发送 Google Analytics 与 Cloudflare RUM 后台统计信标",
+        "仅支持通过 URL 分享配置，暂不提供 CSV 或 Markdown 配置清单文件导出"
+      ],
+      "privacyVerdict": "实测捕获 5 次后台统计信标请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。RAID、ZFS 与 SHR 容量计算完全在浏览器本地完成，未观测到阵列配置数据上传服务端。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在首页交互组件切换 RAIDZ2 后进入完整计算器（/en/posts/raid-capacity-calculator/），将 1 号与 2 号盘位修改为 16 TB（在 RAIDZ2 下直观显示 8 TB 不可用斜线区），切换 SHR-1 实时得出 48 TB（约 43.7 TiB）可用空间与 75% 利用率，点击 SHARE THIS RESULT 复制 85 字符纯净配置链接，全程 CLS 0.00、最大任务 239ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:09:53.133Z"
+    }
+  },
+  "vhsfilter-com": {
+    "en": {
+      "bestFor": "Designers, musicians, and video editors who want to apply analog VHS tape effects (scanlines, tracking bands, color bleed, timestamps) to photos or short clips locally in the browser up to 720p without an account.",
+      "pros": [
+        "Real-time browser canvas VHS processor with split Original/Effect slider, 16 tape presets, 5 color tones, aspect crops (Original/9:16/1:1), and fine-tune sliders for noise, scanlines, tracking, and color bleed",
+        "Watermark-free 480p and 720p PNG export without registration, plus clipboard paste support (Ctrl/Cmd+V) and shareable preset links",
+        "Supports both still images (JPG/PNG) and short videos (MP4/MOV/WEBM) locally in the tab"
+      ],
+      "cons": [
+        "Loads five analytics and session-replay endpoints (Google Analytics, Microsoft Clarity, PostHog, Cloudflare RUM, and pvuv.ai)",
+        "1080p HD photo export requires a $2.99 unlock, and canvas initialization triggered a 1232ms main-thread freeze"
+      ],
+      "privacyVerdict": "Observed 27 background analytics and session-telemetry beacons across /cdn-cgi/rum, www.google-analytics.com/g/collect, j.clarity.ms/collect, us.i.posthog.com/e/, us.i.posthog.com/i/v0/e/, and in.pvuv.ai/in. Image filtering and PNG export executed locally in browser canvas with zero image payload uploads observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded sample.png (800x600) into the canvas VHS editor, switched preset to Faded Copy, applied 1:1 crop and Randomize controls, and exported clean watermark-free 720p PNG ('Photo exported as PNG.', 332574 bytes inspected, zero auth interception; 1232ms max main-thread task, 0.06 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:15:26.815Z"
+    },
+    "zh": {
+      "bestFor": "希望免登录在浏览器本地为图片或短视频添加复古 VHS 录像带特效（扫描线、磁带噪点、色溢与时间戳）并免费导出无水印 720p 成品的设计师与内容创作者。",
+      "pros": [
+        "基于浏览器 Canvas 的实时 VHS 滤镜引擎，提供原图/效果分屏滑杆、16 套磁带预设、5 种色调、1:1/9:16 裁切及噪点/扫描线/磁迹/色溢细调",
+        "免注册直接导出 480p 与 720p 无水印 PNG，支持 Ctrl/Cmd+V 剪贴板粘贴与参数链接复制",
+        "同时支持静态图片（JPG/PNG）与短视频（MP4/MOV/WEBM）本地预览处理"
+      ],
+      "cons": [
+        "页面接入了五类第三方统计与会话分析服务（Google Analytics、Microsoft Clarity、PostHog、Cloudflare RUM 与 pvuv.ai）",
+        "1080p 高清导出需付费 2.99 美元解锁，且 Canvas 初始化期间出现 1232ms 主线程卡顿"
+      ],
+      "privacyVerdict": "实测捕获 27 次后台统计与会话分析请求（涵盖 /cdn-cgi/rum、www.google-analytics.com/g/collect、j.clarity.ms/collect、us.i.posthog.com 及 in.pvuv.ai/in）。图片滤镜渲染与 PNG 导出均在本地 Canvas 执行，未观测到用户媒体文件上传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 sample.png（800x600）至 Canvas 编辑器，切换 Faded Copy 预设、1:1 裁切与 Randomize 随机参数，最终以 720p 免费档位导出无水印 PNG（界面提示 Photo exported as PNG.，产物体积 332574 字节，无登录拦截；最大主线程阻塞 1232ms，CLS 0.06）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:15:26.815Z"
+    }
+  },
+  "best-reactiontest-com": {
+    "en": {
+      "bestFor": "Gamers, researchers, and hardware testers measuring human visual reaction time across five-trial medians, consistency spreads, and local session history without creating an account.",
+      "pros": [
+        "Immediate five-round reaction-time calibration reporting median, mean, best, worst, spread, per-round latency, and reference percentile without sign-up",
+        "Saves session history and a private leaderboard locally on-device with optional username and timezone labeling plus seven test protocol modes",
+        "Clean dark lab-style interface free of visual display ad clutter"
+      ],
+      "cons": [
+        "Emits Google Ads remarketing and DoubleClick conversion beacons (www.google.com/rmkt/collect, www.google.com/ccm/collect, ad.doubleclick.net)",
+        "No raw CSV or JSON export for trial timings, and a 481ms main-thread task occurred during initial test start"
+      ],
+      "privacyVerdict": "Observed 3 third-party advertising/remarketing beacons (POST www.google.com/rmkt/collect/10937818633/, POST www.google.com/ccm/collect, and POST ad.doubleclick.net/ccm/s/collect). Reaction timing measurements and private leaderboard entries were saved locally on the device without uploading test results.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Completed all 5 visual reaction trials in the browser arena (R1-R5 recorded 219 ms median, 133 ms best, 687 ms mean, 65% reference percentile), entered CADES-Test in input[name=name], clicked Save selected result confirming local device leaderboard row, and tested Share card / Share result triggers with zero auth trap (481ms max task, 0.10 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:24:23.713Z"
+    },
+    "zh": {
+      "bestFor": "希望免登录测试视觉反应速度、统计五轮中位数/最快值/波动幅度并在本机保存成绩榜单的电竞玩家与外设评测用户。",
+      "pros": [
+        "即开即测的五轮视觉反应基准测试，实时输出中位数、均值、最佳、最慢、离散度、单轮明细及参考百分位",
+        "测试历史与私有排行榜默认保存在本机，支持自定义玩家名与地区并内置 7 种测试协议模式",
+        "深色实验仪表盘风格清晰克制，无干扰性的展示广告弹窗"
+      ],
+      "cons": [
+        "页面会发送 Google Ads 再营销与 DoubleClick 转化信标（www.google.com/rmkt/collect、www.google.com/ccm/collect、ad.doubleclick.net）",
+        "不提供单轮毫秒数据的 CSV/JSON 文件导出，且首次启动测试时观测到 481ms 主线程任务"
+      ],
+      "privacyVerdict": "实测捕获 3 次第三方广告与再营销统计信标（POST www.google.com/rmkt/collect/10937818633/、POST www.google.com/ccm/collect 与 POST ad.doubleclick.net/ccm/s/collect）。反应时间测算与个人排行榜均在浏览器本机保存，未自动上传成绩数据。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "完整运行 5 轮绿屏视觉反应测试（测得 219 ms 中位数、133 ms 最佳、687 ms 均值及 65% 参考百分位），在用户名输入框填入 CADES-Test 并点击 Save selected result 写入本地榜单，随后测试 Share card 与 Share result 均无登录拦截（最大任务 481ms，CLS 0.10）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:24:23.713Z"
+    }
+  },
+  "texttocursive-com-cursive-name-generator": {
+    "en": {
+      "bestFor": "Event planners, teachers, and crafters who want to preview a name across ten real calligraphy fonts, export transparent 2x PNG lettering, or lay out printable batch place cards without an account.",
+      "pros": [
+        "Renders one name simultaneously in ten real cursive fonts (Dancing Script, Great Vibes, Allura, Alex Brush, Pacifico, etc.) with size, color, and transparent background controls",
+        "Direct 2x PNG downloads per font with verified transparent canvas output, zero watermarks, and zero registration",
+        "Built-in batch printable name card builder for up to 100 names with A4/paper selection, card dimensions, decorative frames, cutting guides, and Print/Save as PDF"
+      ],
+      "cons": [
+        "Sends a single first-party analytics beacon to analytics.lingyi.systems/api/event and exhibits 0.14 CLS while custom calligraphy fonts load",
+        "Does not export vector SVG outlines for plotter/cutting machines"
+      ],
+      "privacyVerdict": "Observed 1 lightweight analytics beacon (POST analytics.lingyi.systems/api/event). Name rendering, 2x PNG image export, and batch printable card layout executed locally in the browser with no user names uploaded.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Filled Eleanor Vance into #tool-input across 10 live cursive font previews, triggered Download PNG (verified clean non-blank 22902-byte 599x216 PNG with zero watermark or auth trap), scrolled to #batch-cards, and entered 3 names into #batch-names rendering live 85x50mm framed place-card previews with cutting guides (0ms max freeze, 0.14 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:28:19.540Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录对比十款真实花体英文字体、导出 2 倍高清透明背景 PNG 艺术字，或批量排版打印最多 100 张桌签姓名卡的活动策划、教师与手工创作者。",
+      "pros": [
+        "一次输入即可在 10 款真实花体字体（Dancing Script、Great Vibes、Allura 等）下同步预览，支持字号、文字颜色与透明背景开关",
+        "每款字体均可免登录直接导出无水印 2x 透明 PNG，产物完整清晰",
+        "内置最多 100 人的批量姓名桌签排版器，支持卡片尺寸、A4 纸张、边框样式、裁切参考线预览及直接打印/保存 PDF"
+      ],
+      "cons": [
+        "页面会发送 1 次统计信标至 analytics.lingyi.systems/api/event，且多款花体字体加载阶段产生 0.14 布局偏移（CLS）",
+        "暂不支持导出适用于刻字机的矢量 SVG 路径"
+      ],
+      "privacyVerdict": "实测仅捕获 1 次轻量统计信标（POST analytics.lingyi.systems/api/event）。花体字渲染、2x PNG 生成与批量姓名卡排版均在浏览器本地完成，未上传用户输入的姓名内容。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 #tool-input 输入 Eleanor Vance 实时渲染 10 款花体字体，点击 Download PNG 验证导出 22902 字节、599x216 分辨率的无水印非空白 PNG；随后跳转 #batch-cards 在 #batch-names 输入 3 个姓名，实时生成带边框与裁切线的 85×50 mm 桌签打印预览（主线程最大阻塞 0ms，CLS 0.14）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:28:19.541Z"
+    }
+  },
+  "bestminecraftid-com-item-ids": {
+    "en": {
+      "bestFor": "Minecraft Java Edition server admins, datapack authors, and command-block builders who need instant namespaced item IDs, historical numerical IDs, and one-click /give commands without ads or login.",
+      "pros": [
+        "Curated 1,538-entry Java Edition item registry through version 26.2 backed by PrismarineJS minecraft-data with explicit legacy numerical ID status",
+        "Instant browser-side search with category, block/item type, and legacy-ID filters plus one-click namespaced ID and /give command clipboard buttons",
+        "Zero registration and zero display ads, paired with companion Enchantment, Effect, Entity, Biome, Color Code, and Give Command tools"
+      ],
+      "cons": [
+        "Emits Google Analytics beacons (www.google-analytics.com/g/collect) and produces 0.31 CLS when filtering shifts the results table height",
+        "Does not provide bulk JSON or CSV export of filtered item ID tables"
+      ],
+      "privacyVerdict": "Observed 2 background Google Analytics beacons (POST www.google-analytics.com/g/collect). Search filtering across the 1,538 item entries and /give command clipboard generation ran locally in the browser with no user query payloads uploaded.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed diamond_sword into the search input on /item-ids/ (filtered live to 1 exact match: Diamond Sword, minecraft:diamond_sword, legacy ID 276), triggered /give export button confirming clean 26-char clipboard copy with zero watermark or auth trap, and inspected Tools navigation (0ms max freeze, 0.31 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:32:12.654Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、无广告快速查询 Minecraft Java 版命名空间物品 ID、历史数字 ID 并一键复制 /give 指令的服主、数据包作者与指令玩家。",
+      "pros": [
+        "收录 1,538 条经校对的 Minecraft Java 版（截至 26.2）物品注册表，标注 PrismarineJS 数据来源与 1.13 前历史数字 ID",
+        "支持实时搜索、分类与方块/物品筛选，每行提供一键复制命名空间 ID 与 /give 指令按钮",
+        "全程免注册且无展示广告，并附带附魔、药水效果、实体、生物群系与指令生成等配套页面"
+      ],
+      "cons": [
+        "页面会发送 Google Analytics 统计信标（www.google-analytics.com/g/collect），且搜索过滤结果行高变化导致 0.31 布局偏移（CLS）",
+        "暂不支持将筛选后的物品 ID 列表批量导出为 JSON 或 CSV"
+      ],
+      "privacyVerdict": "实测捕获 2 次 Google Analytics 后台统计信标（POST www.google-analytics.com/g/collect）。1,538 条物品搜索过滤与 /give 指令剪贴板生成均在本地浏览器完成，未上传搜索输入。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 /item-ids/ 搜索框输入 diamond_sword 实时筛选出唯一匹配项 Diamond Sword（minecraft:diamond_sword，历史 ID 276），点击 /give 验证剪贴板纯净复制 26 字符指令（无水印、无登录拦截），并检查了主站与 Tools 导航（最大主线程阻塞 0ms，CLS 0.31）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:32:12.655Z"
+    }
+  },
+  "keychanger-app": {
+    "en": {
+      "bestFor": "Singers, guitarists, and music learners who want a free Chrome extension to transpose live YouTube or web-tab audio by -12 to +12 semitones with vocal formant preservation and zero sign-up.",
+      "pros": [
+        "Real-time Chrome tab pitch shifting (-12 to +12 semitones, ±50 cents fine tune) without altering playback tempo and with a formant-preserving Keep vocals natural mode",
+        "Interactive 4-track A/B audio workbench on the homepage lets users audition Original vs Key Changer Engine pitch shifts at -7 to +7 semitones immediately without installing or signing in",
+        "Zero main-thread jank (0ms max freeze) and 0.00 CLS across seven animated canvas visualizations"
+      ],
+      "cons": [
+        "Requires installing the Chrome Web Store extension to shift pitch on arbitrary browser tabs; the website itself does not accept custom audio file uploads or file exports",
+        "Website emits Google Analytics and Cloudflare Insights RUM telemetry beacons"
+      ],
+      "privacyVerdict": "Observed 11 background telemetry beacons on the landing/demo page (POST www.google-analytics.com/g/collect and POST cloudflareinsights.com/cdn-cgi/rum). Audio playback and pitch-shift engine comparison ran locally in the browser with no user audio payloads sent.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Scrolled to #demo on keychanger.app, selected track 02 (Synthwave Vocal Pop Love Song), adjusted input[type=range] pitch slider to -3 semitones, started playback via Play button, and toggled between Original and Key Changer Engine with 0ms max freeze and 0.00 CLS across 7 canvas elements.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:44:17.155Z"
+    },
+    "zh": {
+      "bestFor": "需要在 Chrome 网页标签页（如 YouTube）中免登录实时升降调（-12 至 +12 半音、保持语速与自然人声共振峰）的声乐练习者与乐器翻弹玩家。",
+      "pros": [
+        "Chrome 扩展支持实时 -12 至 +12 半音移调与 ±50 音分微调，不变速且内置 Keep vocals natural 人声保真模式",
+        "官网内置 4 首曲目的交互式 A/B 试听对比台，免安装免登录即可在 -7 至 +7 半音间实时切换对比原音与 Key Changer 引擎效果",
+        "界面视觉与 7 组 Canvas 波形动效流畅稳定，实测 0ms 主线程卡顿且 CLS 为 0.00"
+      ],
+      "cons": [
+        "处理任意网页音视频需安装 Chrome 网上应用店扩展，官网本身不支持上传本地音频或导出变调文件",
+        "官网页面会发送 Google Analytics 与 Cloudflare Insights RUM 统计信标"
+      ],
+      "privacyVerdict": "实测官网与试听页共捕获 11 次后台统计信标请求（POST www.google-analytics.com/g/collect 与 POST cloudflareinsights.com/cdn-cgi/rum）。音频播放与移调对比均在浏览器本地执行，未外发音频数据。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 keychanger.app 的 #demo 试听台切换至 02 号曲目（Synthwave Vocal Pop Love Song），拖动半音滑杆至 -3，点击 Play 播放并切换 Original 与 Key Changer Engine 对比听感，7 个 Canvas 组件全程 0ms 主线程阻塞、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-07T03:44:17.155Z"
     }
   }
 }
