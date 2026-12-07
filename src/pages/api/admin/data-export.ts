@@ -9,6 +9,10 @@ import { TAG_DEFINITIONS } from '../../../lib/tags';
 
 const CATEGORY_ORDER = TAG_DEFINITIONS.find((d) => d.key === 'category')!.values;
 
+function categoryToSlug(category: string): string {
+  return category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
 export const POST: APIRoute = async ({ request, locals }) => {
   const env = locals.runtime.env;
   const db = getDb(env.DB);
@@ -85,6 +89,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       slug: t.slug,
       name: t.name,
       url: t.url,
+      reviewUrl: `https://nologin.tools/tool/${t.slug}`,
       description: t.description,
       coreTask: t.coreTask,
       category,
@@ -146,8 +151,9 @@ export const POST: APIRoute = async ({ request, locals }) => {
   }
 };
 
-function generateReadme(
+export function generateReadme(
   tools: {
+    slug: string;
     name: string;
     url: string;
     description: string | null;
@@ -160,6 +166,9 @@ function generateReadme(
   }[]
 ): string {
   const toolCount = tools.length;
+  const categoryLinks = CATEGORY_ORDER.map(
+    (cat) => `[${cat}](https://nologin.tools/category/${categoryToSlug(cat)})`
+  ).join(' · ');
 
   let md = `# Awesome NoLogin Tools\n\n`;
   md += `[![Awesome](https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white)](https://github.com/nologin-tools/awesome-nologin-tools)\n`;
@@ -167,12 +176,17 @@ function generateReadme(
   md += `[![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey)](https://creativecommons.org/publicdomain/zero/1.0/)\n`;
   md += `[![Website](https://img.shields.io/badge/nologin.tools-Visit-blue)](https://nologin.tools)\n`;
   md += `[![Submit a Tool](https://img.shields.io/badge/Submit_a_Tool-orange)](https://nologin.tools/submit)\n\n`;
-  md += `[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/awesome-nologin-tools)\n\n`;
+  md += `[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge)\n\n`;
   md += `> A curated list of privacy-friendly tools that work without requiring login or registration.\n`;
   md += `> Auto-generated from [nologin.tools](https://nologin.tools).\n\n`;
   md += `## Discover & Submit\n\n`;
   md += `Browse and search all tools at **[nologin.tools](https://nologin.tools)**.\n\n`;
   md += `Know a great tool that works without login? **[Submit it here](https://nologin.tools/submit)**!\n\n`;
+  md += `## Curated Hubs & Empirical Benchmarks\n\n`;
+  md += `- **Interactive Discovery & Lab**: [No-Login Tool Finder](https://nologin.tools/finder) · [NoLogin Lab CADES 2.0 Benchmarks](https://nologin.tools/lab) · [2026 Industry Report](https://nologintools.org/reports/state-of-no-login-web-2026)\n`;
+  md += `- **Category Hubs**: ${categoryLinks}\n`;
+  md += `- **Popular No-Login Alternatives**: [Canva Alternatives](https://nologin.tools/alternative/canva) · [Kapwing Alternatives](https://nologin.tools/alternative/kapwing) · [DevToys Alternatives](https://nologin.tools/alternative/devtoys) · [Photoshop Alternatives](https://nologin.tools/alternative/photoshop) · [ChatGPT Alternatives](https://nologin.tools/alternative/chatgpt)\n`;
+  md += `- **Head-to-Head Comparisons**: [IT Tools vs CyberChef](https://nologin.tools/compare/it-tools-vs-cyberchef) · [Excalidraw vs tldraw](https://nologin.tools/compare/excalidraw-vs-tldraw) · [PairDrop vs ShareDrop](https://nologin.tools/compare/pairdrop-vs-sharedrop)\n\n`;
 
   // Group by category
   const groups = new Map<string, typeof tools>();
@@ -189,11 +203,16 @@ function generateReadme(
   for (const cat of orderedCategories) {
     const catTools = groups.get(cat)!;
     md += `## ${cat}\n\n`;
+    if (cat !== 'Other' && CATEGORY_ORDER.includes(cat)) {
+      const catSlug = categoryToSlug(cat);
+      md += `> Browse all ${catTools.length} verified ${cat} tools & CADES scores → **[nologin.tools/category/${catSlug}](https://nologin.tools/category/${catSlug})**\n\n`;
+    }
     for (const tool of catTools) {
       const star = tool.featured ? ' ★' : '';
       const badge = tool.badge === 'explicit' ? ' 🛡️' : '';
       const repoSuffix = tool.repoUrl ? ` ([Source](${tool.repoUrl})${tool.githubStars != null ? ` ⭐${tool.githubStars}` : ''})` : '';
-      md += `- **[${tool.name}${star}${badge}](${tool.url})**${repoSuffix} — ${tool.description || tool.coreTask}\n`;
+      const reviewSuffix = tool.slug ? ` · [Lab Review](https://nologin.tools/tool/${tool.slug})` : '';
+      md += `- **[${tool.name}${star}${badge}](${tool.url})**${repoSuffix} — ${tool.description || tool.coreTask}${reviewSuffix}\n`;
       md += `  > _No-login task: ${tool.coreTask}_\n`;
     }
     md += `\n`;

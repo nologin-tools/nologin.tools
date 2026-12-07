@@ -2,8 +2,8 @@ export const prerender = false;
 
 import type { APIRoute } from 'astro';
 import { getDb } from '../../../db';
-import { tools, githubNotifications } from '../../../db/schema';
-import { eq } from 'drizzle-orm';
+import { tools, tags, githubNotifications } from '../../../db/schema';
+import { and, eq } from 'drizzle-orm';
 import { api } from '../../../lib/api';
 import { parseGitHubRepoUrl, createGitHubNotificationIssue } from '../../../lib/github';
 
@@ -78,6 +78,12 @@ export const POST: APIRoute = async ({ request, locals }) => {
   }
 
   const siteUrl = (env.SITE_URL as string) || 'https://nologin.tools';
+  const [categoryRow] = await db
+    .select({ tagValue: tags.tagValue })
+    .from(tags)
+    .where(and(eq(tags.toolId, toolId), eq(tags.tagKey, 'category')))
+    .limit(1);
+  const category = categoryRow?.tagValue ?? null;
 
   try {
     const result = await createGitHubNotificationIssue(
@@ -88,6 +94,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       tool.slug,
       siteUrl,
       githubToken,
+      category,
     );
 
     if (!result) {

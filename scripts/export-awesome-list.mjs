@@ -13,8 +13,43 @@ const isDryRun = process.argv.includes('--dry-run');
 const tagDefs = JSON.parse(readFileSync(TAG_DEFS_PATH, 'utf-8'));
 const CATEGORY_ORDER = tagDefs.find((/** @type {{ key: string }} */ d) => d.key === 'category')?.values || [];
 
+/**
+ * Convert a category name into its URL slug.
+ * @param {string} category
+ * @returns {string}
+ */
+export function categoryToSlug(category) {
+  return category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+/**
+ * Map raw approved build-data tools to the exported tools.json format.
+ * @param {Array<Record<string, any>>} approvedTools
+ */
+export function buildExportToolsList(approvedTools) {
+  return approvedTools.map((t) => {
+    const categoryTag = (t.tags || []).find((/** @type {{ tagKey: string }} */ tag) => tag.tagKey === 'category')?.tagValue || null;
+    return {
+      slug: t.slug,
+      name: t.name,
+      url: t.url,
+      reviewUrl: `https://nologin.tools/tool/${t.slug}`,
+      description: t.description,
+      coreTask: t.coreTask,
+      category: categoryTag,
+      featured: !!t.isFeatured,
+      badge: t.badgeDisplayType || 'none',
+      repoUrl: t.repoUrl || null,
+      githubStars: t.githubStars ?? null,
+    };
+  });
+}
+
 export function generateAwesomeReadme(tools) {
   const toolCount = tools.length;
+  const categoryLinks = CATEGORY_ORDER.map(
+    (/** @type {string} */ cat) => `[${cat}](https://nologin.tools/category/${categoryToSlug(cat)})`
+  ).join(' · ');
 
   let md = `# Awesome NoLogin Tools\n\n`;
   md += `[![Awesome](https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white)](https://github.com/nologin-tools/awesome-nologin-tools)\n`;
@@ -22,12 +57,17 @@ export function generateAwesomeReadme(tools) {
   md += `[![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey)](https://creativecommons.org/publicdomain/zero/1.0/)\n`;
   md += `[![Website](https://img.shields.io/badge/nologin.tools-Visit-blue)](https://nologin.tools)\n`;
   md += `[![Submit a Tool](https://img.shields.io/badge/Submit_a_Tool-orange)](https://nologin.tools/submit)\n\n`;
-  md += `[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/awesome-nologin-tools)\n\n`;
+  md += `[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge)\n\n`;
   md += `> A curated list of privacy-friendly tools that work without requiring login or registration.\n`;
   md += `> Auto-generated from [nologin.tools](https://nologin.tools).\n\n`;
   md += `## Discover & Submit\n\n`;
   md += `Browse and search all tools at **[nologin.tools](https://nologin.tools)**.\n\n`;
   md += `Know a great tool that works without login? **[Submit it here](https://nologin.tools/submit)**!\n\n`;
+  md += `## Curated Hubs & Empirical Benchmarks\n\n`;
+  md += `- **Interactive Discovery & Lab**: [No-Login Tool Finder](https://nologin.tools/finder) · [NoLogin Lab CADES 2.0 Benchmarks](https://nologin.tools/lab) · [2026 Industry Report](https://nologintools.org/reports/state-of-no-login-web-2026)\n`;
+  md += `- **Category Hubs**: ${categoryLinks}\n`;
+  md += `- **Popular No-Login Alternatives**: [Canva Alternatives](https://nologin.tools/alternative/canva) · [Kapwing Alternatives](https://nologin.tools/alternative/kapwing) · [DevToys Alternatives](https://nologin.tools/alternative/devtoys) · [Photoshop Alternatives](https://nologin.tools/alternative/photoshop) · [ChatGPT Alternatives](https://nologin.tools/alternative/chatgpt)\n`;
+  md += `- **Head-to-Head Comparisons**: [IT Tools vs CyberChef](https://nologin.tools/compare/it-tools-vs-cyberchef) · [Excalidraw vs tldraw](https://nologin.tools/compare/excalidraw-vs-tldraw) · [PairDrop vs ShareDrop](https://nologin.tools/compare/pairdrop-vs-sharedrop)\n\n`;
 
   // Group by category
   const groups = new Map();
@@ -38,17 +78,22 @@ export function generateAwesomeReadme(tools) {
   }
 
   // Output in defined order, then "Other" at the end
-  const orderedCategories = [...CATEGORY_ORDER.filter((c) => groups.has(c))];
+  const orderedCategories = [...CATEGORY_ORDER.filter((/** @type {string} */ c) => groups.has(c))];
   if (groups.has('Other')) orderedCategories.push('Other');
 
   for (const cat of orderedCategories) {
     const catTools = groups.get(cat);
     md += `## ${cat}\n\n`;
+    if (cat !== 'Other' && CATEGORY_ORDER.includes(cat)) {
+      const catSlug = categoryToSlug(cat);
+      md += `> Browse all ${catTools.length} verified ${cat} tools & CADES scores → **[nologin.tools/category/${catSlug}](https://nologin.tools/category/${catSlug})**\n\n`;
+    }
     for (const tool of catTools) {
       const star = tool.featured ? ' ★' : '';
       const badge = tool.badge === 'explicit' ? ' 🛡️' : '';
       const repoSuffix = tool.repoUrl ? ` ([Source](${tool.repoUrl})${tool.githubStars != null ? ` ⭐${tool.githubStars}` : ''})` : '';
-      md += `- **[${tool.name}${star}${badge}](${tool.url})**${repoSuffix} — ${tool.description || tool.coreTask}\n`;
+      const reviewSuffix = tool.slug ? ` · [Lab Review](https://nologin.tools/tool/${tool.slug})` : '';
+      md += `- **[${tool.name}${star}${badge}](${tool.url})**${repoSuffix} — ${tool.description || tool.coreTask}${reviewSuffix}\n`;
       md += `  > _No-login task: ${tool.coreTask}_\n`;
     }
     md += `\n`;
@@ -185,21 +230,7 @@ async function run() {
 
   console.log(`[export] Found ${approvedTools.length} approved tools to export`);
 
-  const toolsList = approvedTools.map((t) => {
-    const categoryTag = (t.tags || []).find((tag) => tag.tagKey === 'category')?.tagValue || null;
-    return {
-      slug: t.slug,
-      name: t.name,
-      url: t.url,
-      description: t.description,
-      coreTask: t.coreTask,
-      category: categoryTag,
-      featured: !!t.isFeatured,
-      badge: t.badgeDisplayType || 'none',
-      repoUrl: t.repoUrl || null,
-      githubStars: t.githubStars ?? null,
-    };
-  });
+  const toolsList = buildExportToolsList(approvedTools);
 
   const toolsJson = JSON.stringify(toolsList, null, 2);
   const readme = generateAwesomeReadme(toolsList);

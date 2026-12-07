@@ -5,6 +5,8 @@ import {
   parseFrontmatter,
   mapTagsForDevto,
   prepareDevtoBody,
+  buildHubDeepLinksFooter,
+  buildDevtoArticlePayload,
   formatMastodonPost,
   formatBlueskyPost,
   buildBlueskyFacets,
@@ -290,5 +292,81 @@ describe('parseArgs', () => {
   it('should return empty string when no arguments', () => {
     const result = parseArgs(['node', 'script.mjs']);
     assert.equal(result.file, '');
+  });
+});
+
+// ---------------------------------------------------------------------------
+// buildHubDeepLinksFooter & buildDevtoArticlePayload
+// ---------------------------------------------------------------------------
+
+describe('buildHubDeepLinksFooter', () => {
+  it('maps category, alternative, and comparison tags to 3–4 contextual deep links', () => {
+    const footer = buildHubDeepLinksFooter(['design', 'alternatives', 'comparison']);
+    const urls = [...footer.matchAll(/\(https:\/\/nologin\.tools\/[^\s)]+\)/g)].map((m) => m[0]);
+    assert.ok(urls.length >= 3 && urls.length <= 4, `Expected 3–4 links, got ${urls.length}`);
+    assert.ok(footer.includes('https://nologin.tools/category/design'));
+    assert.ok(footer.includes('https://nologin.tools/alternative/canva'));
+    assert.ok(footer.includes('https://nologin.tools/compare/it-tools-vs-cyberchef'));
+    assert.ok(footer.includes('https://nologin.tools/lab'));
+  });
+
+  it('covers all 11 supported topic tags with relevant inner hub URLs', () => {
+    const tagExpectations = [
+      ['ai', '/category/ai'],
+      ['design', '/category/design'],
+      ['development', '/category/development'],
+      ['privacy', '/category/privacy'],
+      ['media', '/category/media'],
+      ['writing', '/category/writing'],
+      ['productivity', '/category/productivity'],
+      ['finance', '/category/finance'],
+      ['education', '/category/education'],
+      ['alternatives', '/alternative/canva'],
+      ['comparison', '/compare/it-tools-vs-cyberchef'],
+    ];
+
+    for (const [tag, expectedPath] of tagExpectations) {
+      const footer = buildHubDeepLinksFooter([tag], 'https://nologin.tools/');
+      const linkMatches = [...footer.matchAll(/^- \[[^\]]+\]\((https:\/\/nologin\.tools\/[^\s)]+)\)$/gm)];
+      assert.ok(
+        linkMatches.length >= 3 && linkMatches.length <= 4,
+        `Tag ${tag} should emit 3–4 links, got ${linkMatches.length}`
+      );
+      assert.ok(
+        footer.includes(`https://nologin.tools${expectedPath}`),
+        `Tag ${tag} should include https://nologin.tools${expectedPath}`
+      );
+      // Zero duplicate URLs
+      const uniqueUrls = new Set(linkMatches.map((m) => m[1]));
+      assert.equal(uniqueUrls.size, linkMatches.length, `Tag ${tag} must not emit duplicate URLs`);
+    }
+  });
+
+  it('falls back to 4 core hub & benchmark links when tags are empty or unknown', () => {
+    const footer = buildHubDeepLinksFooter([]);
+    assert.ok(footer.includes('https://nologin.tools/lab'));
+    assert.ok(footer.includes('https://nologin.tools/finder'));
+    const linkMatches = [...footer.matchAll(/^- \[[^\]]+\]\(https:\/\/nologin\.tools\/[^\s)]+\)$/gm)];
+    assert.equal(linkMatches.length, 4);
+  });
+});
+
+describe('buildDevtoArticlePayload', () => {
+  it('appends hub deep links footer to Dev.to body_markdown while keeping canonical_url and tags', () => {
+    const payload = buildDevtoArticlePayload({
+      title: 'Zero-Egress Developer Tools',
+      description: 'Client-side developer utilities without signup.',
+      body: 'Intro to [CyberChef](/tool/gchq-github-io-cyberchef).',
+      tags: ['development', 'privacy'],
+      slug: 'zero-egress-dev-tools',
+    });
+
+    assert.equal(payload.article.canonical_url, 'https://nologin.tools/blog/zero-egress-dev-tools');
+    assert.deepEqual(payload.article.tags, ['nologin', 'programming', 'privacy']);
+    assert.ok(payload.article.body_markdown.includes('https://nologin.tools/tool/gchq-github-io-cyberchef'));
+    assert.ok(payload.article.body_markdown.includes('### Explore Verified No-Login Hubs & Benchmarks'));
+    assert.ok(payload.article.body_markdown.includes('https://nologin.tools/category/development'));
+    assert.ok(payload.article.body_markdown.includes('https://nologin.tools/category/privacy'));
+    assert.ok(payload.article.body_markdown.includes('https://nologin.tools/lab'));
   });
 });

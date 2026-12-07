@@ -133,6 +133,172 @@ export function prepareDevtoBody(body) {
     .trim();
 }
 
+/** @type {Record<string, Array<{ label: string, path: string }>>} */
+const HUB_DEEP_LINK_MAP = {
+  ai: [
+    { label: 'Verified No-Login AI Tools Hub', path: '/category/ai' },
+    { label: 'No-Login ChatGPT Alternatives', path: '/alternative/chatgpt' },
+  ],
+  design: [
+    { label: 'No-Login Design & Graphics Hub', path: '/category/design' },
+    { label: 'Free No-Login Canva Alternatives', path: '/alternative/canva' },
+    { label: 'Excalidraw vs tldraw Benchmark', path: '/compare/excalidraw-vs-tldraw' },
+  ],
+  development: [
+    { label: 'No-Login Developer Tools Hub', path: '/category/development' },
+    { label: 'Browser DevToys Alternatives', path: '/alternative/devtoys' },
+    { label: 'IT Tools vs CyberChef Comparison', path: '/compare/it-tools-vs-cyberchef' },
+  ],
+  privacy: [
+    { label: 'Privacy & Client-Side Security Hub', path: '/category/privacy' },
+    { label: 'BrowserLeaks vs IPLeak Comparison', path: '/compare/browserleaks-vs-ipleak' },
+  ],
+  security: [
+    { label: 'Privacy & Client-Side Security Hub', path: '/category/privacy' },
+    { label: 'BrowserLeaks vs IPLeak Comparison', path: '/compare/browserleaks-vs-ipleak' },
+  ],
+  encryption: [
+    { label: 'Privacy & Client-Side Security Hub', path: '/category/privacy' },
+    { label: 'IT Tools vs CyberChef Comparison', path: '/compare/it-tools-vs-cyberchef' },
+  ],
+  media: [
+    { label: 'No-Login Media, Audio & Video Hub', path: '/category/media' },
+    { label: 'No-Watermark Kapwing Alternatives', path: '/alternative/kapwing' },
+    { label: 'AudioMass vs Audio Trimmer', path: '/compare/audiomass-vs-audiotrimmer' },
+  ],
+  audio: [
+    { label: 'No-Login Media, Audio & Video Hub', path: '/category/media' },
+    { label: 'AudioMass vs Audio Trimmer', path: '/compare/audiomass-vs-audiotrimmer' },
+  ],
+  writing: [
+    { label: 'Distraction-Free Writing & Text Hub', path: '/category/writing' },
+    { label: 'Private Grammarly Alternatives', path: '/alternative/grammarly' },
+    { label: 'Hemingway Editor vs LanguageTool', path: '/compare/hemingway-vs-languagetool' },
+  ],
+  productivity: [
+    { label: 'Zero-Signup Productivity Tools Hub', path: '/category/productivity' },
+    { label: 'Local Smallpdf & PDF Alternatives', path: '/alternative/smallpdf' },
+    { label: 'PDF24 Tools vs TinyWow Comparison', path: '/compare/pdf24-vs-tinywow' },
+  ],
+  finance: [
+    { label: 'No-Login Finance & Forecasting Hub', path: '/category/finance' },
+    { label: 'Client-Side Excel Alternatives', path: '/alternative/excel' },
+  ],
+  education: [
+    { label: 'Interactive STEM & Education Hub', path: '/category/education' },
+    { label: 'Desmos vs GeoGebra Benchmark', path: '/compare/desmos-vs-geogebra' },
+  ],
+  data: [
+    { label: 'Client-Side Data & Analytics Hub', path: '/category/data' },
+    { label: 'CSVJSON vs TableConvert Comparison', path: '/compare/csvjson-vs-tableconvert' },
+  ],
+  communication: [
+    { label: 'Zero-Account Communication Hub', path: '/category/communication' },
+    { label: 'PairDrop vs ShareDrop Comparison', path: '/compare/pairdrop-vs-sharedrop' },
+  ],
+  alternatives: [
+    { label: 'Free No-Login Canva Alternatives', path: '/alternative/canva' },
+    { label: 'In-Browser Photoshop Alternatives', path: '/alternative/photoshop' },
+    { label: 'No-Login ChatGPT Alternatives', path: '/alternative/chatgpt' },
+  ],
+  comparison: [
+    { label: 'IT Tools vs CyberChef Comparison', path: '/compare/it-tools-vs-cyberchef' },
+    { label: 'Excalidraw vs tldraw Benchmark', path: '/compare/excalidraw-vs-tldraw' },
+    { label: 'PairDrop vs ShareDrop Comparison', path: '/compare/pairdrop-vs-sharedrop' },
+  ],
+};
+
+const DEFAULT_HUB_DEEP_LINKS = [
+  { label: 'NoLogin Lab CADES 2.0 Benchmarks', path: '/lab' },
+  { label: 'Interactive No-Login Tool Finder', path: '/finder' },
+  { label: 'No-Login Developer Tools Hub', path: '/category/development' },
+  { label: 'Free No-Login Canva Alternatives', path: '/alternative/canva' },
+];
+
+/**
+ * Build a contextual 3–4 link footer pointing syndicated Dev.to readers into
+ * relevant nologin.tools category, alternative, comparison, and lab hubs.
+ * @param {string[]} [blogTags]
+ * @param {string} [siteUrl]
+ * @returns {string}
+ */
+export function buildHubDeepLinksFooter(blogTags = [], siteUrl = SITE_URL) {
+  const base = String(siteUrl || SITE_URL).replace(/\/+$/, '');
+  const normalizedTags = Array.isArray(blogTags)
+    ? blogTags.map((t) => String(t).trim().toLowerCase()).filter(Boolean)
+    : [];
+
+  /** @type {Array<{ label: string, path: string }>} */
+  const selected = [];
+  const seenPaths = new Set();
+
+  /** @param {{ label: string, path: string } | undefined} item */
+  const addLink = (item) => {
+    if (!item || seenPaths.has(item.path) || selected.length >= 4) return;
+    seenPaths.add(item.path);
+    selected.push(item);
+  };
+
+  // Pass 1: primary hub link for each matched tag (up to 3 slots so /lab fits cleanly)
+  for (const tag of normalizedTags) {
+    if (selected.length >= 3) break;
+    const candidates = HUB_DEEP_LINK_MAP[tag];
+    if (candidates && candidates[0]) addLink(candidates[0]);
+  }
+
+  // Always include NoLogin Lab CADES 2.0 benchmark hub
+  addLink(DEFAULT_HUB_DEEP_LINKS[0]);
+
+  // Pass 2+: secondary/tertiary links from matched tags up to 4 total
+  for (let depth = 1; depth <= 2 && selected.length < 4; depth++) {
+    for (const tag of normalizedTags) {
+      if (selected.length >= 4) break;
+      const candidates = HUB_DEEP_LINK_MAP[tag];
+      if (candidates && candidates[depth]) addLink(candidates[depth]);
+    }
+  }
+
+  // Fallback links to guarantee 3–4 deep links even for untagged posts
+  for (const fallback of DEFAULT_HUB_DEEP_LINKS) {
+    if (selected.length >= 4) break;
+    addLink(fallback);
+  }
+
+  return [
+    '---',
+    '',
+    '### Explore Verified No-Login Hubs & Benchmarks',
+    '',
+    ...selected.map((item) => `- [${item.label}](${base}${item.path})`),
+  ].join('\n');
+}
+
+/**
+ * Assemble the Dev.to article publish payload with absolute body URLs and hub deep-link footer.
+ * @param {{ title: string, description: string, body: string, tags?: string[], slug: string, siteUrl?: string }} params
+ */
+export function buildDevtoArticlePayload({ title, description, body, tags = [], slug, siteUrl = SITE_URL }) {
+  const base = String(siteUrl || SITE_URL).replace(/\/+$/, '');
+  const canonicalUrl = `${base}/blog/${slug}`;
+  const devtoTags = mapTagsForDevto(tags);
+  const preparedBody = prepareDevtoBody(body);
+  const footer = buildHubDeepLinksFooter(tags, base);
+  const bodyMarkdown = preparedBody.includes('### Explore Verified No-Login Hubs & Benchmarks')
+    ? preparedBody
+    : `${preparedBody}\n\n${footer}`;
+
+  return {
+    article: {
+      title,
+      body_markdown: bodyMarkdown,
+      published: true,
+      canonical_url: canonicalUrl,
+      description,
+      tags: devtoTags,
+    },
+  };
+}
+
 // ---------------------------------------------------------------------------
 // Mastodon helpers
 // ---------------------------------------------------------------------------
@@ -258,7 +424,8 @@ async function syndicateToDevto({ title, description, body, tags, slug }) {
     return { platform: 'devto', status: 'skipped', reason: 'DEV_TO_API_KEY not set' };
   }
 
-  const canonicalUrl = `${SITE_URL}/blog/${slug}`;
+  const payload = buildDevtoArticlePayload({ title, description, body, tags, slug, siteUrl: SITE_URL });
+  const canonicalUrl = payload.article.canonical_url;
 
   // Idempotency: check if article already exists
   try {
@@ -276,25 +443,13 @@ async function syndicateToDevto({ title, description, body, tags, slug }) {
     console.error('[syndicate] Dev.to idempotency check failed, proceeding');
   }
 
-  const devtoTags = mapTagsForDevto(tags);
-  const devtoBody = prepareDevtoBody(body);
-
   const res = await fetch('https://dev.to/api/articles', {
     method: 'POST',
     headers: {
       'api-key': apiKey,
       'Content-Type': 'application/json',
     },
-    body: JSON.stringify({
-      article: {
-        title,
-        body_markdown: devtoBody,
-        published: true,
-        canonical_url: canonicalUrl,
-        description,
-        tags: devtoTags,
-      },
-    }),
+    body: JSON.stringify(payload),
   });
 
   if (!res.ok) {

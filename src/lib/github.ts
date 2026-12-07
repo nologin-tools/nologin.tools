@@ -181,13 +181,36 @@ export interface GitHubIssueResult {
 }
 
 export class GitHubApiError extends Error {
+  status: number;
+  ghMessage?: string;
+
   constructor(
     message: string,
-    public status: number,
-    public ghMessage?: string,
+    status: number,
+    ghMessage?: string,
   ) {
     super(message);
+    this.status = status;
+    this.ghMessage = ghMessage;
   }
+}
+
+const CATEGORY_ORDER = [
+  'AI',
+  'Design',
+  'Writing',
+  'Development',
+  'Productivity',
+  'Media',
+  'Privacy',
+  'Data',
+  'Communication',
+  'Education',
+  'Finance',
+] as const;
+
+function categoryToSlug(category: string): string {
+  return category.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 /**
@@ -203,11 +226,21 @@ export async function createGitHubNotificationIssue(
   toolSlug: string,
   siteUrl: string,
   githubToken: string,
+  category?: string | null,
 ): Promise<GitHubIssueResult | null> {
   const apiUrl = `https://api.github.com/repos/${owner}/${repo}/issues`;
   const badgeUrl = `${siteUrl}/badges/flat.svg`;
   const badgePageUrl = `${siteUrl}/badge/${toolSlug}`;
   const toolPageUrl = `${siteUrl}/tool/${toolSlug}`;
+  const validCategory =
+    category && category !== 'Other' && (CATEGORY_ORDER as readonly string[]).includes(category)
+      ? category
+      : null;
+  const categorySlug = validCategory ? categoryToSlug(validCategory) : null;
+  const categoryLine =
+    validCategory && categorySlug
+      ? `\n- **${validCategory} Category Directory**: [${siteUrl}/category/${categorySlug}](${siteUrl}/category/${categorySlug})`
+      : '';
 
   const title = `[NoLogin Verified] ${toolName} has been verified by nologin.tools`;
   const body = `## 🎉 Congratulations!
@@ -252,7 +285,7 @@ Add this markdown snippet to your \`README.md\`:
 
 - **Instant Badge Verification & 13 Styles**: [${badgePageUrl}#embed](${badgePageUrl}#embed)
 - **Live Trust Certificate**: [${badgePageUrl}](${badgePageUrl})
-- **Directory Listing**: [${toolPageUrl}](${toolPageUrl})
+- **Directory Listing**: [${toolPageUrl}](${toolPageUrl})${categoryLine}
 - **Official Specification**: [NLW-STD-001 Standard](https://nologintools.org/standards)
 
 ---
