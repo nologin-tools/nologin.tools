@@ -1,8 +1,10 @@
-import { describe, it } from 'node:test';
+import { describe, it, before } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { normalizePathname } from '../../src/lib/pathname.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const orgRoot = join(__dirname, '../..');
@@ -109,5 +111,156 @@ describe('Ecosystem Integration & Cross-linking', () => {
     const index = readFileSync(join(orgRoot, 'src/pages/index.astro'), 'utf-8');
     assert.doesNotMatch(index, /SearchAction/);
     assert.doesNotMatch(index, /search_term_string/);
+  });
+});
+
+function getLatestMtimeMs(targetPath) {
+  const st = statSync(targetPath);
+  if (!st.isDirectory()) return st.mtimeMs;
+  let latest = st.mtimeMs;
+  for (const entry of readdirSync(targetPath, { withFileTypes: true })) {
+    const childMax = getLatestMtimeMs(join(targetPath, entry.name));
+    if (childMax > latest) latest = childMax;
+  }
+  return latest;
+}
+
+function collectHtmlFiles(dir) {
+  const results = [];
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const full = join(dir, entry.name);
+    if (entry.isDirectory()) {
+      results.push(...collectHtmlFiles(full));
+    } else if (entry.name.endsWith('.html')) {
+      results.push(full);
+    }
+  }
+  return results.sort();
+}
+
+describe('Pathname Normalization Helper', () => {
+  it('strips .html suffixes, index.html, and trailing slashes cleanly', () => {
+    assert.equal(normalizePathname('/'), '/');
+    assert.equal(normalizePathname(''), '/');
+    assert.equal(normalizePathname('/index.html'), '/');
+    assert.equal(normalizePathname('/about.html'), '/about');
+    assert.equal(normalizePathname('/about/'), '/about');
+    assert.equal(normalizePathname('/standards.html'), '/standards');
+    assert.equal(normalizePathname('/reports.html'), '/reports');
+    assert.equal(normalizePathname('/reports/index.html'), '/reports');
+    assert.equal(
+      normalizePathname('/reports/state-of-no-login-web-2026.html'),
+      '/reports/state-of-no-login-web-2026'
+    );
+  });
+});
+
+describe('Built HTML Canonical, OG URL & JSON-LD Validation', () => {
+  const distDir = join(orgRoot, 'dist');
+
+  before(() => {
+    const distIndex = join(distDir, 'index.html');
+    const srcLatest = Math.max(
+      getLatestMtimeMs(join(orgRoot, 'src')),
+      getLatestMtimeMs(join(orgRoot, 'public')),
+      statSync(join(orgRoot, 'astro.config.mjs')).mtimeMs
+    );
+    const needsBuild = !existsSync(distIndex) || statSync(distIndex).mtimeMs < srcLatest;
+    if (needsBuild) {
+      execFileSync('pnpm', ['--dir', orgRoot, 'build'], {
+        stdio: 'pipe',
+        env: { ...process.env, COREPACK_ENABLE_DOWNLOAD_PROMPT: '0' },
+      });
+    }
+  });
+
+  const expectedCanonicals = [
+    ['index.html', 'https://nologintools.org/', '/'],
+    ['about.html', 'https://nologintools.org/about', '/about'],
+    ['standards.html', 'https://nologintools.org/standards', '/standards'],
+    ['reports.html', 'https://nologintools.org/reports', '/reports'],
+    [
+      'reports/state-of-no-login-web-2026.html',
+      'https://nologintools.org/reports/state-of-no-login-web-2026',
+      '/reports',
+    ],
+  ];
+
+  for (const [relFile, expectedUrl, expectedActiveNavHref] of expectedCanonicals) {
+    it(`${relFile} emits exact self-canonical and og:url (${expectedUrl}) and active nav state`, () => {
+      const filePath = join(distDir, relFile);
+      assert.ok(existsSync(filePath), `Expected built file ${relFile} to exist`);
+      const html = readFileSync(filePath, 'utf-8');
+
+      const canonicalMatch = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"\s*\/?>/);
+      assert.ok(canonicalMatch, `${relFile} is missing <link rel="canonical">`);
+      assert.equal(canonicalMatch[1], expectedUrl, `${relFile} canonical mismatch`);
+
+      const ogUrlMatch = html.match(/<meta\s+property="og:url"\s+content="([^"]+)"\s*\/?>/);
+      assert.ok(ogUrlMatch, `${relFile} is missing <meta property="og:url">`);
+      assert.equal(ogUrlMatch[1], expectedUrl, `${relFile} og:url mismatch`);
+
+      const navMatch = html.match(/<nav aria-label="Main navigation"[\s\S]*?<\/nav>/);
+      assert.ok(navMatch, `${relFile} is missing main navigation`);
+      const activeLinks = [...navMatch[0].matchAll(/<a\s+href="([^"]+)"\s+class="([^"]+)"/g)]
+        .filter(([, , cls]) => cls.includes('underline'))
+        .map(([, href]) => href);
+      assert.deepEqual(
+        activeLinks,
+        [expectedActiveNavHref],
+        `${relFile} should highlight only ${expectedActiveNavHref} in Header nav`
+      );
+    });
+  }
+
+  it('404.html emits noindex, follow and extensionless /404 canonical', () => {
+    const html = readFileSync(join(distDir, '404.html'), 'utf-8');
+    assert.match(html, /<meta\s+name="robots"\s+content="noindex, follow"\s*\/?>/);
+    assert.match(html, /<link\s+rel="canonical"\s+href="https:\/\/nologintools\.org\/404"\s*\/?>/);
+  });
+
+  it('contains ZERO .html" occurrences in canonical, og:url, JSON-LD, or anywhere across all built HTML files', () => {
+    const htmlFiles = collectHtmlFiles(distDir);
+    assert.ok(htmlFiles.length >= 6, `Expected at least 6 built HTML files, found ${htmlFiles.length}`);
+
+    for (const filePath of htmlFiles) {
+      const rel = relative(distDir, filePath);
+      const html = readFileSync(filePath, 'utf-8');
+
+      const canonicalTags = html.match(/<link[^>]*rel="canonical"[^>]*>/g) || [];
+      assert.equal(canonicalTags.length, 1, `${rel} must have exactly 1 canonical tag`);
+      for (const tag of canonicalTags) {
+        assert.ok(!tag.includes('.html"'), `${rel} canonical contains .html": ${tag}`);
+      }
+
+      const ogUrlTags = html.match(/<meta[^>]*property="og:url"[^>]*>/g) || [];
+      assert.equal(ogUrlTags.length, 1, `${rel} must have exactly 1 og:url tag`);
+      for (const tag of ogUrlTags) {
+        assert.ok(!tag.includes('.html"'), `${rel} og:url contains .html": ${tag}`);
+      }
+
+      const ldBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+      for (const [, rawJson] of ldBlocks) {
+        assert.ok(!rawJson.includes('.html"'), `${rel} JSON-LD contains .html": ${rawJson}`);
+        assert.ok(!rawJson.includes('.html#'), `${rel} JSON-LD contains .html#: ${rawJson}`);
+        const parsed = JSON.parse(rawJson);
+        assert.ok(parsed, `${rel} JSON-LD should parse cleanly`);
+      }
+
+      assert.ok(!html.includes('.html"'), `${rel} contains unexpected .html" reference`);
+    }
+  });
+
+  it('dist/sitemap.xml contains exact extensionless canonical locs and zero .html URLs', () => {
+    const sitemapXml = readFileSync(join(distDir, 'sitemap.xml'), 'utf-8');
+    assert.ok(!sitemapXml.includes('.html'), 'sitemap.xml must not contain .html URLs');
+    const locs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    assert.deepEqual(locs, [
+      'https://nologintools.org/',
+      'https://nologintools.org/about',
+      'https://nologintools.org/standards',
+      'https://nologintools.org/reports',
+      'https://nologintools.org/reports/state-of-no-login-web-2026',
+    ]);
   });
 });
