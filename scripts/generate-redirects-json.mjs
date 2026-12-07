@@ -24,6 +24,10 @@ export const EXTRA_TOOL_CATEGORY_REDIRECTS = {
   'gridforart-com': 'design',
   'getaskai-com': 'ai',
   '2n9ht-com-text-checker': 'writing',
+  'fwd2-app': 'privacy',
+  'extract-express': 'media',
+  'kivtools-com': 'development',
+  'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
 };
 
 /**

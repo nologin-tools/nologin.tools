@@ -1361,22 +1361,21 @@
     "lastSignals": []
   },
   "extract-express": {
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-11-16T06:14:23.342Z",
-        "lastSeenAt": "2026-12-06T06:25:28.886Z",
-        "seenCount": 3,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-06T06:25:28.886Z",
     "lastTitle": "Extractor — Video and Audio Downloader",
     "lastSignals": [
       "probe_failed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-07T03:00:00.000Z",
+    "lastResolution": {
+      "outcome": "rejected",
+      "note": "Delisted tool synced to 301 /category/media",
+      "at": "2026-12-07T03:00:00.000Z",
+      "closed": [
+        "probe_failed"
+      ]
+    }
   },
   "ezgif-com": {
     "openAnomalies": [],
@@ -1667,22 +1666,21 @@
     "lastScanAt": "2026-11-14T03:25:46.289Z"
   },
   "fwd2-app": {
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-11-14T06:23:48.147Z",
-        "lastSeenAt": "2026-12-04T06:13:27.631Z",
-        "seenCount": 3,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-04T06:13:27.631Z",
     "lastTitle": "fwd2. Shorten a link. Keep the key. Forward to",
     "lastSignals": [
       "probe_failed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-07T03:00:00.000Z",
+    "lastResolution": {
+      "outcome": "rejected",
+      "note": "Delisted tool synced to 301 /category/privacy",
+      "at": "2026-12-07T03:00:00.000Z",
+      "closed": [
+        "probe_failed"
+      ]
+    }
   },
   "gamedevtool-com-roblox-tax-calculator": {
     "lastDeepEvalAt": "2026-11-25T02:49:58.790Z",
@@ -2339,21 +2337,20 @@
     "lastSignals": []
   },
   "kivtools-com": {
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-10-29T06:24:20.120Z",
-        "lastSeenAt": "2026-11-07T06:22:49.877Z",
-        "seenCount": 2,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-07T06:22:49.877Z",
     "lastSignals": [
       "probe_failed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-07T03:00:00.000Z",
+    "lastResolution": {
+      "outcome": "rejected",
+      "note": "Delisted tool synced to 301 /category/development",
+      "at": "2026-12-07T03:00:00.000Z",
+      "closed": [
+        "probe_failed"
+      ]
+    }
   },
   "kmag-ro-en": {
     "openAnomalies": [],
@@ -3588,27 +3585,16 @@
     "lastSignals": []
   },
   "printstencil-com-pumpkin-painting-stencils-name-stencil": {
-    "lastDeepEvalAt": "2026-10-29T02:53:48.210Z",
+    "lastDeepEvalAt": "2026-12-07T03:00:00.000Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
-      "at": "2026-10-29T02:53:48.210Z",
-      "closed": []
+      "outcome": "rejected",
+      "note": "Delisted tool synced to 301 /category/design",
+      "at": "2026-12-07T03:00:00.000Z",
+      "closed": [
+        "surface_lost"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-11-07T06:19:08.371Z",
-        "lastSeenAt": "2026-11-07T06:19:08.371Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-printstencil-com-pumpkin-painting-stencils-name-stencil-intent-1794032340920.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-printstencil-com-pumpkin-painting-stencils-name-stencil-outcome-1794032340920.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-11-07T06:19:08.371Z",
     "lastSignals": [
       "surface_lost"

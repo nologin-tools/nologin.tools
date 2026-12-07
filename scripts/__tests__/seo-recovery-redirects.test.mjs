@@ -85,5 +85,24 @@ describe('SEO Recovery - Redirects & Content Pruning', () => {
       assert.equal(redirects[`/tool/${slug}`], `/category/${cat}`);
       assert.equal(redirects[`/badge/${slug}`], `/category/${cat}`);
     }
+
+    // Recently delisted tools must be synced across _redirects, redirects.json, and cleared from regression-ledger openAnomalies
+    const expectedDelisted = {
+      'fwd2-app': 'privacy',
+      'extract-express': 'media',
+      'kivtools-com': 'development',
+      'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
+    };
+    const rawRedirectsTxt = readFileSync(resolve(ROOT, 'public/_redirects'), 'utf-8');
+    const ledger = JSON.parse(readFileSync(resolve(ROOT, 'src/data/regression-ledger.json'), 'utf-8'));
+    for (const [slug, cat] of Object.entries(expectedDelisted)) {
+      assert.equal(redirects[`/tool/${slug}`], `/category/${cat}`);
+      assert.equal(redirects[`/zh/tool/${slug}`], `/zh/category/${cat}`);
+      assert.equal(redirects[`/badge/${slug}`], `/category/${cat}`);
+      assert.equal(redirects[`/zh/badge/${slug}`], `/zh/category/${cat}`);
+      assert.ok(rawRedirectsTxt.includes(`/tool/${slug} /category/${cat} 301`));
+      assert.ok(rawRedirectsTxt.includes(`/zh/badge/${slug} /zh/category/${cat} 301`));
+      assert.deepEqual(ledger[slug]?.openAnomalies ?? [], [], `${slug} must not remain in openAnomalies`);
+    }
   });
 });
