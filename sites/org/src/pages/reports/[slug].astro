@@ -53,7 +53,7 @@ const articleLd = {
       '@type': 'WebSite',
       name: 'nologin.tools',
       url: 'https://nologin.tools',
-      description: 'Primary data source: 410+ verified no-login and zero-signup web tools',
+      description: 'Primary data source: 580+ verified no-login and zero-signup web tools',
     },
   ],
   isPartOf: {
@@ -139,10 +139,34 @@ const breadcrumbLd = {
 
     <!-- Abstract -->
     {report.data.abstract && (
-      <div class="border-l-2 border-green-500 pl-6 mb-10 text-neutral-600 italic leading-relaxed">
+      <div class="border-l-2 border-green-500 pl-6 mb-8 text-neutral-600 italic leading-relaxed">
         {report.data.abstract}
       </div>
     )}
+
+    <!-- Live Dataset CTA Bar -->
+    <div class="retro-card p-5 mb-10 bg-neutral-50">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-xs font-black uppercase tracking-wider text-neutral-900 text-retro-mono mb-1">
+            Explore the Live Empirical Dataset
+          </p>
+          <p class="text-xs text-neutral-600">
+            Filter 580+ verified zero-signup utilities audited under NLW-STD-001 across AI, dev, design &amp; privacy.
+          </p>
+        </div>
+        <a href="https://nologin.tools/finder" class="btn-retro-primary text-xs text-retro-mono shrink-0">
+          Browse 580+ Verified No-Login Tools &rarr;
+        </a>
+      </div>
+      <nav aria-label="Report dataset hubs" class="mt-3 pt-3 border-t border-neutral-200 flex flex-wrap gap-3 text-xs text-retro-mono font-bold">
+        <a href="https://nologin.tools/category/ai" class="text-neutral-700 hover:text-green-700 hover:underline">AI Tools &rarr;</a>
+        <a href="https://nologin.tools/category/development" class="text-neutral-700 hover:text-green-700 hover:underline">Dev Utilities &rarr;</a>
+        <a href="https://nologin.tools/category/design" class="text-neutral-700 hover:text-green-700 hover:underline">Design Studios &rarr;</a>
+        <a href="https://nologin.tools/category/privacy" class="text-neutral-700 hover:text-green-700 hover:underline">Privacy &amp; Security &rarr;</a>
+        <a href="https://nologin.tools/lab" class="text-neutral-700 hover:text-green-700 hover:underline">CADES 2.0 Lab &rarr;</a>
+      </nav>
+    </div>
 
     <!-- Table of Contents -->
     {report.data.tableOfContents && tocHeadings.length > 0 && (
@@ -174,7 +198,7 @@ const breadcrumbLd = {
     <div class="mt-16 border-t-2 border-neutral-900 pt-8 flex items-center justify-between">
       <a href="/reports" class="btn-retro text-xs">&larr; All Reports</a>
       <a href="https://nologin.tools" class="text-sm text-neutral-500 hover:text-neutral-900 underline decoration-1 underline-offset-4 hover:decoration-2">
-        Explore verified tools on nologin.tools
+        Explore 580+ verified tools on nologin.tools
       </a>
     </div>
   </div>

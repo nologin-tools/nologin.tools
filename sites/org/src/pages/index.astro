@@ -14,7 +14,7 @@ const orgLd = {
   '@id': 'https://nologintools.org/#organization',
   name: 'NoLoginTools.org',
   url: 'https://nologintools.org',
-  description: 'An independent standards and research body dedicated to documenting, verifying, and advocating for the No-Login Web.',
+  description: 'An independent standards and research body dedicated to documenting, verifying, and advocating for the No-Login Web — governing 580+ verified zero-signup tools under NLW-STD-001.',
   foundingDate: '2025',
   email: 'contact@nologintools.org',
   contactPoint: {
@@ -33,7 +33,7 @@ const orgLd = {
     '@id': 'https://nologin.tools/#website',
     name: 'nologin.tools',
     url: 'https://nologin.tools',
-    description: 'A curated directory of privacy-friendly tools that work without login.',
+    description: 'A curated directory of 580+ privacy-friendly web tools that work instantly without login or signup.',
   },
   knowsAbout: ['privacy', 'no-login tools', 'web privacy', 'open source software', 'software verification standards', 'client-side computing'],
   hasPart: [
@@ -63,15 +63,15 @@ const websiteLd = {
 const faqs = [
   {
     q: 'What is NoLoginTools.org?',
-    a: 'NoLoginTools.org is an independent standards body and research initiative establishing empirical benchmarks for frictionless, zero-registration web software.',
+    a: 'NoLoginTools.org is an independent standards body and research organization governing the No-Login Web — certifying 580+ zero-signup web tools that work instantly without accounts or personal data collection.',
   },
   {
     q: 'What is the NLW-STD-001 standard?',
-    a: 'NLW-STD-001 is an open technical specification establishing criteria for privacy-preserving utilities, mandating client-side computation, zero credential trapping, and verifiable data sovereignty.',
+    a: 'NLW-STD-001 is an open technical specification establishing criteria for privacy-preserving utilities, mandating immediate zero-login access, client-side computation, zero credential trapping, and verifiable data sovereignty.',
   },
   {
     q: 'How does NoLoginTools.org monitor web applications?',
-    a: 'Our automated crawlers perform health, latency, and uptime evaluations every six hours across hundreds of cataloged utilities, publishing transparent empirical reliability reports.',
+    a: 'Our automated crawlers and CADES 2.0 lab evaluations perform health, latency, zero-egress privacy, and uptime audits every six hours across 580+ cataloged utilities, publishing transparent empirical reliability reports.',
   },
 ];
 
@@ -90,8 +90,8 @@ const faqLd = {
 ---
 
 <Layout
-  title="NoLoginTools.org — Independent Standards & Research for the No-Login Web"
-  description="An independent standards and research organization dedicated to documenting, verifying, and advocating for the No-Login Web."
+  title="NoLoginTools.org — 580+ Verified No-Login Tools & Web Standards"
+  description="Explore 580+ verified no-login web tools that work instantly without signup or accounts — audited under the open NLW-STD-001 privacy & client-side standard."
   modifiedTime={modifiedTime}
 >
   <script type="application/ld+json" set:html={JSON.stringify([orgLd, websiteLd, faqLd])} />
@@ -103,11 +103,30 @@ const faqLd = {
         NoLoginTools.org
       </h1>
       <p class="text-lg text-neutral-600 leading-relaxed max-w-2xl">
-        An independent standards body and open research organization dedicated to documenting, certifying, and advocating for the <strong class="text-neutral-900">No-Login Web</strong> &mdash; online utilities and services that respect digital autonomy without signup walls, mandatory accounts, or invasive telemetry.
+        An independent standards body and open research organization certifying <strong class="text-neutral-900">580+ verified no-login web tools</strong> across the <strong class="text-neutral-900">No-Login Web</strong> &mdash; browser utilities that work immediately without signup walls, mandatory accounts, or invasive telemetry.
       </p>
       <p class="text-sm text-neutral-500 mt-4 text-retro-mono font-bold uppercase tracking-wider">
         The web should work without walls.
       </p>
+
+      <div class="mt-6 pt-6 border-t-2 border-neutral-900">
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="https://nologin.tools/finder" class="btn-retro-primary text-xs sm:text-sm text-retro-mono">
+            Browse 580+ Verified No-Login Tools &rarr;
+          </a>
+          <a href="/standards" class="btn-retro text-xs sm:text-sm text-retro-mono">
+            NLW-STD-001 Standard
+          </a>
+        </div>
+        <nav aria-label="Top no-login tool categories" class="mt-4 flex flex-wrap items-center gap-2 text-xs text-retro-mono font-bold">
+          <span class="text-neutral-400 uppercase tracking-wider mr-1">Instant Hubs:</span>
+          <a href="https://nologin.tools/category/ai" class="px-2.5 py-1 bg-white border border-neutral-300 text-neutral-800 hover:border-neutral-900 hover:text-green-700 transition-colors">AI Tools &rarr;</a>
+          <a href="https://nologin.tools/category/development" class="px-2.5 py-1 bg-white border border-neutral-300 text-neutral-800 hover:border-neutral-900 hover:text-green-700 transition-colors">Developer &rarr;</a>
+          <a href="https://nologin.tools/category/design" class="px-2.5 py-1 bg-white border border-neutral-300 text-neutral-800 hover:border-neutral-900 hover:text-green-700 transition-colors">Design &amp; Image &rarr;</a>
+          <a href="https://nologin.tools/category/privacy" class="px-2.5 py-1 bg-white border border-neutral-300 text-neutral-800 hover:border-neutral-900 hover:text-green-700 transition-colors">Privacy &amp; Security &rarr;</a>
+          <a href="https://nologin.tools/lab" class="px-2.5 py-1 bg-white border border-neutral-300 text-neutral-800 hover:border-neutral-900 hover:text-green-700 transition-colors">CADES Lab &rarr;</a>
+        </nav>
+      </div>
     </section>
 
     <!-- Latest Report CTA -->
@@ -155,7 +174,7 @@ const faqLd = {
           </h3>
         </div>
         <p class="text-neutral-600 leading-relaxed mb-2">
-          The world's first verified no-login tool directory. <strong>410+ verified tools</strong> across 11 categories, monitored with automated health checks every 6 hours, accessible in English and Chinese.
+          The world's first verified no-login tool directory. <strong>580+ verified tools</strong> across 11 categories, monitored with automated health checks every 6 hours, accessible in English and Chinese.
         </p>
         <p class="text-sm text-neutral-500">
           Tracking data from <strong class="text-neutral-700">nologin.tools</strong> forms the primary data source for our industry reports and research.
