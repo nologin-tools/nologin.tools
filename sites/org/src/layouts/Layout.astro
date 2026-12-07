@@ -2,12 +2,14 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { normalizePathname } from '../lib/pathname.mjs';
 
 interface Props {
   title: string;
   description?: string;
   ogType?: 'website' | 'article';
   ogImage?: string;
+  noindex?: boolean;
   publishedTime?: string;
   modifiedTime?: string;
   isReport?: boolean;
@@ -19,6 +21,7 @@ const {
   description,
   ogType = 'website',
   ogImage = '/og-default.png',
+  noindex = false,
   publishedTime,
   modifiedTime,
   isReport = false,
@@ -29,7 +32,7 @@ const defaultDescription = 'An independent organization dedicated to documenting
 const desc = description || defaultDescription;
 
 const fullTitle = title.includes('NoLoginTools.org') ? title : `${title} | NoLoginTools.org`;
-const cleanPathname = Astro.url.pathname === '/' ? '/' : Astro.url.pathname.replace(/\/+$/, '');
+const cleanPathname = normalizePathname(Astro.url.pathname);
 const canonicalUrl = new URL(cleanPathname, 'https://nologintools.org').href;
 const ogImageUrl = new URL(ogImage, 'https://nologintools.org').href;
 ---
@@ -47,7 +50,10 @@ const ogImageUrl = new URL(ogImage, 'https://nologintools.org').href;
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
     <meta name="author" content="NoLoginTools.org" />
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta
+      name="robots"
+      content={noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'}
+    />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="alternate" type="application/rss+xml" title="NoLoginTools.org RSS Feed" href="https://nologin.tools/rss.xml" />
     {modifiedTime && <meta name="dateModified" content={modifiedTime} />}
