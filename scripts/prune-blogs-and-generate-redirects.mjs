@@ -121,6 +121,10 @@ export const DELISTED_TOOLS_CATEGORY_MAP = {
   'gridforart-com': 'design',
   'getaskai-com': 'ai',
   '2n9ht-com-text-checker': 'writing',
+  'fwd2-app': 'privacy',
+  'extract-express': 'media',
+  'kivtools-com': 'development',
+  'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
 };
 
 export const RENAMED_COMPARISONS_MAP = {

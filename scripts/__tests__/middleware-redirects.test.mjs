@@ -1,8 +1,9 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { registerHooks } from 'node:module';
 import { resolve, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   resolveCanonicalRedirect as resolveCanonicalRedirectUrl,
   resolveFinalTarget,
@@ -10,6 +11,76 @@ import {
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
+const SRC_URL_PREFIX = pathToFileURL(resolve(ROOT, 'src') + '/').href;
+
+registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (specifier === 'cloudflare:workers') {
+      return { url: 'data:text/javascript,export const env = {};', shortCircuit: true };
+    }
+    if (specifier === 'astro:middleware') {
+      return {
+        url: 'data:text/javascript,export const defineMiddleware = (fn) => fn;',
+        shortCircuit: true,
+      };
+    }
+    if (
+      context.parentURL?.startsWith(SRC_URL_PREFIX) &&
+      (specifier.startsWith('./') || specifier.startsWith('../')) &&
+      !/\.[a-z0-9]+$/i.test(specifier)
+    ) {
+      const candidateTs = new URL(`${specifier}.ts`, context.parentURL);
+      if (existsSync(fileURLToPath(candidateTs))) {
+        return nextResolve(candidateTs.href, context);
+      }
+      const candidateIndexTs = new URL(`${specifier}/index.ts`, context.parentURL);
+      if (existsSync(fileURLToPath(candidateIndexTs))) {
+        return nextResolve(candidateIndexTs.href, context);
+      }
+    }
+    if (
+      context.parentURL?.startsWith(SRC_URL_PREFIX) &&
+      specifier === './build-data.json' &&
+      !existsSync(resolve(ROOT, 'src/data/build-data.json'))
+    ) {
+      const fallback = JSON.stringify({
+        generatedAt: '2026-12-07T00:00:00.000Z',
+        tools: [
+          {
+            id: 1,
+            slug: 'excalidraw-com',
+            name: 'Excalidraw',
+            url: 'https://excalidraw.com',
+            coreTask: 'Whiteboard',
+            status: 'approved',
+            submittedAt: '2026-01-01T00:00:00.000Z',
+            approvedAt: '2026-01-01T00:00:00.000Z',
+            isFeatured: true,
+            tags: [{ tagKey: 'category', tagValue: 'Design' }],
+            healthChecks: [],
+            healthHistory: [],
+          },
+        ],
+      });
+      return {
+        url: `data:text/javascript,export default ${fallback};`,
+        shortCircuit: true,
+      };
+    }
+    return nextResolve(specifier, context);
+  },
+  load(url, context, nextLoad) {
+    if (url.startsWith(SRC_URL_PREFIX) && url.endsWith('.json')) {
+      const raw = readFileSync(fileURLToPath(url), 'utf-8');
+      return {
+        format: 'module',
+        source: `export default ${raw};`,
+        shortCircuit: true,
+      };
+    }
+    return nextLoad(url, context);
+  },
+});
 
 describe('Middleware SEO Redirects & Crawler Protection', () => {
   const ALLOWED_QUERY_PATHS = /^\/(?:api|admin|ssr|(?:zh\/)?(?:submit\/success|finder))(\/|$)/;
@@ -119,6 +190,24 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/badge/tool-only-delisted/', 'GET', customMap), '/zh/category/ai');
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/es/badge/legacy-alias/', 'GET', customMap), '/category/ai');
 
+    // Recently delisted approved tools resolve 1-hop across tool/badge and EN/ZH/retired locales
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/fwd2-app'), '/category/privacy');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/tool/fwd2-app/'), '/zh/category/privacy');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/fwd2-app'), '/category/privacy');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/badge/fwd2-app'), '/zh/category/privacy');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/extract-express'), '/category/media');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/zh/badge/extract-express/'), '/zh/category/media');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/kivtools-com'), '/category/development');
+    assert.equal(resolveCanonicalRedirect('https://nologin.tools/de/tool/kivtools-com/'), '/category/development');
+    assert.equal(
+      resolveCanonicalRedirect('https://nologin.tools/tool/printstencil-com-pumpkin-painting-stencils-name-stencil'),
+      '/category/design'
+    );
+    assert.equal(
+      resolveCanonicalRedirect('https://nologin.tools/zh/badge/printstencil-com-pumpkin-painting-stencils-name-stencil'),
+      '/zh/category/design'
+    );
+
     // Genuinely nonexistent slugs are not redirected by static rules
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/tool/nonexistent-xyz'), null);
     assert.equal(resolveCanonicalRedirect('https://nologin.tools/badge/nonexistent-xyz'), null);
@@ -164,7 +253,11 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
   });
 
   it('isolates HTML Cache-Control headers across pending SSR rewrites, unprefixed negotiation routes, POP Cache API, and /zh/* static routes', () => {
-    const middlewareContent = readFileSync(resolve(ROOT, 'src/middleware.ts'), 'utf-8');
+    const middlewareContent = [
+      readFileSync(resolve(ROOT, 'src/middleware.ts'), 'utf-8'),
+      readFileSync(resolve(ROOT, 'src/lib/edge-routing.ts'), 'utf-8'),
+      readFileSync(resolve(ROOT, 'src/entrypoint.ts'), 'utf-8'),
+    ].join('\n');
     assert.ok(
       middlewareContent.includes('withContentLanguage(ssrResponse, pathname, { noStore: true })'),
       'Pending/unapproved dynamic SSR rewrites must set { noStore: true } so live review status is never edge-cached'
@@ -191,5 +284,286 @@ describe('Middleware SEO Redirects & Crawler Protection', () => {
       middlewareContent.includes("headers.set('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400')"),
       'Locale-prefixed /zh/* static HTML routes can safely use s-maxage + stale-while-revalidate'
     );
+  });
+
+  it('runtime createExports in src/entrypoint.ts applies Content-Language, /zh s-maxage, bot Vary, human zh 302, caches.default HIT, and SSR dedup on prerendered & SSR routes', async () => {
+    const { createExports } = await import('../../src/entrypoint.ts');
+    const { onRequest } = await import('../../src/middleware.ts');
+
+    const store = new Map();
+    const mockCache = {
+      async match(req) {
+        const key = typeof req === 'string' ? req : req.url;
+        const hit = store.get(key);
+        return hit ? hit.clone() : undefined;
+      },
+      async put(req, res) {
+        const key = typeof req === 'string' ? req : req.url;
+        store.set(key, res.clone());
+      },
+    };
+
+    const previousCaches = globalThis.caches;
+    globalThis.caches = { default: mockCache };
+
+    try {
+      let assetsFetchCount = 0;
+      const staticHtmlPages = new Map([
+        ['/', '<!doctype html><html lang="en"><head><title>Home</title></head><body>Home</body></html>'],
+        ['/zh', '<!doctype html><html lang="zh"><head><title>首页</title></head><body>首页</body></html>'],
+        ['/category/ai', '<!doctype html><html lang="en"><head><title>AI</title></head><body>AI</body></html>'],
+        ['/tool/excalidraw-com', '<!doctype html><html lang="en"><head><title>Excalidraw</title></head><body>Excalidraw</body></html>'],
+      ]);
+
+      const mockEnv = {
+        DB: {},
+        ASSETS: {
+          async fetch(input) {
+            assetsFetchCount++;
+            const reqUrl = new URL(typeof input === 'string' ? input : input.url);
+            const normPath = reqUrl.pathname === '/' ? '/' : reqUrl.pathname.replace(/\/+$/, '');
+            const html = staticHtmlPages.get(normPath);
+            if (html) {
+              return new Response(html, {
+                status: 200,
+                headers: {
+                  'Content-Type': 'text/html; charset=utf-8',
+                  'Cache-Control': 'public, max-age=0, must-revalidate',
+                  Vary: 'Accept-Language',
+                },
+              });
+            }
+            return new Response('Not Found', { status: 404 });
+          },
+        },
+      };
+
+      const pendingPromises = [];
+      const mockCtx = {
+        waitUntil(p) {
+          pendingPromises.push(p);
+        },
+      };
+
+      const mockManifest = {
+        routes: [],
+        assets: new Set(),
+        base: '/',
+        trailingSlash: 'never',
+        buildFormat: 'directory',
+        adapterName: '@astrojs/cloudflare',
+        hrefRoot: 'file:///',
+        pageMap: new Map(),
+        serverIslandMap: new Map(),
+        serverIslandNameMap: new Map(),
+        key: Promise.resolve(null),
+        i18n: undefined,
+        middleware: undefined,
+        actions: undefined,
+        checkOrigin: false,
+        sessionConfig: undefined,
+      };
+
+      const worker = createExports(mockManifest).default;
+
+      // 1. Googlebot on prerendered /: Content-Language: en, Vary: Accept-Language, Cache MISS -> POP cache write
+      const botHomeMiss = await worker.fetch(
+        new Request('https://nologin.tools/', {
+          headers: {
+            'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+            'accept-language': 'zh-CN,zh;q=0.9',
+          },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      await Promise.all(pendingPromises.splice(0));
+      assert.equal(botHomeMiss.status, 200);
+      assert.equal(botHomeMiss.headers.get('content-language'), 'en');
+      assert.equal(botHomeMiss.headers.get('cache-control'), 'public, max-age=0, must-revalidate');
+      assert.equal(botHomeMiss.headers.get('vary'), 'Accept-Language');
+      assert.equal(botHomeMiss.headers.get('x-edge-cache'), 'MISS');
+      assert.equal(assetsFetchCount, 1);
+
+      // 2. Second Googlebot hit on /: served from caches.default (env.ASSETS NOT called again!)
+      const botHomeHit = await worker.fetch(
+        new Request('https://nologin.tools/', {
+          headers: { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(botHomeHit.status, 200);
+      assert.equal(botHomeHit.headers.get('content-language'), 'en');
+      assert.equal(botHomeHit.headers.get('vary'), 'Accept-Language');
+      assert.equal(botHomeHit.headers.get('x-edge-cache'), 'HIT');
+      assert.equal(assetsFetchCount, 1, 'Second hit must come from POP caches.default without hitting env.ASSETS');
+      assert.match(await botHomeHit.text(), /Home/);
+
+      // 3. English human hit on / also hits POP cache, receiving Vary: Accept-Language, Cookie
+      const enHumanHit = await worker.fetch(
+        new Request('https://nologin.tools/', {
+          headers: {
+            'user-agent': 'Mozilla/5.0 Chrome/125.0',
+            'accept-language': 'en-US,en;q=0.9',
+          },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(enHumanHit.status, 200);
+      assert.equal(enHumanHit.headers.get('content-language'), 'en');
+      assert.equal(enHumanHit.headers.get('vary'), 'Accept-Language, Cookie');
+      assert.equal(enHumanHit.headers.get('x-edge-cache'), 'HIT');
+      assert.equal(assetsFetchCount, 1);
+
+      // 4. Chinese human on / (even when / is cached in caches.default!) gets 302 -> /zh
+      const zhHumanRedirect = await worker.fetch(
+        new Request('https://nologin.tools/', {
+          headers: {
+            'user-agent': 'Mozilla/5.0 Chrome/125.0',
+            'accept-language': 'zh-CN,zh;q=0.9,en;q=0.8',
+          },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(zhHumanRedirect.status, 302);
+      assert.equal(zhHumanRedirect.headers.get('location'), '/zh');
+      assert.equal(zhHumanRedirect.headers.get('vary'), 'Accept-Language');
+
+      // Cookie: lang=zh redirects even when Accept-Language is English; Cookie: lang=en stays on /
+      const zhCookieRedirect = await worker.fetch(
+        new Request('https://nologin.tools/category/ai', {
+          headers: {
+            'user-agent': 'Mozilla/5.0 Chrome/125.0',
+            'accept-language': 'en-US',
+            cookie: 'lang=zh',
+          },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(zhCookieRedirect.status, 302);
+      assert.equal(zhCookieRedirect.headers.get('location'), '/zh/category/ai');
+
+      const enCookieOverride = await worker.fetch(
+        new Request('https://nologin.tools/', {
+          headers: {
+            'user-agent': 'Mozilla/5.0 Chrome/125.0',
+            'accept-language': 'zh-CN,zh;q=0.9',
+            cookie: 'lang=en',
+          },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(enCookieOverride.status, 200);
+
+      // 5. Prerendered /zh gets Content-Language: zh and s-maxage=3600, stale-while-revalidate=86400 + POP cache HIT
+      const zhMiss = await worker.fetch(
+        new Request('https://nologin.tools/zh', {
+          headers: { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      await Promise.all(pendingPromises.splice(0));
+      assert.equal(zhMiss.status, 200);
+      assert.equal(zhMiss.headers.get('content-language'), 'zh');
+      assert.equal(
+        zhMiss.headers.get('cache-control'),
+        'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400'
+      );
+      assert.equal(zhMiss.headers.get('x-edge-cache'), 'MISS');
+      assert.equal(assetsFetchCount, 2);
+
+      const zhHit = await worker.fetch(
+        new Request('https://nologin.tools/zh', {
+          headers: { 'user-agent': 'Mozilla/5.0 Chrome/125.0' },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(zhHit.status, 200);
+      assert.equal(zhHit.headers.get('content-language'), 'zh');
+      assert.equal(
+        zhHit.headers.get('cache-control'),
+        'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400'
+      );
+      assert.equal(zhHit.headers.get('x-edge-cache'), 'HIT');
+      assert.equal(assetsFetchCount, 2);
+
+      // 6. Approved /tool/excalidraw-com hits static asset + POP cache
+      const toolMiss = await worker.fetch(
+        new Request('https://nologin.tools/tool/excalidraw-com', {
+          headers: { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      await Promise.all(pendingPromises.splice(0));
+      assert.equal(toolMiss.status, 200);
+      assert.equal(toolMiss.headers.get('content-language'), 'en');
+      assert.equal(toolMiss.headers.get('vary'), 'Accept-Language');
+      assert.equal(toolMiss.headers.get('x-edge-cache'), 'MISS');
+
+      const toolHit = await worker.fetch(
+        new Request('https://nologin.tools/tool/excalidraw-com', {
+          headers: { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' },
+        }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(toolHit.headers.get('x-edge-cache'), 'HIT');
+
+      // 7. Unapproved ISR tool route dispatches to /ssr/zh/tool/... with { noStore: true }, never caches, and skips duplicate middleware logic
+      let middlewareInnerCalls = 0;
+      const ssrWorker = createExports(mockManifest, {
+        cache: mockCache,
+        handleImpl: async (_m, _app, req) => {
+          // Simulate Astro invoking src/middleware.ts on SSR route
+          return await onRequest(
+            {
+              request: req,
+              url: new URL(req.url),
+              locals: { runtime: { env: mockEnv, ctx: mockCtx } },
+              rewrite: async () => new Response('unexpected rewrite', { status: 500 }),
+            },
+            async () => {
+              middlewareInnerCalls++;
+              return new Response('<html><body>Pending Tool</body></html>', {
+                status: 200,
+                headers: { 'Content-Type': 'text/html; charset=utf-8' },
+              });
+            }
+          );
+        },
+      }).default;
+
+      const cacheSizeBeforePending = store.size;
+      const pendingZhResp = await ssrWorker.fetch(
+        new Request('https://nologin.tools/zh/tool/brand-new-pending-slug'),
+        mockEnv,
+        mockCtx
+      );
+      await Promise.all(pendingPromises.splice(0));
+      assert.equal(middlewareInnerCalls, 1);
+      assert.equal(pendingZhResp.status, 200);
+      assert.equal(pendingZhResp.headers.get('content-language'), 'zh');
+      assert.equal(pendingZhResp.headers.get('cache-control'), 'private, no-cache, no-store, must-revalidate');
+      assert.equal(store.size, cacheSizeBeforePending, 'Pending SSR response must never be written to caches.default');
+
+      // 8. CORS OPTIONS preflight on /api/
+      const corsOpt = await worker.fetch(
+        new Request('https://nologin.tools/api/v1/tools', { method: 'OPTIONS' }),
+        mockEnv,
+        mockCtx
+      );
+      assert.equal(corsOpt.status, 204);
+      assert.equal(corsOpt.headers.get('access-control-allow-origin'), '*');
+    } finally {
+      globalThis.caches = previousCaches;
+    }
   });
 });
