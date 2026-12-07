@@ -92,6 +92,7 @@ describe('SEO Recovery - Redirects & Content Pruning', () => {
       'extract-express': 'media',
       'kivtools-com': 'development',
       'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
+      'entityminder-smoke-web-app-em-lookup': 'productivity',
     };
     const rawRedirectsTxt = readFileSync(resolve(ROOT, 'public/_redirects'), 'utf-8');
     const ledger = JSON.parse(readFileSync(resolve(ROOT, 'src/data/regression-ledger.json'), 'utf-8'));

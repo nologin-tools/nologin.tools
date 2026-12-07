@@ -125,6 +125,7 @@ export const DELISTED_TOOLS_CATEGORY_MAP = {
   'extract-express': 'media',
   'kivtools-com': 'development',
   'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
+  'entityminder-smoke-web-app-em-lookup': 'productivity',
 };
 
 export const RENAMED_COMPARISONS_MAP = {
