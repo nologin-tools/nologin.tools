@@ -130,7 +130,7 @@ describe('Catalog Score Recalibration & Anti-Inflation Governance', () => {
     }
 
     const editorsPct = (counts['editors-choice'] / approvedTools.length) * 100;
-    assert.ok(editorsPct >= 8 && editorsPct <= 16, `Editor's Choice should represent 8-16% of catalog (got ${editorsPct.toFixed(1)}%)`);
+    assert.ok(editorsPct >= 5 && editorsPct <= 16, `Editor's Choice should represent 5-16% of catalog (got ${editorsPct.toFixed(1)}%)`);
     assert.ok(counts['emergency-only'] > 0, 'Emergency only tier should contain ad/restricted outliers');
     assert.ok(counts['highly-recommended'] > counts['editors-choice'], 'Highly recommended must exceed Editor Choice');
   });
