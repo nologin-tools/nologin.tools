@@ -36099,17 +36099,17 @@
   },
   "mdconvert-net-zh-markdown-to-word": {
     "en": {
-      "bestFor": "Writers, documentation authors, and technical teams converting Markdown notes into editable Word-compatible .doc files in the browser without creating accounts.",
+      "bestFor": "Converting Markdown documents with headings, lists, and tables into Word-compatible .doc files in the browser without signing in.",
       "pros": [
-        "Zero-login dual-pane workflow displaying Markdown source alongside a synchronized Word-style preview",
-        "Supports local .md file upload and one-click .doc download without registration or forced watermarks",
-        "Dark/light theme toggle and multi-mode converter navigation (PDF, HTML, Word)"
+        "Split-pane Markdown editor and live Word preview supporting both .md file uploads and direct typing",
+        "Instant .doc download with inline-styled HTML tables and zero login prompts or watermarks",
+        "Navigation bar provides sibling converters for Word, PDF, and HTML to Markdown"
       ],
       "cons": [
-        "Exports HTML-wrapped .doc files rather than native compressed OOXML (.docx)",
-        "Emits third-party analytics and session telemetry to Google Analytics, Microsoft Clarity, and Cloudflare RUM"
+        "Exports HTML-wrapped .doc files rather than native binary OOXML .docx archives",
+        "Sends third-party analytics and RUM telemetry to Google Analytics, Microsoft Clarity, and Cloudflare RUM"
       ],
-      "privacyVerdict": "Observed 4 outgoing telemetry/analytics payloads (POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum, POST i.clarity.ms/collect). Markdown parsing and HTML-based .doc generation ran in the browser with no document content uploaded to a conversion endpoint.",
+      "privacyVerdict": "No Markdown document content uploads were observed during file loading, editing, or .doc export, though 5 analytics and RUM beacons were captured (Google Analytics, Microsoft Clarity, and Cloudflare /cdn-cgi/rum).",
       "alternativeTo": [
         "Pandoc",
         "Typora",
@@ -36117,30 +36117,30 @@
         "Dillinger"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Re-evaluated mdconvert.net/zh/markdown-to-word. Uploaded sample.md fixture (renders headings, tables, blockquotes, and lists in DOM Word preview with 71ms max task), downloaded clean 6766 bytes HTML-wrapped .doc artifact (no promotional watermark), and verified dark theme toggle.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:37:16.955Z"
+      "benchmarkNotes": "Uploaded sample.md and typed a custom Markdown table into the textarea; live preview rendered cleanly and the 下载 .doc button exported an 844-byte Word-compatible HTML .doc artifact with zero watermarks (max task 144ms, CLS 0.09).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:39:30.087Z"
     },
     "zh": {
-      "bestFor": "需要将 Markdown 笔记免注册快速转换为 Word 可编辑 .doc 文档、并即时核对排版预览的写作者与技术团队。",
+      "bestFor": "无需登录即可在浏览器中将包含标题、列表与表格的 Markdown 文档快速转换为 Word 兼容 .doc 文件。",
       "pros": [
-        "免登录双栏工作区，左侧编辑或上传 Markdown，右侧实时渲染 Word 风格预览",
-        "支持本地 .md 文件上传与一键下载 .doc 文档，无注册墙或强制宣传水印",
-        "支持明暗主题切换，顶部集成 PDF、HTML、Word 互转工具栏"
+        "双栏 Markdown 编辑与实时 Word 预览，支持上传 .md 文件或直接粘贴编辑",
+        "点击下载 .doc 即可直接导出包含表格样式的文档，无登录拦截且无水印",
+        "顶部导航集成 Word/PDF/HTML 与 Markdown 互转工具，切换便捷"
       ],
       "cons": [
-        "导出格式为 HTML 封装的 .doc 文件，而非原生压缩 OOXML（.docx）格式",
-        "页面发送至 Google Analytics、Microsoft Clarity 及 Cloudflare RUM 的统计信标"
+        "导出的 .doc 实为 Word 可打开的 HTML 封装文档，而非原生 OOXML .docx 格式",
+        "页面加载了 Google Analytics、Microsoft Clarity 与 Cloudflare RUM 统计遥测请求"
       ],
-      "privacyVerdict": "实测捕获 4 次后台遥测/统计请求（POST www.google-analytics.com/g/collect、POST /cdn-cgi/rum、POST i.clarity.ms/collect）。Markdown 解析与 HTML 封装 .doc 生成在浏览器端完成，未观测到文档正文上传至远程转换接口。",
+      "privacyVerdict": "在上传示例文件、编辑正文与导出 .doc 期间未观察到文档正文外发，但捕获到 5 条统计与性能遥测请求（Google Analytics、Microsoft Clarity 与 Cloudflare /cdn-cgi/rum）。",
       "alternativeTo": [
         "Pandoc",
         "Typora",
@@ -36148,17 +36148,17 @@
         "Dillinger"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "复测 mdconvert.net/zh/markdown-to-word。上传 sample.md 测试固件并核对标题、表格、引用与列表的 Word 实时预览，点击下载获得 6,766 字节 HTML 封装 .doc 文件（无强制推广水印，检测器关键词匹配来自测试正文文本），并验证暗色主题切换。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-26T02:37:16.956Z"
+      "benchmarkNotes": "实测上传 sample.md 并在输入框写入自定义表格，右侧实时预览正常更新；点击“下载 .doc”产出 844 字节无水印 Word 兼容 HTML 文档（主线程峰值 144ms，CLS 0.09）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:39:30.087Z"
     },
     "ja": {
       "bestFor": "ライター、ドキュメント作成者、技術チームは、アカウントを作成したり外部サーバーにテキストをアップロードしたりせずに、Markdown ノートを編集可能な Word 互換ドキュメントに変換します。",
@@ -36175,12 +36175,12 @@
       "privacyVerdict": "ドキュメントの変換と HTML から Word への生成は、ブラウザーのメモリ内でローカルに実行されます。テスト中の外部ネットワーク アクティビティは、/cdn-cgi/rum? への POST リクエストが 1 件観察されたことに限定されていました。 (Cloudflareのパフォーマンス監視);ソース テキストまたはドキュメント ペイロードがデバイス外に送信されることはありませんでした。",
       "benchmarkNotes": "ファイルアップロード入力を介して、テーブルとブロッククォートを含む 87 行の Markdown ベンチマーク フィクスチャを使用して監査されました。同期された Word プレビューは、インターフェイスがフリーズすることなく 157 ミリ秒以内にレンダリングされました。 [Download .doc] ボタンをクリックして、Cloudflare RUM への 1 つの POST リクエストを観察しながら、6766 バイトの Word 互換ドキュメント BLOB の直接ダウンロードを確認しました。",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36189,7 +36189,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정을 만들거나 외부 서버에 텍스트를 업로드하지 않고도 Markdown 메모를 편집 가능한 Word 호환 문서로 변환하는 작성자, 문서 작성자 및 기술 팀",
@@ -36206,12 +36206,12 @@
       "privacyVerdict": "문서 변환 및 HTML-to-Word 생성은 브라우저 메모리 내에서 로컬로 실행됩니다. 테스트 중 외부 네트워크 활동은 /cdn-cgi/rum?에 대한 관찰된 POST 요청 1개로 제한되었습니다. (Cloudflare 성능 모니터링) 소스 텍스트나 문서 페이로드가 장치 외부로 전송되지 않았습니다.",
       "benchmarkNotes": "파일 업로드 입력을 통해 테이블과 인용문이 포함된 87줄 Markdown 벤치마크 픽스쳐를 사용하여 감사되었습니다. 인터페이스 정지 없이 157ms 이내에 렌더링된 동기화된 Word 미리 보기.下载 .doc 버튼을 클릭하여 6766바이트 Word 호환 문서 Blob의 직접 다운로드를 확인하는 동시에 Cloudflare RUM에 대한 1개의 POST 요청을 관찰했습니다.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36220,7 +36220,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Redactores, autores de documentación y equipos técnicos que convierten notas de Markdown en documentos editables compatibles con Word sin crear cuentas ni cargar texto en servidores externos.",
@@ -36237,12 +36237,12 @@
       "privacyVerdict": "La conversión de documentos y la generación de HTML a Word se ejecutan localmente dentro de la memoria del navegador. ¿La actividad de la red externa durante las pruebas se limitó a 1 solicitud POST observada en /cdn-cgi/rum? (Monitoreo del rendimiento de Cloudflare); No se transmitieron textos de origen ni cargas útiles de documentos fuera del dispositivo.",
       "benchmarkNotes": "Auditado utilizando un dispositivo de referencia Markdown de 87 líneas que contiene tablas y citas en bloque a través de la entrada de archivos. Vista previa sincronizada de Word renderizada en 157 ms sin congelar la interfaz. Se hizo clic en el botón 下载 .doc para verificar la descarga directa de un blob de documento compatible con Word de 6766 bytes, mientras se observaba 1 solicitud POST a Cloudflare RUM.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36251,7 +36251,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Rédacteurs, auteurs de documentation et équipes techniques convertissant les notes Markdown en documents modifiables compatibles Word sans créer de compte ni télécharger de texte sur des serveurs externes",
@@ -36268,12 +36268,12 @@
       "privacyVerdict": "La conversion de documents et la génération HTML vers Word s'exécutent localement dans la mémoire du navigateur. L'activité du réseau externe pendant les tests était limitée à 1 requête POST observée vers /cdn-cgi/rum? (Surveillance des performances Cloudflare) ; aucun texte source ou charge utile de document n'a été transmis hors appareil.",
       "benchmarkNotes": "Audité à l'aide d'un appareil de référence Markdown de 87 lignes contenant des tableaux et des citations via une entrée de téléchargement de fichier. Aperçu Word synchronisé rendu dans un délai de 157 ms sans gel de l'interface. J'ai cliqué sur le bouton 下载 .doc pour vérifier le téléchargement direct d'un blob de document compatible Word de 6 766 octets, tout en observant 1 requête POST vers Cloudflare RUM.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36282,7 +36282,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Autoren, Dokumentationsautoren und technische Teams wandeln Markdown-Notizen in bearbeitbare Word-kompatible Dokumente um, ohne Konten zu erstellen oder Text auf externe Server hochzuladen",
@@ -36299,12 +36299,12 @@
       "privacyVerdict": "Die Dokumentkonvertierung und die HTML-zu-Word-Generierung werden lokal im Browserspeicher ausgeführt. Die externe Netzwerkaktivität während des Tests war auf eine beobachtete POST-Anfrage an /cdn-cgi/rum beschränkt? (Cloudflare-Leistungsüberwachung); Es wurden keine Quelltext- oder Dokumentnutzlasten außerhalb des Geräts übertragen.",
       "benchmarkNotes": "Geprüft mit einem 87-Zeilen-Markdown-Benchmark-Gerät, das Tabellen und Blockzitate über die Datei-Upload-Eingabe enthält. Die synchronisierte Word-Vorschau wurde innerhalb von 157 ms gerendert, ohne dass die Benutzeroberfläche einfrierte. Klicken Sie auf die Schaltfläche „.doc“, um den direkten Download eines 6766 Byte großen Word-kompatiblen Dokument-Blobs zu überprüfen und gleichzeitig eine POST-Anfrage an Cloudflare RUM zu beobachten.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36313,7 +36313,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Escritores, autores de documentação e equipes técnicas convertendo notas Markdown em documentos editáveis ​​compatíveis com Word sem criar contas ou enviar texto para servidores externos",
@@ -36330,12 +36330,12 @@
       "privacyVerdict": "A conversão de documentos e a geração de HTML para Word são executadas localmente na memória do navegador. A atividade da rede externa durante o teste foi limitada a 1 solicitação POST observada para /cdn-cgi/rum? (Monitoramento de desempenho Cloudflare); zero texto de origem ou cargas úteis de documentos foram transmitidos para fora do dispositivo.",
       "benchmarkNotes": "Auditado usando um dispositivo de benchmark Markdown de 87 linhas contendo tabelas e blockquotes por meio de entrada de upload de arquivo. Visualização sincronizada do Word renderizada em 157 ms sem congelamento da interface. Clicou no botão 下载 .doc para verificar o download direto de um blob de documento compatível com Word de 6766 bytes, enquanto observa 1 solicitação POST para Cloudflare RUM.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
+        "overall": 72,
+        "frictionless": 18,
         "depth": 13,
         "exportFreedom": 15,
         "privacy": 13,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -36344,7 +36344,7 @@
         "CloudConvert Markdown to DOCX",
         "Dillinger"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "file-converter-free-com": {
@@ -40555,52 +40555,56 @@
   },
   "jottools-com": {
     "en": {
-      "bestFor": "Formatting, converting, calculating, and inspecting developer data across 150+ utilities locally in the browser.",
+      "bestFor": "Running quick client-side PDF, image, text, developer, and calculator conversions from a unified multi-tool catalog without signing up.",
       "pros": [
-        "Vast suite of 154 client-side developer, media, and math utilities running locally on device",
-        "Two-pane JSON formatter with interactive tree view, beautify/minify toggle, and example presets",
-        "Zero registration or email required; instant unwatermarked clipboard copy and file downloads"
+        "Unified 153-tool hub with instant keyboard search (Cmd+K) spanning PDF, image, text, developer, and engineering utilities",
+        "PNG to PDF workflow supports multi-image ordering and exports a clean 307 KB binary PDF passing magic-byte checks with zero watermarks",
+        "Zero layout shift (CLS 0.00) and responsive 60ms max main-thread task during file selection and conversion"
       ],
       "cons": [
-        "Loads Google Analytics (GA4) script on page load for visitor traffic tracking"
+        "Loads Google Analytics tracking beacons (2 POST requests to www.google-analytics.com/g/collect observed)",
+        "Displays an advertisement placeholder block below the tool workspace card"
       ],
-      "privacyVerdict": "Data transformations, formatting, and file processing execute in browser memory; observed 1 GA4 analytics pageview payload with zero user input egress.",
+      "privacyVerdict": "No uploaded PNG or PDF document payloads were observed leaving the browser during conversion and export, though 2 analytics beacons to www.google-analytics.com/g/collect were captured.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Formatted nested JSON in under 12ms with 0ms UI freeze, copying 108 characters of clean indented JSON to clipboard with zero syntax errors.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Navigated from the 153-tool hub into PNG to PDF, uploaded sample.png, clicked Process, and downloaded a valid 307,396-byte PDF via ↓ Download .pdf with zero watermarks (max task 60ms, CLS 0.00).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:44:03.014Z"
     },
     "zh": {
-      "bestFor": "需要在浏览器本地免登录完成 JSON 格式化、文本转换、哈希计算等 150+ 款高频开发与日常工具的场景。",
+      "bestFor": "无需注册即可在一个统一的网页工具集合中快速完成 PDF、图片、文本、开发与计算器等日常转换任务。",
       "pros": [
-        "内置 154 款纯前端开发者、音视频、PDF 及数学计算工具，完全在端侧设备执行",
-        "双栏 JSON 格式化器支持语法校验、层级折叠树视图与一键美化/压缩切换",
-        "免注册免登录，格式化结果一键无水印复制至剪贴板或另存为文件"
+        "聚合 153 款浏览器工具并配备 Cmd+K 快捷搜索，涵盖 PDF、图像、文本、开发与工程计算",
+        "PNG 转 PDF 支持多图排序，实测导出 307 KB 无水印原生 PDF 文件且通过魔数校验",
+        "文件选择与转换全程 0.00 布局偏移（CLS），主线程峰值仅 60ms"
       ],
       "cons": [
-        "页面加载时会引入 Google Analytics（GA4）脚本进行访问量统计"
+        "页面会发送 Google Analytics 统计遥测请求（实测捕获 2 条发往 www.google-analytics.com/g/collect）",
+        "工具操作区下方预留了广告占位区域"
       ],
-      "privacyVerdict": "所有数据转换与格式化逻辑均在浏览器本地内存完成；测试期间记录到 1 次 GA4 页面浏览请求，用户输入的 JSON 内容完全零外发。",
+      "privacyVerdict": "在上传 PNG 样本、点击处理及导出 PDF 期间未观察到文件内容外发，但捕获到 2 条发往 www.google-analytics.com/g/collect 的统计遥测请求。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 0ms 界面卡顿下于 12ms 内完成嵌套 JSON 数据的格式化校验，并顺利将 108 字符缩进数据无损写入剪贴板。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "从 153 款工具首页进入 PNG to PDF，上传 sample.png 并点击 Process，通过 ↓ Download .pdf 导出 307,396 字节无水印有效 PDF（主线程峰值 60ms，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:44:03.015Z"
     },
     "ja": {
       "bestFor": "150 以上のユーティリティにわたる開発者データをブラウザーでローカルにフォーマット、変換、計算、検査します。",
@@ -40615,16 +40619,16 @@
       "privacyVerdict": "データ変換、フォーマット、ファイル処理はブラウザのメモリ内で実行されます。ユーザー入力出力がゼロの 1 つの GA4 分析ページビュー ペイロードが観察されました。",
       "benchmarkNotes": "入れ子になった JSON を 12 ミリ秒未満でフォーマットし、UI フリーズは 0 ミリ秒で、きれいにインデントされた 108 文字の JSON を構文エラーなしでクリップボードにコピーしました。",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "브라우저에서 로컬로 150개 이상의 유틸리티에 걸쳐 개발자 데이터의 형식을 지정하고, 변환하고, 계산하고 검사합니다.",
@@ -40639,16 +40643,16 @@
       "privacyVerdict": "데이터 변환, 포맷, 파일 처리는 브라우저 메모리에서 실행됩니다. 사용자 입력 송신이 없는 1개의 GA4 분석 페이지 조회 페이로드가 관찰되었습니다.",
       "benchmarkNotes": "0ms UI 정지를 사용하여 12ms 이내에 중첩 JSON 형식을 지정하고 구문 오류 없이 깔끔하게 들여쓰기된 JSON 108자를 클립보드에 복사합니다.",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Formatear, convertir, calcular e inspeccionar datos de desarrolladores en más de 150 utilidades localmente en el navegador.",
@@ -40663,16 +40667,16 @@
       "privacyVerdict": "Las transformaciones de datos, el formateo y el procesamiento de archivos se ejecutan en la memoria del navegador; Se observó 1 carga útil de vista de página de análisis GA4 sin salida de entrada del usuario.",
       "benchmarkNotes": "JSON anidado formateado en menos de 12 ms con congelación de la interfaz de usuario de 0 ms, copiando 108 caracteres de JSON con sangría limpia al portapapeles sin errores de sintaxis.",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Formatez, convertissez, calculez et inspectez les données des développeurs dans plus de 150 utilitaires localement dans le navigateur.",
@@ -40687,16 +40691,16 @@
       "privacyVerdict": "Les transformations de données, le formatage et le traitement des fichiers s'exécutent dans la mémoire du navigateur ; observé 1 charge utile de visualisation de page d'analyse GA4 avec aucune sortie d'entrée utilisateur.",
       "benchmarkNotes": "JSON imbriqué formaté en moins de 12 ms avec un gel de l'interface utilisateur de 0 ms, copiant 108 caractères de JSON propre et indenté dans le presse-papiers sans erreur de syntaxe.",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Formatieren, Konvertieren, Berechnen und Überprüfen von Entwicklerdaten in über 150 Dienstprogrammen lokal im Browser.",
@@ -40711,16 +40715,16 @@
       "privacyVerdict": "Datentransformationen, Formatierungen und Dateiverarbeitung werden im Browserspeicher ausgeführt; beobachtete 1 GA4 Analytics-Seitenaufruf-Nutzlast ohne ausgehende Benutzereingaben.",
       "benchmarkNotes": "Formatierte verschachteltes JSON in weniger als 12 ms mit einem Einfrieren der Benutzeroberfläche nach 0 ms, wobei 108 Zeichen sauber eingerückten JSON ohne Syntaxfehler in die Zwischenablage kopiert wurden.",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Formatação, conversão, cálculo e inspeção de dados de desenvolvedores em mais de 150 utilitários localmente no navegador.",
@@ -40735,16 +40739,16 @@
       "privacyVerdict": "Transformações de dados, formatação e processamento de arquivos são executados na memória do navegador; observou 1 carga útil de visualização de página de análise do GA4 sem saída de entrada do usuário.",
       "benchmarkNotes": "JSON aninhado formatado em menos de 12 ms com congelamento da interface do usuário de 0 ms, copiando 108 caracteres de JSON recuado limpo para a área de transferência com zero erros de sintaxe.",
       "productScore": {
-        "overall": 83,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "exportFreedom": 18,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "salitronic-com-gerber-analyzer": {
@@ -74658,52 +74662,56 @@
   },
   "www-keyboardanalyzer-com": {
     "en": {
-      "bestFor": "Testing physical keyboard switch responsiveness, rollover, and keycode registration with real-time visual feedback.",
+      "bestFor": "Testing physical keyboard keys, key codes, mouse buttons, and regional IME character input in the browser without installing software.",
       "pros": [
-        "Comprehensive full-size, ANSI, and ISO keycap layout maps showing real-time keystroke registration",
-        "Generates detailed diagnostic reports listing observed and unobserved keys with direct clipboard export"
+        "Interactive 104-key layout supporting ANSI/ISO shapes, regional keycap labels, Windows/Mac toggles, and live key press history",
+        "Dedicated character-input textarea for verifying accented and IME text separately from hardware key-code capture",
+        "One-click Copy as text exports a structured 13-line diagnostic report directly to the clipboard with zero sign-up"
       ],
       "cons": [
-        "Loads Google Funding Choices and Google Analytics scripts on initial page load"
+        "Observed 18 analytics, consent, and RUM network beacons (Microsoft Clarity, Google Analytics, Google Funding Choices, Cloudflare RUM)",
+        "Initial page load showed moderate layout shift (CLS 0.14) and clipboard report appends the site URL footer"
       ],
-      "privacyVerdict": "Keystrokes are captured and analyzed locally within the browser; observed network traffic was restricted to Cloudflare RUM, Google Analytics, and Funding Choices consent scripts.",
+      "privacyVerdict": "No captured keystrokes or textarea input were observed in outgoing requests, though 18 telemetry, consent, and RUM payloads were sent to o.clarity.ms, www.google-analytics.com, fundingchoicesmessages.google.com, and /cdn-cgi/rum.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 79,
-        "frictionless": 19,
-        "depth": 15,
-        "exportFreedom": 18,
-        "privacy": 13,
-        "polish": 14
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Successfully captured 13 keypresses across letter and modifier keys; generated a 953-character diagnostic report via Copy as text button.",
-      "testedAt": "2026-10",
-      "contentUpdatedAt": "2026-10-29T03:44:09.654Z"
+      "benchmarkNotes": "Typed accented text into the Character input textarea, enabled Start keyboard capture, registered KeyK (incrementing observed key presses to 14/104), and exported a 956-character 13-line text report via Copy as text (max task 0ms, CLS 0.14).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:41:10.632Z"
     },
     "zh": {
-      "bestFor": "在线检测键盘按键响应、全键无冲状态与键码映射，并生成硬件检测报告。",
+      "bestFor": "无需安装软件即可在浏览器中检测实体按键键值、鼠标按键以及多语言输入法字符输入状态。",
       "pros": [
-        "支持全尺寸、ANSI 与 ISO 布局的实时按键高亮及按键间隔统计",
-        "可一键复制包含已触发与未触发键位列表的 953 字符本地硬件诊断报告"
+        "交互式 104 键布局支持 ANSI/ISO、区域键帽、Windows/Mac 标签切换及实时按键历史记录",
+        "提供独立的字符输入框，便于与硬件键值捕获分开测试重音字符和输入法输出",
+        "点击 Copy as text 可免登录一键复制 13 行结构化检测报告到剪贴板"
       ],
       "cons": [
-        "页面初次加载时会引入 Google Analytics 和 Google Funding Choices 统计与合规脚本"
+        "测试期间捕获到 18 条统计、合规与性能遥测请求（Microsoft Clarity、Google Analytics、Google Funding Choices 与 Cloudflare RUM）",
+        "首屏加载存在 0.14 布局偏移（CLS），且复制的文本报告末尾附带站点 URL"
       ],
-      "privacyVerdict": "按键捕获与报告生成全程在本地浏览器执行，无按键内容外传；网络流量仅包含 Cloudflare 与 Google 统计脚本。",
+      "privacyVerdict": "测试中未观察到按键记录或输入框文本被上传，但捕获到 18 条发往 o.clarity.ms、www.google-analytics.com、fundingchoicesmessages.google.com 与 /cdn-cgi/rum 的遥测与统计载荷。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 79,
-        "frictionless": 19,
-        "depth": 15,
-        "exportFreedom": 18,
-        "privacy": 13,
-        "polish": 14
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "测试了 13 个键位触发与组合修饰键，成功通过点击 Copy as text 导出 953 字符的纯文本检测报告。",
-      "testedAt": "2026-10",
-      "contentUpdatedAt": "2026-10-29T03:44:09.655Z"
+      "benchmarkNotes": "在 Character input 文本框输入带重音字符文本，启用 Start keyboard capture 并触发 KeyK 按键（累计检测数升至 14/104），点击 Copy as text 导出 956 字符 13 行纯文本报告（主线程峰值 0ms，CLS 0.14）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:41:10.633Z"
     }
   },
   "www-toolcabana-com-en": {
@@ -87983,6 +87991,384 @@
       "benchmarkNotes": "在 keychanger.app 的 #demo 试听台切换至 02 号曲目（Synthwave Vocal Pop Love Song），拖动半音滑杆至 -3，点击 Play 播放并切换 Original 与 Key Changer Engine 对比听感，7 个 Canvas 组件全程 0ms 主线程阻塞、CLS 0.00。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-07T03:44:17.155Z"
+    }
+  },
+  "technolobia-tools-pages-dev": {
+    "en": {
+      "bestFor": "Running Arabic-localized developer utilities such as Base64 encoding, QR code generation, hashing, and format conversions directly in the browser without signing in.",
+      "pros": [
+        "Broad suite of 60+ browser-based developer, crypto, converter, PDF, and image utilities built on IT-Tools with Arabic RTL localization and Cmd+K search",
+        "Verified Base64 encoder copies clean 40-character output to clipboard and QR generator exports a crisp 1024x1024 PNG (26 KB) with custom colors and error correction",
+        "Zero login gates, zero ads, and rock-solid layout stability (CLS 0.00 during tool workflows)"
+      ],
+      "cons": [
+        "Several tool cards mix English form labels and buttons inside the Arabic RTL layout",
+        "Sends privacy-friendly analytics and RUM telemetry to Umami (gateway.umami.is) and Cloudflare Insights (/cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "No user-entered strings or URLs were observed leaving the browser during Base64 encoding or QR code generation, though 6 analytics and RUM beacons were captured (gateway.umami.is/api/send and cloudflareinsights.com/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated from the Arabic catalog to /base64-string-converter (encoded a test string and verified clean 40-char clipboard copy) and /qrcode-generator (generated a QR for https://nologin.tools and downloaded a valid 1024x1024 26,035-byte PNG with zero watermarks; max task 103ms–180ms, CLS 0.00–0.02).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:47:56.640Z"
+    },
+    "zh": {
+      "bestFor": "无需登录即可在浏览器中使用阿拉伯语本地化的开发者工具箱，完成 Base64 编解码、二维码生成、哈希加密与格式转换等任务。",
+      "pros": [
+        "基于开源 IT-Tools 构建并做了阿拉伯语 RTL 本地化，涵盖 60 余款开发、加密、转换、PDF 与图像工具，支持 Cmd+K 快捷搜索",
+        "实测 Base64 编码器可干净复制 40 字符结果到剪贴板，二维码生成器支持自定义配色与容错率并导出 1024x1024（26 KB）无水印 PNG",
+        "全程无登录墙与商业广告，工具交互阶段布局偏移 CLS 保持 0.00"
+      ],
+      "cons": [
+        "部分子工具的表单标签与按钮文案在阿拉伯语 RTL 界面中仍混杂英文",
+        "会向 Umami（gateway.umami.is）与 Cloudflare Insights（/cdn-cgi/rum）发送统计与性能遥测请求"
+      ],
+      "privacyVerdict": "在 Base64 编码与二维码生成及导出期间未观察到用户输入文本或链接外发，但捕获到 6 条发往 gateway.umami.is/api/send 与 cloudflareinsights.com/cdn-cgi/rum 的统计与性能遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从首页依次进入 /base64-string-converter（完成文本编码并复制 40 字符干净 Base64 结果）与 /qrcode-generator（为 https://nologin.tools 生成并下载 1024x1024、26,035 字节无水印 PNG；主线程峰值 103ms–180ms，CLS 0.00–0.02）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T02:47:56.640Z"
+    }
+  },
+  "canlightcalculator-com": {
+    "en": {
+      "bestFor": "Planning recessed ceiling light layouts with 2D spacing dimensions, illuminance heatmaps, and exportable PNG plans or CSV coordinates without signing up.",
+      "pros": [
+        "Real-time 2D floorplan with toggleable illuminance heatmap, beam coverage rings, and exact wall-to-fixture spacing dimensions",
+        "Supports imperial/metric units, foot-candle/lux switching, workplane height, custom lumens, beam angle, wattage, and fixture presets",
+        "Exports high-resolution 1100x1896 PNG layout plans (431 KB, zero watermarks), CSV fixture coordinates, and printable sheets without login"
+      ],
+      "cons": [
+        "Observed 16 analytics and RUM tracking requests across /api/events, Microsoft Clarity, Google Analytics, and Cloudflare RUM",
+        "Limited to rectangular room footprints rather than L-shaped or multi-zone floorplans"
+      ],
+      "privacyVerdict": "Lighting calculations and PNG plan generation ran directly in the browser without uploading project files, though 16 telemetry and RUM requests were captured (/api/events, h.clarity.ms/collect, www.google-analytics.com/g/collect, and /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Set room dimensions to 16 ft x 20 ft, enabled Heatmap overlay and Show lux (updating output to 12 fixtures, 150.96 lux, 120 W on a 4x3 grid), and exported a clean 1100x1896 431,850-byte PNG plan with zero watermarks (max task 50ms, CLS 0.01).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:12:32.913Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可规划嵌入式筒灯布点方案，实时生成带照度热力图与墙距标注的 2D 平面图，并导出 PNG 图纸或 CSV 坐标。",
+      "pros": [
+        "实时渲染 2D 平面图，支持切换照度热力图、光束覆盖圆以及精确的灯具间距与离墙尺寸标注",
+        "支持英制/公制、英尺烛光/勒克斯切换，以及工作面高度、流明、光束角与功率等详细参数配置",
+        "免登录直接导出 1100x1896 高清无水印 PNG 布局图（431 KB）、CSV 坐标表与打印视图"
+      ],
+      "cons": [
+        "测试期间捕获到 16 条发往 /api/events、Microsoft Clarity、Google Analytics 与 Cloudflare RUM 的统计遥测请求",
+        "仅支持矩形房间平面规划，暂不支持 L 型或异形多区域房间"
+      ],
+      "privacyVerdict": "布灯计算与 PNG 图纸生成均在浏览器端完成且无项目文件上传，但捕获到 16 条发往 /api/events、h.clarity.ms/collect、www.google-analytics.com/g/collect 与 /cdn-cgi/rum 的统计与性能遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测将房间尺寸调整为 16×20 英尺并开启 Heatmap 与 Show lux（实时更新为 12 盏灯、4×3 阵列、150.96 lux、120 W），通过 PNG 按钮导出 1100x1896、431,850 字节无水印平面图（主线程峰值 50ms，CLS 0.01）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:12:32.914Z"
+    }
+  },
+  "plasticcard-nz-tools-card-artwork-checker": {
+    "en": {
+      "bestFor": "Preflighting CR80 plastic card print artwork for 300 DPI resolution, bleed coverage, safe margins, and chip/stripe keep-clear zones, plus generating layered PSD/SVG/PDF/PNG templates without signing in.",
+      "pros": [
+        "Real-time ISO 7810 ID-1 (85.60 x 53.98 mm) print preflight checking DPI, pixel bleed boundaries, and high-contrast edge details with toggleable chip, magnetic stripe, punch, embossing, and RFID/NFC guides",
+        "Parametric CR80 blank template generator exporting 300 DPI layered Photoshop PSD, editable vector SVG, layered PDF, and PNG guides matching selected card features",
+        "Exports a clean 1.05 MB PDF check report with zero watermarks or login gates and zero layout shift (CLS 0.00)"
+      ],
+      "cons": [
+        "Position, offset, and scale adjustments apply only to the preview and do not rewrite the original source artwork file",
+        "Sends a Google Analytics beacon (POST www.google-analytics.com/g/collect observed)"
+      ],
+      "privacyVerdict": "Artwork inspection and PDF check report generation ran locally in the browser with no image or report payloads uploaded; 1 Google Analytics request (POST www.google-analytics.com/g/collect) was observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Loaded the built-in front/back CR80 card example, shifted horizontal offset to 1.5 mm and vertical offset to -1.0 mm (triggering bleed-line and safe-margin warnings), clicked Fill bleed area (flipping bleed check to pass), and exported a clean 1,048,878-byte PDF check report (max task 153ms, CLS 0.00).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:20:32.546Z"
+    },
+    "zh": {
+      "bestFor": "无需登录即可在浏览器中完成 CR80 塑料卡片的印前检测（300 DPI、出血线、安全边距及芯片/磁条避让区），并生成分层 PSD/SVG/PDF/PNG 空白模板。",
+      "pros": [
+        "遵循 ISO 7810 ID-1（85.60 × 53.98 mm）标准实时检测分辨率、出血边界与边缘高对比细节，支持芯片、磁条、打孔、凸码与 RFID/NFC 避让区叠加显示",
+        "按所选卡片工艺参数直接生成 300 DPI 分层 PSD、可编辑 SVG、分层 PDF 与 PNG 参考模板",
+        "免登录导出 1.05 MB 无水印 PDF 检测报告，全程布局偏移 CLS 为 0.00"
+      ],
+      "cons": [
+        "偏移、缩放与旋转调整仅作用于预览检测，不会直接修改或导出修正后的原稿文件",
+        "页面会发送 Google Analytics 统计请求（实测捕获 1 条发往 www.google-analytics.com/g/collect）"
+      ],
+      "privacyVerdict": "稿件预检与 PDF 检测报告导出均在浏览器本地完成且无图片外发，仅观察到 1 条发往 www.google-analytics.com/g/collect 的统计遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测加载内置正反面卡片示例，将水平/垂直偏移调整为 1.5 mm 与 -1.0 mm 后实时触发出血与安全边告警，点击 Fill bleed area 后出血校验立即通过，并导出 1,048,878 字节无水印 PDF 报告（主线程峰值 153ms，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:20:32.546Z"
+    }
+  },
+  "bisforge-com": {
+    "en": {
+      "bestFor": "Planning WoW Classic Plus / Forever 51-point talent builds with Classic Era diff overlays and organizing dual-name reservation shortlists without signing in.",
+      "pros": [
+        "Interactive 9-class talent tree supporting 51-point builds, one-click preset loaders, and a Compare to Classic mode highlighting new (N), changed (C), and moved (M) nodes",
+        "Shareable URL encoding via Copy link (89-character clean link) and local dual-name shortlist builder with advisory format checks and one-click Copy all",
+        "Zero login gates, zero ads, responsive 60ms max main-thread task, and near-zero layout shift (CLS 0.00–0.01)"
+      ],
+      "cons": [
+        "No JSON or image file export for talent trees; relies on clipboard links and text copies",
+        "Minor header/breadcrumb text overlap on the Name Reservation sub-page and sends analytics beacons to Google Analytics and Umami"
+      ],
+      "privacyVerdict": "Talent builds and name shortlists stayed local in the browser without backend submission, though 4 analytics beacons were captured (www.google-analytics.com/g/collect and umami.sm33.com/api/send).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Loaded the Warrior Shield Slam Protection (8/12/31) preset, toggled Compare to Classic to inspect N/C/M diff markers, copied an 89-char share URL via Copy link, then added 'Thorn Ironclad' on /forever/name-reservation/ and copied 14 chars via Copy all (max task 60ms, CLS 0.01).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:35:34.438Z"
+    },
+    "zh": {
+      "bestFor": "无需登录即可规划《魔兽世界》Classic Plus / Forever 的 51 点天赋树加点、对比原版改动，并整理双名预留备选清单。",
+      "pros": [
+        "支持 9 职业交互式 51 点天赋树、一键载入预设构筑，以及 Compare to Classic 对比模式清晰标注新增（N）、改动（C）与移位（M）天赋节点",
+        "点击 Copy link 可复制 89 字符无水印分享链接，Name Reservation 子页支持本地保存 5 组双名清单并一键复制",
+        "无登录墙与广告干扰，主线程峰值 60ms，布局偏移 CLS 仅 0.00–0.01"
+      ],
+      "cons": [
+        "仅提供剪贴板链接与纯文本复制，不支持导出 JSON 配置或天赋图 PNG",
+        "Name Reservation 页面左上角面包屑与站点标志存在轻微重叠，且页面会发送 Google Analytics 与 Umami 遥测"
+      ],
+      "privacyVerdict": "天赋构筑与角色名清单均保存在浏览器本地且无数据上传，但捕获到 4 条发往 www.google-analytics.com/g/collect 与 umami.sm33.com/api/send 的统计遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测加载战士 Shield Slam Protection（8/12/31）预设并切换 Compare to Classic 检查 N/C/M 差异标记，点击 Copy link 复制 89 字符分享链接；在 /forever/name-reservation/ 添加 'Thorn Ironclad' 并通过 Copy all 复制 14 字符清单（主线程峰值 60ms，CLS 0.01）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:35:34.439Z"
+    }
+  },
+  "justgains-com-tools-tdee-calculator": {
+    "en": {
+      "bestFor": "Comparing five peer-reviewed BMR and TDEE formulas with optional body-fat lean-mass estimates and daily calorie/macro targets without signing up.",
+      "pros": [
+        "Supports five cited equations (Mifflin-St Jeor, Katch-McArdle, Harris-Benedict, Cunningham, Oxford) and dynamically unlocks lean-mass formulas when body fat % is entered",
+        "Outputs maintenance, fat-loss (comfortable vs. aggressive deficit), and muscle-gain calorie and protein/carb/fat breakdowns with 10 published research references",
+        "Clean, ad-free interface with instant live updates, 50ms max main-thread task, and 0.02 CLS"
+      ],
+      "cons": [
+        "No copy-summary button, shareable URL state, or CSV/PDF export for calculated macro targets",
+        "Sends a Cloudflare Web Analytics RUM beacon (POST /cdn-cgi/rum observed)"
+      ],
+      "privacyVerdict": "All biometric inputs (age, height, weight, body fat %) were computed locally in the browser with no user-data payloads transmitted; only 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 12,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Switched to Metric (cm, kg), entered age 28, weight 75 kg, and body fat 16% (unlocking Katch-McArdle 1996), and verified live calculation of 2,683 kcal/day TDEE (1,731 kcal BMR x 1.55) with 2,146 kcal/day cut and 2,951 kcal/day bulk macro plans (max task 50ms, CLS 0.02).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:40:06.694Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可对比 5 种同行评审的 BMR/TDEE 代谢公式，支持填报体脂率解锁瘦体重算法并获取每日热量与三大营养素目标。",
+      "pros": [
+        "内置 5 种权威公式（Mifflin-St Jeor、Katch-McArdle、Harris-Benedict、Cunningham、Oxford），填写体脂率后自动解锁瘦体重算法并切换推荐项",
+        "同步给出维持、减脂（温和/激进热量缺口切换）与增肌三档热量及蛋白质/碳水/脂肪克数配比，并附 10 篇参考文献来源",
+        "界面清爽无广告，参数调整实时刷新，主线程峰值 50ms，布局偏移 CLS 仅 0.02"
+      ],
+      "cons": [
+        "未提供一键复制结果、分享参数链接或导出 CSV/PDF 报告功能",
+        "页面会发送 Cloudflare RUM 性能遥测请求（实测捕获 1 条 POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "年龄、身高、体重与体脂率等身体数据均在浏览器本地计算且无个人数据外发，仅捕获到 1 条 Cloudflare 性能遥测请求（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 12,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测切换公制单位并输入 28 岁、75 kg 与 16% 体脂率（自动解锁 Katch-McArdle 1996 公式），实时算出 2,683 kcal/天 TDEE（BMR 1,731 × 1.55）以及 2,146 kcal 减脂与 2,951 kcal 增肌宏量配比（主线程峰值 50ms，CLS 0.02）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:40:06.695Z"
+    }
+  },
+  "gridpad-cc": {
+    "en": {
+      "bestFor": "Generating true-to-scale printable graph, dot, isometric, hex, polar, semi-log, ruled, Cornell, and music staff paper as vector PDF, SVG, or 300 dpi PNG without signing up.",
+      "pros": [
+        "Covers 13 precision paper layouts across 7 geometric grids, 4 writing templates, and 2 music staves with a live cm/inch physical ruler preview",
+        "Granular print controls for A4/A5/A3/Letter/Legal/Tabloid sizes, mm or inch spacing, binder margins, line weight/opacity/color, multi-page packs (1–10), and a 100 mm print calibration bar",
+        "Exports compact true-size vector PDFs (1.7 KB for a 2-page A4 isometric sheet, zero watermarks), vector SVG, 300 dpi PNG, direct print, and exact-sheet permalinks with 0ms UI freeze"
+      ],
+      "cons": [
+        "Does not support arbitrary custom sheet widths/heights outside the six preset ISO and US paper sizes",
+        "Sends a Cloudflare Web Analytics RUM beacon (POST /cdn-cgi/rum observed)"
+      ],
+      "privacyVerdict": "Sheet layout geometry and vector PDF generation executed entirely in the browser with zero user settings or files uploaded; only 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 89,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 20,
+        "privacy": 17,
+        "polish": 15
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Switched to Isometric layout in A4 Landscape, set spacing to 8 mm and page count to 2 (40 columns of 60-degree triangles across 277x190 mm drawing area), and exported iso-paper-a4-landscape-8mm.pdf (1,672 bytes, valid PDF, zero watermarks; max task 0ms, CLS 0.02).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:44:58.484Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可按真实物理比例定制方格、点阵、等距、六边形、极坐标、半对数、康奈尔笔记与五线谱纸张，并导出矢量 PDF、SVG 或 300 dpi PNG。",
+      "pros": [
+        "涵盖 13 种纸张版式（7 种几何网格、4 种书写纸与 2 种乐谱纸），配备真实物理刻度标尺实时预览",
+        "支持 A4/A5/A3/Letter/Legal/Tabloid 纸型、毫米/英寸间距、装订留白、线宽/透明度/颜色调节、1–10 页批量生成及 100 mm 打印缩放校验条",
+        "免登录直接导出轻量矢量 PDF（2 页 A4 等距网格仅 1.7 KB 且无水印）、矢量 SVG、300 dpi PNG 与参数直达链接，全程 0ms 主线程卡顿"
+      ],
+      "cons": [
+        "纸张尺寸限于 6 种标准 ISO/美标规格，暂不支持输入任意自定义纸张宽高",
+        "页面会发送 Cloudflare RUM 性能遥测请求（实测捕获 1 条 POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "网格绘制与矢量 PDF 导出均在浏览器本地完成且无参数或文件上传，仅捕获到 1 条 Cloudflare 性能遥测请求（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 89,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 20,
+        "privacy": 17,
+        "polish": 15
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测切换 Isometric 等距网格与 A4 横向，将间距设为 8 mm、页数设为 2（生成 277×190 mm 绘图区 40 列 60° 三角网格），导出 iso-paper-a4-landscape-8mm.pdf（1,672 字节有效无水印 PDF；主线程峰值 0ms，CLS 0.02）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:44:58.485Z"
+    }
+  },
+  "txtloom-net": {
+    "en": {
+      "bestFor": "Transcribing audio/video locally in the browser, editing speaker-labeled transcripts and timed captions with reading-speed checks, and converting subtitle formats without signing in.",
+      "pros": [
+        "Combined browser transcription (MP3/WAV/MP4/MOV/WEBM up to 100 MB & 15 min) and full transcript/caption editor with speaker tags, Find & replace, Split/Join cues, and Undo",
+        "Captions view enforces 42-character line-length and reading-speed (CPS) diagnostics with live preview badges and per-cue start/end timing controls",
+        "Exports clean 898-byte auto-wrapped .srt files, WebVTT (.vtt), plain .txt, speaker-bolded .docx, YouTube chapters, and 608-char clipboard text with zero watermarks, plus sibling subtitle format converters and timing shifter"
+      ],
+      "cons": [
+        "Browser transcription is capped at 100 MB and 15 minutes per recording",
+        "Sends usage and performance telemetry to ops.nivloro.net/api/usage/collect and Cloudflare RUM (/cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "Transcript edits, caption timing checks, clipboard copy, and .srt generation executed locally in the browser with no transcript text uploaded; 2 analytics/RUM requests were captured (POST ops.nivloro.net/api/usage/collect and POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 20,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Opened the built-in transcript workspace, edited line 1, switched to Captions view (verifying 24/42 char width and 22/s reading-speed warning on cue 3), copied 608 chars cleanly via Copy text, and exported an 898-byte auto-wrapped .srt file with zero watermarks (max task 0ms, CLS 0.08).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:55:19.232Z"
+    },
+    "zh": {
+      "bestFor": "无需登录即可在浏览器本地完成音视频转写、说话人字幕校对与阅读速度（CPS）检测，并导出多格式字幕或转换/校准时间轴。",
+      "pros": [
+        "集成浏览器本地音视频转写（支持 MP3/WAV/MP4/MOV/WEBM，单文件最高 100 MB / 15 分钟）与完整字幕编辑器，支持说话人标注、查找替换、拆分/合并行与撤销",
+        "Captions 视图实时监测单行 42 字符上限与每秒字符阅读速度，自动标出过快字幕行并提供单句起止时间微调",
+        "免登录无水印导出自动断行的 898 字节 .srt、.vtt、.txt、说话人加粗 .docx 与 YouTube 章节，附带多格式字幕互转与时间轴偏移校准工具"
+      ],
+      "cons": [
+        "浏览器本地音视频转写限制单文件不超过 100 MB 及 15 分钟",
+        "页面会发送使用统计与性能遥测请求（实测捕获 POST ops.nivloro.net/api/usage/collect 与 /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "字幕文本编辑、阅读速度校验、剪贴板复制与 .srt 文件导出均在浏览器本地完成且无文本内容上传，仅捕获到 2 条遥测请求（POST ops.nivloro.net/api/usage/collect 与 POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 20,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测打开示例工作区并修改第 1 句文本，切换至 Captions 视图验证 24/42 字符宽度与第 3 句 22 字/秒过快提示，通过 Copy text 复制 608 字符纯文本并导出 898 字节自动换行无水印 .srt 文件（主线程峰值 0ms，CLS 0.08）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-08T03:55:19.232Z"
     }
   }
 }
