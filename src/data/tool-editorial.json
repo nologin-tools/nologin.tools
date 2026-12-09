@@ -3967,17 +3967,17 @@
   },
   "privacytests-org": {
     "en": {
-      "bestFor": "Auditing and comparing empirical privacy protections, tracking resistance, and fingerprinting isolation across web browsers.",
+      "bestFor": "Auditing and comparing empirical privacy protections, state partitioning, and tracking resistance across desktop and mobile web browsers.",
       "pros": [
-        "Rigorous open-source empirical testing suite auditing 12+ browsers across desktop, mobile, and private modes",
-        "Detailed breakdown of state partitioning, navigation tracking, fingerprinting resistance, and HTTPS enforcement",
-        "Zero outgoing network payloads, zero trackers, and zero commercial advertising"
+        "Open-source empirical benchmark suite auditing 12+ desktop browsers, private modes, iOS, Android, and nightly builds (Issue No. 106)",
+        "Direct raw JSON dataset access per platform tab with reproducible test code and pass/fail payloads",
+        "Clean matrix rendering with 0ms UI freeze and zero observed tracking beacons or ads"
       ],
       "cons": [
-        "Dense matrix table requires technical familiarity with web privacy mechanisms to interpret nuances",
-        "No interactive custom comparison builder on the web interface"
+        "Dense comparison table requires familiarity with web privacy APIs to interpret individual rows",
+        "No custom side-by-side browser filter or interactive search input on the landing view"
       ],
-      "privacyVerdict": "Flawless zero-egress architecture; zero network requests or analytics payloads were observed across all interaction turns.",
+      "privacyVerdict": "Zero outgoing payload-bearing network requests or third-party tracking beacons were observed while navigating desktop, private-mode, and iOS tabs and opening the raw JSON dataset.",
       "alternativeTo": [
         "Cover Your Tracks (EFF)",
         "Browserleaks",
@@ -3992,22 +3992,22 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Inspected empirical matrix spanning 12 browsers across desktop, private modes, and iOS tabs. Tested raw JSON dataset export link with zero outgoing network telemetry payloads.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:49:49.305Z"
+      "benchmarkNotes": "Re-verified Issue No. 106 (updated 2026-11-09) across Desktop, Desktop private modes (182 DOM rows), and iOS browsers tabs with 0ms max long-task freeze and CLS 0.02; opened raw ios.json dataset directly with 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:34:03.364Z"
     },
     "zh": {
-      "bestFor": "评估与对比不同主流浏览器的隐私防护能力、反追踪特性以及指纹隔离效果。",
+      "bestFor": "对比和审计桌面与移动端主流浏览器的实测隐私保护能力、状态隔离与防追踪表现。",
       "pros": [
-        "严谨的开源实测基准测试套件，涵盖桌面端、移动端与隐私模式下 12 款以上浏览器的隐私隔离表现",
-        "详尽拆解状态分区、导航追踪保护、指纹识别防御与 HTTPS 强制策略",
-        "测试全流程零外发网络载荷、无第三方追踪器、无商业广告侵扰"
+        "开源实测基准矩阵覆盖 12 款以上桌面浏览器、隐私模式、iOS、Android 与 Nightly 版本（第 106 期）",
+        "每个平台标签页均提供原始 JSON 数据集直连，包含可复现测试代码与逐项结果",
+        "矩阵页面渲染稳定，主线程 0ms 阻塞且未观察到第三方追踪器或商业广告"
       ],
       "cons": [
-        "多维度矩阵表格技术信息密集，需要具备一定的 Web 隐私技术常识才能准确解读细节",
-        "网页端未提供可视化的自定义浏览器比对构建器"
+        "测试项矩阵信息密度高，解读具体隔离机制需要一定的 Web 隐私背景知识",
+        "页面未提供自定义浏览器勾选对比或关键词筛选输入框"
       ],
-      "privacyVerdict": "实测表现出完善的零外发架构；在全部交互过程中未记录到任何外发网络请求或统计分析载荷。",
+      "privacyVerdict": "在切换桌面、隐私模式、iOS 对比标签页及打开原始 JSON 数据集的测试流程中，未观察到任何携带载荷的外发请求或第三方追踪信标。",
       "alternativeTo": [
         "Cover Your Tracks (EFF)",
         "Browserleaks",
@@ -4022,9 +4022,9 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "深入检查了涵盖 12 款浏览器的桌面端、隐私模式与 iOS 标签页实测数据，测试了原始 JSON 数据集链接，全程零遥测数据外发。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:49:49.306Z"
+      "benchmarkNotes": "复测第 106 期（2026-11-09 更新）桌面端、桌面隐私模式（182 行 DOM 表格）与 iOS 浏览器对比视图，主线程最大阻塞 0ms、CLS 0.02；直接打开 ios.json 原始数据集且外发载荷为 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:34:03.364Z"
     },
     "ja": {
       "bestFor": "経験に基づくプライバシー保護、追跡耐性、および Web ブラウザー間でのフィンガープリント分離を監査および比較します。",
@@ -4053,7 +4053,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "경험적 개인 정보 보호, 추적 저항, 웹 브라우저 전반의 지문 격리를 감사 및 비교합니다.",
@@ -4082,7 +4082,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Auditar y comparar protecciones de privacidad empíricas, resistencia al seguimiento y aislamiento de huellas dactilares en todos los navegadores web.",
@@ -4111,7 +4111,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Auditer et comparer les protections empiriques de la confidentialité, la résistance au suivi et l’isolation des empreintes digitales sur les navigateurs Web.",
@@ -4140,7 +4140,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Prüfung und Vergleich empirischer Datenschutzmaßnahmen, Tracking-Resistenz und Fingerabdruck-Isolation in allen Webbrowsern.",
@@ -4169,7 +4169,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Auditar e comparar proteções de privacidade empíricas, resistência ao rastreamento e isolamento de impressões digitais em navegadores da web.",
@@ -4198,7 +4198,7 @@
         "Browserleaks",
         "Commercial VPN marketing tests"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "crontab-guru": {
@@ -65855,17 +65855,17 @@
   },
   "compressto100kb-com": {
     "en": {
-      "bestFor": "Job applicants, visa candidates, students, and web developers who need to shrink photos under strict byte limits (such as 100KB, 50KB, or 20KB) directly in the browser without uploading private identification photos to cloud servers.",
+      "bestFor": "Shrinking JPEG photos under strict byte targets (20 KB, 50 KB, 100 KB, 200 KB, or custom KB) in the browser without account signup.",
       "pros": [
-        "Zero registration required with instant drag-and-drop batch queue supporting JPEG, PNG, WebP, and HEIC files",
-        "Iterative byte-exact constraint optimization targeting actual encoded size rather than rough compression percentage guesses",
-        "Comprehensive privacy controls that automatically strip sensitive EXIF camera metadata on the local device",
-        "Clean export pipeline generating a verified 99,204-byte ZIP archive meeting the exact sub-100KB requirement without watermarks"
+        "Iterative target-byte compressor hit 99,985 bytes on a 198.63 KB 1200x900 JPEG while preserving full pixel dimensions",
+        "Instant file queue with preset KB buttons, custom KB limit input, EXIF stripping, and batch ZIP or single-file download without login",
+        "Downloaded 99,985-byte JPEG artifact passed magic-byte inspection with zero watermarks or export gates"
       ],
       "cons": [
-        "Large multi-megapixel images require several iterative canvas encoding passes which consume local CPU cycles"
+        "Sends third-party analytics payloads to POST in.pvuv.ai/in during page interaction",
+        "Rejected a synthetic 332.57 KB PNG fixture with an 'Unsupported or damaged image' error instead of compressing it"
       ],
-      "privacyVerdict": "Observed 3 internal form lifecycle GET triggers to origin (compressto100kb.com) with zero third-party telemetry or cloud uploads. Image scaling, iterative compression, and EXIF scrubbing execute entirely within local browser memory.",
+      "privacyVerdict": "No image-upload API payload was observed during compression or download, though 8 outgoing payloads including third-party analytics beacons to POST in.pvuv.ai/in and same-origin GET requests to compressto100kb.com/ were captured during the tested session.",
       "alternativeTo": [
         "TinyPNG",
         "ILoveIMG Compress",
@@ -65873,29 +65873,30 @@
         "Optimizilla"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. Navigated to compressto100kb.com and uploaded an authentic 402.97 KB sample_large.jpg fixture. Clicked 'Compress images' with the 100 KB limit preset. The client-side iterative engine adjusted dimensions and encoding quality to produce a 99.85 KB output. Tested export trigger 'Download all (ZIP)', verifying a clean 99,204-byte archive artifact with zero watermarks or authentication gates.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Uploaded a 198,634-byte 1200x900 JPEG via #tool-100-files, selected the 100 KB preset, and clicked Compress images; output hit 99,985 bytes (1200x900 JPEG) and Download produced a clean magic-byte-verified artifact with 91ms max long task and CLS 0.06. A 332.57 KB PNG fixture failed decoding with an unsupported-image message.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:38:53.300Z"
     },
     "zh": {
-      "bestFor": "需要将证件照、报名表附件或网页配图压缩至 100KB、50KB 或 20KB 严格字节上限内，同时防止个人照片外传至第三方服务器的求职者、签证申请人与前端开发者。",
+      "bestFor": "免登录在浏览器内将 JPEG 照片按精确体积上限（20/50/100/200 KB 或自定义 KB）压缩以满足表单与证件上传限制。",
       "pros": [
-        "完全免注册免登录，拖拽即可即时批量导入 JPEG、PNG、WebP 及 HEIC 图像",
-        "基于真实编码体积的二分法迭代压缩算法，避免按粗糙百分比猜测导致的超限或过度失真",
-        "内置本地隐私安全保护机制，自动在浏览器端抹除照片中记录的 EXIF 拍摄参数与地理位置",
-        "导出能力优秀，直接生成符合上限的 99,204 字节干净 ZIP 压缩包，无任何水印或引流限制"
+        "迭代目标体积压缩可将 198.63 KB 的 1200×900 JPEG 精准压至 99,985 字节并保持原始分辨率",
+        "免注册直接进入队列，提供常用 KB 预设、自定义体积上限、去除 EXIF 及单张/批量 ZIP 下载",
+        "下载的 99,985 字节 JPEG 产物通过魔数校验，无水印且无登录拦截"
       ],
       "cons": [
-        "处理超大高分辨率照片时多轮 Canvas 重采样与编码会消耗较多本地浏览器 CPU 算力"
+        "页面交互期间会向第三方统计端点 POST in.pvuv.ai/in 发送分析载荷",
+        "测试中上传 332.57 KB 合成 PNG 样本时报错“Unsupported or damaged image”未能完成压缩"
       ],
-      "privacyVerdict": "实测捕获 3 次同源表单生命周期事件（compressto100kb.com），全流程无任何第三方追踪或图片上传行为。图片缩放、多轮迭代质量调整与 EXIF 抹除完全在本地浏览器内存中完成。",
+      "privacyVerdict": "本次压缩与下载流程中未观察到图片文件上传至远程接口，但捕获到 8 条外发载荷，包含向第三方分析端点 POST in.pvuv.ai/in 发送的统计信标及对 compressto100kb.com/ 的同源请求。",
       "alternativeTo": [
         "TinyPNG 在线压缩",
         "ILoveIMG 图像压缩",
@@ -65903,16 +65904,17 @@
         "Optimizilla 在线压缩"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 ego-browser Chromium 环境完成 CADES 2.0 Route A 实机评测。访问 compressto100kb.com 并上传 402.97 KB sample_large.jpg 真实测试固件。保持 100 KB 目标预设并点击'Compress images'，本地算法自动优化分辨率与质量参数，压缩输出为 99.85 KB。点击'Download all (ZIP)'成功下载 99,204 字节标准压缩包，经检验无任何水印与诱导门槛。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "通过 #tool-100-files 上传 198,634 字节 1200×900 JPEG 并选择 100 KB 预设执行压缩，产出 99,985 字节 1200×900 JPEG，点击 Download 导出的产物魔数正常、无水印，主线程最大阻塞 91ms、CLS 0.06；另测 332.57 KB 合成 PNG 样本触发不受支持提示。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:38:53.300Z"
     },
     "ja": {
       "bestFor": "個人の証明写真をクラウド サーバーにアップロードせずに、ブラウザで直接、厳しいバイト制限 (100KB、50KB、20KB など) の下で写真を縮小する必要がある求職者、ビザ申請者、学生、Web 開発者。",
@@ -65928,11 +65930,11 @@
       "privacyVerdict": "サードパーティのテレメトリまたはクラウド アップロードがゼロで、オリジン (compressto100kb.com) への 3 つの内部フォーム ライフサイクル GET トリガーが観察されました。画像のスケーリング、反復圧縮、および EXIF スクラブは完全にローカル ブラウザー メモリ内で実行されます。",
       "benchmarkNotes": "CADES 2.0 ルート A ドッグフーディングは ego ブラウザ Chromium で検証されました。 compressto100kb.comに移動し、本物の402.97 KBのsample_large.jpgフィクスチャをアップロードしました。 100 KB の制限をプリセットして「画像を圧縮」をクリックしました。クライアント側の反復エンジンは、99.85 KB の出力を生成するためにサイズとエンコード品質を調整しました。エクスポート トリガー「すべてダウンロード (ZIP)」をテストし、ウォーターマークや認証ゲートのないクリーンな 99,204 バイトのアーカイブ アーティファクトを検証しました。",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -65942,7 +65944,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "개인 식별 사진을 클라우드 서버에 업로드하지 않고 브라우저에서 직접 엄격한 바이트 제한(예: 100KB, 50KB 또는 20KB)으로 사진을 축소해야 하는 취업 지원자, 비자 후보자, 학생 및 웹 개발자.",
@@ -65958,11 +65960,11 @@
       "privacyVerdict": "타사 원격 측정 또는 클라우드 업로드 없이 오리진(compressto100kb.com)에 대한 3개의 내부 양식 수명 주기 GET 트리거를 관찰했습니다. 이미지 크기 조정, 반복 압축 및 EXIF ​​스크러빙은 모두 로컬 브라우저 메모리 내에서 실행됩니다.",
       "benchmarkNotes": "CADES 2.0 Route A는 자아 브라우저 Chromium에서 검증되었습니다. compressto100kb.com으로 이동하여 실제 402.97KB 샘플_large.jpg 고정물을 업로드했습니다. 100KB 제한이 사전 설정된 '이미지 압축'을 클릭했습니다. 클라이언트 측 반복 엔진은 크기와 인코딩 품질을 조정하여 99.85KB 출력을 생성했습니다. 테스트된 내보내기 트리거 '모두 다운로드(ZIP)'는 워터마크 또는 인증 게이트가 없는 깨끗한 99,204바이트 아카이브 아티팩트를 확인합니다.",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -65972,7 +65974,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Solicitantes de empleo, candidatos a visas, estudiantes y desarrolladores web que necesitan reducir fotografías bajo límites estrictos de bytes (como 100 KB, 50 KB o 20 KB) directamente en el navegador sin cargar fotografías de identificación privadas en servidores en la nube.",
@@ -65988,11 +65990,11 @@
       "privacyVerdict": "Se observaron 3 activadores GET del ciclo de vida del formulario interno al origen (compressto100kb.com) sin telemetría de terceros ni cargas en la nube. El escalado de imágenes, la compresión iterativa y la depuración EXIF ​​se ejecutan completamente dentro de la memoria del navegador local.",
       "benchmarkNotes": "CADES 2.0 Ruta A dogfooding verificado en el navegador ego Chromium. Navegué a compressto100kb.com y cargué un archivo sample_large.jpg auténtico de 402,97 KB. Hizo clic en 'Comprimir imágenes' con el límite preestablecido de 100 KB. El motor iterativo del lado del cliente ajustó las dimensiones y la calidad de la codificación para producir una salida de 99,85 KB. Activador de exportación probado 'Descargar todo (ZIP)', que verifica un artefacto de archivo limpio de 99,204 bytes sin marcas de agua ni puertas de autenticación.",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -66002,7 +66004,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Les demandeurs d'emploi, les candidats à un visa, les étudiants et les développeurs Web qui doivent réduire les photos dans des limites strictes en octets (telles que 100 Ko, 50 Ko ou 20 Ko) directement dans le navigateur sans télécharger de photos d'identité privées sur des serveurs cloud.",
@@ -66018,11 +66020,11 @@
       "privacyVerdict": "Observation de 3 déclencheurs GET du cycle de vie du formulaire interne vers l'origine (compressto100kb.com) sans télémétrie tierce ni téléchargement dans le cloud. La mise à l'échelle de l'image, la compression itérative et le nettoyage EXIF ​​​​s'exécutent entièrement dans la mémoire locale du navigateur.",
       "benchmarkNotes": "Route CADES 2.0 Un dogfooding vérifié dans l'ego-navigateur Chromium. Navigué vers compressto100kb.com et téléchargé un authentique luminaire sample_large.jpg de 402,97 Ko. Cliquez sur « Compresser les images » avec le préréglage de limite de 100 Ko. Le moteur itératif côté client a ajusté les dimensions et la qualité d'encodage pour produire une sortie de 99,85 Ko. Déclencheur d'exportation testé « Télécharger tout (ZIP) », vérifiant un artefact d'archive propre de 99 204 octets sans filigrane ni porte d'authentification.",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -66032,7 +66034,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Bewerber, Visumkandidaten, Studenten und Webentwickler, die Fotos direkt im Browser unter strengen Byte-Grenzwerten (z. B. 100 KB, 50 KB oder 20 KB) verkleinern müssen, ohne private Ausweisfotos auf Cloud-Server hochzuladen.",
@@ -66048,11 +66050,11 @@
       "privacyVerdict": "Beobachtete 3 interne Formularlebenszyklus-GET-Trigger zum Ursprung (compressto100kb.com) ohne Telemetrie von Drittanbietern oder Cloud-Uploads. Bildskalierung, iterative Komprimierung und EXIF-Scrubbing werden vollständig im lokalen Browserspeicher ausgeführt.",
       "benchmarkNotes": "CADES 2.0 Route Ein im Ego-Browser Chromium verifiziertes Dogfooding. Navigierte zu compressto100kb.com und lud ein authentisches 402,97 KB großes Sample_large.jpg-Gerät hoch. Klicken Sie auf „Bilder komprimieren“ mit der voreingestellten 100-KB-Grenze. Die clientseitige iterative Engine hat die Abmessungen und die Kodierungsqualität angepasst, um eine Ausgabe von 99,85 KB zu erzeugen. Getesteter Export-Trigger „Alles herunterladen (ZIP)“, der ein sauberes 99.204-Byte-Archivartefakt ohne Wasserzeichen oder Authentifizierungstore überprüft.",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -66062,7 +66064,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Candidatos a empregos, candidatos a vistos, estudantes e desenvolvedores web que precisam reduzir fotos sob limites estritos de bytes (como 100 KB, 50 KB ou 20 KB) diretamente no navegador, sem enviar fotos de identificação privada para servidores em nuvem.",
@@ -66078,11 +66080,11 @@
       "privacyVerdict": "Foram observados três gatilhos GET do ciclo de vida do formulário interno para a origem (compressto100kb.com) sem telemetria de terceiros ou uploads na nuvem. O dimensionamento de imagem, a compactação iterativa e a limpeza EXIF ​​são executados inteiramente na memória local do navegador.",
       "benchmarkNotes": "Rota CADES 2.0 Um dogfooding verificado no navegador ego Chromium. Naveguei até compressto100kb.com e carreguei um acessório sample_large.jpg autêntico de 402,97 KB. Clicou em 'Compactar imagens' com o limite predefinido de 100 KB. O mecanismo iterativo do lado do cliente ajustou as dimensões e a qualidade da codificação para produzir uma saída de 99,85 KB. Acionador de exportação testado 'Baixar tudo (ZIP)', verificando um artefato de arquivo limpo de 99.204 bytes sem marcas d’água ou portas de autenticação.",
       "productScore": {
-        "overall": 84,
+        "overall": 81,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 18,
+        "privacy": 15,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -66092,7 +66094,7 @@
         "Compress2Go",
         "Optimizilla"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "sizecompare-app": {
@@ -68294,17 +68296,17 @@
   },
   "bytepriva-com-merge-pdf": {
     "en": {
-      "bestFor": "Merging and reordering multiple PDF documents entirely in browser memory with zero server uploads",
+      "bestFor": "Quickly combining and reordering multiple PDF documents in the browser via pdf-lib without account signup or document uploads.",
       "pros": [
-        "Zero-egress client-side PDF assembly powered by pdf-lib ensuring files never leave device memory",
-        "Interactive document queue supporting drag-and-drop ordering, page count inspection, and individual item removal",
-        "Instant unwatermarked export generating standard-compliant multi-page PDF files without account gates"
+        "Client-side PDF merging using pdf-lib with pdf.js page-count detection, thumbnail previews, and up/down queue reordering",
+        "Direct download of a magic-byte-verified 1,069-byte merged PDF with zero watermarks and no registration wall",
+        "Responsive UI with 0ms observed main-thread freeze and clear per-file removal controls"
       ],
       "cons": [
-        "Very large multi-gigabyte PDF archives may be constrained by browser tab heap limits",
-        "Advanced PDF post-processing options such as Bates numbering and metadata editing are not yet included"
+        "Sends a first-party analytics beacon to POST bytepriva.com/koko-analytics-collect.php and loads pdf.js worker assets from cdnjs",
+        "Single-purpose merge workflow without per-page extraction, rotation, or PDF compression inside this route"
       ],
-      "privacyVerdict": "All PDF merging and page assembly take place entirely within client-side browser memory via pdf-lib. Network telemetry confirmed zero outgoing requests during testing, with no files or metadata transmitted to external servers.",
+      "privacyVerdict": "PDF documents were merged locally in browser memory via pdf-lib with no document upload requests observed; 1 outgoing first-party analytics payload (POST bytepriva.com/koko-analytics-collect.php) was captured during the session.",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
@@ -68312,29 +68314,30 @@
         "PDF24"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
-      "benchmarkNotes": "Dogfooded PDF merging with two standard PDF fixture files (609 bytes each). Reordered queue items and triggered assembly with 0 ms freeze. Successfully downloaded an 895 bytes valid %PDF-1.7 two-page merged document with clean magic bytes and zero watermarks. Telemetry audit confirmed 0 outgoing network payloads; completely zero-egress.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Queued two 859-byte valid PDF files via the file input, reordered items, clicked Merge & Download, and triggered Download PDF to retrieve a verified 1,069-byte PDF artifact with clean magic bytes, 0ms max long task, and CLS 0.09. Minimal 610-byte synthetic PDF fixture triggered an error fallback prompting removal.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:41:16.288Z"
     },
     "zh": {
-      "bestFor": "在浏览器内存中对多份 PDF 文档进行纯前端合并与页面排序，杜绝任何文档上传",
+      "bestFor": "免注册在浏览器内通过 pdf-lib 快速合并与调整多份 PDF 文件顺序，无需上传文档到远程服务器。",
       "pros": [
-        "基于 pdf-lib 的纯前端零外发架构，确保所有 PDF 文件完全保留在本地内存中处理",
-        "交互式文档管理队列，支持拖拽排序、页数预览与单项删除",
-        "免登录一键导出符合标准的高保真多页 PDF 文件，无任何第三方水印与体积限制"
+        "基于客户端 pdf-lib 合并文档，并结合 pdf.js 显示页数、缩略图预览及上下排序按钮",
+        "直接导出通过魔数校验的 1,069 字节合并 PDF，无水印且无登录拦截",
+        "主线程最大阻塞 0ms，队列单项删除与一键清空反馈及时"
       ],
       "cons": [
-        "处理超大尺寸（数吉字节）的批量 PDF 时会受限于浏览器标签页的内存分配上限",
-        "尚未提供贝茨编码（Bates numbering）与深层元数据编辑等企业级 PDF 高级排版选项"
+        "会话期间向第一方统计端点 POST bytepriva.com/koko-analytics-collect.php 发送 1 条请求，并从 cdnjs 加载 pdf.js worker",
+        "该页面仅专注文件级合并，不含单页删改、旋转或压缩等深度编辑能力"
       ],
-      "privacyVerdict": "所有 PDF 合并与页面重组处理均通过 pdf-lib 在本地浏览器内存中完成。全流程网络监控确认外发请求为零，绝无任何文档或元数据上传至外部服务器。",
+      "privacyVerdict": "PDF 合并在浏览器内存通过 pdf-lib 完成，测试全程未观察到文档文件外传；但捕获到 1 条第一方统计载荷（POST bytepriva.com/koko-analytics-collect.php）。",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
@@ -68342,16 +68345,17 @@
         "PDF24"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
-      "benchmarkNotes": "使用两份标准 PDF 样例文件（各 609 字节）进行合并实测。调整队列次序并在 0 毫秒冻结延迟下完成拼接。成功下载 895 字节的标准 %PDF-1.7 双页合并文档，魔数校验无误且无水印。全过程网络监控证实外发载荷为 0，实现彻底的零外发本地处理。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "通过文件输入队列加载两份 859 字节有效 PDF 并执行排序，点击 Merge & Download 后再点击 Download PDF，导出 1,069 字节有效 PDF 产物且无水印；主线程最大阻塞 0ms、CLS 0.09（最小化 610 字节合成 PDF 样本触发合并错误提示）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:41:16.289Z"
     },
     "ja": {
       "bestFor": "サーバーへのアップロードを行わずに、ブラウザーのメモリ内で複数の PDF ドキュメントを結合および並べ替えることができます。",
@@ -68367,21 +68371,21 @@
       "privacyVerdict": "すべての PDF のマージとページのアセンブリは、pdf-lib を介してクライアント側のブラウザー メモリ内で完全に行われます。ネットワーク テレメトリでは、テスト中に送信リクエストがゼロで、外部サーバーにファイルやメタデータが送信されていないことが確認されました。",
       "benchmarkNotes": "2 つの標準 PDF フィクスチャ ファイル (それぞれ 609 バイト) を結合したドッグフード PDF。キュー項目を並べ替え、0 ミリ秒のフリーズでアセンブリをトリガーしました。クリーンなマジック バイトとゼロのウォーターマークを含む、895 バイトの有効な %PDF-1.7 2 ページ結合ドキュメントが正常にダウンロードされました。テレメトリ監査により、送信ネットワーク ペイロードが 0 であることが確認されました。完全にゼロエグレス。",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "서버 업로드 없이 브라우저 메모리에서 여러 PDF 문서 전체를 병합하고 재정렬합니다.",
@@ -68397,21 +68401,21 @@
       "privacyVerdict": "모든 PDF 병합 및 페이지 조립은 pdf-lib를 통해 클라이언트 측 브라우저 메모리 내에서 완전히 이루어집니다. 네트워크 원격 측정을 통해 테스트 중에 외부 서버로 전송된 파일이나 메타데이터가 없는 나가는 요청이 없음을 확인했습니다.",
       "benchmarkNotes": "두 개의 표준 PDF 고정 파일(각각 609바이트)과 Dogfooded PDF를 병합합니다. 대기열 항목을 재정렬하고 0ms 고정으로 어셈블리를 트리거했습니다. 깨끗한 매직 바이트와 워터마크가 없는 895바이트의 유효한 %PDF-1.7 두 페이지 병합 문서를 성공적으로 다운로드했습니다. 원격 측정 감사를 통해 0개의 나가는 네트워크 페이로드가 확인되었습니다. 완전히 제로 출구.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Fusionar y reordenar múltiples documentos PDF completamente en la memoria del navegador sin cargas en el servidor",
@@ -68427,21 +68431,21 @@
       "privacyVerdict": "Toda la combinación de PDF y el ensamblaje de páginas se realizan completamente dentro de la memoria del navegador del lado del cliente a través de pdf-lib. La telemetría de red confirmó cero solicitudes salientes durante las pruebas, sin archivos ni metadatos transmitidos a servidores externos.",
       "benchmarkNotes": "PDF dogfooded que se fusiona con dos archivos adjuntos PDF estándar (609 bytes cada uno). Se reordenaron los elementos de la cola y se activó el ensamblaje con congelación de 0 ms. Se descargó con éxito un documento combinado de dos páginas %PDF-1.7 válido de 895 bytes con bytes mágicos limpios y cero marcas de agua. La auditoría de telemetría confirmó 0 cargas útiles de red salientes; salida completamente cero.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Fusion et réorganisation de plusieurs documents PDF entièrement dans la mémoire du navigateur sans aucun téléchargement sur le serveur",
@@ -68457,21 +68461,21 @@
       "privacyVerdict": "Toutes les fusions de PDF et l'assemblage de pages s'effectuent entièrement dans la mémoire du navigateur côté client via pdf-lib. La télémétrie réseau a confirmé aucune requête sortante lors des tests, sans fichiers ni métadonnées transmises à des serveurs externes.",
       "benchmarkNotes": "Fusion de PDF Dogfooded avec deux fichiers de luminaires PDF standard (609 octets chacun). Éléments de file d'attente réorganisés et assemblage déclenché avec un gel de 0 ms. Téléchargement réussi d'un document fusionné %PDF-1.7 valide de deux pages de 895 octets avec des octets magiques propres et aucun filigrane. L'audit de télémétrie a confirmé l'absence de charge utile réseau sortante ; complètement zéro sortie.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Zusammenführen und Neuanordnen mehrerer PDF-Dokumente vollständig im Browserspeicher ohne Server-Uploads",
@@ -68487,21 +68491,21 @@
       "privacyVerdict": "Die gesamte PDF-Zusammenführung und Seitenzusammenstellung erfolgt vollständig im clientseitigen Browserspeicher über pdf-lib. Die Netzwerktelemetrie bestätigte während des Tests, dass keine ausgehenden Anfragen erfolgten und dass keine Dateien oder Metadaten an externe Server übertragen wurden.",
       "benchmarkNotes": "Dogfooded PDF-Zusammenführung mit zwei Standard-PDF-Fixture-Dateien (jeweils 609 Byte). Neugeordnete Warteschlangenelemente und ausgelöste Assembly mit einem Einfrieren von 0 ms. Ein 895 Byte großes, gültiges %PDF-1.7 zweiseitiges zusammengeführtes Dokument mit sauberen Magic Bytes und ohne Wasserzeichen wurde erfolgreich heruntergeladen. Telemetrieprüfung bestätigte 0 ausgehende Netzwerknutzlasten; völlig ausgangsfrei.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Mesclar e reordenar vários documentos PDF inteiramente na memória do navegador sem nenhum upload no servidor",
@@ -68517,21 +68521,21 @@
       "privacyVerdict": "Toda a mesclagem de PDF e montagem de páginas ocorre inteiramente na memória do navegador do lado do cliente via pdf-lib. A telemetria de rede não confirmou nenhuma solicitação de saída durante os testes, sem arquivos ou metadados transmitidos para servidores externos.",
       "benchmarkNotes": "Fusão de PDF dogfooded com dois arquivos de fixação PDF padrão (609 bytes cada). Itens da fila reordenados e montagem acionada com congelamento de 0 ms. Download com sucesso de um documento mesclado de duas páginas %PDF-1.7 válido de 895 bytes com bytes mágicos limpos e zero marcas d'água. A auditoria de telemetria confirmou 0 cargas úteis de rede de saída; saída completamente zero.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "ILovePDF",
         "Smallpdf",
         "Adobe Acrobat Online",
         "PDF24"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "imageconverttools-app": {
@@ -88369,6 +88373,438 @@
       "benchmarkNotes": "实测打开示例工作区并修改第 1 句文本，切换至 Captions 视图验证 24/42 字符宽度与第 3 句 22 字/秒过快提示，通过 Copy text 复制 608 字符纯文本并导出 898 字节自动换行无水印 .srt 文件（主线程峰值 0ms，CLS 0.08）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-08T03:55:19.232Z"
+    }
+  },
+  "pdftoolnest-pages-dev": {
+    "en": {
+      "bestFor": "Merging, splitting, compressing, rotating, cropping, editing, and converting PDF files in the browser without creating an account.",
+      "pros": [
+        "Covers 18+ browser-based PDF tools including Merge, Compress, Split, Rotate, Crop, PDF Editor, OCR, and office format conversions",
+        "Client-side Merge PDF workflow combines queued files with reorder controls and outputs a clean 840-byte verified PDF with zero watermarks",
+        "Crisp 3-step workspace with Cmd+K tool search, 0ms observed main-thread freeze, and 0.00 CLS across navigation and export"
+      ],
+      "cons": [
+        "Transmits Google Analytics 4 telemetry beacons to POST www.google-analytics.com/g/collect during navigation and tool usage",
+        "Auto-downloads the merged output immediately upon clicking Merge PDF, which can trigger browser multiple-download prompts if clicked again"
+      ],
+      "privacyVerdict": "PDF merging executed in browser memory with no document upload requests observed; however, 3 outgoing third-party analytics payloads to POST www.google-analytics.com/g/collect were captured during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated from landing hub to /tools/merge-pdf/, queued two valid PDF files via input[type=file], and clicked Merge PDF to auto-download merged-document.pdf (840 bytes, valid PDF magic bytes, zero watermarks, no auth trap) at 0ms max long task and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:44:05.115Z"
+    },
+    "zh": {
+      "bestFor": "免注册在浏览器内一站式完成 PDF 合并、拆分、压缩、旋转、裁剪、编辑与格式转换。",
+      "pros": [
+        "内置 18 款以上浏览器端 PDF 工具，涵盖合并、压缩、拆分、旋转、裁剪、PDF 编辑器、OCR 与 Office 格式互转",
+        "合并 PDF 支持文件队列排序并直接导出通过魔数校验的 840 字节无水印 PDF",
+        "三步工作台布局清晰，支持快捷键搜索工具，实测主线程最大阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "页面浏览与操作期间向第三方端点 POST www.google-analytics.com/g/collect 发送 Google Analytics 4 统计信标",
+        "点击 Merge PDF 后会自动触发下载，紧接着再次点击下载按钮可能触发浏览器多文件下载权限提示"
+      ],
+      "privacyVerdict": "PDF 合并处理在浏览器本地完成，未观察到文档文件上传请求；但会话期间捕获到 3 条发往 POST www.google-analytics.com/g/collect 的第三方分析载荷。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从首页进入 /tools/merge-pdf/，通过文件输入队列加载两份有效 PDF 并点击 Merge PDF，自动导出 840 字节有效 merged-document.pdf（魔数正常、无水印、无登录拦截），全程主线程最大阻塞 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:44:05.115Z"
+    }
+  },
+  "free-ailatest-org": {
+    "en": {
+      "bestFor": "Estimating Financial Independence (FIRE) target assets, sensitivity ranges, and 30-year accumulation curves in English or Chinese without signup.",
+      "pros": [
+        "Live-updating calculator with 9 editable spending, asset, return, inflation, and safe withdrawal rate controls plus Safe/Base/S&P/NDX presets",
+        "Visualizes 25%/50%/75%/100% milestone progress, sensitivity range, and a 30-year SVG asset-accumulation curve in both EN (USD) and ZH (CNY)",
+        "Clean one-click Copy my summary export captured 241 characters (7 lines) to clipboard with zero watermarks or registration traps"
+      ],
+      "cons": [
+        "Export is limited to plain-text clipboard summary without CSV or PDF report downloads",
+        "Sends telemetry payloads to POST /cdn-cgi/rum and POST api.ailatest.org/usage/event during use"
+      ],
+      "privacyVerdict": "FIRE calculations updated locally in the DOM without submitting financial parameters to a calculation API; 3 telemetry payloads to POST /cdn-cgi/rum and POST api.ailatest.org/usage/event were observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Switched to /en/, filled #essential (3500) and #monthly (2500), clicked S&P ref preset to recalculate $1.37M target (14.6 yrs, $1.23M-$1.55M range), and ran Copy my summary capturing a clean 241-character clipboard summary with 0ms freeze and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:46:03.435Z"
+    },
+    "zh": {
+      "bestFor": "免注册在中英文界面实时测算 FIRE 财务自由目标资产、敏感区间与未来 30 年资产积累曲线。",
+      "pros": [
+        "提供 9 项实时联动变量（支出、资产、月投、收益率、通胀与安全提取率滑块）及保守/基准/标普/纳指 4 档参照预设",
+        "直观展示 25%/50%/75%/100% 自由进度里程碑、敏感区间与 30 年 SVG 资产增长曲线，原生支持中文（¥）与英文（$）切换",
+        "点击复制测算摘要直接写入 241 字符（7 行）干净文本到剪贴板，无水印且无登录拦截"
+      ],
+      "cons": [
+        "仅支持纯文本摘要复制到剪贴板，不提供 CSV 或 PDF 报表导出",
+        "测试期间发送了 POST /cdn-cgi/rum 与 POST api.ailatest.org/usage/event 遥测请求"
+      ],
+      "privacyVerdict": "财务测算在浏览器端实时更新，未观察到金额参数上传至后端计算接口；但会话期间捕获到 3 条发往 POST /cdn-cgi/rum 与 POST api.ailatest.org/usage/event 的遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "切换至 /en/，修改 #essential 为 3500、#monthly 为 2500 并点击 S&P ref 预设，实时算出 $1.37M 目标（14.6 年，$1.23M-$1.55M 敏感区间）；触发 Copy my summary 捕获 241 字符干净剪贴板文本，主线程阻塞 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:46:03.435Z"
+    }
+  },
+  "travel-ailatest-org": {
+    "en": {
+      "bestFor": "Mapping places from travel creator videos onto an interactive OpenStreetMap city view and saving a personal trip list locally without an account.",
+      "pros": [
+        "Synchronizes timestamped YouTube travel video chapters with numbered Leaflet/OpenStreetMap markers and category filters",
+        "Saves favorite spots into My Trip via localStorage (tw-saved) and lets users attach custom video URLs with zero registration",
+        "Responsive map and list filtering with 0ms observed main-thread freeze and clean card typography"
+      ],
+      "cons": [
+        "No export button for downloading saved My Trip itineraries as CSV, JSON, KML, or clipboard text",
+        "Sends usage analytics events to POST api.ailatest.org/usage/event and stores an anonymous ID (ailatest_anon_id) in localStorage"
+      ],
+      "privacyVerdict": "Saved places are stored locally in browser localStorage (tw-saved) without account creation; 1 outgoing usage analytics payload to POST api.ailatest.org/usage/event (plus OpenStreetMap map tiles and YouTube thumbnails) was observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed 'Shinjuku' into #search, clicked '+ Save place' for Shibuya Scramble Crossing, opened the 'My Trip 1' tab verifying localStorage key tw-saved and synchronized Leaflet pin view, and opened the '+ Add video' modal with 0ms freeze and 0.05 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:47:56.898Z"
+    },
+    "zh": {
+      "bestFor": "免注册将旅行视频章节与 OpenStreetMap 交互地图点位联动，并在本地收藏个人城市行程清单。",
+      "pros": [
+        "将旅行博主视频的时间戳章节与 Leaflet/OpenStreetMap 编号地标同步，支持创作者与多分类筛选",
+        "免登录通过 localStorage（tw-saved）保存 My Trip 心愿地点，并支持添加自定义视频链接",
+        "搜索筛选与地图联动响应流畅，实测主线程最大阻塞 0ms"
+      ],
+      "cons": [
+        "My Trip 行程列表未提供 CSV、JSON、KML 或剪贴板一键导出功能",
+        "会向 POST api.ailatest.org/usage/event 发送使用统计并在 localStorage 写入匿名标识 ailatest_anon_id"
+      ],
+      "privacyVerdict": "收藏地点保存在本地浏览器 localStorage（tw-saved）且无需登录；测试期间观察到 1 条发往 POST api.ailatest.org/usage/event 的使用遥测载荷（以及 OpenStreetMap 地图瓦片与 YouTube 缩略图加载）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #search 输入 Shinjuku 筛选，点击 '+ Save place' 收藏涩谷十字路口，切换至 'My Trip 1' 验证本地存储 tw-saved 与地图单点同步，并打开 '+ Add video' 弹窗，主线程阻塞 0ms、CLS 0.05。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:47:56.899Z"
+    }
+  },
+  "footprint-ailatest-org": {
+    "en": {
+      "bestFor": "Researchers importing DOIs, BibTeX, ORCID/OpenAlex profiles, or CNKI citations to build a deduplicated journal badge wall and export formatted APA/MLA/Chicago/GB/T 7714-2025 reference lists without signup.",
+      "pros": [
+        "Supports five import paths (author search, CNKI GB/T 7714-2025, ORCID/OpenAlex ID, DOI/BibTeX/CSV, and Google Scholar) without requiring GitHub or Google login",
+        "Resolves DOI 10.1038/nature14539 into structured journal metadata and formats reference lists in APA 7, MLA 9, Chicago 17, or GB/T 7714-2025 with SCI/SSCI/AHCI/EI filters",
+        "Direct plain-text export downloaded a clean 184-byte citation file with zero watermarks and 0ms observed main-thread freeze"
+      ],
+      "cons": [
+        "Sends publication lookup payloads to POST /api/publication/resolve plus telemetry beacons to POST /cdn-cgi/rum and POST api.ailatest.org/usage/event",
+        "Cross-device cloud sync and automated manuscript status tracking require optional GitHub/Google login or a companion browser extension"
+      ],
+      "privacyVerdict": "DOI resolution submits query inputs to POST /api/publication/resolve on the server, and 3 outgoing payloads including POST /cdn-cgi/rum and POST api.ailatest.org/usage/event telemetry beacons were observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened the DOI/BibTeX/CSV importer, filled #import-value with 10.1038/nature14539, resolved Yann LeCun et al. (2015, Nature) via POST /api/publication/resolve, opened the citation list modal, and clicked plain-text export to download a clean 184-byte APA 7 file with 0ms freeze and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:50:41.527Z"
+    },
+    "zh": {
+      "bestFor": "科研人员免注册导入 DOI、BibTeX、ORCID/OpenAlex 或知网文献，生成去重期刊徽章墙并导出 APA/MLA/Chicago/GB/T 7714-2025 规范论文清单。",
+      "pros": [
+        "免登录支持作者姓名检索、知网 GB/T 7714-2025、ORCID/OpenAlex ID、DOI/BibTeX/CSV 与 Google Scholar 五种导入方式",
+        "实测解析 DOI 10.1038/nature14539 生成 Nature 期刊卡片，并支持按 SCI/SSCI/AHCI/EI 筛选及 APA 7/MLA 9/Chicago 17/GB/T 7714-2025 格式化",
+        "导出纯文本直接下载 184 字节干净引用文件，无水印、无登录墙，主线程最大阻塞 0ms"
+      ],
+      "cons": [
+        "文献解析需向服务端 POST /api/publication/resolve 提交查询，同时发送 POST /cdn-cgi/rum 与 POST api.ailatest.org/usage/event 遥测请求",
+        "跨设备云同步与投稿状态自动跟踪需要可选登录 GitHub/Google 账号或配合浏览器扩展"
+      ],
+      "privacyVerdict": "DOI 文献解析会向后端接口 POST /api/publication/resolve 发送查询数据，且测试会话捕获到 3 条外发载荷，包含 POST /cdn-cgi/rum 与 POST api.ailatest.org/usage/event 遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 DOI/BibTeX/CSV 弹窗向 #import-value 输入 10.1038/nature14539，经 POST /api/publication/resolve 识别出 Nature 2015 论文后打开论文清单并点击导出纯文本，下载 184 字节干净 APA 7 文本文件，主线程阻塞 0ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:50:41.528Z"
+    }
+  },
+  "stlpal-com": {
+    "en": {
+      "bestFor": "Editing, resizing, repairing, inspecting, and converting 3D printing meshes (STL, 3MF, OBJ, GLB) directly in the browser without installing desktop CAD tools or creating an account.",
+      "pros": [
+        "Universal file drop routes STL, 3MF, OBJ, GLB, FBX, PLY, and SVG directly into client-side WebGL editing, mesh repair, compression, lithophane, or format conversion tools",
+        "Online STL editor provides multi-part bed layout, exact mm scaling, inch/cm unit conversion, 90-degree rotation, axis mirroring, wireframe inspection, and live volume/watertightness readouts",
+        "Direct binary STL and 3MF export produced an exact 684-byte 12-triangle binary STL artifact with zero watermarks or registration traps"
+      ],
+      "cons": [
+        "Initial 3D viewport and file-router load recorded a 510ms main-thread long task and 0.10 CLS",
+        "Transmits a Cloudflare RUM beacon (POST /cdn-cgi/rum) even after declining the optional analytics prompt"
+      ],
+      "privacyVerdict": "Mesh parsing, scaling, rotation, and binary STL export executed in browser memory with zero model upload requests observed; 1 telemetry payload to POST /cdn-cgi/rum was captured after declining optional analytics.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded a 1,213-byte ASCII STL cube (10mm, 12 triangles), routed to /stl-editor/, scaled 200% to 20.0x20.0x20.0 mm (8.00 cm^3, Watertight: Yes), rotated X 90 deg, and clicked Download STL to export a clean 684-byte binary STL with 510ms max long task and 0.10 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:55:00.843Z"
+    },
+    "zh": {
+      "bestFor": "免注册、免安装桌面 CAD 软件，在浏览器内直接编辑、缩放、修复、检测与转换 STL/3MF/OBJ/GLB 等 3D 打印网格模型。",
+      "pros": [
+        "首页拖拽 STL/3MF/OBJ/GLB/FBX/PLY/SVG 后智能分发至浏览器端 WebGL 编辑器、网格修复、压缩、浮雕与格式转换工具",
+        "STL 编辑器支持多零件拼盘、毫米精确缩放、单位换算、90 度旋转、轴镜像、线框视图以及实时体积与水密性检测",
+        "支持直接导出二进制 STL 与 3MF，实测导出 684 字节 12 三角面标准二进制 STL，无水印且无登录拦截"
+      ],
+      "cons": [
+        "3D 视图与路由初始化阶段测得 510ms 主线程长任务阻塞及 0.10 CLS",
+        "即便拒绝可选分析弹窗，仍会发送 1 条 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "3D 网格解析、缩放旋转与二进制 STL 生成均在浏览器内存本地完成，未观察到模型文件上传；拒绝可选统计后仍捕获到 1 条 POST /cdn-cgi/rum 性能遥测载荷。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 1,213 字节 ASCII 格式 10mm 立方体 STL（12 三角面），进入 /stl-editor/ 放大 200% 至 20.0×20.0×20.0 mm（8.00 cm³、Watertight: Yes）并绕 X 轴旋转 90°，点击 Download STL 导出 684 字节标准二进制 STL，主线程最大阻塞 510ms、CLS 0.10。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:55:00.844Z"
+    }
+  },
+  "urbexology-com": {
+    "en": {
+      "bestFor": "Exploring crowdsourced historic, industrial, and abandoned site markers on an interactive global satellite map with direct GPS links to Google Maps, Street View, Google Earth, and ArcGIS Wayback without signing up.",
+      "pros": [
+        "Full guest access via 'Access without login' opens an interactive WebGL satellite map with 18 category filters, keyword/GPS search, and 332+ markers loaded around Zollverein",
+        "Clicking any marker reveals exact coordinates via direct Google Maps, Street View, Google Earth, and ArcGIS Wayback links with zero auth wall",
+        "Zero third-party analytics or ad tracking beacons were observed during search, category filtering, and marker inspection"
+      ],
+      "cons": [
+        "Landing page opens a full-height email sign-up modal that requires finding and clicking 'Access without login' at the bottom",
+        "Map panning and marker rendering triggered a 557ms main-thread long task, and personal notes/wishlists or Pro layers require an account"
+      ],
+      "privacyVerdict": "Location search and map markers query backend endpoints POST cloud.urbexology.com/fetch2 and POST cloud.urbexology.com/keyword_search (4 outgoing payloads observed); no third-party analytics or advertising trackers were observed during the tested session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 14,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked 'Access without login', searched 'Zollverein' via the map search input, loaded 332 markers, opened Categories (18 place types), and clicked a marker to verify unauthenticated Google Maps, Street View, Google Earth, and ArcGIS links (51.52191, 6.92646) with 557ms max long task and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:58:53.329Z"
+    },
+    "zh": {
+      "bestFor": "免注册在交互式全球卫星地图上检索历史遗址、工业遗产与废弃建筑点位，并一键跳转 Google Maps、街景、Google Earth 与 ArcGIS 历史影像。",
+      "pros": [
+        "点击底部“Access without login”即可免登录使用全球卫星地图、18 类地点筛选与地名/GPS 坐标检索（实测加载 332 个点位）",
+        "点击地图标记无需登录即可直接打开含精确经纬度的 Google Maps、Street View、Google Earth 与 ArcGIS Wayback 链接",
+        "搜索、分类筛选与点位查看全程未观察到第三方统计或广告追踪信标"
+      ],
+      "cons": [
+        "首次打开会弹出较高的邮箱注册弹窗，需找到底部小字“Access without login”跳过",
+        "地图跳转与大量点位渲染时出现 557ms 主线程阻塞，且收藏、笔记与 Pro 图层需要账号"
+      ],
+      "privacyVerdict": "地点检索与地图标记加载会向后端接口 POST cloud.urbexology.com/fetch2 和 POST cloud.urbexology.com/keyword_search 发送 4 条请求；测试全程未观察到第三方分析或广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 14,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 Access without login 跳过登录弹窗，搜索 Zollverein 加载 332 个地图点位，展开 18 项 Categories 分类并点击标记，验证无需登录即可获取精确坐标（51.52191, 6.92646）的 Google Maps/街景/Google Earth/ArcGIS 外链，最大主线程阻塞 557ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T02:58:53.329Z"
+    }
+  },
+  "accovod-com-cookieconverter": {
+    "en": {
+      "bestFor": "Converting browser cookies bidirectionally between Netscape tab-delimited format and Cookie-Editor JSON format without uploading sensitive tokens or logging in.",
+      "pros": [
+        "Supports bidirectional Netscape-to-JSON and JSON-to-Netscape conversion, plain/base64/URL-encoded inputs, Simple JSON mode, and local file loading",
+        "Verified clean 271-byte JSON file download alongside clipboard copy with zero watermarks or registration traps",
+        "Zero outgoing network payloads observed during conversion and download, with 0ms main-thread freeze and 0.00 CLS"
+      ],
+      "cons": [
+        "Focused strictly on Netscape and JSON cookie formats without batch multi-file processing or HTTP Set-Cookie header parsing",
+        "Contains a footer promotional link to the developer's commercial multi-account browser"
+      ],
+      "privacyVerdict": "Zero outgoing payload-bearing network requests or third-party tracking beacons were observed during cookie pasting, conversion, and JSON download in the tested browser flow (offline operation was not independently tested).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Pasted a tab-delimited Netscape cookie record (.example.com) into the input textarea, clicked Convert cookies to generate formatted JSON with domain/expirationDate/hostOnly/httpOnly/secure flags, and clicked Download to export a verified 271-byte JSON artifact with 0 outgoing payloads, 0ms max freeze, and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T03:01:02.241Z"
+    },
+    "zh": {
+      "bestFor": "免注册在浏览器内实现 Netscape 制表符格式与 Cookie-Editor JSON 格式 Cookie 的双向转换与导出。",
+      "pros": [
+        "支持 Netscape 与 JSON 双向转换、明文/Base64/URL 编码输入、精简 JSON 模式以及本地文件导入",
+        "同时提供一键复制与文件下载，实测导出 271 字节有效 JSON 文件且无水印或登录拦截",
+        "转换与下载全程未观察到外发载荷或第三方追踪信标，主线程阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "仅专注 Netscape 与 JSON 两种 Cookie 格式，不支持多文件批处理或 HTTP Set-Cookie 响应头解析",
+        "页面底部带有开发者多账号浏览器的推广链接"
+      ],
+      "privacyVerdict": "在粘贴 Cookie、点击转换与下载 JSON 文件的测试流程中，未观察到任何携带载荷的外发网络请求或第三方追踪信标（未单独断网验证离线能力）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "向输入 textarea 粘贴 Netscape 制表符格式 Cookie 记录并点击 Convert cookies，即时生成包含 domain/expirationDate/hostOnly/httpOnly/secure 字段的 JSON，点击 Download 导出 271 字节有效 JSON 文件，外发载荷 0 条、最大阻塞 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T03:01:02.241Z"
+    }
+  },
+  "perq-sh": {
+    "en": {
+      "bestFor": "Developers, startups, and AI agents filtering daily-verified free AI credits, GPU/cloud startup perks, and API free tiers via web filters, open JSON API, or an unauthenticated MCP server.",
+      "pros": [
+        "Multi-facet search and filter workbench narrows 471 tracked offers (451 live, daily-verified with source quotes) by keyword, category, offer type, eligibility, value, and no-application flag",
+        "Exposes an unauthenticated CORS-open JSON API, remote HTTP MCP server (https://perq.sh/mcp), .md Markdown routes, and RSS/JSON change feeds with zero signup or API key",
+        "Structured comparison matrices (/compare) and clean 56-character MCP command clipboard copy with 0.00 CLS and 0ms post-navigation freeze"
+      ],
+      "cons": [
+        "Fires analytics beacons to POST /api/hit and third-party POST visitors.md/api/event during browsing",
+        "Web UI offers direct API/Markdown access rather than a one-click CSV download button for filtered search results"
+      ],
+      "privacyVerdict": "No account or personal input is required to search offers or call the public API/MCP server; 4 outgoing analytics payloads to POST /api/hit and third-party POST visitors.md/api/event were observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed 'GPU' into #offers-q (narrowing 471 offers to 57 live GPU results), opened /compare (9 comparison tables) and /agents (MCP/REST docs), and triggered Copy capturing a clean 56-character 'claude mcp add' command with 92ms initial max task and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T03:03:28.687Z"
+    },
+    "zh": {
+      "bestFor": "开发者、创业团队与 AI Agent 免注册检索每日核验的免费 AI 额度、GPU 算力补贴与 API 免费档位，并直接通过开放 JSON API 或 MCP 服务调用。",
+      "pros": [
+        "提供关键词、分类、补贴类型、申请门槛、额度与免申请等多维筛选工作台，实时检索 471 条每日核验附原始出处的 AI 额度记录",
+        "免账号、免 API Key 开放 CORS JSON API、远程 HTTP MCP 服务（https://perq.sh/mcp）、页面 .md 导出与变更 JSON/RSS 订阅",
+        "内置 9 组结构化对比矩阵（/compare），一键复制 MCP 安装命令捕获 56 字符干净文本，CLS 0.00"
+      ],
+      "cons": [
+        "浏览与筛选时会向 POST /api/hit 及第三方统计端点 POST visitors.md/api/event 发送遥测请求",
+        "网页筛选结果未提供一键 CSV 下载按钮，批量导出需调用 JSON API 或 .md 路由"
+      ],
+      "privacyVerdict": "检索补贴数据与调用公开 API/MCP 均无需注册或提交个人隐私；测试会话期间观察到 4 条发往 POST /api/hit 与第三方 POST visitors.md/api/event 的统计载荷。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #offers-q 输入 GPU 将 471 条记录实时筛至 57 条，依次验证 /compare（9 组对比表）与 /agents（REST/MCP 接口文档），点击 Copy 捕获 56 字符无水印命令，初始最大任务 92ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-09T03:03:28.687Z"
     }
   }
 }
