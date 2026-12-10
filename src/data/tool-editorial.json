@@ -18367,60 +18367,62 @@
   },
   "shields-io": {
     "en": {
-      "bestFor": "Generating dynamic, concise, and accessible SVG status badges for GitHub READMEs, open-source repositories, and build pipelines.",
+      "bestFor": "Developers generating static or dynamic SVG status badges and embed snippets (URL, Markdown, HTML, rSt, AsciiDoc) for READMEs and documentation without an account.",
       "pros": [
-        "De facto open-source standard supporting hundreds of live upstream integrations (npm, GitHub, Docker, PyPI)",
-        "Completely friction-free REST API requiring zero account creation, API keys, or registration barriers",
-        "Flawlessly formatted SVGs adhering to strict CSP headers and crisp SVG font kerning across 5 styles"
+        "Interactive builder at /badges generates live img.shields.io SVG badges and switches between URL, Markdown, rSt, AsciiDoc, and HTML embed formats without login",
+        "Supports static badges, dynamic JSON/Regex/TOML/XML/YAML/Endpoint badges, and optional style, simple-icons logo, color, and HTTP cache overrides"
       ],
       "cons": [
-        "Dynamic upstream queries are subject to third-party API rate limits during peak traffic bursts"
+        "Initial transition into the /badges catalog triggered a 434ms main-thread freeze while mounting the sidebar categories",
+        "Dynamic upstream integrations depend on img.shields.io servers and third-party API rate limits"
       ],
-      "privacyVerdict": "Exemplary zero-tracking service. Badge requests and static generators emit 0 analytical payloads, drop no persistent cookies, and serve clean SVGs with restrictive Content Security Policy headers.",
+      "privacyVerdict": "Zero third-party analytics or tracking beacons were observed across the tested session; only 1 same-origin navigation request (GET shields.io/badges) plus badge SVG image rendering from img.shields.io occurred.",
       "alternativeTo": [
         "Badgen.net",
         "GitHub Badges",
         "Badge-maker"
       ],
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Generated static SVG badge in 102x20 px with script-src none header; 0 network telemetry payloads recorded during browser session; HTTP cache-control set to 432000s.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated from shields.io to /badges; filled badgeContent 'nologin-verified-brightgreen', clicked Execute to render the live green SVG badge, switched snippet tabs (URL -> Markdown -> HTML), and expanded optional style/logo/color/cache controls (434ms max task freeze on /badges mount, 0.05 CLS, 1 same-origin payload observed).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:41:35.681Z"
     },
     "zh": {
-      "bestFor": "为开源项目 README、持续集成流水线及技术文档快速生成规范、美观且高对比度的 SVG 状态徽标。",
+      "bestFor": "适合开发者免登录生成静态或动态 SVG 状态徽章，并一键切换 URL、Markdown、HTML、rSt 与 AsciiDoc 嵌入代码用于 README 与项目文档。",
       "pros": [
-        "开源领域绝对的徽标事实标准，开箱集成 npm、GitHub、Docker、PyPI 等数百个上游服务",
-        "全量 REST API 免登录、免注册、免 API Key，直接拼装 URL 即可即时渲染",
-        "矢量 SVG 严格注入 script-src 'none' 安全头，提供 flat、social、for-the-badge 等 5 种经典视觉风格"
+        "/badges 交互式构建器免登录即可实时生成 img.shields.io SVG 徽章，并切换 URL、Markdown、rSt、AsciiDoc 与 HTML 格式",
+        "支持静态徽章及 JSON/Regex/TOML/XML/YAML/Endpoint 动态徽章，并提供样式、simple-icons 图标、配色与 HTTP 缓存时长等可选参数"
       ],
       "cons": [
-        "依赖上游外部 API 的动态徽标在高峰期可能受制于第三方平台的速率配额限制"
+        "进入 /badges 徽章目录加载侧边分类时测得 434ms 主线程阻塞",
+        "动态徽章依赖 img.shields.io 服务端渲染及上游第三方 API 速率限制"
       ],
-      "privacyVerdict": "标杆级隐私合规服务。徽标生成与网页浏览全过程捕获到 0 个遥测请求，不种植追踪 Cookie，输出的 SVG 图片配置极严格的内容安全策略（CSP）。",
+      "privacyVerdict": "本次测试未观测到任何第三方分析或追踪信标；仅捕获 1 条同源导航请求（GET shields.io/badges）及来自 img.shields.io 的 SVG 徽章图片加载。",
       "alternativeTo": [
         "Badgen.net",
         "GitHub Badges",
         "Badge-maker"
       ],
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "实时生成 102x20 px 静态 SVG 徽章，响应附带 script-src none 安全头；测试会话记录 0 次出站分析上报；HTTP 缓存配置高达 432000s。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "从首页进入 /badges，在 badgeContent 输入 nologin-verified-brightgreen 并点击 Execute 实测渲染绿色 SVG 徽章，切换 Markdown 与 HTML 代码标签并展开可选参数面板（/badges 加载时最大主线程阻塞 434ms，CLS 0.05，仅 1 条同源出站请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:41:35.681Z"
     },
     "ja": {
       "bestFor": "GitHub README、オープンソース リポジトリ、ビルド パイプライン用に、動的で簡潔でアクセスしやすい SVG ステータス バッジを生成します。",
@@ -18435,12 +18437,12 @@
       "privacyVerdict": "ゼロトラッキングサービスの例。バッジ リクエストと静的ジェネレーターは、分析ペイロードを一切発行せず、永続的な Cookie をドロップせず、制限的なコンテンツ セキュリティ ポリシー ヘッダーを備えたクリーンな SVG を提供します。",
       "benchmarkNotes": "script-src none ヘッダーを使用して 102x20 ピクセルの静的 SVG バッジを生成しました。ブラウザ セッション中に記録されたネットワーク テレメトリ ペイロードは 0 件。 HTTP キャッシュ制御は 432000 秒に設定されます。",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18448,7 +18450,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "GitHub README, 오픈 소스 저장소 및 빌드 파이프라인을 위한 동적이고 간결하며 액세스 가능한 SVG 상태 배지를 생성합니다.",
@@ -18463,12 +18465,12 @@
       "privacyVerdict": "대표적인 제로트래킹 서비스입니다. 배지 요청 및 정적 생성기는 분석 페이로드를 0개 방출하고 영구 쿠키를 삭제하지 않으며 제한적인 콘텐츠 보안 정책 헤더가 있는 깨끗한 SVG를 제공합니다.",
       "benchmarkNotes": "script-src 없음 헤더를 사용하여 102x20픽셀 크기의 정적 SVG 배지를 생성했습니다. 브라우저 세션 중에 기록된 네트워크 원격 측정 페이로드 0개; HTTP 캐시 제어가 432000으로 설정되었습니다.",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18476,7 +18478,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Generación de insignias de estado SVG dinámicas, concisas y accesibles para archivos README de GitHub, repositorios de código abierto y canalizaciones de compilación.",
@@ -18491,12 +18493,12 @@
       "privacyVerdict": "Servicio ejemplar de seguimiento cero. Las solicitudes de insignias y los generadores estáticos no emiten cargas útiles analíticas, no colocan cookies persistentes y ofrecen SVG limpios con encabezados de política de seguridad de contenido restrictivos.",
       "benchmarkNotes": "Insignia SVG estática generada en 102x20 px con encabezado script-src none; 0 cargas útiles de telemetría de red registradas durante la sesión del navegador; Control de caché HTTP establecido en 432000s.",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18504,7 +18506,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Génération de badges d'état SVG dynamiques, concis et accessibles pour les README GitHub, les référentiels open source et les pipelines de build.",
@@ -18519,12 +18521,12 @@
       "privacyVerdict": "Service zéro suivi exemplaire. Les demandes de badges et les générateurs statiques n'émettent aucune charge utile analytique, ne déposent aucun cookie persistant et servent des SVG propres avec des en-têtes de politique de sécurité de contenu restrictifs.",
       "benchmarkNotes": "Badge SVG statique généré en 102x20 px avec en-tête script-src none ; 0 charge utile de télémétrie réseau enregistrée pendant la session du navigateur ; Contrôle du cache HTTP défini sur 432 000 s.",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18532,7 +18534,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Generieren dynamischer, prägnanter und zugänglicher SVG-Statusabzeichen für GitHub-READMEs, Open-Source-Repositorys und Build-Pipelines.",
@@ -18547,12 +18549,12 @@
       "privacyVerdict": "Vorbildlicher Zero-Tracking-Service. Badge-Anfragen und statische Generatoren geben keine analytischen Nutzlasten aus, löschen keine dauerhaften Cookies und stellen saubere SVGs mit restriktiven Content Security Policy-Headern bereit.",
       "benchmarkNotes": "Generiertes statisches SVG-Abzeichen in 102 x 20 Pixel mit „script-src none“-Header; 0 Netzwerktelemetrie-Nutzlasten, die während der Browsersitzung aufgezeichnet wurden; HTTP-Cache-Steuerung auf 432000s eingestellt.",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18560,7 +18562,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Geração de emblemas de status SVG dinâmicos, concisos e acessíveis para READMEs do GitHub, repositórios de código aberto e pipelines de construção.",
@@ -18575,12 +18577,12 @@
       "privacyVerdict": "Serviço exemplar de rastreamento zero. Solicitações de crachá e geradores estáticos emitem 0 cargas analíticas, não descartam cookies persistentes e fornecem SVGs limpos com cabeçalhos de política de segurança de conteúdo restritivos.",
       "benchmarkNotes": "Emblema SVG estático gerado em 102x20 px com cabeçalho script-src none; 0 cargas úteis de telemetria de rede registradas durante a sessão do navegador; Controle de cache HTTP definido para 432.000s.",
       "productScore": {
-        "overall": 81,
+        "overall": 83,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -18588,7 +18590,7 @@
         "GitHub Badges",
         "Badge-maker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "httpbin-org": {
@@ -61129,18 +61131,16 @@
   },
   "1600-now": {
     "en": {
-      "bestFor": "High school students and SAT test-takers seeking unlimited official-style Digital SAT question drills with full answer explanations and integrated graphing tools without signing up.",
+      "bestFor": "High school students drilling Digital SAT Math and Reading & Writing questions with an embedded Desmos calculator and step-by-step explanations without creating an account.",
       "pros": [
-        "Instant access to an extensive 8,564-question bank spanning Math and Reading without registration gates",
-        "Authentic College Board digital test layout featuring embedded Desmos graphing calculator and reference sheet",
-        "Step-by-step 5-stage mathematical derivations and explanations available instantly on any problem",
-        "Automatic local persistence for question progress, answers, and timer state in client browser storage"
+        "Provides immediate access to 8,564 categorized SAT questions (3,250 Math and 5,314 Reading & Writing) without mandatory login",
+        "Includes an embedded Desmos graphing calculator, Reference Sheet, live timer, and 5-step interactive explanations that highlight relevant prompt clauses"
       ],
       "cons": [
-        "Observed background telemetry including Firebase App Check, reCAPTCHA v3, and GA4 analytics payloads",
-        "Lacks bulk question set PDF generation or CSV score export options for offline paper practice"
+        "Emits third-party analytics and session telemetry to PostHog, Google Analytics, and Firebase Installations",
+        "No PDF worksheet or CSV score export was observed; progress relies on local browser session state unless signed in"
       ],
-      "privacyVerdict": "Question practice, answers, and timer state remain in local browser storage; network audit recorded 6 background requests including Firebase App Check token exchanges, reCAPTCHA v3, and Google Analytics beacons.",
+      "privacyVerdict": "Practice inputs and grading run without login, while 11 outgoing telemetry payloads were observed to PostHog (POST us.i.posthog.com/e/, POST us.i.posthog.com/i/v0/e/), Google Analytics (POST www.google-analytics.com/g/collect), and Firebase Installations (POST firebaseinstallations.googleapis.com/v1/projects/now-483609/installations).",
       "alternativeTo": [
         "Khan Academy SAT",
         "College Board Bluebook",
@@ -61148,30 +61148,29 @@
         "PrepScholar"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. Navigated from homepage to Question Bank (8,564 questions) and launched 'Linear equations: one variable' (Question 1 of 181). Verified live timer, formula reference modal, and embedded Desmos canvas. Filled answer into input element, inspected 5-step algebraic explanation panel, and confirmed local session persistence modal upon clicking Save & Exit. Measured max task freeze of 54ms and CLS of 0.15 with 6 background network requests (Firebase and GA4).",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated from homepage to /bank (8,564 questions) and launched 'Linear equations: one variable' (1/163); entered answer 407, verified Check grading ('Correct answer: 407'), opened the 5-step Explanation drawer with inline prompt highlighting, and opened the embedded Desmos graphing modal (254ms max task freeze on bank navigation, 0.15 CLS on drawer toggle, 11 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:39:43.930Z"
     },
     "zh": {
-      "bestFor": "准备机考数字 SAT（Digital SAT）、需要海量真题分类专项刷题且无需注册账号的高中生与备考群体。",
+      "bestFor": "适合备考 Digital SAT 的高中生免登录刷题，直接调用内置 Desmos 图形计算器与分步解析练习数学及阅读写作题库。",
       "pros": [
-        "零门槛直接刷题，涵盖数学与读写领域的 8,564 道真实题库，无需注册登录或填写个人信息",
-        "高度还原官方机考蓝本交互，深度集成 Desmos 科学图形计算器与标准考场参考公式表",
-        "单题支持点击展开五步代数详尽解析与推导过程，计时器与做题状态本地自动保存",
-        "题库覆盖代数、高阶数学、问题解决与数据分析、表达技巧及语法规范等全考点分类"
+        "无需注册即可直接访问 8,564 道分类 SAT 题目（3,250 道数学题与 5,314 道阅读写作题）",
+        "内置 Desmos 图形计算器、公式参考表、实时计时器，以及可高亮题干关键句的 5 步交互式解析面板"
       ],
       "cons": [
-        "后台存在 Firebase App Check、reCAPTCHA v3 及 GA4 统计信标等 6 处出站请求",
-        "暂不提供将自选练习题库打包导出为 PDF 试卷或 CSV 做题记录的离线下载功能"
+        "会话期间向 PostHog、Google Analytics 与 Firebase Installations 发送第三方分析与遥测请求",
+        "未提供 PDF 试卷打印包或 CSV 成绩导出功能，未登录时进度仅依赖浏览器本地状态"
       ],
-      "privacyVerdict": "答题进度、填写的选项与计时器状态均保存在本地浏览器存储中；实测出站网络请求包括 Firebase App Check 令牌交换、reCAPTCHA v3 人机验证及 GA4 统计载荷共 6 次。",
+      "privacyVerdict": "答题与判分无需登录即可完成，但实测捕获 11 条出站遥测载荷，发往 PostHog（POST us.i.posthog.com/e/、POST us.i.posthog.com/i/v0/e/）、Google Analytics（POST www.google-analytics.com/g/collect）及 Firebase Installations（POST firebaseinstallations.googleapis.com/v1/projects/now-483609/installations）。",
       "alternativeTo": [
         "可汗学院 SAT",
         "College Board 官方机考 Bluebook",
@@ -61179,16 +61178,17 @@
         "PrepScholar"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "在 ego-browser Chromium 环境完成 CADES 2.0 Route A 实机评测。从首页一键跳转至题库（8,564 道可用题目），进入一元线性方程专项练习（第 1/181 题）。界面完整加载机考考场计时器、参考公式弹窗及嵌入式 Desmos 图形画布。在 input 输入框输入解答并展开五步代数详细推导面板，测试保存退出时触发本地状态保存提示。主线程长任务最大卡顿 54ms，CLS 为 0.15，网络审计记录 6 次出站请求（Firebase 与 GA4）。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "从首页进入 /bank（8,564 题）并启动 Linear equations: one variable（1/163），填写答案 407 后点击 Check 验证正确，随后展开带题干高亮的 5 步解析抽屉并调出内置 Desmos 计算器（跳转题库时最大主线程阻塞 254ms，解析抽屉展开 CLS 0.15，出站载荷 11 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:39:43.930Z"
     },
     "ja": {
       "bestFor": "サインアップせずに、完全な解答解説と統合されたグラフツールを備えた無制限の公式スタイルのデジタル SAT 問題ドリルを求める高校生および SAT 受験者。",
@@ -61205,12 +61205,12 @@
       "privacyVerdict": "質問の練習、回答、タイマーの状態はローカルのブラウザーのストレージに残ります。ネットワーク監査では、Firebase App Check トークン交換、reCAPTCHA v3、Google Analytics ビーコンを含む 6 つのバックグラウンド リクエストを記録しました。",
       "benchmarkNotes": "CADES 2.0 ルート A ドッグフーディングは ego ブラウザ Chromium で検証されました。ホームページからクエスチョン バンク (8,564 問) に移動し、「一次方程式: 1 つの変数」(181 問中 1 問) を開始しました。ライブ タイマー、数式参照モーダル、埋め込み Desmos キャンバスが検証されました。入力要素に回答を入力し、5 ステップの代数説明パネルを検査し、[保存して終了] をクリックするとローカル セッション永続モーダルが確認されました。 6 つのバックグラウンド ネットワーク リクエスト (Firebase および GA4) で測定された最大タスク フリーズは 54 ミリ秒、CLS は 0.15 でした。",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61219,7 +61219,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록 없이 완전한 답변 설명과 통합 그래프 도구를 갖춘 무제한 공식 스타일의 Digital SAT 문제 훈련을 원하는 고등학생 및 SAT 시험 응시자.",
@@ -61236,12 +61236,12 @@
       "privacyVerdict": "문제 연습, 답변 및 타이머 상태는 로컬 브라우저 저장소에 남아 있습니다. 네트워크 감사에서는 Firebase 앱 체크 토큰 교환, reCAPTCHA v3, Google Analytics 비콘을 포함한 6개의 백그라운드 요청을 기록했습니다.",
       "benchmarkNotes": "CADES 2.0 Route A는 자아 브라우저 Chromium에서 검증되었습니다. 홈페이지에서 질문 은행(8,564개 질문)으로 이동하여 '1차 방정식: 변수 1개'(181개 질문 중 1번)를 시작했습니다. 검증된 라이브 타이머, 공식 참조 모달 및 내장된 Desmos 캔버스. 입력 요소에 답변을 입력하고, 5단계 대수 설명 패널을 검사하고, 저장 및 종료를 클릭하면 로컬 세션 지속성 모달을 확인했습니다. 6개의 백그라운드 네트워크 요청(Firebase 및 GA4)에서 최대 작업 정지 시간은 54ms, CLS는 0.15로 측정되었습니다.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61250,7 +61250,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Estudiantes de secundaria y examinados del SAT que buscan ejercicios ilimitados de preguntas del SAT digital de estilo oficial con explicaciones de respuestas completas y herramientas gráficas integradas sin necesidad de registrarse.",
@@ -61267,12 +61267,12 @@
       "privacyVerdict": "La práctica de preguntas, las respuestas y el estado del cronómetro permanecen en el almacenamiento del navegador local; La auditoría de red registró 6 solicitudes en segundo plano, incluidos intercambios de tokens de Firebase App Check, reCAPTCHA v3 y balizas de Google Analytics.",
       "benchmarkNotes": "CADES 2.0 Ruta A dogfooding verificado en el navegador ego Chromium. Navegó desde la página de inicio al Banco de preguntas (8564 preguntas) y lanzó 'Ecuaciones lineales: una variable' (Pregunta 1 de 181). Temporizador en vivo verificado, modal de referencia de fórmula y lienzo Desmos integrado. Se completó la respuesta en el elemento de entrada, se inspeccionó el panel de explicación algebraica de 5 pasos y se confirmó el modo de persistencia de la sesión local al hacer clic en Guardar y salir. Congelación máxima de tareas medida de 54 ms y CLS de 0,15 con 6 solicitudes de red en segundo plano (Firebase y GA4).",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61281,7 +61281,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Les lycéens et les candidats au test SAT recherchent des exercices de questions numériques SAT illimités de style officiel avec des explications complètes et des outils graphiques intégrés sans inscription.",
@@ -61298,12 +61298,12 @@
       "privacyVerdict": "Les questions pratiques, les réponses et l'état du minuteur restent dans le stockage du navigateur local ; L'audit du réseau a enregistré 6 demandes en arrière-plan, notamment les échanges de jetons Firebase App Check, reCAPTCHA v3 et les balises Google Analytics.",
       "benchmarkNotes": "Route CADES 2.0 Un dogfooding vérifié dans l'ego-navigateur Chromium. Navigation depuis la page d'accueil vers la banque de questions (8 564 questions) et lancement de « Équations linéaires : une variable » (question 1 sur 181). Minuterie en direct vérifiée, modale de référence de formule et canevas Desmos intégré. Réponse remplie dans l'élément d'entrée, inspecté le panneau d'explication algébrique en 5 étapes et confirmé le modal de persistance de la session locale en cliquant sur Enregistrer et quitter. Gel des tâches maximum mesuré de 54 ms et CLS de 0,15 avec 6 requêtes réseau en arrière-plan (Firebase et GA4).",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61312,7 +61312,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Oberstufenschüler und SAT-Prüfungsteilnehmer suchen nach unbegrenzten digitalen SAT-Fragenübungen im offiziellen Stil mit vollständigen Antworterklärungen und integrierten Grafiktools, ohne sich anzumelden.",
@@ -61329,12 +61329,12 @@
       "privacyVerdict": "Fragenpraxis, Antworten und Timerstatus bleiben im lokalen Browserspeicher; Bei der Netzwerkprüfung wurden 6 Hintergrundanfragen erfasst, darunter Firebase App Check-Token-Austausch, reCAPTCHA v3 und Google Analytics-Beacons.",
       "benchmarkNotes": "CADES 2.0 Route Ein im Ego-Browser Chromium verifiziertes Dogfooding. Von der Startseite zur Fragendatenbank (8.564 Fragen) navigiert und „Lineare Gleichungen: eine Variable“ (Frage 1 von 181) gestartet. Verifizierter Live-Timer, Formelreferenzmodalität und eingebetteter Desmos-Canvas. Die Antwort wurde in das Eingabeelement eingegeben, das 5-stufige algebraische Erklärungsfeld überprüft und das Modal für die lokale Sitzungspersistenz bestätigt, nachdem auf „Speichern und Beenden“ geklickt wurde. Gemessenes maximales Einfrieren der Aufgabe von 54 ms und CLS von 0,15 mit 6 Hintergrundnetzwerkanfragen (Firebase und GA4).",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61343,7 +61343,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Alunos do ensino médio e participantes do teste SAT que buscam exercícios ilimitados de perguntas do Digital SAT no estilo oficial, com explicações completas das respostas e ferramentas gráficas integradas, sem inscrição.",
@@ -61360,12 +61360,12 @@
       "privacyVerdict": "A prática das perguntas, as respostas e o estado do cronômetro permanecem no armazenamento local do navegador; a auditoria de rede registrou 6 solicitações em segundo plano, incluindo trocas de tokens do Firebase App Check, reCAPTCHA v3 e beacons do Google Analytics.",
       "benchmarkNotes": "Rota CADES 2.0 Um dogfooding verificado no navegador ego Chromium. Naveguei da página inicial para o Banco de Perguntas (8.564 perguntas) e lancei 'Equações lineares: uma variável' (Pergunta 1 de 181). Temporizador ao vivo verificado, modal de referência de fórmula e tela Desmos incorporada. Resposta preenchida no elemento de entrada, painel de explicação algébrica de 5 etapas inspecionado e modal de persistência de sessão local confirmado ao clicar em Salvar e Sair. Congelamento máximo de tarefas medido de 54 ms e CLS de 0,15 com 6 solicitações de rede em segundo plano (Firebase e GA4).",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -61374,7 +61374,7 @@
         "UWorld College Prep",
         "PrepScholar"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "telemetry-sh-sql-playground": {
@@ -74354,16 +74354,16 @@
   },
   "www-nameideabox-com": {
     "en": {
-      "bestFor": "Browsing static naming guides while the primary AI name generator endpoint is failing.",
+      "bestFor": "Reading static naming guides while both the homepage and dedicated AI name generator endpoints are failing.",
       "pros": [
-        "No login prompt blocks access to the homepage generator form and preset topic buttons",
-        "Preserves user brief text across failed generation attempts without losing form state"
+        "No login prompt blocks access to the homepage generator form, preset buttons, or dedicated sub-route generators",
+        "Preserves filled brief text and form selections across failed generation attempts"
       ],
       "cons": [
-        "Core AI name generation failed across 3 consecutive attempts (custom brief, retry, and Business name preset) with a GENERATION PAUSED error",
-        "Transmits pageview and event telemetry to Google Analytics and Ahrefs (POST www.google-analytics.com/g/collect, POST analytics.ahrefs.com/api/event)"
+        "Core AI name generation repeatedly returned GENERATION PAUSED across homepage brief, Business name preset, and /generators/business-name-generator",
+        "Sends third-party analytics payloads to Google Analytics and Ahrefs (POST www.google-analytics.com/g/collect, POST analytics.ahrefs.com/api/event)"
       ],
-      "privacyVerdict": "Observed outgoing payloads to Google Analytics (POST www.google-analytics.com/g/collect), Ahrefs analytics (POST analytics.ahrefs.com/api/event), and first-party POST /api/generators/home-name-generator during generation attempts.",
+      "privacyVerdict": "Observed 17 outgoing network payloads including Google Analytics (POST www.google-analytics.com/g/collect), Ahrefs analytics (POST analytics.ahrefs.com/api/event), and first-party server API calls (POST /api/generators/home-name-generator, POST /api/generators/business-name-generator).",
       "alternativeTo": [],
       "productScore": {
         "overall": 46,
@@ -74374,21 +74374,21 @@
         "polish": 9
       },
       "verdictTier": "emergency-only",
-      "benchmarkNotes": "Tested 75-char custom brief, retry button, and 138-char Business name preset across 10 steps; all 3 POST /api/generators/home-name-generator requests ended in GENERATION PAUSED ('We couldn't finish that shortlist'), leaving Copy list unusable (66ms max freeze, 0.03 CLS, 7+ payloads).",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-27T02:41:21.078Z"
+      "benchmarkNotes": "Re-evaluated homepage custom brief (63 chars), Business name preset (126 chars), and /generators/business-name-generator across 20 steps; all 3 AI generation calls returned GENERATION PAUSED with Copy list disabled (66ms max freeze, 0.01 CLS, 17 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:37:59.098Z"
     },
     "zh": {
-      "bestFor": "当前核心 AI 命名生成接口持续报错时，仅可作为静态命名指南浏览。",
+      "bestFor": "在首页及专用 AI 命名生成接口持续报错期间，仅可用于浏览静态命名指南。",
       "pros": [
-        "首页输入框与主题预设按钮均无需登录即可直接访问",
-        "生成失败后会保留已填写的描述文本，不会清空表单状态"
+        "首页生成表单、预设快捷按钮与子路由专用生成器均无需登录即可直接访问",
+        "生成失败后会完整保留已填写的描述文本与表单选项"
       ],
       "cons": [
-        "连续 3 次测试（自定义提示词、重试与 Business name 预设）均触发 GENERATION PAUSED 报错，无法生成任何名称列表",
-        "页面加载与交互期间会向 Google Analytics 与 Ahrefs 发送遥测请求"
+        "首页自定义提示词、Business name 预设与 /generators/business-name-generator 三次实测均返回 GENERATION PAUSED，未能产出名称列表",
+        "交互期间向 Google Analytics 与 Ahrefs 发送第三方分析载荷"
       ],
-      "privacyVerdict": "实测捕获到向 Google Analytics（POST www.google-analytics.com/g/collect）、Ahrefs（POST analytics.ahrefs.com/api/event）以及服务端接口 POST /api/generators/home-name-generator 发送的网络载荷。",
+      "privacyVerdict": "实测捕获 17 条出站网络载荷，包含 Google Analytics（POST www.google-analytics.com/g/collect）、Ahrefs（POST analytics.ahrefs.com/api/event）以及第一方服务端接口（POST /api/generators/home-name-generator、POST /api/generators/business-name-generator）。",
       "alternativeTo": [],
       "productScore": {
         "overall": 46,
@@ -74399,9 +74399,9 @@
         "polish": 9
       },
       "verdictTier": "emergency-only",
-      "benchmarkNotes": "历经 10 步测试 75 字符自定义描述、重试按钮及 138 字符 Business name 预设，3 次 POST /api/generators/home-name-generator 请求均返回 GENERATION PAUSED 错误，导致 Copy list 无法产出结果（最大主线程阻塞 66ms，CLS 0.03）。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-27T02:41:21.079Z"
+      "benchmarkNotes": "历经 20 步复测首页自定义描述、Business name 预设及 /generators/business-name-generator，3 次生成请求均以 GENERATION PAUSED 失败且 Copy list 处于禁用状态（最大主线程阻塞 66ms，CLS 0.01，出站载荷 17 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:37:59.099Z"
     }
   },
   "printstencil-com-pumpkin-painting-stencils-name-stencil": {
@@ -88805,6 +88805,266 @@
       "benchmarkNotes": "在 #offers-q 输入 GPU 将 471 条记录实时筛至 57 条，依次验证 /compare（9 组对比表）与 /agents（REST/MCP 接口文档），点击 Copy 捕获 56 字符无水印命令，初始最大任务 92ms、CLS 0.00。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-09T03:03:28.687Z"
+    }
+  },
+  "goodhookset-com-bite-times": {
+    "en": {
+      "bestFor": "Anglers planning fishing trips by US ZIP code with interactive solunar major/minor activity windows, live NWS barometric pressure trends, and one-click .ics calendar export without creating an account.",
+      "pros": [
+        "Interactive 24-hour solunar chart plots major and minor bite windows alongside sunrise, sunset, moon phase, and live National Weather Service barometric pressure, temperature, and wind",
+        "Exports valid RFC 5545 .ics calendar events for the selected ZIP code and offers a printable monthly solunar table with zero login or watermark"
+      ],
+      "cons": [
+        "Location input centers on US ZIP codes and browser geolocation rather than arbitrary global city search",
+        "Observed Google Analytics (POST www.google-analytics.com/g/collect) and first-party view analytics (POST /ef3ec46e112115a3/view) plus a 0.21 CLS shift as live barometer data hydrates"
+      ],
+      "privacyVerdict": "Observed 8 outgoing network payloads including Google Analytics (POST www.google-analytics.com/g/collect), first-party pageview telemetry (POST /ef3ec46e112115a3/view), and page/weather lookups for the entered ZIP code; no account or login is required.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Tested ZIP code lookup (98101 -> Seattle, WA in PST), verified live NWS barometer (30.20 inHg) and 24-hour curve update, advanced monthly calendar via #bt-mnext, and downloaded a verified 1,149-byte VCALENDAR (.ics) file via Add these to my calendar with zero auth gate (353ms max task, 0.21 CLS, 8 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:44:09.811Z"
+    },
+    "zh": {
+      "bestFor": "适合钓鱼爱好者按美国邮编免登录查询日月引力（Solunar）最佳作钓时段、实时 NWS 气压趋势，并一键导出 .ics 日历事件。",
+      "pros": [
+        "交互式 24 小时日月引力曲线清晰呈现主次咬口窗口、日出日落、月相及美国国家气象局实时气压、气温与风速走势",
+        "免登录一键下载标准 RFC 5545 .ics 日历文件并提供月历打印视图，无水印或注册拦截"
+      ],
+      "cons": [
+        "地点查询主要面向美国邮编与浏览器定位，不支持全球任意城市搜索",
+        "实测捕获 Google Analytics 与第一方浏览分析请求（POST www.google-analytics.com/g/collect、POST /ef3ec46e112115a3/view），且气压条异步加载产生 0.21 CLS 位移"
+      ],
+      "privacyVerdict": "实测捕获 8 条出站网络载荷，包含 Google Analytics（POST www.google-analytics.com/g/collect）、第一方访问统计（POST /ef3ec46e112115a3/view）以及邮编对应的页面与气象查询；全程无需登录或注册账号。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "输入邮编 98101 实测切换至 Seattle, WA（PST），验证实时 NWS 气压（30.20 inHg）与 24 小时咬口曲线更新，测试 #bt-mnext 翻月并通过 Add these to my calendar 下载 1,149 字节有效 VCALENDAR（.ics）文件（最大主线程阻塞 353ms，CLS 0.21，出站载荷 8 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T02:44:09.812Z"
+    }
+  },
+  "boardfoot-calculator-com": {
+    "en": {
+      "bestFor": "Woodworkers, contractors, and DIY builders tallying multi-item lumber board footage, unit conversions, and project material costs without creating an account.",
+      "pros": [
+        "Live multi-row board foot and cost table computes volume and total price instantly with dynamic row addition and deletion",
+        "Includes an inline lumber thickness converter (/4 quarters, cm, m, ft to in/ft) and runs smoothly with 0ms main-thread freeze and no login gate"
+      ],
+      "cons": [
+        "No CSV, PDF, or copy-to-clipboard export button is available for saving or sharing itemized lumber bills",
+        "Emits Google Analytics (POST www.google-analytics.com/g/collect) and Cloudflare RUM (POST /cdn-cgi/rum) pageview beacons"
+      ],
+      "privacyVerdict": "Lumber calculations update locally in the browser without uploading entered dimensions; 2 outgoing telemetry payloads were observed during the session (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested inline thickness converter (6 /4 -> 1.50 in), added a fourth row via #addRowBtn (Items: 4), and entered 2 in x 6 in x 8 ft x 10 pcs at $4.50/bf, confirming exact real-time totals of 80.00 bf and $360.00 (0ms max task freeze, 0.05 CLS, 2 telemetry payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:05:57.772Z"
+    },
+    "zh": {
+      "bestFor": "适合木工、承包商与 DIY 爱好者免登录快速汇总多项木材板尺（Board Feet）、厚薄单位换算及项目材料预算。",
+      "pros": [
+        "多行实时木材板尺与造价计算表支持动态增删条目，输入尺寸后即时汇总总板尺与总费用",
+        "内置 1/4 英寸（/4）、cm、m、ft 等木材厚度快捷换算器，免登录且实测主线程零阻塞（0ms）"
+      ],
+      "cons": [
+        "缺少 CSV、PDF 或一键复制导出的功能，无法直接导出明细料单",
+        "页面加载期间发送 Google Analytics（POST www.google-analytics.com/g/collect）与 Cloudflare RUM（POST /cdn-cgi/rum）统计信标"
+      ],
+      "privacyVerdict": "木材尺寸与造价计算在浏览器本地即时更新，未观测到表单数据外发；测试期间仅捕获 2 条统计遥测请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 13,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测单位换算（6 /4 -> 1.50 in）、点击 #addRowBtn 新增第 4 行，并输入 2 in × 6 in × 8 ft × 10 件（单价 $4.50/bf），准确实时输出 80.00 bf 与 $360.00（最大主线程阻塞 0ms，CLS 0.05，出站载荷 2 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:05:57.773Z"
+    }
+  },
+  "printablecalendarpdf-com": {
+    "en": {
+      "bestFor": "Individuals and teams annotating monthly calendars with custom daily notes and US holidays, then printing or downloading clean US Letter/A4 PDFs without creating an account.",
+      "pros": [
+        "Editable monthly grid lets users type notes directly into each date cell, toggle US holidays, switch Letter/A4 paper size, and back up or restore notes locally without signing up",
+        "Generates a crisp, watermark-free vector PDF (%PDF-1.3, landscape 792x612 pt) client-side via one-click Download PDF alongside direct browser Print and companion Excel/Staff calendar tools"
+      ],
+      "cons": [
+        "Observed 4 lightweight telemetry beacons (POST /cdn-cgi/rum and POST in.pvuv.ai/in) even after clicking Decline on the analytics consent banner",
+        "Holiday toggle on the primary monthly view focuses on US holidays rather than international regional calendars"
+      ],
+      "privacyVerdict": "Calendar notes and PDF generation run locally in the browser without uploading note content to a backend; 4 telemetry payloads were observed during the session (POST /cdn-cgi/rum and POST in.pvuv.ai/in), including after clicking Decline on the usage statistics banner.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Clicked Decline on usage banner, typed a custom Dec 1 note ('Sprint demo 10:00 AM - Ship release'), toggled US holidays On (confirming Dec 25 Christmas Day label), and exported a valid 3,922-byte landscape %PDF-1.3 file (792x612 pt) with zero watermark or auth prompt (120ms max task, 0.03 CLS, 4 telemetry payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:08:34.728Z"
+    },
+    "zh": {
+      "bestFor": "适合个人与团队免登录在月历格子中直接填写日程备注、叠加美国节假日，并一键打印或导出无水印 Letter/A4 矢量 PDF 日历。",
+      "pros": [
+        "每个日期单元格均支持直接输入备注并本地保存，可切换美国节假日、Letter/A4 纸张尺寸及本地备份恢复，全程无需注册",
+        "一键 Download PDF 在浏览器本地直接生成无水印 3.9 KB 矢量 PDF（%PDF-1.3 横版 792×612 pt），同时支持直接打印与配套 Excel/排班日历工具"
+      ],
+      "cons": [
+        "即使在统计授权横幅点击 Decline 后，实测仍观测到 4 条轻量遥测请求（POST /cdn-cgi/rum 与 POST in.pvuv.ai/in）",
+        "主月历页面的内置节假日开关仅覆盖美国节假日，暂未提供多国节假日切换"
+      ],
+      "privacyVerdict": "日程备注与 PDF 渲染均在浏览器本地完成，未观测到备注内容上传至远端接口；但会话期间（含点击 Decline 后）仍观测到 4 条统计与性能遥测请求（POST /cdn-cgi/rum、POST in.pvuv.ai/in）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "点击统计横幅 Decline，在 12 月 1 日单元格输入自定义日程备注，开启 US holidays 验证 12 月 25 日显示 Christmas Day，并通过 Download PDF 导出有效 3,922 字节横版 %PDF-1.3 文件，无水印无登录拦截（最大主线程阻塞 120ms，CLS 0.03，出站载荷 4 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:08:34.728Z"
+    }
+  },
+  "docs2html-com": {
+    "en": {
+      "bestFor": "Developers, technical writers, and content editors converting Markdown, DOCX, Google Docs, CSV, and Excel files into clean, DOMPurify-sanitized HTML locally in the browser without logging in.",
+      "pros": [
+        "Instant client-side Markdown-to-HTML conversion with CommonMark + GFM tables, DOMPurify sanitization, source/sandboxed preview tabs, and companion DOCX, CSV, Excel, and MD-to-PDF converters",
+        "Exports clean, watermark-free .html files with zero login, 0ms main-thread freeze, 0.00 CLS, and opt-in Google Analytics that stays disabled unless explicitly accepted"
+      ],
+      "cons": [
+        "Toggling output options (such as full page or compact) after uploading a local .md file triggered a queue re-read error ('Couldn't read it') while keeping the previously generated fragment HTML",
+        "Observed 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) on page load"
+      ],
+      "privacyVerdict": "Uploaded Markdown documents were parsed and sanitized locally in the browser with no file upload request observed, and Google Analytics remained inactive prior to consent; only 1 telemetry beacon (POST /cdn-cgi/rum) was recorded.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.md fixture (514 words, 9 headings, 1 table), verified instant conversion to 6,206 bytes of sanitized HTML, tested preview tab, output toggles (full page, compact), dismissed opt-in GA banner via No thanks, and downloaded clean sample.html with no promotional watermark or auth gate (0ms max task, 0.00 CLS, 1 POST /cdn-cgi/rum payload).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:14:03.301Z"
+    },
+    "zh": {
+      "bestFor": "适合开发者、技术文档作者与内容编辑免登录在浏览器本地将 Markdown、DOCX、Google Docs、CSV 与 Excel 转换为经 DOMPurify 净化的整洁 HTML。",
+      "pros": [
+        "支持 CommonMark 与 GFM 表格即时本地转换，内置 DOMPurify 净化、源码/沙箱预览切换，并配套 DOCX、CSV、Excel 与 MD 转 PDF 工具",
+        "免登录直接导出无水印 .html 文件，实测 0ms 主线程阻塞与 0.00 CLS，且 Google Analytics 默认保持关闭直至用户明确同意"
+      ],
+      "cons": [
+        "上传本地 .md 文件后再切换 full page 或 compact 输出选项时，左侧队列出现重读失败提示（Couldn't read it），仅保留首次生成的片段 HTML",
+        "页面加载期间观测到 1 条 Cloudflare RUM 性能遥测请求（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "上传的 Markdown 文件在浏览器本地完成解析与净化，未观测到文件内容外发，且未授权前 Google Analytics 保持静默；全程仅捕获 1 条 Cloudflare RUM 信标（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 sample.md 测试文件（514 词、9 个标题、1 张表格），实测即时生成 6,206 字节净化 HTML，测试 preview 预览、full page/compact 选项与拒绝统计横幅，并成功下载无水印 sample.html（最大主线程阻塞 0ms，CLS 0.00，出站载荷 1 条 POST /cdn-cgi/rum）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:14:03.301Z"
+    }
+  },
+  "removeaiinfo-app": {
+    "en": {
+      "bestFor": "Photographers and creators stripping C2PA, XMP, EXIF, GPS, IPTC, and PNG text metadata losslessly from JPG, PNG, WebP, AVIF, and HEIC images locally without an account.",
+      "pros": [
+        "Rewrites JPG, PNG, and WebP containers locally in the browser without recompressing pixels, supporting batch cleaning of up to 30 images (15 MB each) and ZIP export",
+        "Includes a companion read-only /checker/ metadata inspector with transparent scope notes and delivers 0 jank, 0.00 CLS, and clean watermark-free downloads"
+      ],
+      "cons": [
+        "Emits self-hosted analytics beacons (POST analytics.cgqq.org/api/send) across page navigation and tool interactions",
+        "Does not offer selective per-tag metadata editing or removal of pixel-level invisible watermarks such as SynthID"
+      ],
+      "privacyVerdict": "Image stripping and metadata inspection ran locally in the browser via Blob URLs with no image file uploads observed; 8 analytics payloads to POST analytics.cgqq.org/api/send were recorded during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.png (800x600, 324.8 KB) on Remover, verified lossless container pass ('Pixels unchanged'), downloaded verified 332,574-byte 800x600 PNG via blob URL with zero watermark or auth prompt, then navigated to /checker/ and ran read-only inspection on sample.png (0 jank, 0.00 CLS, 8 analytics.cgqq.org payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:19:21.507Z"
+    },
+    "zh": {
+      "bestFor": "适合摄影师与创作者免登录在浏览器本地无损剥离 JPG、PNG、WebP、AVIF 与 HEIC 图片中的 C2PA、XMP、EXIF、GPS 与 IPTC 元数据。",
+      "pros": [
+        "在浏览器本地以容器级重写剥离 JPG/PNG/WebP 元数据且不重新压缩像素，支持单批最多 30 张（每张 15 MB）及 ZIP 打包下载",
+        "配套只读 /checker/ 元数据检查器并如实说明检测边界，实测零卡顿、0.00 CLS 且导出无水印无登录拦截"
+      ],
+      "cons": [
+        "页面切换与操作期间会向第三方自建统计接口发送遥测请求（POST analytics.cgqq.org/api/send）",
+        "不支持按单个元数据字段选择性编辑，也无法清除 SynthID 等像素级隐形水印"
+      ],
+      "privacyVerdict": "图片元数据剥离与只读检测均通过浏览器本地 Blob 完成，未观测到图片文件上传；会话期间捕获 8 条发往 POST analytics.cgqq.org/api/send 的访问统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 Remover 上传 sample.png（800×600，324.8 KB），验证无损容器处理并下载 332,574 字节 800×600 干净 PNG（无水印无登录），随后切换至 /checker/ 完成只读元数据检测（0 卡顿，CLS 0.00，出站统计载荷 8 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-10T03:19:21.508Z"
     }
   }
 }
