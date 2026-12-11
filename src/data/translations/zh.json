@@ -289,6 +289,12 @@
     "coreTask": "粘贴 CSV 或 JSON 数据并调整图表样式，导出或复制高清 PNG 与 SVG 图表",
     "contentUpdatedAt": "2026-11-24T03:20:05.284Z"
   },
+  "bracketree-com": {
+    "_hash": "d52cb2760164fc76",
+    "description": "免费打印优先赛事对阵表生成器，支持单败淘汰、双败淘汰与循环赛赛制，提供 Letter/A4/海报尺寸、省墨打印模式及 URL 哈希无状态链接分享。",
+    "coreTask": "自定义编辑单败、双败淘汰或循环赛对阵表并直接打印或通过链接分享",
+    "contentUpdatedAt": "2026-12-11T03:11:57.228Z"
+  },
   "breachline-io-tools": {
     "_hash": "6fb1e2918d30cf5a",
     "description": "面向开发者的本地优先安全工具箱，支持审计 JWT、比对 SBOM 与依赖锁文件及检查 CI 配置。",
@@ -1435,6 +1441,12 @@
     "coreTask": "免登录定制日语过敏与饮食忌口卡，全屏向店员展示或复制打印",
     "contentUpdatedAt": "2026-12-07T03:05:28.354Z"
   },
+  "jevaitools-com": {
+    "_hash": "c0e96585626c562d",
+    "description": "独立 Jev AI 工具平台与免登录在线试验场，支持对粘贴文本或上传文档执行 Yes/No、多选分类与评分型 AI 结构化判断，并实时展示概率分布与往返延迟。",
+    "coreTask": "对文本或上传文件运行免登录结构化 AI 分类（是非、多选或评分）并查看概率与响应延迟",
+    "contentUpdatedAt": "2026-12-11T03:09:23.373Z"
+  },
   "jobinterviewat-com-pay-raise-calculator": {
     "_hash": "c2c7af31c9e1786c",
     "description": "调薪计算器，将时薪或年薪涨幅换算为各发薪周期的新旧对比表，并与 CPI 通胀率及行业加薪基准进行对比。",
@@ -1535,6 +1547,12 @@
     "description": "面向可编程柔性结构（柔性杆）的交互式逆向设计实验室，支持目标点求解、手绘曲线拟合、多分支探索及致动参数 JSON 导出。",
     "coreTask": "在实时力学画布上调整目标形态或致动参数，预览准静态加载过程并导出设计 JSON 文件。",
     "contentUpdatedAt": "2026-11-25T02:48:07.283Z"
+  },
+  "labelmatico-com": {
+    "_hash": "1d8ba402f04f9e4b",
+    "description": "免费在线标签设计器，提供毫米级标尺画布编辑器，支持 A4、US Letter 与卷筒标签纸排版、条形码生成、CSV 批量套打以及可直接打印的 PDF/PNG 导出。",
+    "coreTask": "设计含文本、条形码与 CSV 数据的自定义标签纸并导出可打印的 PDF 或 PNG 文件",
+    "contentUpdatedAt": "2026-12-11T02:44:14.641Z"
   },
   "languagetool-org": {
     "_hash": "3446ed68ac96dc6d",
@@ -2039,6 +2057,12 @@
     "description": "基于浏览器的多肽复溶剂量计算器，实时计算浓度、单次注射体积、每瓶剂次并绘制 U-100 注射器刻度图，支持本地历史保存与 Excel（.xlsx）导出。",
     "coreTask": "免注册输入多肽含量、溶剂体积与目标剂量，实时查看 U-100 刻度与浓度，在本地保存记录并导出 Excel 表格。",
     "contentUpdatedAt": "2026-12-05T03:06:16.243Z"
+  },
+  "peptidedosagecalculator-app": {
+    "_hash": "d8b6f8b3f9ef4462",
+    "description": "免费浏览器端肽复溶与浓度换算器，可将瓶装质量、稀释液体积与目标剂量实时换算为毫升和 U-100 注射器刻度，支持高清 PNG 结果卡、CSV 与 JSON 备份导出。",
+    "coreTask": "根据瓶装参数与目标剂量换算浓度、体积及 U-100 刻度并导出 PNG 结果卡或 CSV",
+    "contentUpdatedAt": "2026-12-11T03:16:58.248Z"
   },
   "peptidetracks-com": {
     "_hash": "6e2c6b35c588c3d0",
@@ -2567,6 +2591,12 @@
     "coreTask": "连续点击测速板或按空格键测算歌曲 BPM，并查看四分、八分、附点、三连音与十六分音符的延迟毫秒数。",
     "contentUpdatedAt": "2026-11-17T02:53:14.808Z"
   },
+  "songmixer-live": {
+    "_hash": "73719140cdc03de5",
+    "description": "免费浏览器端 4 轨音频混音器，支持叠放或顺序拼接 MP3/WAV 片段，提供单轨音量、裁切、淡入淡出、防削波保护以及 16 位立体声 WAV 导出。",
+    "coreTask": "在浏览器中叠加或顺序拼接最多四条音轨并导出 16 位立体声 WAV 混音文件",
+    "contentUpdatedAt": "2026-12-11T02:40:45.686Z"
+  },
   "sortvisualizer-com": {
     "_hash": "25ec098bf0cfab0a",
     "description": "通过动态条形图观看排序算法的运行过程。并排比较冒泡排序、快速排序、归并排序等。",
@@ -2636,6 +2666,12 @@
     "description": "浏览器端 3D 打印模型工具箱，支持对 STL、3MF、OBJ、GLB 网格进行 WebGL 实时预览、缩放旋转镜像、水密性修复、压缩与格式转换并直接导出。",
     "coreTask": "在浏览器内直接编辑、检测、修复与转换 STL/3MF/OBJ 3D 打印网格文件",
     "contentUpdatedAt": "2026-12-09T02:55:01.014Z"
+  },
+  "storyfanmaker-com": {
+    "_hash": "e5b099b44b309df1",
+    "description": "免费 AI 短篇故事与同人创作工具，支持自定义角色、桥段与剧情设定，免登录每日可免费生成 2 篇故事，提供多种阅读主题并支持导出干净的 TXT 与 Markdown 文件。",
+    "coreTask": "根据自定义角色和剧情提示生成短篇故事草稿并导出为 TXT 或 Markdown 文件",
+    "contentUpdatedAt": "2026-12-11T02:56:32.415Z"
   },
   "strikethroughgen-com": {
     "_hash": "efa88e2df831f7a7",

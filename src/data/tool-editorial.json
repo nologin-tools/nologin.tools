@@ -40981,64 +40981,64 @@
   },
   "ignlab-net": {
     "en": {
-      "bestFor": "Accessing a suite of sign-in-free web utilities across ignlab.net subdomains, including SVG blob generation, CSS tools, and QR generators.",
+      "bestFor": "Developers and creators needing quick browser-based format conversion, JSON/YAML transformation, and web utilities across IgnLab's free subdomain suite without sign-up.",
       "pros": [
-        "Studio hub links directly to active subdomain tools (svg.ignlab.net, blob.ignlab.net, qr.ignlab.net, css.ignlab.net) with zero login gates",
-        "SVG Blob Generator on blob.ignlab.net mutated shapes immediately and exported a clean 371-byte 200x200 SVG with zero watermarks",
-        "Responsive interface with 93ms max main-thread task and 0.01 CLS across tested subdomain tools"
+        "Links to 15+ interactive browser utilities on dedicated subdomains (transform.ignlab.net, canvas.ignlab.net, css.ignlab.net, qr.ignlab.net, 3d.ignlab.net) with zero account wall.",
+        "Code Transformer auto-detected pasted 56-byte JSON input, rendered live YAML output with AI Safeguard and indent controls, and exported a clean 52-byte file via Download."
       ],
       "cons": [
-        "Image Converter on svg.ignlab.net/image-converter/ failed converting a 324.8 KB PNG via POST ignlab.net/api/convert ('Conversion failed. Check the console for details.')",
-        "Emits Google Analytics, Google Funding Choices, and admedia.ignlab.net/api/track.php telemetry payloads"
+        "Root homepage ignlab.net now acts as a studio directory hub with no direct tool inputs, requiring extra navigation to reach sub-tools.",
+        "Image Converter on svg.ignlab.net/image-converter/ returned a 'Conversion failed' error toast when submitting sample.png to POST ignlab.net/api/convert.",
+        "Loads third-party analytics and ad-tracking beacons across subdomains (Google Analytics, admedia.ignlab.net/api/track.php, kettledroopingcontinuation.com/pixel/ase)."
       ],
-      "privacyVerdict": "SVG blob generation on blob.ignlab.net ran in-browser, while svg.ignlab.net/image-converter/ uploaded sample.png via POST ignlab.net/api/convert. Observed 10 outgoing payloads including POST www.google-analytics.com/g/collect, POST admedia.ignlab.net/api/track.php, and POST fundingchoicesmessages.google.com.",
+      "privacyVerdict": "Six outgoing payloads were captured across the tested workflow: Google Analytics (www.google-analytics.com/g/collect), IgnLab ad tracking (admedia.ignlab.net/api/track.php), a third-party pixel (kettledroopingcontinuation.com/pixel/ase), and server-side POST ignlab.net/api/convert during image conversion. Code Transformer processed JSON-to-YAML in the browser without uploading the pasted snippet.",
       "alternativeTo": [
         "Squoosh",
         "TinyPNG",
         "CloudConvert"
       ],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Started at ignlab.net studio hub, navigated to svg.ignlab.net/image-converter/ (uploaded 324.8 KB sample.png; POST ignlab.net/api/convert returned conversion failure), then tested blob.ignlab.net (mutated blob via Mutate and exported a 371-byte 200x200 SVG with valid syntax and zero watermark) with 93ms max freeze and 0.01 CLS.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:37:59.274Z"
+      "benchmarkNotes": "Re-evaluated from ignlab.net (max task 64 ms, CLS 0.01) across two sub-tools: uploaded 324.8 KB sample.png to svg.ignlab.net/image-converter/ where POST ignlab.net/api/convert returned a conversion failure toast; then tested transform.ignlab.net with a 56-byte JSON payload, observing live YAML conversion and a clean 52-byte Download artifact with zero watermark.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:35:51.113Z"
     },
     "zh": {
-      "bestFor": "免登录使用 ignlab.net 子域下的多款网页工具（含 SVG Blob 生成器、CSS 工具、图片转换器等）。",
+      "bestFor": "无需注册即可快速使用 JSON/YAML 代码转换、CSS/QR 生成和网页开发小工具的开发者与创作者。",
       "pros": [
-        "工作室导航页直连各子域实用工具（svg.ignlab.net、blob.ignlab.net、qr.ignlab.net 等），全程免登录。",
-        "blob.ignlab.net 响应迅速，随机变换并成功导出 371 字节 200x200 无水印 SVG 文件。",
-        "界面交互流畅，实测最大主线程阻塞 93ms、CLS 0.01。"
+        "通过独立子域名提供 15+ 款免登录网页工具（transform.ignlab.net、canvas.ignlab.net、css.ignlab.net、qr.ignlab.net、3d.ignlab.net 等）。",
+        "Code Transformer 可自动识别粘贴的 56 字节 JSON 并实时转为 YAML，支持 AI Safeguard 脱敏与缩进控制，点击 Download 可下载干净的 52 字节文件。"
       ],
       "cons": [
-        "svg.ignlab.net/image-converter/ 上传 324.8 KB sample.png 后通过 POST ignlab.net/api/convert 转换失败并报错。",
-        "测试期间捕获到 Google Analytics、Google Funding Choices 及 admedia.ignlab.net/api/track.php 遥测请求。"
+        "主域名 ignlab.net 改版为工作室导航页，首页不再直接提供输入框，需跳转至子域名才能使用工具。",
+        "svg.ignlab.net/image-converter/ 在提交 sample.png 至 POST ignlab.net/api/convert 时弹出“Conversion failed”报错。",
+        "子域名加载了第三方分析与广告追踪脚本（Google Analytics、admedia.ignlab.net/api/track.php 与 kettledroopingcontinuation.com/pixel/ase）。"
       ],
-      "privacyVerdict": "blob.ignlab.net 的 SVG 形状生成在浏览器内完成，但 svg.ignlab.net/image-converter/ 会通过 POST ignlab.net/api/convert 上传图片；本次共观测到 10 条外发载荷，含 POST www.google-analytics.com/g/collect、POST admedia.ignlab.net/api/track.php 与 POST fundingchoicesmessages.google.com。",
+      "privacyVerdict": "本次测试共捕获 6 次外发载荷，包含 Google Analytics（www.google-analytics.com/g/collect）、自有广告统计（admedia.ignlab.net/api/track.php）、第三方像素（kettledroopingcontinuation.com/pixel/ase）以及图片转换触发的 POST ignlab.net/api/convert。Code Transformer 的 JSON 转 YAML 流程未上传用户输入内容。",
       "alternativeTo": [
         "Squoosh",
         "TinyPNG",
         "CloudConvert"
       ],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "从 ignlab.net 主页进入 svg.ignlab.net/image-converter/ 上传 324.8 KB sample.png（转换接口报错失败），随后测试 blob.ignlab.net 随机变形并导出 371 字节 200x200 无水印 SVG，最大任务阻塞 93ms，CLS 0.01。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:37:59.275Z"
+      "benchmarkNotes": "从 ignlab.net（最大长任务 64ms、CLS 0.01）跳转复测两款子工具：在 svg.ignlab.net/image-converter/ 上传 324.8KB sample.png 后调用 POST ignlab.net/api/convert 报错失败；在 transform.ignlab.net 输入 56 字节 JSON 后实时生成 YAML 并通过 Download 导出无水印的 52 字节干净文件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:35:51.113Z"
     },
     "ja": {
       "bestFor": "画像を JPG/WebP に変換し、登録なしで SVG BLOB、CSS 効果、QR コードなどのデザイナー ジェネレーターにアクセスします。",
@@ -41055,12 +41055,12 @@
       "privacyVerdict": "画像ファイルは、変換中に POST /api/convert 経由でバックエンド uvicorn サーバーに送信されます。 Google AdSense スクリプトとともに、2 つの Google Analytics (GA4) ビーコンと 5 つの /api/convert 画像ペイロードが観察されました。",
       "benchmarkNotes": "28.6KB PNG フィクスチャをアップロードし、POST /api/convert 経由で JPEG (85% 品質) へのサーバー変換を実行し、透かしのないクリーンな 7,425 バイトの JPEG アーティファクトを 2.1 秒でダウンロードしました。",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41068,7 +41068,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록 없이 이미지를 JPG/WebP로 변환하고 SVG blob, CSS 효과, QR 코드와 같은 디자이너 생성기에 액세스합니다.",
@@ -41085,12 +41085,12 @@
       "privacyVerdict": "이미지 파일은 변환 중에 POST /api/convert를 통해 백엔드 uvicorn 서버로 전송됩니다. Google 애드센스 스크립트와 함께 2개의 Google Analytics(GA4) 비콘과 5개의 /api/convert 이미지 페이로드를 관찰했습니다.",
       "benchmarkNotes": "28.6KB PNG 픽스처를 업로드하고, POST /api/convert를 통해 JPEG(85% 품질)로 서버 변환을 실행하고, 2.1초 안에 깨끗한 7,425바이트의 워터마크 없는 JPEG 아티팩트를 다운로드했습니다.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41098,7 +41098,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Convierta imágenes a JPG/WebP y acceda a generadores de diseño como blobs SVG, efectos CSS y códigos QR sin registrarse.",
@@ -41115,12 +41115,12 @@
       "privacyVerdict": "Los archivos de imagen se transmiten a un servidor backend de uvicorn a través de POST /api/convert durante la conversión; observó 2 balizas de Google Analytics (GA4) y 5 cargas útiles de imágenes /api/convertir junto con los scripts de Google AdSense.",
       "benchmarkNotes": "Cargó un dispositivo PNG de 28,6 KB, ejecutó la conversión del servidor a JPEG (85 % de calidad) mediante POST /api/convert y descargó un artefacto JPEG limpio de 7425 bytes sin marca de agua en 2.1.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41128,7 +41128,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Conversion d'images en JPG/WebP et accès à des générateurs de concepteurs tels que des blobs SVG, des effets CSS et des codes QR sans inscription.",
@@ -41145,12 +41145,12 @@
       "privacyVerdict": "Les fichiers image sont transmis à un serveur uvicorn backend via POST /api/convert pendant la conversion ; observé 2 balises Google Analytics (GA4) et 5 charges utiles d'images /api/convert aux côtés des scripts Google AdSense.",
       "benchmarkNotes": "Téléchargement d'un appareil PNG de 28,6 Ko, exécution de la conversion du serveur en JPEG (qualité de 85 %) via POST /api/convert et téléchargement d'un artefact JPEG propre et sans filigrane de 7 425 octets en 2,1 s.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41158,7 +41158,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Konvertieren Sie Bilder in JPG/WebP und greifen Sie ohne Registrierung auf Designer-Generatoren wie SVG-Blobs, CSS-Effekte und QR-Codes zu.",
@@ -41175,12 +41175,12 @@
       "privacyVerdict": "Bilddateien werden während der Konvertierung per POST /api/convert an einen Backend-Uvicorn-Server übertragen; beobachtete 2 Google Analytics (GA4)-Beacons und 5 /api/convert-Bildnutzlasten neben Google AdSense-Skripten.",
       "benchmarkNotes": "28,6-KB-PNG-Fixture hochgeladen, Serverkonvertierung in JPEG (85 % Qualität) über POST /api/convert ausgeführt und in 2,1 Sekunden ein sauberes 7.425-Byte-JPEG-Artefakt ohne Wasserzeichen heruntergeladen.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41188,7 +41188,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Convertendo imagens para JPG/WebP e acessando geradores de designer como blobs SVG, efeitos CSS e códigos QR sem registro.",
@@ -41205,12 +41205,12 @@
       "privacyVerdict": "Os arquivos de imagem são transmitidos para um servidor backend uvicorn via POST /api/convert durante a conversão; observou 2 beacons do Google Analytics (GA4) e 5 cargas úteis de imagem /api/convert junto com scripts do Google AdSense.",
       "benchmarkNotes": "Carregou o acessório PNG de 28,6 KB, executou a conversão do servidor para JPEG (qualidade de 85%) via POST /api/convert e baixou um artefato JPEG limpo de 7.425 bytes sem marca d'água em 2,1s.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 74,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
-        "polish": 13
+        "exportFreedom": 16,
+        "privacy": 11,
+        "polish": 12
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -41218,7 +41218,7 @@
         "TinyPNG",
         "CloudConvert"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "comparediff-io": {
@@ -55375,17 +55375,16 @@
   },
   "www-textfixhub-com": {
     "en": {
-      "bestFor": "Writers, copywriters, and developers needing quick browser-based text utilities like list sorting, duplicate removal, line break cleanup, and syllable counting without accounts.",
+      "bestFor": "Writers, editors, and students needing fast browser-based list alphabetizing, duplicate removal, line-break cleanup, and text counters without signing up.",
       "pros": [
-        "Hub of 14 focused text utilities (/tools/alphabetizer, /tools/line-break-remover, /tools/sentence-counter, /tools/syllable-counter, and more) accessible immediately with no sign-up",
-        "Alphabetizer sorts and deduplicates live on input with delimiter selectors (Input/Output) and clean 24-character clipboard Copy output with zero watermarks",
-        "Low main-thread freeze (67ms max) and 0.00 CLS across tested steps"
+        "Clean hub of 14 focused text tools (Alphabetizer, Line Break Remover, Sentence Counter, Syllable Counter, LinkedIn Text Formatter) with zero login gates or display ads.",
+        "Alphabetizer sorts live on keystroke with checkboxes for Case Sensitive, Reverse Order, Remove Duplicates, and Remove HTML plus input/output delimiter selectors."
       ],
       "cons": [
-        "Emits third-party analytics and RUM telemetry (POST /cdn-cgi/rum and POST www.google-analytics.com/g/collect)",
-        "Alphabetizer lacks direct file (.txt/.csv) upload or download buttons"
+        "Landing page www.textfixhub.com is a directory of sub-tools rather than an immediate editor, adding one navigation click before input.",
+        "Output export is limited to clipboard Copy without .txt or .csv file download options."
       ],
-      "privacyVerdict": "Text sorting, deduplication, and clipboard copy ran locally in-browser without sending user text to a backend; 4 outgoing telemetry requests were observed (POST /cdn-cgi/rum and POST www.google-analytics.com/g/collect).",
+      "privacyVerdict": "Three analytics and telemetry payloads were observed during navigation and interaction (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum). No user-entered text payload was transmitted during the tested sorting and deduplication flow.",
       "alternativeTo": [
         "TextFixer",
         "Browserling Text Tools",
@@ -55395,27 +55394,26 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Navigated from root hub to /tools/alphabetizer, entered a 5-line list with duplicates into the textarea, toggled Remove Duplicates, and captured a clean 24-character, 4-line sorted result via Copy with 67ms max freeze and 0.00 CLS.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:39:19.944Z"
+      "benchmarkNotes": "Re-evaluated from www.textfixhub.com into /tools/alphabetizer with 0 ms max task duration and 0.00 CLS. Pasted a 5-line list with duplicate entries ('Apple'), verified instant A-Z sorting, toggled Remove Duplicates to reduce output to 4 unique lines, and triggered the Copy control.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:37:23.297Z"
     },
     "zh": {
-      "bestFor": "需要免登录快速使用文本排序去重、换行清理、句数与音节统计等工具的写作者与开发者。",
+      "bestFor": "需要免登录完成列表按字母排序、去重、清理换行与句子字数统计的文字工作者与学生。",
       "pros": [
-        "集成 14 款聚焦文本小工具（如 Alphabetizer、Line Break Remover、Sentence Counter 等），打开即用无需注册。",
-        "Alphabetizer 支持实时排序、去重及输入输出分隔符切换，Copy 剪贴板导出 24 字符 4 行结果无水印。",
-        "交互稳定，实测最大主线程阻塞 67ms，CLS 0.00。"
+        "提供 14 款无广告、免登录的轻量文本工具（Alphabetizer、Line Break Remover、Sentence Counter、Syllable Counter 等）。",
+        "Alphabetizer 支持输入即排序，并提供区分大小写、倒序、去重、清除 HTML 标签及输入输出分隔符选择。"
       ],
       "cons": [
-        "存在第三方统计与 RUM 遥测请求（POST /cdn-cgi/rum 与 POST www.google-analytics.com/g/collect）。",
-        "Alphabetizer 缺少直接导入或导出 .txt/.csv 文件的按钮。"
+        "主域名首页为工具列表页，需点击进入具体子工具后才能输入文本。",
+        "结果仅支持点击 Copy 复制到剪贴板，缺少 .txt 或 .csv 文件下载功能。"
       ],
-      "privacyVerdict": "文本排序、去重及剪贴板复制均在浏览器本地执行，未见输入文本上传至服务端；测试期间观测到 4 条遥测请求（POST /cdn-cgi/rum 与 POST www.google-analytics.com/g/collect）。",
+      "privacyVerdict": "本次测试观察到 3 次分析与性能遥测请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum），排序与去重过程中未捕获用户输入文本外发载荷。",
       "alternativeTo": [
         "TextFixer",
         "Browserling Text Tools",
@@ -55425,14 +55423,14 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "从首页进入 /tools/alphabetizer，输入 5 行含重复项列表并勾选 Remove Duplicates，通过 Copy 导出 24 字符 4 行排序去重结果，最大任务阻塞 67ms，CLS 0.00。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:39:19.944Z"
+      "benchmarkNotes": "从 www.textfixhub.com 进入 /tools/alphabetizer 复测，主线程最大阻塞 0ms、CLS 0.00。输入 5 行含重复项的测试列表后即时完成 A-Z 排序，勾选 Remove Duplicates 实时去重为 4 行并测试了 Copy 按钮。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:37:23.297Z"
     },
     "ja": {
       "bestFor": "ライター、コピーライター、開発者は、アカウントを作成せずに、リストの並べ替え、重複の削除、改行のクリーンアップ、音節のカウントなどの迅速なテキスト衛生ツールを必要としています。",
@@ -55452,9 +55450,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55462,7 +55460,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정을 만들지 않고도 목록 정렬, 중복 제거, 줄 바꿈 정리, 음절 계산과 같은 빠른 텍스트 정리 도구가 필요한 작가, 카피라이터 및 개발자.",
@@ -55482,9 +55480,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55492,7 +55490,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Escritores, redactores publicitarios y desarrolladores que necesitan herramientas rápidas de higiene del texto, como clasificación de listas, eliminación de duplicados, limpieza de saltos de línea y conteo de sílabas sin crear cuentas.",
@@ -55512,9 +55510,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55522,7 +55520,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Écrivains, rédacteurs et développeurs ayant besoin d'outils rapides d'hygiène du texte, tels que le tri de listes, la suppression des doublons, le nettoyage des sauts de ligne et le comptage des syllabes sans créer de compte.",
@@ -55542,9 +55540,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55552,7 +55550,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Autoren, Texter und Entwickler benötigen schnelle Tools zur Texthygiene wie Listensortierung, Entfernung von Duplikaten, Bereinigung von Zeilenumbrüchen und Silbenzählung, ohne Konten erstellen zu müssen.",
@@ -55572,9 +55570,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55582,7 +55580,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Escritores, redatores e desenvolvedores que precisam de ferramentas rápidas de higiene de texto, como classificação de listas, remoção de duplicatas, limpeza de quebras de linha e contagem de sílabas sem criar contas.",
@@ -55602,9 +55600,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -55612,7 +55610,7 @@
         "Browserling Text Tools",
         "Online-Utility.org"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "webgpustress-com": {
@@ -83971,56 +83969,54 @@
   },
   "fee-lantern-netlify-app-reconcile-etsy-deposits": {
     "en": {
-      "bestFor": "Etsy sellers reconciling monthly payment account CSV statements against bank deposit CSV exports without creating an account.",
+      "bestFor": "Etsy sellers reconciling monthly Etsy statement transfers against bank statement CSV exports with configurable date-window and format matching without creating an account.",
       "pros": [
-        "Dual CSV upload inputs (Etsy Monthly Statement and Bank credits) with configurable date/amount column mapping and matching day window",
-        "Includes a one-click 'Try fictional data' dataset showing matched, flagged multi-candidate, and unmatched transfers",
-        "Exports a clean 225-byte review CSV (Download review CSV) with zero watermarks and smooth 0.00 CLS rendering"
+        "Loads directly into dual CSV file inputs (Etsy Monthly Statement CSV and Bank credits CSV) alongside a one-click 'Try fictional data' walkthrough and zero login wall.",
+        "Supports configurable matching windows (calendar days after Etsy date), date/decimal format selectors, up to 5,000 rows per 3 MB CSV, and clean CSV review export."
       ],
       "cons": [
-        "Requires matching UTF-8 CSV exports under 5,000 rows and 3 MB per file",
-        "Changing the calendar day window after loading fictional data requires re-running with uploaded CSVs rather than re-filtering the demo"
+        "Narrowly specialized to Etsy monthly statement and bank credit CSV matching rather than general multi-platform bookkeeping.",
+        "Clicking 'Compare transfers' without attaching custom CSV files triggers native required-file validation rather than re-running against the loaded fictional dataset."
       ],
-      "privacyVerdict": "No outgoing network payload or analytics beacon was observed during the tested fictional-data reconciliation and CSV export flow; bounded runtime capture alone does not prove offline behavior.",
+      "privacyVerdict": "Zero outgoing network payloads were observed during navigation, fictional-data reconciliation, and CSV export. While this bounded observation is consistent with the page's client-side statement, it does not by itself prove offline execution.",
       "alternativeTo": [],
       "productScore": {
         "overall": 80,
         "frictionless": 18,
         "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Updated input#match-days to 14, clicked 'Try fictional data' (1 matched, 1 flagged, 1 unmatched across 10-day window), and exported a 225-byte 4-row review CSV via 'Download review CSV' with 0 jank, 0.00 CLS, and 0 captured egress requests.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:47:25.219Z"
+      "benchmarkNotes": "Re-evaluated https://fee-lantern.netlify.app/reconcile-etsy-deposits/ (0 ms max task, 0.00 CLS) to clear the probe_failed anomaly. Adjusted calendar-day window to 7, loaded fictional reconciliation data (1 with one candidate, 1 flagged for review, 1 without a candidate), verified native validation on empty file inputs, and exported a clean 225-byte review CSV with zero payloads observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:38:34.412Z"
     },
     "zh": {
-      "bestFor": "适合 Etsy 卖家免登录将月度结算 CSV 与银行流水 CSV 进行对账并导出复核清单。",
+      "bestFor": "需要将 Etsy 月度账单转账与银行入账 CSV 流水按日期窗口及金额格式核对、且无需注册账号的 Etsy 卖家。",
       "pros": [
-        "提供 Etsy 月结单与银行入账双 CSV 上传入口，支持日期/金额列映射与匹配天数窗口设置。",
-        "内置 Try fictional data 示例数据集，直观区分单候选、多候选待复核与无匹配项。",
-        "支持一键导出 225 字节无水印复核 CSV，页面交互流畅（0.00 CLS、零卡顿）。"
+        "打开即呈现双 CSV 上传控件与“Try fictional data”一键示例数据，无广告、无弹窗、无登录限制。",
+        "支持自定义匹配日期窗口、日期/小数点格式、单文件最高 5,000 行（3MB）对账，并可一键导出干净的复核 CSV。"
       ],
       "cons": [
-        "仅支持 5,000 行、3 MB 以内的 UTF-8 格式 CSV 文件。",
-        "加载示例数据后调整天数窗口不会动态重算示例结果，需上传实际 CSV 对比。"
+        "功能聚焦于 Etsy 与银行 CSV 流水对账，不适用于通用多平台财务记账。",
+        "未上传自定义文件时点击“Compare transfers”会触发原生文件必填校验，不会重新按修改后的窗口计算示例数据。"
       ],
-      "privacyVerdict": "在本次示例数据对账与 CSV 导出测试流程中未观测到外发网络载荷或统计信标；仅凭该有限观测不足以证明离线运行能力。",
+      "privacyVerdict": "在页面加载、示例数据对账与 CSV 导出全流程中未观察到任何外发网络载荷（0 payloads）；该结果仅覆盖本次测试范围，不足以单独证明完全离线架构。",
       "alternativeTo": [],
       "productScore": {
         "overall": 80,
         "frictionless": 18,
         "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "将 input#match-days 设为 14 并点击 Try fictional data 生成示例对账结果，随后通过 Download review CSV 成功导出 225 字节 4 行对账 CSV，全程零卡顿、0.00 CLS 且未捕获外发请求。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-28T02:47:25.220Z"
+      "benchmarkNotes": "复测 https://fee-lantern.netlify.app/reconcile-etsy-deposits/（最大长任务 0ms、CLS 0.00）并解除 probe_failed 异常：将日期窗口设为 7 天，加载示例对账数据（1 项单候选、1 项待复核、1 项无候选），点击 Download review CSV 导出 225 字节干净无水印 CSV 文件，全程外发载荷为 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:38:34.413Z"
     }
   },
   "aftertherelationship-com-no-contact": {
@@ -89065,6 +89061,318 @@
       "benchmarkNotes": "在 Remover 上传 sample.png（800×600，324.8 KB），验证无损容器处理并下载 332,574 字节 800×600 干净 PNG（无水印无登录），随后切换至 /checker/ 完成只读元数据检测（0 卡顿，CLS 0.00，出站统计载荷 8 条）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-10T03:19:21.508Z"
+    }
+  },
+  "songmixer-live": {
+    "en": {
+      "bestFor": "Musicians, podcasters, and students layering up to four audio tracks or joining clips sequentially into a 16-bit stereo WAV directly in the browser without creating an account.",
+      "pros": [
+        "Opens directly into a 4-track mixing desk with waveform previews, per-track volume sliders, trim start/end, mix start offset, fade-in/fade-out, and clipping protection.",
+        "One-click 'Start together' and 'Play in sequence' arrangement plus inline audio preview and clean 44.1 kHz 16-bit stereo WAV export with zero login gate."
+      ],
+      "cons": [
+        "Export format is limited to uncompressed WAV (no MP3 or OGG output) with a 4-track, 25 MB per file, and 5-minute output cap.",
+        "Fires analytics and RUM beacons (/cdn-cgi/rum and in.pvuv.ai/in) during page visits."
+      ],
+      "privacyVerdict": "Four lightweight analytics and RUM payloads were observed during the session (POST /cdn-cgi/rum and POST in.pvuv.ai/in). No uploaded audio file or mixed output payload was sent to any remote server during the two-track mixing and WAV export workflow.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded two 1.0 s sample.wav fixtures (2/4 tracks) with 85 ms max task and 0.00 CLS. Arranged tracks with 'Play in sequence' to produce a 2.0 s timeline, previewed via the inline audio player, and exported a clean 352,844-byte 44.1 kHz 16-bit stereo WAV passing magic-byte inspection with zero watermark.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:40:45.539Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可在浏览器中叠加最多 4 条音轨或顺序拼接音频并导出 16 位立体声 WAV 的音乐人、播客创作者与学生。",
+      "pros": [
+        "打开即用 4 轨混音台，提供波形预览以及每轨音量、起止裁切、入轨时间、淡入淡出和防削波保护。",
+        "支持一键同步叠放（Start together）或顺序拼接（Play in sequence），内嵌试听播放器，免登录直接导出 44.1 kHz 16-bit 立体声 WAV。"
+      ],
+      "cons": [
+        "仅支持导出无损 WAV 格式（不支持 MP3/OGG），且限制最多 4 轨、单文件 25 MB 与最长 5 分钟输出。",
+        "页面访问期间会发送性能与流量统计请求（/cdn-cgi/rum 与 in.pvuv.ai/in）。"
+      ],
+      "privacyVerdict": "本次测试捕获到 4 次遥测与访问统计请求（POST /cdn-cgi/rum 与 POST in.pvuv.ai/in），双轨上传、混音预览及 WAV 导出过程中未观察到任何音频文件内容外发。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传两份 1.0 秒 sample.wav 测试素材（2/4 轨，最大长任务 85ms、CLS 0.00），点击 Play in sequence 拼接为 2.0 秒混音，经内嵌播放器预览后点击 Download WAV 导出 352,844 字节有效 WAV 文件，魔数校验通过且无水印。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:40:45.540Z"
+    }
+  },
+  "labelmatico-com": {
+    "en": {
+      "bestFor": "Small sellers, home organizers, and offices designing custom A4, US Letter, or roll sticker sheets with Code 128 barcodes and CSV merge without creating an account.",
+      "pros": [
+        "Full millimeter-ruler canvas editor supporting Text, Code 128 Barcode (with quiet-zone overlap checks), Image, Line, Shape, Emoji, Icon, Table, Frame, CSV data import, and partial-sheet start offsets.",
+        "Generates multi-label print sheets with embedded PDF preview, direct Print, PNG export, printer calibration test sheets, and clean watermark-free PDF downloads without login."
+      ],
+      "cons": [
+        "Editor initialization recorded a 432 ms main-thread freeze while loading fonts, sheets, and templates.",
+        "Clicking 'Print labels' posts the design to server-side POST /api/pdf to render the sheet PDF, despite landing copy emphasizing designs stay on device."
+      ],
+      "privacyVerdict": "Three outgoing payloads were observed across the tested flow: Umami analytics (POST gateway.umami.is/api/send) and server-side PDF rendering (POST /api/pdf) when generating the printable label sheet. No account or sign-in is required.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Launched /editor?setup=1&starter=blank from labelmatico.com (432 ms max task during boot, 0.01 CLS), dismissed the sheet setup modal, set Copies to 12 on a 24-label A4 sheet (63.5 x 33.9 mm), added Text and Code 128 Barcode objects on the canvas, opened Print labels, and downloaded a valid 4,781-byte PDF passing magic-byte verification with zero watermark.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:44:14.496Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录设计 A4/US Letter/卷筒不干胶标签、条形码与 CSV 批量套打的小卖家与办公用户。",
+      "pros": [
+        "提供带毫米标尺的多图层画布编辑器，支持文本、Code 128 条形码（含静区冲突检测）、图片、形状、表格、边框、CSV 批量导入及余纸起始位打印。",
+        "点击 Print labels 可预览整页拼版，支持直接打印、导出 PNG、打印机校准测试页以及无水印 PDF 下载，全程无需注册。"
+      ],
+      "cons": [
+        "编辑器初始化加载字体与模板期间出现 432ms 主线程阻塞。",
+        "虽然首页宣传设计保留在本地，但点击 Print labels 生成可打印 PDF 时会将数据提交至服务端接口 POST /api/pdf。"
+      ],
+      "privacyVerdict": "本次测试捕获 3 次外发载荷，包括 Umami 访问统计（POST gateway.umami.is/api/send）以及生成拼版 PDF 时调用的服务端接口（POST /api/pdf）；全流程无需账号登录。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从首页进入 /editor?setup=1&starter=blank（初始化最大长任务 432ms、CLS 0.01），跳过向导后将 24 格 A4 标签纸份数设为 12，在画布添加文本与 Code 128 条形码对象，点击 Print labels 预览并通过 Download PDF 导出 4,781 字节无水印有效 PDF 文件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:44:14.496Z"
+    }
+  },
+  "storyfanmaker-com": {
+    "en": {
+      "bestFor": "Fiction and fanfiction writers drafting short PG-13 stories from custom characters, tropes, and premises with Markdown and TXT export without signing up.",
+      "pros": [
+        "Generates complete multi-paragraph original or fandom stories (1,040 words in testing) without login, with character, premise, POV, tone, and trope controls.",
+        "Includes a distraction-free reader (Light/Sepia/Dark themes, A-/A+ font sizing), browser-saved history, AO3-formatted copy, and clean TXT/Markdown downloads."
+      ],
+      "cons": [
+        "Anonymous usage is capped at 2 free stories per day (a 3rd requires Google sign-in; longer multi-chapter stories and EPUB/HTML exports require Pro).",
+        "Layout shifted noticeably (CLS 0.40) as the generated story populated the page, and requires server-side API submission plus Google Analytics."
+      ],
+      "privacyVerdict": "Nine outgoing payloads were recorded during testing, including server-side story generation (POST /api/story/generate) and Google Analytics telemetry (POST www.google-analytics.com/g/collect). Generated stories are saved in browser storage without requiring an account.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Switched to My OCs mode, entered characters ('Clara, Rowan') and a custom lighthouse compass prompt, clicked Generate story, and received a 1,040-word story ('The Keeper of Lost Words') via POST /api/story/generate (116 ms max task, CLS 0.40). Triggered Download Markdown to verify a clean 6,060-byte Markdown artifact with zero watermark or login trap.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:56:32.260Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可根据自定义角色、设定与情节提示快速生成短篇 PG-13 故事并导出 TXT/Markdown 的小说与同人写作者。",
+      "pros": [
+        "免登录即可生成完整短篇故事（实测输出 1,040 词），支持原创新角色与同人设定、视角、氛围与桥段选项。",
+        "内置阅读排版控制（浅色/护眼羊皮纸/深色主题与字号缩放）、本地历史保存、AO3 格式复制及干净的 TXT/Markdown 下载。"
+      ],
+      "cons": [
+        "未登录用户每日限免 2 篇故事（第 3 篇需 Google 登录，更长篇幅及 EPUB/HTML 导出需付费 Pro）。",
+        "故事生成撑开页面时产生了明显布局偏移（CLS 0.40），且需调用服务端生成接口并加载 Google Analytics。"
+      ],
+      "privacyVerdict": "本次测试捕获 9 次外发请求，包含故事生成接口（POST /api/story/generate）及 Google Analytics（POST www.google-analytics.com/g/collect）；故事结果保存在本地浏览器中，免账号即可完成创作与导出。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "切换至 My OCs 模式并输入角色（Clara, Rowan）与灯塔罗盘设定，点击 Generate story 经 POST /api/story/generate 生成 1,040 词短篇《The Keeper of Lost Words》（最大长任务 116ms、CLS 0.40），点击 Download Markdown 导出 6,060 字节无水印 Markdown 文件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T02:56:32.261Z"
+    }
+  },
+  "jevaitools-com": {
+    "en": {
+      "bestFor": "Developers testing structured Yes/No, multi-choice, and score classification prompts on text or uploaded documents with live latency and probability readouts without an API key.",
+      "pros": [
+        "Provides a zero-login Jev Playground (/playground) supporting pasted text or uploaded files across Yes/No, custom Choice options, and Score typed-decision modes.",
+        "Returns structured classification results with per-option probability breakdowns, confidence scores, and measured server round-trip latency (194 ms in testing) alongside live semantic search on the home page."
+      ],
+      "cons": [
+        "Root homepage presents a niche Jev AI directory first, requiring one click into /playground for the classification workbench.",
+        "Playground results lack one-click JSON export or copy-to-clipboard buttons."
+      ],
+      "privacyVerdict": "Six outgoing payloads were captured during testing: server-side API endpoints (POST /api/jev-search and POST /api/playground) that process user queries remotely, plus Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum). No login or API key is required.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested homepage Ask Jev search ('Python SDK for typed decisions', 244 ms via POST /api/jev-search), then navigated to /playground (51 ms max task, CLS 0.00). Loaded 'Route to a team' classification with Billing/Technical/Sales options and submitted via POST /api/playground, receiving Choice: Billing (56.0%, Confidence 34.0%) in 194 ms with zero auth gate.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:09:23.213Z"
+    },
+    "zh": {
+      "bestFor": "无需注册或申请 API Key 即可在线测试文本/文档的 Yes/No、多选分类与评分型 AI 结构化决策及延迟指标的开发者。",
+      "pros": [
+        "提供免登录的 /playground 在线试验场，支持粘贴文本或上传文件，可配置 Yes/No、自定义多选（Choice）与评分（Score）三种结构化决策模式。",
+        "实时返回分类结果、各选项概率分布、置信度及服务端往返延迟（实测 194ms），首页同时提供实时语义检索。"
+      ],
+      "cons": [
+        "主域名首页以 Jev AI 工具导航为主，需点击 Try Playground 进入分类试验场。",
+        "试验场输出结果缺少一键复制或导出 JSON 按钮。"
+      ],
+      "privacyVerdict": "本次测试捕获 6 次外发载荷，包括远程处理输入文本的接口（POST /api/jev-search、POST /api/playground）以及 Google Analytics 与 Cloudflare RUM（/cdn-cgi/rum）统计请求；全流程无需登录或提供 API 密钥。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页测试 Ask Jev 语义检索（耗时 244ms），随后进入 /playground（最大长任务 51ms、CLS 0.00），运行“Route to a team”三分类任务并调用 POST /api/playground，在 194ms 内返回 Billing（56.0%，置信度 34.0%）概率分布，全程无登录拦截。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:09:23.213Z"
+    }
+  },
+  "bracketree-com": {
+    "en": {
+      "bestFor": "Event organizers, schools, and sports leagues generating print-ready Single Elimination, Double Elimination, and Round Robin tournament brackets with shareable URL links without signing up.",
+      "pros": [
+        "Opens directly into an interactive bracket editor supporting Single Elimination, Double Elimination (Winners and Losers trees), and Round Robin formats across 4–32+ team presets with zero ads or login.",
+        "Includes Letter, A4, Poster 18x24, and 24x36 paper layouts, Ink-saving/Color print modes, live URL-hash state encoding (#f=double&n=8&t=...), and instant window.print output."
+      ],
+      "cons": [
+        "Relies on browser Print / Save-as-PDF rather than direct standalone SVG or PNG image file downloads.",
+        "Loads Google Analytics and Cloudflare RUM telemetry beacons during visits."
+      ],
+      "privacyVerdict": "Two telemetry payloads were observed during navigation and editing (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum). Entered event headers and team names were serialized solely into the client-side URL hash without any observed server submission.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 15
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Loaded bracketree.com (0 ms max task, 0.01 CLS), entered event title 'Winter Open Cup', switched to Double Elimination (8 teams, 15 games across Winners and Losers brackets), edited Team 1 to 'Alpha Hawks', toggled Color ink mode, verified URL-hash state sync, and triggered Print Bracket (window.print confirmed with zero auth gate).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:11:57.075Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录快速制作并打印单败淘汰、双败淘汰及循环赛对阵表的赛事组织者、学校与社团。",
+      "pros": [
+        "打开即进入可编辑对阵表，支持单败淘汰、双败淘汰（含胜者组与败者组）及循环赛，无广告、无登录拦截。",
+        "内置 Letter、A4、18x24 与 24x36 海报纸张尺寸、省墨/彩色模式、URL 哈希无状态分享链接以及一键打印输出。"
+      ],
+      "cons": [
+        "依赖浏览器打印/另存为 PDF，未提供独立的 SVG 或 PNG 图片下载按钮。",
+        "访问期间会发送 Google Analytics 与 Cloudflare RUM 统计请求。"
+      ],
+      "privacyVerdict": "测试过程仅捕获 2 次遥测与分析请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum），赛事名称与队伍数据仅写入前端 URL 哈希片段，未观察到上传至服务端。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 15
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "访问 bracketree.com（最大长任务 0ms、CLS 0.01），填写赛事标题 Winter Open Cup，切换至 8 队 15 场双败淘汰模式，修改 1 号队伍为 Alpha Hawks 并切换 Color 模式，验证 URL 哈希同步后点击 Print Bracket 成功触发打印输出。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:11:57.075Z"
+    }
+  },
+  "peptidedosagecalculator-app": {
+    "en": {
+      "bestFor": "Researchers and lab users converting known peptide vial mass, diluent volume, and target dose into mL and U-100 syringe units with high-res PNG card and CSV exports without signing up.",
+      "pros": [
+        "Immediate zero-login calculator across three modes (Dose to volume, Volume to dose, Known concentration) with an interactive U-100 syringe diagram (0.3/0.5/1 mL) and complete-dose math.",
+        "Rich multi-format output without watermarks or gates: verified 1800x2394 PNG result card, CSV export, clipboard Copy, Print, and browser-stored calculation presets with JSON backup/restore."
+      ],
+      "cons": [
+        "Specialized exclusively to U-100 reconstitution and concentration unit conversion rather than broader laboratory stoichiometry.",
+        "Saved calculation modal overlays the main workspace until explicitly closed."
+      ],
+      "privacyVerdict": "Zero outgoing network payloads were observed during navigation, recalculation, modal save checks, and PNG result card export. While this bounded capture shows no trackers or remote submissions, it does not independently verify offline execution.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Tested peptidedosagecalculator.app (110 ms max task, 0.00 CLS) by updating #vial to 10 mg and #dose to 500 mcg (verifying 5 mg/mL concentration and 20 complete doses/vial), toggling 0.5 mL syringe capacity and the local Save modal, and exporting a clean 345,653-byte 1800x2394 PNG result card with zero watermark and 0 network payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:16:58.093Z"
+    },
+    "zh": {
+      "bestFor": "需要将已知肽瓶质量、稀释体积与目标剂量换算为毫升与 U-100 注射器刻度并导出高清 PNG 结果卡或 CSV 的科研与实验用户。",
+      "pros": [
+        "打开即用，提供按剂量算体积、按体积算剂量与已知浓度三种模式，配合 0.3/0.5/1 mL U-100 刻度可视化图示与总剂次数计算，全程免登录无广告。",
+        "支持多种无水印导出方式：实测导出 1800x2394 高清 PNG 结果卡，同时提供 CSV 导出、复制、打印及本地最多 30 组方案保存与 JSON 备份恢复。"
+      ],
+      "cons": [
+        "功能严格限定在 U-100 复溶浓度与刻度换算，不涵盖更广泛的化学计量计算。",
+        "点击保存方案弹出的窗口在手动关闭前会遮挡主界面。"
+      ],
+      "privacyVerdict": "本次测试全程未观察到任何外发网络载荷（0 payloads），未检测到统计追踪器或计算数据上传；但该结果仅覆盖测试流程，不单独构成离线能力证明。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "测试 peptidedosagecalculator.app（最大长任务 110ms、CLS 0.00）：将瓶装量设为 10 mg、目标剂量设为 500 mcg（实时得出 5 mg/mL 浓度与 20 次完整剂量），切换 0.5 mL 规格并打开本地保存弹窗，最终导出 345,653 字节 1800x2394 无水印 PNG 结果卡，外发请求为 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-11T03:16:58.094Z"
     }
   }
 }
