@@ -16513,16 +16513,18 @@
   },
   "godbolt-org": {
     "en": {
-      "bestFor": "Systems engineers, compiler developers, performance optimizers, and students inspecting real-time assembly code generated across hundreds of compilers and architectures",
+      "bestFor": "Systems engineers, compiler developers, performance engineers, and students inspecting real-time assembly output across hundreds of compilers and target architectures without signing up.",
       "pros": [
-        "Supports hundreds of compilers across dozens of languages including C++, Rust, Go, Zig, and Swift for x86, ARM, and RISC-V targets",
-        "Real-time reactive compilation with synchronized visual line mapping between high-level source and low-level assembly instructions",
-        "Exemplary privacy posture with zero third-party telemetry, transparent source retention policies, and complete open-source self-hostability"
+        "Full compiler workstation supporting x86-64 gcc 16.2 and hundreds of compilers across C++, Rust, Go, Zig, and other languages with Monaco editor and synchronized line-to-assembly highlighting",
+        "Rich multi-pane tooling including CppInsights, ABI Explorer, Diff View, Tree (IDE Mode), library overrides, Vim keybindings, and compiler output filters",
+        "Browser-local storage, local history, and file system Save/Load modal work without any account or login requirement",
+        "Zero third-party analytics or ad trackers observed; only first-party compiler API calls fired during interactive compilation"
       ],
       "cons": [
-        "Steep learning curve for developers unfamiliar with assembly mnemonics or compiler optimization flags"
+        "Source code must be sent to first-party godbolt.org compiler runners for execution rather than compiling offline in-browser",
+        "Dense multi-pane compiler UI and assembly output have a steep learning curve for beginners"
       ],
-      "privacyVerdict": "Source code transmits solely to first-party godbolt.org backend runners for transient compilation and is purged within minutes; zero third-party telemetry trackers or ad networks contacted.",
+      "privacyVerdict": "Observed 4 outgoing payloads exclusively to first-party compilation endpoint POST https://godbolt.org/api/compiler/g162/compile during C++ flag changes and recompilation; zero third-party analytics, telemetry beacons, or ad trackers were captured.",
       "alternativeTo": [
         "Quick-Bench",
         "CppInsights",
@@ -16537,20 +16539,23 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Compiled C++ square function with -O3 flag in 984 ms, filtering 206 lines down to 3 assembly instructions with zero external data egress beyond 2 godbolt.org compilation calls.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated Compiler Explorer with x86-64 gcc 16.2 using -O3 and -O3 -Wall flags; compiler returned 3,299 B output in 617 ms (~206 lines filtered down to 3 x86-64 instructions: imul, mov, ret) with 170ms max long task, CLS 0.02, and zero third-party trackers. Verified Save/Load modal with Browser-local storage, local history, and file system export.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:41:17.319Z"
     },
     "zh": {
-      "bestFor": "需要实时观察 C++、Rust、Go 等高级语言在不同编译器与架构下生成汇编指令的系统级底层开发者与性能调优工程师",
+      "bestFor": "需要免登录实时查看多编译器、多架构汇编输出与优化效果的系统工程师、编译器开发者与计算机专业学生。",
       "pros": [
-        "支持 C++、Rust、Go、Zig 等数十种编程语言，涵盖 x86-64、ARM、RISC-V 等主流架构上百款历史与最新编译器版本",
-        "具备高亮联动的实时编译映射，源码修改与汇编指令对应行实现毫秒级响应",
-        "极为严谨透明的隐私政策，编译后源码数分钟内自动彻底销毁，全站完全无第三方商业追踪器"
+        "专业级多面板编译器工作站，内置 Monaco 编辑器并支持 x86-64 gcc 16.2 等数百款跨语言编译器与源码-汇编行级联动高亮",
+        "集成 CppInsights、ABI Explorer、Diff View、Tree（IDE 模式）、库依赖管理、Vim 键位与输出过滤等深度工具",
+        "Save/Load 弹窗免登录支持浏览器本地存储、本地历史记录与本地文件系统存取",
+        "实测零第三方统计或广告追踪器，所有外发请求均仅指向第一方编译接口"
       ],
       "cons": [
-        "功能面板极其丰富（含 AST、CFG 流程图、反汇编对比），对汇编与编译优化不熟悉的新手具有一定认知门槛"
+        "源码需发送至第一方 godbolt.org 编译节点执行，无法纯离线在浏览器端完成编译",
+        "多面板编译器配置与汇编视图对初学者存在较高上手门槛"
       ],
-      "privacyVerdict": "用户源码仅通过 HTTPS 提交至官方 godbolt.org 编译集群并在执行完成后即刻从临时目录清理；全程未请求任何第三方遥测或商业广告节点，纯粹由赞助与开源社区支持。",
+      "privacyVerdict": "本次 C++ 编译参数修改与重新编译流程中共观测到 4 条外发请求，全部指向第一方编译接口 POST https://godbolt.org/api/compiler/g162/compile，未观测到任何第三方统计、遥测或广告脚本。",
       "alternativeTo": [],
       "productScore": {
         "overall": 93,
@@ -16561,8 +16566,9 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "在 984 ms 内完成 C++ 源码在 -O3 优化级别下的 x86-64 编译，精准过滤 206 行汇编并收敛至 3 条指令，全过程仅向官方发起 2 次请求且无外部数据外流。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "使用 x86-64 gcc 16.2 实测 -O3 与 -O3 -Wall 编译参数，617ms 内返回 3,299B 编译结果（过滤约 206 行后输出 imul、mov、ret 三条 x86-64 汇编指令），最大长任务 170ms，CLS 0.02，零第三方追踪器；并验证了 Save/Load 的本地存储、本地历史与文件导出界面。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:41:17.320Z"
     },
     "ja": {
       "bestFor": "何百ものコンパイラとアーキテクチャにわたって生成されたリアルタイムのアセンブリ コードを検査するシステム エンジニア、コンパイラ開発者、パフォーマンス オプティマイザ、および学生",
@@ -16590,7 +16596,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "수백 개의 컴파일러와 아키텍처에서 생성된 실시간 어셈블리 코드를 검사하는 시스템 엔지니어, 컴파일러 개발자, 성능 최적화 프로그램 및 학생",
@@ -16618,7 +16624,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Ingenieros de sistemas, desarrolladores de compiladores, optimizadores de rendimiento y estudiantes que inspeccionan el código ensamblador en tiempo real generado en cientos de compiladores y arquitecturas.",
@@ -16646,7 +16652,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Ingénieurs système, développeurs de compilateurs, optimiseurs de performances et étudiants inspectant le code assembleur en temps réel généré sur des centaines de compilateurs et d'architectures",
@@ -16674,7 +16680,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Systemingenieure, Compiler-Entwickler, Leistungsoptimierer und Studenten untersuchen Echtzeit-Assemblercode, der über Hunderte von Compilern und Architekturen generiert wurde",
@@ -16702,7 +16708,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Engenheiros de sistemas, desenvolvedores de compiladores, otimizadores de desempenho e estudantes inspecionando código assembly em tempo real gerado em centenas de compiladores e arquiteturas",
@@ -16730,7 +16736,7 @@
         "CppInsights",
         "Godbolt Offline"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "play-rust-lang-org": {
@@ -55865,18 +55871,17 @@
   },
   "citefetch-com": {
     "en": {
-      "bestFor": "Researchers, university students, and peer reviewers needing to verify bibliographies against CrossRef and OpenAlex to identify hallucinated citations or metadata errors without signing up.",
+      "bestFor": "Researchers, students, and peer reviewers verifying bibliographies against CrossRef and OpenAlex for fabricated citations or generating formatted references from DOIs without signing up.",
       "pros": [
-        "Authoritative bibliographic verification querying over 300 million scholarly records across CrossRef and OpenAlex",
-        "Automated hallucination and metadata discrepancy detection flagging fabricated titles, misattributed authors, and mismatched publication years",
-        "Comprehensive citation generator supporting 14 styles including APA, MLA, Chicago, IEEE, and Vancouver from DOIs, ISBNs, and PDFs",
-        "Versatile export suite supporting formatted text clipboard copying alongside instant .bib BibTeX and .ris file downloads"
+        "Verifies up to 30 references per batch against CrossRef and OpenAlex across four verdict states (Verified, Metadata mismatch, Cannot confirm, Likely does not exist)",
+        "Dual-mode workbench pairs reference auditing with a 14-style citation generator supporting DOI, ISBN, URL, PDF, and title inputs",
+        "Outputs full APA references alongside in-text snippets, Copy reference, .bib, and .ris export controls with no login gate"
       ],
       "cons": [
-        "Requires server-side API roundtrips (/api/check, /api/resolve) to query scholarly databases",
-        "Free citation verification batches are capped at 30 references per submission"
+        "Transmits pasted references and DOIs to backend resolvers (/api/check, /api/resolve) alongside Google Analytics (G-SPE265Y14K) and Cloudflare RUM beacons",
+        "Plain-text reference matching without DOIs can return CrossRef preprint near-matches marked Cannot confirm rather than matching the canonical journal record"
       ],
-      "privacyVerdict": "Observed 5 outgoing payloads including Google Analytics telemetry (G-SPE265Y14K), Cloudflare RUM, and first-party API queries (/api/check, /api/resolve). Reference strings and DOIs are transmitted to backend API resolvers to verify records against CrossRef and OpenAlex academic databases; the service explicitly commits that query content is not retained or persisted.",
+      "privacyVerdict": "Observed 5 outgoing payloads during verification and DOI lookup: first-party API calls (POST /api/check, POST /api/resolve), Google Analytics (G-SPE265Y14K), and Cloudflare RUM (/cdn-cgi/rum). Reference text and DOIs are sent server-side to query scholarly databases; the UI states pasted references are not stored.",
       "alternativeTo": [
         "Zotero",
         "Mendeley",
@@ -55884,30 +55889,30 @@
         "Scite.ai"
       ],
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Audited reference verification against a mixed 3-item bibliography; successfully identified 1 verified record, 1 year mismatch (2019 to 2024), and 1 fabricated source. Generated an APA citation for AlphaFold 3 (DOI: 10.1038/s41586-024-07487-w), copying 433 characters to clipboard and downloading a 1394-byte clean BibTeX .bib file in 0ms with zero jank.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated both tabs in Chromium (0ms max long task, CLS 0.03). Submitted a mixed reference list via POST /api/check (flagging fabricated paper as Likely does not exist) and resolved DOI 10.1038/s41586-024-07487-w via POST /api/resolve into a full APA reference with Copy reference, in-text, .bib, and .ris controls.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:38:19.913Z"
     },
     "zh": {
-      "bestFor": "需要通过 CrossRef 与 OpenAlex 数据库核查学术参考文献、排查大模型虚构文献与元数据错误的研究人员、高校学生与同行评审专家。",
+      "bestFor": "需要免登录核验论文参考文献真伪（对照 CrossRef 与 OpenAlex 查验虚构文献）或通过 DOI/ISBN/PDF 生成多格式引文的研究人员与学生。",
       "pros": [
-        "权威的文献核验能力，直连 CrossRef 与 OpenAlex 超 3 亿条学术元数据进行交叉检索",
-        "自动化伪文献与元数据偏差检测，精准标记 AI 虚构论文、作者归属错误及发表年份冲突",
-        "全能引文生成器，支持基于 DOI、ISBN、URL 或 PDF 生成 APA、MLA、Chicago、IEEE、Vancouver 等 14 种格式",
-        "多维度导出体系，支持格式化引文与文中引用（In-text）剪贴板复制，以及直下 .bib 与 .ris 结构化文件"
+        "支持单次最多 30 条参考文献批量核验，并给出 Verified、Metadata mismatch、Cannot confirm、Likely does not exist 四级判定",
+        "双标签工作台兼顾引文查伪与 14 种学术格式生成，支持 DOI、ISBN、URL、PDF 与标题输入",
+        "免登录直接输出完整 APA 参考文献、文中引用格式，并提供 Copy reference、.bib 与 .ris 导出按钮"
       ],
       "cons": [
-        "依赖服务端 API 请求（/api/check 与 /api/resolve）完成外部学术数据库检索",
-        "免费引文批量核验单次上限为 30 条文献"
+        "核验与解析依赖服务端接口（/api/check、/api/resolve），且同时存在 Google Analytics（G-SPE265Y14K）与 Cloudflare RUM 上报",
+        "未附带 DOI 的纯文本参考文献在 CrossRef 模糊匹配时可能命中预印本条目而被标记为 Cannot confirm"
       ],
-      "privacyVerdict": "网络监控记录到 5 次出站请求，包含 Google Analytics（G-SPE265Y14K）、Cloudflare RUM 及第一方接口（/api/check、/api/resolve）。文献字符串与 DOI 需发送至后端解析服务以对接 CrossRef 与 OpenAlex 检索，官方承诺不留存或持久化用户查询内容。",
+      "privacyVerdict": "本次测试共观测到 5 条外发请求，包含服务端核验与解析接口（POST /api/check、POST /api/resolve）、Google Analytics（G-SPE265Y14K）及 Cloudflare RUM（/cdn-cgi/rum）。参考文献与 DOI 需发送至后端查询学术数据库，页面声明不存储用户粘贴内容。",
       "alternativeTo": [
         "Zotero",
         "Mendeley",
@@ -55915,16 +55920,17 @@
         "Scite.ai"
       ],
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "对包含 3 条不同状态引文的测试样例进行了核查，成功识别出 1 篇真实文献、1 篇年份错误（2019 实为 2024）及 1 篇虚构论文。基于 AlphaFold 3 的 DOI（10.1038/s41586-024-07487-w）生成了标准 APA 引文，通过剪贴板捕获 433 字符引文，并成功下载 1394 字节的纯净 .bib BibTeX 文件，全程无卡顿。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "在 Chromium 中复测双标签流程（最大长任务 0ms，CLS 0.03）：通过 POST /api/check 核验混合参考文献列表并准确将虚构论文标为 Likely does not exist；通过 POST /api/resolve 解析 DOI 10.1038/s41586-024-07487-w 生成完整 APA 引文及 Copy reference、文中引用、.bib、.ris 控件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:38:19.913Z"
     },
     "ja": {
       "bestFor": "研究者、大学生、査読者は、サインアップせずに参考文献を CrossRef や OpenAlex と照合して幻覚引用やメタデータ エラーを特定する必要があります。",
@@ -55941,11 +55947,11 @@
       "privacyVerdict": "Google Analytics テレメトリ (G-SPE265Y14K)、Cloudflare RUM、ファーストパーティ API クエリ (/api/check、/api/resolve) を含む 5 つの送信ペイロードを観察しました。参照文字列と DOI はバックエンド API リゾルバーに送信され、CrossRef および OpenAlex 学術データベースに対してレコードが検証されます。サービスは、クエリのコンテンツが保持または永続化されないことを明示的にコミットします。",
       "benchmarkNotes": "3 項目の混合文献目録に対する監査済みの参照検証。 1 つの検証済み記録、1 年間の不一致 (2019 年から 2024 年)、および 1 つの捏造された情報源を特定することに成功しました。 AlphaFold 3 (DOI: 10.1038/s41586-024-07487-w) の APA 引用を生成し、433 文字をクリップボードにコピーし、ジャンクなしで 0 ミリ秒で 1394 バイトのクリーンな BibTeX .bib ファイルをダウンロードしました。",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -55955,7 +55961,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "가입하지 않고도 환각적 인용이나 메타데이터 오류를 식별하기 위해 CrossRef 및 OpenAlex에 대한 참고문헌을 확인해야 하는 연구원, 대학생 및 동료 검토자.",
@@ -55972,11 +55978,11 @@
       "privacyVerdict": "Google Analytics 원격 측정(G-SPE265Y14K), Cloudflare RUM 및 자사 API 쿼리(/api/check, /api/resolve)를 포함하여 5개의 발신 페이로드를 관찰했습니다. 참조 문자열과 DOI는 CrossRef 및 OpenAlex 학술 데이터베이스에 대한 기록을 확인하기 위해 백엔드 API 해석기로 전송됩니다. 서비스는 쿼리 콘텐츠가 유지되거나 지속되지 않음을 명시적으로 커밋합니다.",
       "benchmarkNotes": "혼합된 3개 항목 참고문헌에 대한 감사된 참고 문헌 검증 검증된 기록 1개, 1년 불일치(2019~2024), 조작된 소스 1개를 성공적으로 식별했습니다. AlphaFold 3(DOI: 10.1038/s41586-024-07487-w)에 대한 APA 인용문을 생성하여 433자를 클립보드에 복사하고 버벅거림 없이 0ms 내에 1394바이트의 깨끗한 BibTeX .bib 파일을 다운로드했습니다.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -55986,7 +55992,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Investigadores, estudiantes universitarios y revisores pares que necesitan verificar bibliografías con CrossRef y OpenAlex para identificar citas alucinadas o errores de metadatos sin registrarse.",
@@ -56003,11 +56009,11 @@
       "privacyVerdict": "Se observaron 5 cargas útiles salientes, incluida la telemetría de Google Analytics (G-SPE265Y14K), Cloudflare RUM y consultas API propias (/api/check, /api/resolve). Las cadenas de referencia y los DOI se transmiten a los solucionadores de API de backend para verificar los registros con las bases de datos académicas CrossRef y OpenAlex; el servicio se compromete explícitamente a que el contenido de la consulta no se retenga ni persista.",
       "benchmarkNotes": "Verificación de referencias auditadas con una bibliografía mixta de 3 elementos; identificó con éxito 1 registro verificado, 1 año de discrepancia (2019 a 2024) y 1 fuente fabricada. Generé una cita APA para AlphaFold 3 (DOI: 10.1038/s41586-024-07487-w), copié 433 caracteres al portapapeles y descargué un archivo BibTeX .bib limpio de 1394 bytes en 0 ms sin bloqueos.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -56017,7 +56023,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Chercheurs, étudiants universitaires et pairs évaluateurs ayant besoin de vérifier des bibliographies par rapport à CrossRef et OpenAlex pour identifier des citations hallucinées ou des erreurs de métadonnées sans s'inscrire.",
@@ -56034,11 +56040,11 @@
       "privacyVerdict": "Observation de 5 charges utiles sortantes, notamment la télémétrie Google Analytics (G-SPE265Y14K), Cloudflare RUM et les requêtes API propriétaires (/api/check, /api/resolve). Les chaînes de référence et les DOI sont transmis aux résolveurs d'API back-end pour vérifier les enregistrements par rapport aux bases de données académiques CrossRef et OpenAlex ; le service s'engage explicitement à ce que le contenu de la requête ne soit pas conservé ou persistant.",
       "benchmarkNotes": "Vérification auditée des références par rapport à une bibliographie mixte de 3 éléments ; a identifié avec succès 1 enregistrement vérifié, une inadéquation d'un an (2019 à 2024) et 1 source fabriquée. Génération d'une citation APA pour AlphaFold 3 (DOI : 10.1038/s41586-024-07487-w), copie de 433 caractères dans le presse-papiers et téléchargement d'un fichier BibTeX .bib propre de 1 394 octets en 0 ms sans aucun message indésirable.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -56048,7 +56054,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Forscher, Universitätsstudenten und Peer-Reviewer müssen Bibliografien mit CrossRef und OpenAlex überprüfen, um halluzinierte Zitate oder Metadatenfehler zu identifizieren, ohne sich anzumelden.",
@@ -56065,11 +56071,11 @@
       "privacyVerdict": "Es wurden 5 ausgehende Nutzlasten beobachtet, darunter Google Analytics-Telemetrie (G-SPE265Y14K), Cloudflare RUM und Erstanbieter-API-Abfragen (/api/check, /api/resolve). Referenzzeichenfolgen und DOIs werden an Backend-API-Resolver übertragen, um Datensätze anhand der akademischen Datenbanken CrossRef und OpenAlex zu überprüfen. Der Dienst legt ausdrücklich fest, dass der Abfrageinhalt nicht beibehalten oder dauerhaft gespeichert wird.",
       "benchmarkNotes": "Geprüfte Referenzverifizierung anhand einer gemischten Bibliographie mit drei Elementen; 1 verifizierter Datensatz, 1 Jahr Diskrepanz (2019 bis 2024) und 1 gefälschte Quelle wurden erfolgreich identifiziert. Erstellte ein APA-Zitat für AlphaFold 3 (DOI: 10.1038/s41586-024-07487-w), kopierte 433 Zeichen in die Zwischenablage und lud eine saubere 1394-Byte-BibTeX-BIB-Datei in 0 ms ohne Probleme herunter.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -56079,7 +56085,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Pesquisadores, estudantes universitários e revisores que precisam verificar bibliografias em CrossRef e OpenAlex para identificar citações alucinadas ou erros de metadados sem se inscrever.",
@@ -56096,11 +56102,11 @@
       "privacyVerdict": "Foram observadas cinco cargas úteis de saída, incluindo telemetria do Google Analytics (G-SPE265Y14K), Cloudflare RUM e consultas de API primárias (/api/check, /api/resolve). Strings de referência e DOIs são transmitidos para resolvedores de API de back-end para verificar registros em bancos de dados acadêmicos CrossRef e OpenAlex; o serviço confirma explicitamente que o conteúdo da consulta não é retido ou persistido.",
       "benchmarkNotes": "Verificação de referências auditadas em relação a uma bibliografia mista de 3 itens; identificou com sucesso 1 registro verificado, incompatibilidade de 1 ano (2019 a 2024) e 1 fonte fabricada. Gerou uma citação APA para AlphaFold 3 (DOI: 10.1038/s41586-024-07487-w), copiando 433 caracteres para a área de transferência e baixando um arquivo BibTeX .bib limpo de 1394 bytes em 0 ms sem nenhuma instabilidade.",
       "productScore": {
-        "overall": 81,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -56110,7 +56116,7 @@
         "EasyBib",
         "Scite.ai"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "dochost-io": {
@@ -57123,62 +57129,64 @@
   },
   "playfatelab-com": {
     "en": {
-      "bestFor": "Tabletop RPG players, board gamers, and decision-makers needing immersive 3D dice and multi-mode local randomness",
+      "bestFor": "Tabletop RPG players, board gamers, and teams needing multi-mode browser randomness tools (3D polyhedral dice, coins, wheel, picker, teams) with local session history and CSV/JSON export without signing up.",
       "pros": [
-        "Full polyhedral 3D physics dice engine (D4 through D100) with custom modifiers and smooth WebGL rendering",
-        "Supports multiple randomness modules including coins, custom decision lists, wheel picker, and chance percentages",
-        "Multi-session history manager with direct CSV, formatted text, and JSON backup export",
-        "Local-first storage with explicit analytics rejection yielding zero outbound payload egress"
+        "3D polyhedral dice engine (D4 to D100) with custom numeric modifiers, presets, and three visual themes (Cyber, Tavern, Casino)",
+        "Bundles multiple randomness utilities in one workspace: Dice, Coins, Number, Chance, Picker, Wheel, Shuffle, Names, and Teams",
+        "Local session history manager exports clean CSV, TEXT, and JSON backups in-browser with no account requirement or watermarks"
       ],
       "cons": [
-        "Cloudflare Zaraz consent dialog requires an initial opt-out click to prevent analytics tracking"
+        "Full-screen Cloudflare Zaraz cookie consent dialog blocks the initial viewport until dismissed",
+        "Fires a Cloudflare Zaraz endpoint request (POST /cdn-cgi/zaraz/t) even when opting out of analytics"
       ],
-      "privacyVerdict": "Strictly local execution verified in dogfooding; opting out of analytics through the consent dialog ensured zero outbound network payload egress during 3D dice simulation and data export.",
+      "privacyVerdict": "Randomness generation, 3D dice rolling, and session history operated locally with no roll inputs or results uploaded; 1 outgoing Cloudflare Zaraz consent payload (POST /cdn-cgi/zaraz/t) was observed after rejecting optional analytics.",
       "alternativeTo": [
         "Roll20 Dice Roller",
         "Google Dice",
         "Wheel of Names"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Simulated D6 + D20 multi-die roll with WebGL physics, achieving 60 FPS animation with zero CLS (0.00). Exported complete session history to clean 110-byte CSV with zero payload egress.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated after dismissing the Zaraz cookie modal: rolled D6 + D20 with +5 modifier (outcome 22: D6 5, D20 12) at 60ms max long task and 0.00 CLS, then exported session history via EXPORT HISTORY to a verified 117-byte clean CSV artifact with 1 observed /cdn-cgi/zaraz/t request.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:44:31.388Z"
     },
     "zh": {
-      "bestFor": "需要沉浸式 3D 物理掷骰与多模式本地随机决策的桌游 RPG 玩家与决策者",
+      "bestFor": "需要免登录使用 3D 多面骰子、硬币、转盘、抽签与分组等多样化本地随机工具并导出 CSV/JSON 历史记录的桌游玩家与团队。",
       "pros": [
-        "全套多面体 3D 物理掷骰引擎（D4 至 D100），支持自定义修饰符与丝滑 WebGL 动画",
-        "涵盖硬币翻折、自定义决策清单抽取、大转盘及百分比几率等全套随机工具",
-        "内置多会话历史记录管理器，可一键导出结构化 CSV、格式化文本与 JSON 备份",
-        "本地优先存储架构，显式拒绝分析后实现严格零数据外发"
+        "内置 D4 至 D100 的 3D 物理骰子引擎，支持自定义加值修正、预设及 Cyber/Tavern/Casino 三套主题",
+        "单页集成骰子、硬币、随机数、概率、抽签、转盘、洗牌、起名与分组等多模块随机工具",
+        "本地会话历史免登录直接支持 CSV、TEXT 与 JSON 导出，无水印与付费墙拦截"
       ],
       "cons": [
-        "初次加载会弹出 Cloudflare Zaraz 同意弹窗，需手动点击全部拒绝以阻止统计跟踪"
+        "首次访问会弹出全屏遮罩式 Cloudflare Zaraz Cookie 同意弹窗，需手动关闭后才能操作",
+        "即使拒绝可选统计，仍观测到 1 条 Cloudflare Zaraz 请求（POST /cdn-cgi/zaraz/t）"
       ],
-      "privacyVerdict": "实测验证严格本地运行；在同意弹窗中拒绝统计后，3D 物理掷骰与会话导出全流程无任何网络数据外发。",
+      "privacyVerdict": "掷骰计算、随机结果与会话历史均在浏览器本地执行，未观测到用户输入或随机结果外传；拒绝可选分析后共观测到 1 条 Cloudflare Zaraz 同意交互请求（POST /cdn-cgi/zaraz/t）。",
       "alternativeTo": [
         "Roll20 Dice Roller",
         "Google Dice",
         "Wheel of Names"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "实测 D6 与 D20 组合物理掷骰，WebGL 动画保持 60 FPS 且无布局位移（CLS 0.00）。完整导出 110 字节结构化会话 CSV，全程零负载外发。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "关闭 Zaraz Cookie 弹窗后复测 D6 + D20 加 +5 修正掷骰（结果 22：D6 5、D20 12），最大长任务 60ms、CLS 0.00；通过 EXPORT HISTORY 导出 117 字节干净 CSV 文件，全程仅观测到 1 条 /cdn-cgi/zaraz/t 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:44:31.388Z"
     },
     "productScore": {
       "overall": 98,
@@ -57224,12 +57232,12 @@
       "privacyVerdict": "ドッグフーディングで厳密にローカル実行が検証されています。同意ダイアログを通じて分析をオプトアウトすると、3D ダイス シミュレーションとデータ エクスポート中にアウトバウンド ネットワーク ペイロードの送信がゼロになることが保証されます。",
       "benchmarkNotes": "WebGL 物理を使用して D6 + D20 マルチダイ ロールをシミュレートし、ゼロ CLS (0.00) で 60 FPS アニメーションを実現しました。完全なセッション履歴を、ペイロード出力なしでクリーンな 110 バイトの CSV にエクスポートしました。",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57237,7 +57245,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "몰입형 3D 주사위와 다중 모드 로컬 무작위성이 필요한 테이블탑 RPG 플레이어, 보드 게이머 및 의사 결정권자",
@@ -57253,12 +57261,12 @@
       "privacyVerdict": "dogfooding에서 엄격한 로컬 실행이 검증되었습니다. 동의 대화 상자를 통해 분석을 거부하면 3D 주사위 시뮬레이션 및 데이터 내보내기 중에 아웃바운드 네트워크 페이로드 송신이 발생하지 않습니다.",
       "benchmarkNotes": "WebGL 물리학으로 시뮬레이션된 D6 + D20 멀티 다이 롤로 CLS(0.00)가 0인 60FPS 애니메이션을 달성합니다. 페이로드 송신이 없는 110바이트 CSV를 정리하기 위해 전체 세션 기록을 내보냈습니다.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57266,7 +57274,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Jugadores de juegos de rol de mesa, jugadores de mesa y tomadores de decisiones que necesitan dados 3D inmersivos y aleatoriedad local multimodo.",
@@ -57282,12 +57290,12 @@
       "privacyVerdict": "Ejecución estrictamente local verificada en dogfooding; La exclusión voluntaria de los análisis a través del cuadro de diálogo de consentimiento garantizó que no hubiera salida de carga útil de la red saliente durante la simulación de dados 3D y la exportación de datos.",
       "benchmarkNotes": "Tirada de dados múltiples simulada D6 + D20 con física WebGL, logrando una animación de 60 FPS con cero CLS (0.00). Se exportó el historial de sesión completo para limpiar un CSV de 110 bytes sin salida de carga útil.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57295,7 +57303,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Joueurs de RPG sur table, joueurs de plateau et décideurs ayant besoin de dés 3D immersifs et d'aléatoire local multimode",
@@ -57311,12 +57319,12 @@
       "privacyVerdict": "Exécution strictement locale vérifiée en dogfooding ; la désactivation des analyses via la boîte de dialogue de consentement garantissait une sortie de charge utile réseau sortante nulle lors de la simulation de dés 3D et de l'exportation de données.",
       "benchmarkNotes": "Lancement multi-dés D6 + D20 simulé avec la physique WebGL, atteignant une animation de 60 FPS avec zéro CLS (0,00). Historique complet des sessions exporté pour nettoyer un CSV de 110 octets sans sortie de charge utile.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57324,7 +57332,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Tabletop-RPG-Spieler, Brettspieler und Entscheidungsträger, die immersive 3D-Würfel und lokale Zufälligkeit in mehreren Modi benötigen",
@@ -57340,12 +57348,12 @@
       "privacyVerdict": "Streng örtliche Ausführung im Dogfooding verifiziert; Durch die Deaktivierung der Analyse über den Zustimmungsdialog wurde sichergestellt, dass während der 3D-Würfelsimulation und des Datenexports kein ausgehender Netzwerk-Payload-Ausstoß erfolgt.",
       "benchmarkNotes": "Simulierter D6 + D20-Mehrwürfelwurf mit WebGL-Physik, wodurch eine 60-FPS-Animation mit null CLS (0,00) erreicht wird. Der vollständige Sitzungsverlauf wurde in eine bereinigte 110-Byte-CSV-Datei ohne ausgehende Nutzlast exportiert.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57353,7 +57361,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Jogadores de RPG de mesa, jogadores de tabuleiro e tomadores de decisão que precisam de dados 3D imersivos e aleatoriedade local multimodo",
@@ -57369,12 +57377,12 @@
       "privacyVerdict": "Execução estritamente local verificada em dogfooding; a exclusão da análise por meio da caixa de diálogo de consentimento garantiu zero saída de carga útil da rede durante a simulação de dados 3D e a exportação de dados.",
       "benchmarkNotes": "Rolo multi-die D6 + D20 simulado com física WebGL, alcançando animação de 60 FPS com zero CLS (0,00). Histórico de sessão completo exportado para limpar CSV de 110 bytes com zero saída de carga útil.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -57382,7 +57390,7 @@
         "Google Dice",
         "Wheel of Names"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "pixeltools-io": {
@@ -89373,6 +89381,444 @@
       "benchmarkNotes": "测试 peptidedosagecalculator.app（最大长任务 110ms、CLS 0.00）：将瓶装量设为 10 mg、目标剂量设为 500 mcg（实时得出 5 mg/mL 浓度与 20 次完整剂量），切换 0.5 mL 规格并打开本地保存弹窗，最终导出 345,653 字节 1800x2394 无水印 PNG 结果卡，外发请求为 0。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-11T03:16:58.094Z"
+    }
+  },
+  "opendetectai-com": {
+    "en": {
+      "bestFor": "Journalists, moderators, and everyday users checking images, audio, and video files for C2PA Content Credentials, metadata, and OpenAI SynthID provenance watermarks without signing up.",
+      "pros": [
+        "Reads C2PA Content Credentials and embedded file metadata across PNG, JPEG, WebP, HEIC, MP3, WAV, and MP4 without requiring an account",
+        "Combines local metadata/C2PA inspection with OpenAI SynthID provenance checking (10 free checks/day) and skips remote watermark calls when signed C2PA credentials already confirm provenance",
+        "Avoids fabricated confidence percentages by clearly reporting 'Not enough evidence' when provenance signals are absent"
+      ],
+      "cons": [
+        "No structured export control (JSON, CSV, or downloadable provenance report) for inspection findings",
+        "Sends files lacking C2PA credentials to backend endpoint POST /api/detect/provenance for OpenAI watermark checking alongside Google Analytics and Cloudflare RUM beacons",
+        "Pixel-level AI classifier is not yet live ('Model check opens soon') and SynthID check covers OpenAI signals only"
+      ],
+      "privacyVerdict": "C2PA Content Credentials and metadata are parsed in-browser, while files without signed credentials trigger server-side provenance requests (POST /api/detect/provenance). Observed 5 outgoing payloads including Google Analytics (www.google-analytics.com/g/collect), Cloudflare RUM (/cdn-cgi/rum), and /api/detect/provenance.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Inspected sample.png (0.3 MB) and sample.wav (0.1 MB) plus built-in chatgpt-original.png (2.8 MB). Verified signed C2PA parsing ('Signed by OpenAI OpCo, LLC on 2026-09-12') and clean 'Not enough evidence' fallback on unsigned assets at 132ms max long task and 0.01 CLS with 5 observed payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:50:16.713Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录核查图片、音频与视频中的 C2PA 内容凭证、元数据及 OpenAI SynthID 溯源水印的媒体编辑、审核人员与普通用户。",
+      "pros": [
+        "免登录支持 PNG、JPEG、WebP、HEIC、MP3、WAV 与 MP4 的 C2PA 内容凭证与文件元数据检测",
+        "将本地元数据/C2PA 解析与 OpenAI SynthID 水印检测结合（每日 10 次免费），若文件已带有效 C2PA 签名则自动跳过远端水印查询",
+        "不虚构 AI 概率百分比，缺乏可验证溯源信号时直接明确提示“Not enough evidence”"
+      ],
+      "cons": [
+        "未提供检测结果导出功能（如 JSON、CSV 或可下载溯源报告）",
+        "无 C2PA 签名的文件会通过 POST /api/detect/provenance 发送至后端进行 OpenAI 水印核验，且页面包含 Google Analytics 与 Cloudflare RUM 上报",
+        "像素级 AI 模型检测尚未开放（提示 Model check opens soon），且水印核验仅覆盖 OpenAI 信号"
+      ],
+      "privacyVerdict": "C2PA 内容凭证与元数据在浏览器本地解析，但未含有效签名的文件会触发服务端水印核验请求（POST /api/detect/provenance）。实测共观测到 5 条外发请求，包含 Google Analytics、Cloudflare RUM（/cdn-cgi/rum）与 /api/detect/provenance。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测上传 sample.png（0.3 MB）与 sample.wav（0.1 MB）并测试内置 chatgpt-original.png（2.8 MB），成功解析 C2PA 签名（Signed by OpenAI OpCo, LLC on 2026-09-12）并对无签名素材返回 Not enough evidence；最大长任务 132ms，CLS 0.01，共观测到 5 条外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:50:16.713Z"
+    }
+  },
+  "heicjet-com": {
+    "en": {
+      "bestFor": "iPhone users and teams needing fast batch browser conversion of HEIC/HEIF photos to JPG, PNG, or PDF without uploading images to remote servers or creating an account.",
+      "pros": [
+        "Converts .heic and .heif photos locally in the browser to JPG, PNG, and PDF with adjustable JPG quality (30-100)",
+        "Supports batch conversion of up to 20 photos (30 MB per photo, 100 MB per batch) with individual downloads and ZIP export",
+        "Produces clean, full-resolution artifacts without watermarks, paywalls, or login gates (verified 800x600 JPEG output)"
+      ],
+      "cons": [
+        "Fires Google Analytics beacons (POST www.google-analytics.com/g/collect) on initial page load before cookie consent is declined",
+        "Strictly limited to format conversion without cropping, resizing, EXIF editing, or color filters"
+      ],
+      "privacyVerdict": "No image or file payload egress was observed during two HEIC conversions (to JPG and PNG), consistent with in-browser decoding. Observed 2 outgoing Google Analytics telemetry beacons (POST www.google-analytics.com/g/collect).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Converted a 17 KB real HEIC fixture (sample.heic) to JPEG (quality 92) and on /heic-to-png/ to PNG at 0ms max long task and 0.01 CLS. Export inspection verified a clean 65,337-byte 800x600 JPEG artifact with valid magic bytes, zero watermarks, and only 2 GA4 collect pings.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:52:53.678Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、不上传云端即可在浏览器中批量将 iPhone HEIC/HEIF 照片转为 JPG、PNG 或 PDF 的个人与办公用户。",
+      "pros": [
+        "在浏览器本地将 .heic/.heif 照片转换为 JPG、PNG 与 PDF，并支持 30-100 档 JPG 压缩质量调节",
+        "支持单批最多 20 张照片（单张上限 30 MB、单批 100 MB）批量转换，支持单张下载与 ZIP 打包导出",
+        "导出文件保持原始分辨率且无水印、无登录或付费拦截（实测导出 800x600 标准 JPEG）"
+      ],
+      "cons": [
+        "页面初始加载时在用户点击 Decline 之前仍会发送 Google Analytics 统计请求（POST www.google-analytics.com/g/collect）",
+        "仅提供格式转换功能，不含裁剪、缩放、EXIF 编辑或滤镜调整"
+      ],
+      "privacyVerdict": "两次 HEIC 转换（JPG 与 PNG 路由）全过程未观测到任何图片或文件数据外传，符合本地解码行为；共观测到 2 条 Google Analytics 统计上报（POST www.google-analytics.com/g/collect）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "使用 17 KB 真实 HEIC 文件（sample.heic）实测默认质量 92 转 JPEG 及 /heic-to-png/ 路由转 PNG，最大长任务 0ms、CLS 0.01；导出校验确认生成 65,337 字节 800x600 合法 JPEG（魔数正确、无水印），仅观测到 2 条 GA4 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:52:53.681Z"
+    }
+  },
+  "whisperweb-site": {
+    "en": {
+      "bestFor": "Podcasters, video editors, journalists, and students transcribing audio/video files locally into editable timecoded TXT, SRT, and VTT subtitles using in-browser WebGPU Whisper without uploading recordings.",
+      "pros": [
+        "Runs OpenAI Whisper tiny, base, and small models locally in-browser via WebGPU or CPU across MP3, WAV, M4A, MP4, WEBM, MOV, OGG, OPUS, AAC, and FLAC (up to 200 MB / 20 minutes)",
+        "Provides automatic spoken language detection, Translate-to-English mode, live microphone recording, and an interactive subtitle segment editor with editable start/end timestamps and per-segment audio playback",
+        "Exports clean TXT, VTT, and SRT files plus clipboard copy with zero login gates or watermarks (verified 128-byte standard SRT output)",
+        "Respects analytics opt-out ('Not now') with zero audio upload observed; only 1 Cloudflare RUM beacon fired"
+      ],
+      "cons": [
+        "First run requires downloading large model weights (~77–206 MB plus ~21 MB runtime) before transcription can begin",
+        "Processing is capped at 200 MB / 20 minutes per file and fires 1 Cloudflare RUM beacon (/cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "Audio transcription ran locally in-browser via WebGPU with zero recording or transcript payload egress observed. After clicking 'Not now' on the optional analytics banner, only 1 outgoing Cloudflare RUM beacon (POST /cdn-cgi/rum) was recorded.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Transcribed a 118 KB 16 kHz spoken English WAV (speech.wav) using Whisper base on WebGPU in 1.7 seconds after cached model download (121ms max long task, CLS 0.02). Auto-detected English across 2 editable timecoded segments and downloaded a clean 128-byte SRT artifact with zero watermarks and only 1 /cdn-cgi/rum beacon.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:59:55.349Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、不上传云端即可在浏览器本地使用 WebGPU Whisper 将音视频转录为可编辑时间戳字幕（TXT/SRT/VTT）的播客创作者、视频剪辑师与研究人员。",
+      "pros": [
+        "在浏览器本地通过 WebGPU 或 CPU 运行 Whisper tiny/base/small 模型，支持 MP3、WAV、M4A、MP4、WEBM、MOV、OGG、OPUS、AAC 与 FLAC（上限 200 MB / 20 分钟）",
+        "支持自动语种识别、英译模式、实时录音以及可编辑分段字幕界面（可改时间戳、文本并逐段回放音频）",
+        "免登录无水印直接导出 TXT、VTT、SRT 文件与剪贴板复制（实测导出 128 字节标准 SRT 字幕文件）",
+        "尊重隐私选项（点击 Not now 后无第三方统计），全流程未观测到音频上传"
+      ],
+      "cons": [
+        "首次使用需下载较大模型权重（约 77–206 MB 及约 21 MB 运行时）方可开始转录",
+        "单文件上限 200 MB / 20 分钟，且存在 1 条 Cloudflare RUM 性能上报（/cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "语音转录通过浏览器本地 WebGPU 执行，全流程未观测到录音或转写文本外传；点击 Not now 拒绝可选统计后，仅观测到 1 条 Cloudflare RUM 上报（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 118 KB 16 kHz 英文语音 WAV（speech.wav），模型就绪后通过 WebGPU Whisper base 耗时 1.7 秒完成本地转录（最大长任务 121ms，CLS 0.02），自动识别英文并生成 2 段可编辑时间戳字幕，成功导出 128 字节干净 SRT 文件，仅观测到 1 条 /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T02:59:55.350Z"
+    }
+  },
+  "pixelarthive-com": {
+    "en": {
+      "bestFor": "Indie game developers, pixel artists, and crafters converting photos, sprites, or animated GIFs into exact-palette pixel art with coordinate grids and Aseprite exports without AI redrawing or signup.",
+      "pros": [
+        "Non-AI deterministic pixel art converter supporting PNG, JPG, WebP, BMP, and animated GIFs with automatic blurry-pixel-art grid detection",
+        "Deep palette controls including color count quantization (2–81+), individual swatch locking, fixed/custom palettes, dithering, and a live split-slider Compare view",
+        "Exports crisp upscaled PNG, 1× native-pixel PNG, coordinate-labeled Grid PNG, and editable Aseprite files with pre-download dimension and color-count verification"
+      ],
+      "cons": [
+        "Loads three analytics/session-recording scripts (Microsoft Clarity, Google Analytics, and Cloudflare Insights), firing 13 telemetry payloads during testing",
+        "Layout shift measured 0.19 CLS when switching from the upload dropzone into the canvas editor"
+      ],
+      "privacyVerdict": "Image pixelation, color quantization, and canvas export ran locally in-browser with no image upload observed. However, 13 third-party analytics payloads were recorded to Microsoft Clarity (p.clarity.ms/collect, f.clarity.ms/collect), Google Analytics (www.google-analytics.com/g/collect), and Cloudflare Insights (cloudflareinsights.com/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 20,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.png (800x600); engine auto-detected a 32x24 grid (81 colors), quantized to 16 colors via Color limit input with Compare slider verification, and exported pixelarthive-sample-32x24-16c-32x.png (11,700-byte 1024x768 PNG, valid magic bytes, zero watermark) at 105ms max long task and 0.19 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:02:17.282Z"
+    },
+    "zh": {
+      "bestFor": "需要将照片、精灵图或动图 GIF 无 AI 重绘地转为精确调色板像素画，并导出坐标网格图或 Aseprite 文件的独立游戏开发者、像素画师与手工创作者。",
+      "pros": [
+        "纯算法非 AI 像素画转换，支持 PNG、JPG、WebP、BMP 及动图 GIF，并能自动检测并重建模糊像素画的原始网格",
+        "提供丰富的调色板与像素控制：自定义颜色数量上限、单色锁定、预设/自定义调色板、抖动算法以及实时滑块对比视图",
+        "免登录无水印导出高清放大 PNG、1× 原始像素 PNG、带边缘坐标的网格 PNG 以及可直接编辑的 Aseprite 文件，并附下载前尺寸与色数核验"
+      ],
+      "cons": [
+        "内置三套第三方统计与行为录制脚本（Microsoft Clarity、Google Analytics 与 Cloudflare Insights），测试全程共观测到 13 条遥测上报",
+        "上传图片切换至画布编辑界面时出现 0.19 CLS 布局偏移"
+      ],
+      "privacyVerdict": "图片像素化、色板量化与画布导出均在浏览器本地完成，未观测到图片文件上传；但观测到 13 条第三方统计请求，分别发往 Microsoft Clarity（p.clarity.ms/collect、f.clarity.ms/collect）、Google Analytics 与 Cloudflare Insights。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 20,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 sample.png（800x600）后自动识别 32x24 网格（81 色），实测将色数下调至 16 色并验证对比视图，最终导出 11,700 字节 1024x768 合法 PNG（无水印），最大长任务 105ms，CLS 0.19，共观测到 13 条第三方遥测请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:02:17.283Z"
+    }
+  },
+  "gradeplot-com": {
+    "en": {
+      "bestFor": "University students calculating semester, cumulative, and target GPAs using official registrar-verified grading scales across 83 schools with local history saving and zero signup.",
+      "pros": [
+        "Covers Semester, Cumulative, and Target GPA modes backed by 83 registrar-verified university grading scales",
+        "Shows transparent line-by-line grade-point math (e.g., 37 ÷ 10 = 3.700) with a live SVG gauge and instant browser-local calculation history",
+        "Zero ads, zero login wall, and no third-party analytics trackers beyond a single Cloudflare RUM beacon"
+      ],
+      "cons": [
+        "Export is limited to clipboard copying ('Copy result') and local browser history without CSV or PDF transcript downloads",
+        "Switching tabs and filtering the school list produced a 0.22 CLS layout shift"
+      ],
+      "privacyVerdict": "All course names, grades, credits, and saved calculation history remained in browser storage with zero user data sent upstream. Observed only 1 outgoing Cloudflare RUM performance beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered 3 courses (CS 101 A/4 cr, MATH 201 B+/3 cr, PHYS 105 A-/3 cr), verifying live 3.700 GPA calculation (37 ÷ 10) at 0ms max long task and 0.22 CLS. Saved entry to local browser history, switched to Target GPA, and filtered the 83-school index with only 1 /cdn-cgi/rum payload observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:04:02.172Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录对照 83 所高校官方教务处绩点标准，计算学期 GPA、累计 GPA 与目标 GPA 并本地保存记录的大学生。",
+      "pros": [
+        "支持学期、累计与目标 GPA 三种模式，内置 83 所经高校教务标准核实的绩点换算表",
+        "实时展示逐门课程学分加权算式（如 37 ÷ 10 = 3.700）、环形仪表与浏览器本地历史记录",
+        "无广告、无登录墙，除 1 条 Cloudflare RUM 上报外未观测到第三方统计追踪脚本"
+      ],
+      "cons": [
+        "导出仅支持一键复制结果（Copy result）与浏览器本地存档，不支持 CSV 或 PDF 成绩单导出",
+        "切换计算标签及筛选学校列表时产生 0.22 CLS 布局偏移"
+      ],
+      "privacyVerdict": "所有课程名称、成绩、学分与历史存档均仅保留在浏览器本地，未观测到任何用户输入外传；全程仅观测到 1 条 Cloudflare RUM 性能上报（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测录入 3 门课程（CS 101 A/4 学分、MATH 201 B+/3 学分、PHYS 105 A-/3 学分），实时算得 3.700 GPA（37 ÷ 10），最大长任务 0ms、CLS 0.22；验证了本地保存记录、目标 GPA 模式与 83 校筛选，仅观测到 1 条 /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:04:02.173Z"
+    }
+  },
+  "gridroster-com": {
+    "en": {
+      "bestFor": "Operations managers, nurses, factory supervisors, and firefighters generating printable multi-month rotating crew schedules (DuPont, 2-2-3/Panama, Pitman, 24-48, 48-96) and CSV exports without signing up.",
+      "pros": [
+        "Generates 1- to 12-month rotating shift calendars across 8 industry patterns (DuPont, 2-2-3, Panama, Pitman, 4-on-4-off, Continental, 24-48, 48-96) with custom start dates and per-crew filtering (A–D)",
+        "Exports clean Date/Crew CSV files and print-ready PDF views with shareable URL hash parameters (#p=223&s=2027-01-01&m=6) and zero login walls",
+        "Responsive single-page layout with 75ms max long task and 0.01 CLS"
+      ],
+      "cons": [
+        "Loads three analytics scripts (Microsoft Clarity, Google Analytics, and Cloudflare RUM), firing 8 telemetry payloads during testing",
+        "No custom shift-pattern builder or iCalendar (.ics) export, and the header cycle-sequence badge did not update after switching from DuPont to 2-2-3 inline"
+      ],
+      "privacyVerdict": "Shift schedule computation and CSV generation ran locally in-browser with no schedule inputs uploaded to a backend. Observed 8 outgoing payloads to Microsoft Clarity (g.clarity.ms/collect), Google Analytics (www.google-analytics.com/g/collect), and Cloudflare RUM (/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Configured 2-2-3 / Panama pattern starting 2027-01-01 for 6 months (URL updated to #p=223&s=2027-01-01&m=6) rendering 6 monthly calendars at 75ms max long task and 0.01 CLS. Verified EXPORT CSV (5,282-byte clean CSV starting Date,Crew A,Crew B,Crew C,Crew D) and PRINT / PDF trigger with 8 analytics payloads observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:06:31.082Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录快速生成 1–12 个月轮班表（DuPont、2-2-3/Panama、Pitman、24-48、48-96 等标准班制）并导出 CSV 或打印 PDF 的制造、医疗与应急排班负责人。",
+      "pros": [
+        "支持 DuPont、2-2-3、Panama、Pitman、4 on 4 off、Continental、24-48、48-96 共 8 种标准轮班模式，可自选起始日期、1–12 个月周期及按班组（A–D）筛选",
+        "免登录无水印直接导出规范 CSV（Date 与各 Crew 列）、触发打印/PDF，并将排班参数编码在 URL 锚点中便于分享（#p=223&s=2027-01-01&m=6）",
+        "单页交互流畅，最大长任务 75ms、CLS 0.01"
+      ],
+      "cons": [
+        "加载了三套统计脚本（Microsoft Clarity、Google Analytics 与 Cloudflare RUM），测试全程观测到 8 条遥测请求",
+        "不支持自定义非标班制或 .ics 日历文件导出，且页内切换班制后右上角 Cycle Sequence 摘要未同步刷新"
+      ],
+      "privacyVerdict": "轮班表排期计算与 CSV 文件生成均在浏览器本地完成，未观测到排班参数上传至后端业务接口；全程共观测到 8 条第三方统计与性能上报（Microsoft Clarity、Google Analytics 与 Cloudflare RUM）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测切换为 2-2-3 / Panama 班制、起始日期 2027-01-01、时长 6 个月（URL 更新为 #p=223&s=2027-01-01&m=6），渲染 6 个月日历（最大长任务 75ms、CLS 0.01），成功导出 5,282 字节标准 CSV 并验证 PRINT / PDF 触发，观测到 8 条统计请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:06:31.082Z"
+    }
+  },
+  "rockidentify-net": {
+    "en": {
+      "bestFor": "Rockhounds, geology students, and hikers identifying rocks, crystals, and minerals from 1–3 photos with evidence-backed explanations, lookalike comparisons, and follow-up diagnostic checks without signing up.",
+      "pros": [
+        "Accepts 1–3 photos (JPG, PNG, WebP, HEIC up to 40 MB) plus optional location and field notes to generate a structured mineral identification report without requiring login (3 free checks/day)",
+        "Presents visible clues supporting and limiting the match alongside lookalike alternatives, handling safety warnings, encyclopedia links, and interactive RockChat diagnostic questions",
+        "Clean dark UI with 5-step progress indicator, 77–133ms max long task, and 0.03 CLS"
+      ],
+      "cons": [
+        "Heavy telemetry footprint: observed 48+ outgoing payloads across Microsoft Clarity (h.clarity.ms), Google Analytics, Cloudflare RUM, first-party /api/session & /api/events, and in.actuallyfreeai.com",
+        "Site states anonymous results expire after 24 hours and private photos/results remain for service review; Price Analysis, Culture, and collections require Plus/sign-in",
+        "Result page provides Copy name/summary and Share controls rather than downloadable JSON/PDF identification reports"
+      ],
+      "privacyVerdict": "Photos and optional location/field notes are uploaded server-side for AI vision analysis, and the footer discloses that private photos and results remain for service review with 24-hour anonymous access. Observed 48+ outgoing payloads including Microsoft Clarity (h.clarity.ms/collect), Google Analytics (www.google-analytics.com/g/collect), Cloudflare RUM (/cdn-cgi/rum), /api/session, /api/events, and in.actuallyfreeai.com/in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 14,
+        "privacy": 10,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded sample.png and ran the built-in Azurite sample photo with location 'Arizona, USA' through Identify rock; completed 5-step server analysis in ~20 seconds identifying Azurite and Malachite with 2/3 supporting clues, Chrysocolla/Turquoise alternatives, and RockChat follow-ups at 133ms max long task and 0.03 CLS (48+ payloads observed).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:11:27.066Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录上传 1–3 张照片识别岩石、晶体与矿物，并查看视觉判据、易混淆矿物对比与安全养护建议的地质爱好者、学生与户外探索者。",
+      "pros": [
+        "免登录支持上传 1–3 张照片（JPG/PNG/WebP/HEIC，单张上限 40 MB）并附带发现地与观察笔记，每日免费提供 3 次识别",
+        "报告给出支持/局限判据、近似矿物对比（如硅孔雀石、绿松石）、铜矿物接触安全提示、百科词条及 RockChat 互动追问",
+        "深色界面结构清晰，具备 5 步识别进度提示，最大长任务 77–133ms、CLS 0.03"
+      ],
+      "cons": [
+        "遥测上报偏重：测试全程观测到 48 条以上外发请求，涵盖 Microsoft Clarity、Google Analytics、Cloudflare RUM、/api/session、/api/events 与 in.actuallyfreeai.com",
+        "页脚声明匿名访问 24 小时后失效且照片与结果可能保留用于服务审核；价格分析、文化象征与收藏功能需登录或开通 Plus",
+        "结果页仅提供复制名称/摘要与分享按钮，未提供结构化 JSON 或 PDF 鉴定报告下载"
+      ],
+      "privacyVerdict": "岩石照片与可选地点笔记会上传至服务端进行视觉 AI 识别，且页脚注明匿名访问仅保留 24 小时、照片与结果会保留用于服务审核。实测观测到 48 条以上外发请求，包含 Microsoft Clarity（h.clarity.ms/collect）、Google Analytics、Cloudflare RUM、/api/session、/api/events 及 in.actuallyfreeai.com/in。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 14,
+        "privacy": 10,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测上传 sample.png 并运行内置蓝铜矿示例照片（附地点 Arizona, USA），约 20 秒完成 5 步服务端分析并识别为 Azurite and Malachite（2/3 线索支持，给出 Chrysocolla/Turquoise 近似项及 RockChat 追问），最大长任务 133ms、CLS 0.03，共观测到 48+ 条外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:11:27.066Z"
+    }
+  },
+  "gencomment-com": {
+    "en": {
+      "bestFor": "Video editors, social media designers, and educators creating clean, watermark-free mobile comment, reply, and chat UI mockups for TikTok, Instagram, YouTube, Discord, and messaging apps without signing up.",
+      "pros": [
+        "Multi-platform mockup workspace covering TikTok, Instagram, Facebook, YouTube, WhatsApp, Discord, and iMessage across Comment, Reply, Message, and Design modes",
+        "Live phone-frame preview with editable usernames, avatars, like counts, Verified/Pinned/Creator badges, nested replies, and bulk import templates",
+        "Direct high-resolution PNG export (verified 804x1748, 219,323 bytes) with zero watermarks, zero login gates, 59ms max long task, and 0.00 CLS"
+      ],
+      "cons": [
+        "Shows a dismissible post-download corner toast promoting optional sign-in and Pro upgrades (more daily AI comments and cloud library sync)",
+        "Fires Google Analytics and Cloudflare RUM telemetry beacons (4 payloads observed)"
+      ],
+      "privacyVerdict": "Comment editing, badge toggles, and high-resolution PNG rendering executed locally in-browser with no mockup content uploaded. Observed 4 outgoing telemetry payloads to Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Edited username (#ed-name -> alice_dev), comment body (#ed-text), like count (#ed-likes -> 4200), and Liked by creator toggle with instant 0.00 CLS preview updates (59ms max long task). Exported via Download PNG (.gen-tool-btn--primary) to a verified 219,323-byte 804x1748 PNG with zero watermarks and 4 telemetry payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:13:47.571Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录、无水印制作 TikTok、Instagram、YouTube、Discord 等平台移动端评论、回复与聊天界面素材的视频剪辑师、社媒设计师与教学创作者。",
+      "pros": [
+        "多平台社媒界面工作台，涵盖 TikTok、Instagram、Facebook、YouTube、WhatsApp、Discord 等评论、回复、私信与设计模式",
+        "实时手机画框预览，支持自定义用户名、头像、点赞数、认证/置顶/作者徽章、嵌套回复以及批量导入模板",
+        "免登录直接导出高分辨率 PNG（实测 804x1748、219,323 字节），零水印、无登录拦截，最大长任务 59ms、CLS 0.00"
+      ],
+      "cons": [
+        "下载完成后右下角会弹出可关闭的账号注册与 Pro 升级提示（用于云端文件库同步及更多 AI 评论额度）",
+        "加载了 Google Analytics 与 Cloudflare RUM 统计上报（实测观测到 4 条请求）"
+      ],
+      "privacyVerdict": "评论编辑、徽章切换与高清 PNG 渲染均在浏览器本地完成，未观测到用户输入内容上传；共观测到 4 条统计与性能上报（Google Analytics 与 Cloudflare RUM）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测修改用户名（alice_dev）、评论正文、点赞数（4200）并切换作者点赞徽章，预览实时响应（最大长任务 59ms、CLS 0.00）；点击 Download PNG 导出 219,323 字节 804x1748 高清 PNG，视觉复核确认零水印，观测到 4 条统计请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-12T03:13:47.572Z"
     }
   }
 }
