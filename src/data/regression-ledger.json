@@ -164,33 +164,19 @@
     "lastSignals": []
   },
   "app-diagrams-net": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-12-12T06:18:51.267Z",
-        "lastSeenAt": "2026-12-12T06:18:51.267Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1797056326159.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1797056326159.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-12-12T06:18:51.267Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:38:39.207Z",
     "lastTitle": "Flowchart Maker & Online Diagram Software",
     "lastSignals": [
       "surface_lost"
     ],
-    "lastDeepEvalAt": "2026-12-01T02:40:53.525Z",
+    "lastDeepEvalAt": "2026-12-13T02:38:39.207Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified draw.io editor loads cleanly after 2s splash screen ('Untitled Diagram - draw.io'), searched 'database' stencils, added shape, opened File->Save dialog with 0 auth traps and 0 outgoing network payloads.",
-      "at": "2026-12-01T02:40:53.525Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 93, editors-choice)",
+      "at": "2026-12-13T02:38:39.207Z",
       "closed": [
-        "surface_lost",
-        "title_changed"
+        "surface_lost"
       ]
     }
   },
@@ -289,6 +275,17 @@
     "lastScanAt": "2026-12-10T06:25:04.217Z",
     "lastTitle": "Aspect Ratio Calculator - Images & Video Dimensions",
     "lastSignals": []
+  },
+  "asphalt-calculators-org": {
+    "lastDeepEvalAt": "2026-12-13T03:01:55.329Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-12-13T03:01:55.329Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T03:01:55.329Z"
   },
   "astexplorer-net": {
     "openAnomalies": [],
@@ -822,6 +819,17 @@
     "lastScanAt": "2026-11-30T06:18:45.626Z",
     "lastTitle": "Chord Progression Generator & Maker | chordgen",
     "lastSignals": []
+  },
+  "chordlilt-site": {
+    "lastDeepEvalAt": "2026-12-13T03:08:42.917Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 88, highly-recommended)",
+      "at": "2026-12-13T03:08:42.917Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T03:08:42.917Z"
   },
   "citefetch-com": {
     "openAnomalies": [],
@@ -1555,6 +1563,17 @@
     "lastTitle": "Free Family Emergency Plan Template & Builder (Printable) | Family Ready",
     "lastSignals": []
   },
+  "fancytextgenerator-dev": {
+    "lastDeepEvalAt": "2026-12-13T02:50:16.468Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 71, capable-utility)",
+      "at": "2026-12-13T02:50:16.468Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:50:16.468Z"
+  },
   "fast-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-03T06:11:07.318Z",
@@ -2171,6 +2190,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-12-12T03:06:31.137Z"
   },
+  "hacker-tube-com": {
+    "lastDeepEvalAt": "2026-12-13T02:58:24.393Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2026-12-13T02:58:24.393Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:58:24.393Z"
+  },
   "haikei-app": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-04T06:12:57.344Z",
@@ -2598,6 +2628,17 @@
       "at": "2026-12-08T02:44:03.043Z",
       "closed": []
     }
+  },
+  "journalpromptgenerator-com": {
+    "lastDeepEvalAt": "2026-12-13T02:48:44.259Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
+      "at": "2026-12-13T02:48:44.259Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:48:44.259Z"
   },
   "joysky77-github-io-csv-cleanup-services-csv-encoding-checker-html": {
     "lastDeepEvalAt": "2026-10-26T03:03:15.896Z",
@@ -3225,6 +3266,17 @@
     "lastTitle": "Monkeytype | A minimalistic, customizable typing test",
     "lastSignals": []
   },
+  "monthsprig-site": {
+    "lastDeepEvalAt": "2026-12-13T03:11:30.175Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 85, highly-recommended)",
+      "at": "2026-12-13T03:11:30.175Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T03:11:30.175Z"
+  },
   "morsecodetranslator-tools": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-11T06:09:48.394Z",
@@ -3563,6 +3615,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-12T02:50:16.746Z"
+  },
+  "packledge-site": {
+    "lastDeepEvalAt": "2026-12-13T03:05:09.697Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-12-13T03:05:09.697Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T03:05:09.697Z"
   },
   "pairdrop-net": {
     "openAnomalies": [],
@@ -4171,45 +4234,21 @@
     "lastSignals": []
   },
   "ps-keepmot-com": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-12-12T06:18:46.046Z",
-        "lastSeenAt": "2026-12-12T06:18:46.046Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-intent-1797056319300.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-outcome-1797056319300.png"
-        ]
-      },
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"免费在线拼图工具_免登录无水印_高清图片拼接网站\" → \"Free Online Collage Maker_No Login_No Watermark_HD Image Stitching Tool\"",
-        "firstSeenAt": "2026-12-12T06:18:46.046Z",
-        "lastSeenAt": "2026-12-12T06:18:46.046Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-intent-1797056319300.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-outcome-1797056319300.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2026-12-12T06:18:46.046Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:36:04.226Z",
     "lastTitle": "Free Online Collage Maker_No Login_No Watermark_HD Image Stitching Tool",
     "lastSignals": [
       "surface_lost",
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-12-01T02:39:25.628Z",
+    "lastDeepEvalAt": "2026-12-13T02:36:04.226Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified ps.keepmot.com/zh/design/ loads collage studio without login; tested 2K QHD preset, watermark text input, toggle checkbox, and download button (4 GA/Cloudflare RUM beacons, 0 auth traps).",
-      "at": "2026-12-01T02:39:25.628Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-12-13T02:36:04.226Z",
       "closed": [
-        "probe_failed"
+        "surface_lost",
+        "title_changed"
       ]
     }
   },
@@ -5081,6 +5120,17 @@
     "lastTitle": "8码快传 · 文件点对点直传",
     "lastSignals": []
   },
+  "t2c-dates-deed-page": {
+    "lastDeepEvalAt": "2026-12-13T02:43:24.626Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-13T02:43:24.626Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:43:24.626Z"
+  },
   "tableconvert-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-05T06:36:31.839Z",
@@ -5270,25 +5320,17 @@
     "lastSignals": []
   },
   "thredly-io-templates-ai-coding-handover": {
-    "lastDeepEvalAt": "2026-11-10T03:25:41.646Z",
+    "lastDeepEvalAt": "2026-12-13T02:41:17.544Z",
     "lastResolution": {
       "outcome": "editorial-updated",
       "note": "CADES deep evaluation synced (overall 72, capable-utility)",
-      "at": "2026-11-10T03:25:41.646Z",
-      "closed": []
+      "at": "2026-12-13T02:41:17.544Z",
+      "closed": [
+        "probe_failed"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-12-12T06:19:39.259Z",
-        "lastSeenAt": "2026-12-12T06:19:39.259Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
-    "lastScanAt": "2026-12-12T06:19:39.259Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:41:17.544Z",
     "lastTitle": "AI Coding Handover Template for a New Chat | thredly",
     "lastSignals": [
       "probe_failed"
@@ -6466,6 +6508,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-03T03:05:41.701Z"
+  },
+  "xilinkglobaltrade-com-import-landed-cost-calculator": {
+    "lastDeepEvalAt": "2026-12-13T02:46:25.132Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 70, capable-utility)",
+      "at": "2026-12-13T02:46:25.132Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-13T02:46:25.132Z"
   },
   "xueboyang1985-github-io-kindle-exporter": {
     "openAnomalies": [],

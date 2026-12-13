@@ -2799,15 +2799,17 @@
   },
   "app-diagrams-net": {
     "en": {
-      "bestFor": "Designing flowcharts, architecture diagrams, UML models, and network topologies purely locally with zero registration and zero cloud lock-in.",
+      "bestFor": "Engineers and architects building flowcharts, UML diagrams, ER schemas, and network topologies on an infinite canvas with zero login.",
       "pros": [
-        "Zero payload egress observed during testing; all diagramming and graph layout computations execute 100% locally in the browser canvas runtime.",
-        "Unrivaled functional depth with comprehensive shape libraries, UML/flowchart presets, Mermaid support, and clean unwatermarked .drawio/XML exports."
+        "Full mxGraph infinite canvas workstation with searchable stencil libraries (General, Misc, Flowchart, Entity Relation, UML, Databases), multi-page tabs, and undo/redo state stack",
+        "Verified clean unwatermarked .drawio.png export (2404 bytes, 62x82 PNG passing magic-byte check) alongside PDF, JPEG, SVG, XML, HTML, WebP, JSON, and Animation targets",
+        "Zero outgoing network payloads observed across stencil search, shape insertion, and local Device export with rock-solid 0.00 CLS"
       ],
       "cons": [
-        "Extensive enterprise features create a steep initial learning curve for casual users seeking simple sketches."
+        "Dense menu bar and property inspector carry a noticeable learning curve for casual single-box sketches",
+        "Initial mxGraph bundle bootstrap briefly shows a Starting... loader (287ms max main-thread task)"
       ],
-      "privacyVerdict": "No outbound network payloads observed during bounded testing session. Diagram rendering, mxGraph model updates, and file exports operate purely within the local browser runtime with zero server transmission.",
+      "privacyVerdict": "Zero outgoing payload-bearing network requests were observed during stencil search, canvas editing, and Device PNG export in the tested session; while this bounded run alone does not prove offline behavior, draw.io is open-source client-side mxGraph software and required no cloud storage login.",
       "alternativeTo": [
         "Microsoft Visio",
         "Lucidchart",
@@ -2822,20 +2824,22 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Searched database shapes in the stencil library, opened the File menu, inspected Save as and export dialogs, and verified local mxGraph canvas rendering with zero outgoing network egress.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:46:29.924Z"
+      "benchmarkNotes": "Re-evaluated https://app.diagrams.net in ego-browser: cleared Starting... loader into infinite canvas, searched 'database' stencil library, placed a database cylinder onto the SVG/canvas grid, opened File > Export... (10 formats: PNG/PDF/JPEG/SVG/XML/HTML/WebP/JSON/Animation/URL), and exported Untitled Diagram.drawio.png to Device (2404 bytes, 62x82 PNG, zero watermark, 0 outgoing payloads, CLS 0.00, max task 287ms).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:38:39.178Z"
     },
     "zh": {
-      "bestFor": "无需注册即可在本地浏览器中绘制流程图、架构图、UML 及网络拓扑图，数据纯本地留存且无云端绑定。",
+      "bestFor": "适合工程师与架构师免登录在无限画布上绘制流程图、UML、ER 模型与网络拓扑图。",
       "pros": [
-        "实测全流程未观察到任何网络载荷外发，图表与布局运算完全在本地浏览器 canvas 运行环境中进行，数据主权完整保留。",
-        "极具深度的图表工程能力，具备丰富的 UML、流程图及网络拓扑形状库，支持免登录直接导出无水印 .drawio/XML 文件。"
+        "完整的 mxGraph 无限画布工作站，内置可搜索图形库（General、Flowchart、Entity Relation、UML、Databases）、多页签与撤销/重做状态栈",
+        "实测直接导出至本地设备的 .drawio.png（2404 字节、62x82 PNG 通过魔数与无水印校验），同时提供 PDF、JPEG、SVG、XML、HTML、WebP、JSON 与动画格式",
+        "搜索图形、插入节点及导出至本地设备全流程 0 条外发载荷，页面布局偏移 CLS 0.00"
       ],
       "cons": [
-        "功能与面板极其专业完备，对仅需简易草图的用户而言存在一定学习成本。"
+        "菜单与右侧属性面板选项密集，对仅需简单草图的轻度用户有一定上手成本",
+        "首次加载 mxGraph 运行时会短暂显示 Starting... 加载提示（最大主线程任务 287ms）"
       ],
-      "privacyVerdict": "在本次测试范围内未观察到任何网络载荷外发。绘图渲染、mxGraph 模型更新及图表文件导出均在本地浏览器环境中执行，无任何图表数据上传至远程服务器。",
+      "privacyVerdict": "本次图形搜索、画布编辑与本地 Device 导出测试期间未观察到任何外发载荷请求；该有界观测结合 draw.io 开源客户端 mxGraph 架构支持本地运行，且全程未要求绑定云盘或登录账号。",
       "alternativeTo": [
         "Microsoft Visio",
         "Lucidchart",
@@ -2850,9 +2854,9 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "在模具库中检索数据库图元，调出文件菜单并测试 Save as 导出逻辑，完整验证了本地 mxGraph 画布渲染与零数据外发特性。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:46:29.925Z"
+      "benchmarkNotes": "在 ego-browser 中复测 https://app.diagrams.net：通过 Starting... 初始化后进入无限画布，搜索 'database' 图形库并插入数据库圆柱图形，打开 File > Export...（支持 PNG/PDF/JPEG/SVG/XML/HTML/WebP/JSON/Animation/URL 10 种格式）并导出 Untitled Diagram.drawio.png 至 Device（2404 字节、62x82 PNG、无水印、0 条外发载荷、CLS 0.00、最大任务 287ms）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:38:39.179Z"
     },
     "ja": {
       "bestFor": "フローチャート、アーキテクチャ図、UML モデル、およびネットワーク トポロジを、登録やクラウド ロックインを必要とせずに純粋にローカルで設計します。",
@@ -2879,7 +2883,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록 및 클라우드 잠금이 필요 없는 순서도, 아키텍처 다이어그램, UML 모델 및 네트워크 토폴로지를 로컬로만 설계합니다.",
@@ -2906,7 +2910,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Diseñar diagramas de flujo, diagramas de arquitectura, modelos UML y topologías de red de forma puramente local sin registro ni dependencia de la nube.",
@@ -2933,7 +2937,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Concevoir des organigrammes, des diagrammes d'architecture, des modèles UML et des topologies de réseau uniquement localement, sans enregistrement ni verrouillage dans le cloud.",
@@ -2960,7 +2964,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Entwerfen von Flussdiagrammen, Architekturdiagrammen, UML-Modellen und Netzwerktopologien rein lokal ohne Registrierung und ohne Cloud-Lock-in.",
@@ -2987,7 +2991,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Projetar fluxogramas, diagramas de arquitetura, modelos UML e topologias de rede puramente localmente, com zero registro e zero dependência de nuvem.",
@@ -3014,7 +3018,7 @@
         "Lucidchart",
         "OmniGraffle"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "pomofocus-io": {
@@ -31691,60 +31695,60 @@
   },
   "ps-keepmot-com": {
     "en": {
-      "bestFor": "Photographers, social media creators, and designers needing to compose multi-image collages, photo walls, and long stitched graphics without registration or watermarks",
+      "bestFor": "Users composing multi-photo grid collages, photo walls, posters, and stitched long images up to 4K UHD in the browser without an account.",
       "pros": [
-        "Supports grid collages, photo wall arrangements, long graphic stitching, and custom aspect ratios up to 4K UHD resolution",
-        "Processes image composition locally within browser canvas memory with zero server-side file transmission",
-        "Exports high-resolution PNG and JPG graphics without watermarks, trial limitations, or mandatory account creation"
+        "Full collage studio at /zh/design/ offering Grid, Photo Wall, Long Image, Poster, Text, and Asset tabs with 10+ desktop and mobile canvas presets up to 3840x2160",
+        "Direct typography overlays with bounding-box transforms, font size, alignment, opacity, border/spacing/corner sliders, and optional custom watermark settings",
+        "Zero login prompts or export paywalls encountered when launching the canvas studio and clicking the top-bar Download Image control"
       ],
       "cons": [
-        "Includes Google Analytics tracking beacons and Cloudflare RUM telemetry during usage",
-        "Requires navigating past the marketing landing page (/zh/design/) to access the full web-based design canvas"
+        "Marketing landing page at / requires clicking through to /zh/design/ to reach the interactive collage workspace",
+        "Sends 4 observed analytics and telemetry payloads to Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum), with minor CLS (0.15) on preset changes"
       ],
-      "privacyVerdict": "Local client-side image processing verified; collage composition and canvas rendering execute in browser memory without image uploads, with observed network activity limited to Google Analytics (www.google-analytics.com) and Cloudflare RUM (/cdn-cgi/rum) beacons.",
+      "privacyVerdict": "During the tested collage configuration, text-overlay, and export flow, no user canvas or image uploads were observed; 4 outgoing telemetry payloads were captured to Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum).",
       "alternativeTo": [
         "canva",
         "photopea",
         "befunky"
       ],
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Recorded 3 analytics and RUM payloads (Google Analytics, Cloudflare RUM). Tested canvas design studio across multiple actions, configured custom 2K QHD resolution, and triggered export with zero auth traps.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:38:48.365Z"
+      "benchmarkNotes": "Re-evaluated / and /zh/design/ in ego-browser: selected 1920x1080 preset, edited custom width input to 1600px, opened Text tab, placed a Normal canvas text layer (1152x320px box), and triggered .download-box with zero auth interception. Recorded 4 telemetry payloads (GA4, /cdn-cgi/rum), max main-thread task 146ms, CLS 0.15.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:36:04.176Z"
     },
     "zh": {
-      "bestFor": "需要在线制作多图拼图、照片墙或长图拼接，且追求免注册、无水印高分辨率导出的摄影爱好者与设计创作者。",
+      "bestFor": "适合免登录在浏览器中制作多图网格拼图、照片墙、海报与最高 4K UHD 长图拼接的用户。",
       "pros": [
-        "提供网格拼图、照片墙、长图拼接等多种模式，支持最高达 4K UHD 的多设备画布比例预设",
-        "图像合成与排版均在浏览器 Canvas 本地内存处理，原始图片完全无需上传至远程服务器",
-        "支持无水印导出高分辨率 PNG 与 JPG 图像，无任何强制登录或付费限制"
+        "位于 /zh/design/ 的完整拼图工作台支持网格、照片墙、长图、海报、文字与素材面板，内置 10+ 桌面与移动端预设（最高 3840x2160）",
+        "支持画布文字图层、边框/间距/圆角滑块、渐变背景与可选自定义水印参数，调整即时生效",
+        "从入口进入设计画布并触发顶部“下载图片”控件全程无登录拦截或导出付费墙"
       ],
       "cons": [
-        "线上部署包含 Google Analytics 访问统计脚本与 Cloudflare RUM 监控",
-        "初次访问时需要从介绍落地页点击进入具体的设计工作台界面（/zh/design/）"
+        "主站首页 / 为宣传页，需要点击跳转至 /zh/design/ 才能进入交互画布",
+        "实测捕获 4 条外发统计/性能请求（www.google-analytics.com/g/collect 与 /cdn-cgi/rum），切换画布预设时出现轻微 CLS（0.15）"
       ],
-      "privacyVerdict": "本地客户端图片处理经实测验证；拼图排版与画布生成均在浏览器内存中运行，用户图片不上传至任何服务器，观测到的网络通信仅限于 Google Analytics 与 Cloudflare RUM 页面访问统计指标。",
+      "privacyVerdict": "本次画布尺寸配置、文字图层添加与导出测试期间未观察到用户画布或图片数据上传；共捕获 4 条外发统计与性能载荷，发往 Google Analytics（www.google-analytics.com/g/collect）及 Cloudflare RUM（/cdn-cgi/rum）。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "记录到 3 次统计与性能网络载荷（Google Analytics 与 Cloudflare RUM），在 /zh/design/ 画布工作台中配置 2K QHD 分辨率并触发导出，全程无强制登录阻拦。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T02:38:48.365Z"
+      "benchmarkNotes": "在 ego-browser 中复测 / 与 /zh/design/：切换 1920x1080 预设、将自定义宽度改为 1600px、打开文字面板并添加 Normal 画布文字图层（1152x320px），随后点击 .download-box 导出控件无登录拦截。录得 4 条外发统计载荷（GA4、/cdn-cgi/rum），最大主线程任务 146ms，CLS 0.15。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:36:04.177Z"
     },
     "ja": {
       "bestFor": "登録や透かしを使用せずに、複数画像のコラージュ、フォト ウォール、長いステッチのグラフィックを作成する必要がある写真家、ソーシャル メディア クリエーター、デザイナー",
@@ -31760,12 +31764,12 @@
       "privacyVerdict": "ローカルのクライアント側の画像処理が検証されました。コラージュの合成とキャンバスのレンダリングは、画像のアップロードなしで完全にブラウザーのメモリ内で実行され、観察されるネットワーク アクティビティは Google Analytics (「G-YTR709HP3R」) と Cloudflare RUM ビーコンに限定されます。",
       "benchmarkNotes": "3 つの分析と RUM ペイロード、0.00 CLS の 74 ミリ秒のメイン スレッド ベースライン、および 8 つのインタラクション ステップにわたって完全に検査されたキャンバス デザイン スタジオを記録しました。",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31773,7 +31777,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록이나 워터마크 없이 다중 이미지 콜라주, 포토월, 긴 스티치 그래픽을 구성해야 하는 사진작가, 소셜 미디어 제작자 및 디자이너",
@@ -31789,12 +31793,12 @@
       "privacyVerdict": "로컬 클라이언트 측 이미지 처리가 확인되었습니다. 콜라주 구성 및 캔버스 렌더링은 이미지 업로드 없이 브라우저 메모리에서 완전히 실행되며 관찰된 네트워크 활동은 Google Analytics(`G-YTR709HP3R`) 및 Cloudflare RUM 비콘으로 제한됩니다.",
       "benchmarkNotes": "3개의 분석 및 RUM 페이로드, 0.00 CLS의 74ms 기본 스레드 기준, 8개의 상호 작용 단계에 걸쳐 완벽하게 검사된 캔버스 디자인 스튜디오를 기록했습니다.",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31802,7 +31806,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Fotógrafos, creadores de redes sociales y diseñadores que necesitan componer collages de múltiples imágenes, paredes fotográficas y gráficos largos sin registro ni marcas de agua.",
@@ -31818,12 +31822,12 @@
       "privacyVerdict": "Procesamiento de imágenes del lado del cliente local verificado; La composición del collage y la representación del lienzo se ejecutan completamente en la memoria del navegador sin cargar imágenes, y la actividad de red observada se limita a Google Analytics (`G-YTR709HP3R`) y las balizas RUM de Cloudflare.",
       "benchmarkNotes": "Se registraron 3 análisis y cargas útiles de RUM, una línea de base del subproceso principal de 74 ms con 0,00 CLS y un estudio de diseño de lienzo completamente inspeccionado en 8 pasos de interacción.",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31831,7 +31835,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Photographes, créateurs de médias sociaux et concepteurs ayant besoin de composer des collages multi-images, des murs de photos et de longs graphiques assemblés sans enregistrement ni filigrane",
@@ -31847,12 +31851,12 @@
       "privacyVerdict": "Traitement d'image local côté client vérifié ; la composition des collages et le rendu du canevas s'exécutent entièrement dans la mémoire du navigateur sans téléchargement d'images, avec une activité réseau observée limitée à Google Analytics (`G-YTR709HP3R`) et aux balises Cloudflare RUM.",
       "benchmarkNotes": "Enregistrement de 3 charges utiles d'analyse et de RUM, d'une ligne de base du thread principal de 74 ms avec 0,00 CLS et d'un studio de conception de canevas entièrement inspecté sur 8 étapes d'interaction.",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31860,7 +31864,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Fotografen, Social-Media-Ersteller und Designer, die Collagen mit mehreren Bildern, Fotowänden und lang zusammengefügten Grafiken ohne Registrierung oder Wasserzeichen erstellen müssen",
@@ -31876,12 +31880,12 @@
       "privacyVerdict": "Lokale clientseitige Bildverarbeitung verifiziert; Collagenkomposition und Leinwandrendering werden vollständig im Browserspeicher ohne Bild-Uploads ausgeführt, wobei die beobachtete Netzwerkaktivität auf Google Analytics („G-YTR709HP3R“) und Cloudflare RUM-Beacons beschränkt ist.",
       "benchmarkNotes": "Aufgezeichnet wurden 3 Analyse- und RUM-Nutzlasten, 74 ms Haupt-Thread-Baseline mit 0,00 CLS und eine vollständige Überprüfung des Canvas-Designstudios über 8 Interaktionsschritte hinweg.",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31889,7 +31893,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Fotógrafos, criadores de mídias sociais e designers que precisam compor colagens de múltiplas imagens, paredes de fotos e gráficos com costura longa sem registro ou marcas d’água",
@@ -31905,12 +31909,12 @@
       "privacyVerdict": "Processamento de imagem local do cliente verificado; a composição da colagem e a renderização da tela são executadas inteiramente na memória do navegador, sem uploads de imagens, com atividade de rede observada limitada ao Google Analytics (`G-YTR709HP3R`) e aos beacons RUM da Cloudflare.",
       "benchmarkNotes": "Registrou 3 análises e cargas úteis de RUM, linha de base do thread principal de 74 ms com 0,00 CLS e estúdio de design de tela totalmente inspecionado em 8 etapas de interação.",
       "productScore": {
-        "overall": 82,
+        "overall": 80,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 19,
         "exportFreedom": 17,
-        "privacy": 16,
-        "polish": 13
+        "privacy": 14,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -31918,7 +31922,7 @@
         "photopea",
         "befunky"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "kuakua-app": {
@@ -77394,56 +77398,56 @@
   },
   "thredly-io-templates-ai-coding-handover": {
     "en": {
-      "bestFor": "Developers and prompt engineers crafting structured handover briefs and context summaries when switching between AI coding chats.",
+      "bestFor": "Developers assembling structured AI coding handover briefs with objective, constraints, code state, and next actions when starting a new chat.",
       "pros": [
-        "Provides a focused, structured template covering objectives, constraints, decisions, and open issues for AI coding handovers",
-        "Instant one-click clipboard export copying 1,257 characters of clean Markdown with zero promotional watermarks",
-        "Includes an in-browser form to assemble custom handover briefs without saving data or requiring accounts"
+        "Expandable 6-field manual handover builder validates required Objective and Next action inputs, omits empty optional sections, and formats a clean Markdown brief in the browser",
+        "Verified both one-click clipboard copy (1,257 chars, 26 lines) and direct Download Markdown export (161 bytes, zero watermark, no auth trap)",
+        "Crisp editorial layout with low layout shift (CLS 0.08) and zero login required for manual template building"
       ],
       "cons": [
-        "Emits analytics telemetry payloads to datafa.st and Vercel Insights on page load",
-        "Template is static markdown structure rather than an automated AST-based codebase context extractor"
+        "Shows a cookie consent card on initial load and places a signup CTA ('Get 1 free summary') above the manual handover builder",
+        "Emits 9 observed analytics and presence telemetry payloads to datafa.st/api/events, /api/live-presence-heartbeat, and /_vercel/insights/view"
       ],
-      "privacyVerdict": "Template copying and manual brief formatting execute locally in browser memory without sending text content to servers. Network egress was observed for analytics and telemetry to datafa.st (datafa.st/api/events) and Vercel Insights.",
+      "privacyVerdict": "Manual handover text was not observed in any outgoing form-submission payload during the tested flow; however, 9 telemetry and presence payloads were captured to datafa.st/api/events, /api/live-presence-heartbeat, and /_vercel/insights/view.",
       "alternativeTo": [],
       "productScore": {
         "overall": 72,
-        "frictionless": 18,
-        "depth": 10,
-        "exportFreedom": 16,
-        "privacy": 14,
+        "frictionless": 16,
+        "depth": 12,
+        "exportFreedom": 17,
+        "privacy": 13,
         "polish": 14
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Filled handover objective into textarea, triggered Copy template button in 0ms, and captured clean 1,257-character Markdown brief to clipboard without watermarks.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T03:25:41.626Z"
+      "benchmarkNotes": "Re-evaluated https://thredly.io/templates/ai-coding-handover in ego-browser: dismissed cookie banner via Reject all, expanded Build a free manual handover, filled Objective and Next action textareas, clicked Format handover, verified Copy template (1,257 chars, clean) and Download Markdown (161-byte .md artifact, zero watermark). Observed 9 telemetry payloads (datafa.st/api/events, /api/live-presence-heartbeat, /_vercel/insights/view), max task 235ms, CLS 0.08.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:41:17.511Z"
     },
     "zh": {
-      "bestFor": "在切换 AI 编程会话或更换大模型助手时，需要快速编写结构化上下文交接摘要的开发者与提示词工程师。",
+      "bestFor": "适合开发者在切换新的 AI 编程对话时，快速整理包含目标、约束、代码状态与下一步行动的结构化交接简报。",
       "pros": [
-        "提供针对 AI 编程任务交接的标准结构化模板，涵盖目标、约束、既定决策及未决问题",
-        "一键剪贴板导出 1257 字符标准 Markdown 格式文本，无任何广告或营销尾缀",
-        "支持在浏览器端直接展开并填写交接内容，纯本地排版，无需注册登录"
+        "内置 6 栏手动交接表单，校验必填目标与下一步行动、自动省略空白可选项，并在浏览器中即时排版为 Markdown",
+        "实测一键复制模板（1,257 字符、26 行）与 Download Markdown 文件导出（161 字节）均无水印且无登录拦截",
+        "页面排版清晰，布局偏移低（CLS 0.08），手动模板流程全程免账号"
       ],
       "cons": [
-        "页面加载时存在发往 datafa.st 与 Vercel Insights 的访问统计信标",
-        "本质为结构化文本模板与本地表单排版工具，无法自动解析本地代码仓库生成上下文"
+        "首次加载会弹出 Cookie 同意卡片，且手动表单上方设有需注册的“Get 1 free summary”推广按钮",
+        "实测记录到 9 条分析与在线心跳外发载荷（datafa.st/api/events、/api/live-presence-heartbeat、/_vercel/insights/view）"
       ],
-      "privacyVerdict": "模板复制与表单文字排版均在浏览器本地内存完成，用户填写的代码交接内容不上传至服务器。测试期间观测到发往 datafa.st 与 Vercel Insights 的统计遥测载荷。",
+      "privacyVerdict": "本次手动填写与导出测试未观察到用户输入文本上传；但捕获到 9 条统计与心跳外发请求，发往 datafa.st/api/events、/api/live-presence-heartbeat 与 /_vercel/insights/view。",
       "alternativeTo": [],
       "productScore": {
         "overall": 72,
-        "frictionless": 18,
-        "depth": 10,
-        "exportFreedom": 16,
-        "privacy": 14,
+        "frictionless": 16,
+        "depth": 12,
+        "exportFreedom": 17,
+        "privacy": 13,
         "polish": 14
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "在 textarea 中配置任务交接目标，通过一键复制按钮在 0ms 内截获 1257 字符的完整 Markdown 交接文档，全程无水印。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-10T03:25:41.626Z"
+      "benchmarkNotes": "在 ego-browser 中复测 https://thredly.io/templates/ai-coding-handover：点击 Reject all 关闭 Cookie 弹窗，展开 Build a free manual handover 表单，填写 Objective 与 Next action 后点击 Format handover；验证 Copy template（1,257 字符无水印）与 Download Markdown（161 字节 .md 文件无水印）。记录 9 条外发统计/心跳载荷（datafa.st/api/events、/api/live-presence-heartbeat、/_vercel/insights/view），最大任务 235ms，CLS 0.08。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:41:17.511Z"
     }
   },
   "fontique-art-tools-text-to-png": {
@@ -89819,6 +89823,492 @@
       "benchmarkNotes": "实测修改用户名（alice_dev）、评论正文、点赞数（4200）并切换作者点赞徽章，预览实时响应（最大长任务 59ms、CLS 0.00）；点击 Download PNG 导出 219,323 字节 804x1748 高清 PNG，视觉复核确认零水印，观测到 4 条统计请求。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-12T03:13:47.572Z"
+    }
+  },
+  "t2c-dates-deed-page": {
+    "en": {
+      "bestFor": "Operations and accounting staff normalizing pasted date columns into YYYY-MM-DD while flagging ambiguous month/day strings and nonexistent leap dates.",
+      "pros": [
+        "Parses mixed Chinese, slash, dash, and ISO-8601 dates up to 100 lines immediately in the browser without login",
+        "Explicitly distinguishes valid leap years (2024-02-29) from invalid dates (2026-02-29) and lets users toggle month/day ambiguity between hold-for-review, MDY, and DMY",
+        "Optional timestamp preservation keeps timezone-aware ISO strings intact while copying results preserves line order"
+      ],
+      "cons": [
+        "Online version is capped at 100 rows and single-column text paste with clipboard copy only (no CSV upload/export without the paid offline Python version)",
+        "Emits 1 Cloudflare RUM telemetry beacon (POST /cdn-cgi/rum) on page load and is currently Chinese-UI only"
+      ],
+      "privacyVerdict": "No pasted date values were observed in outgoing network requests during testing; 1 telemetry payload was captured to Cloudflare RUM (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Cleared sample rows, pasted 6 edge-case dates (Chinese date, 05/06/2026, 2026-02-29, 2024-02-29, ISO timestamp, 15-08-2026), toggled Keep Time checkbox, and switched ambiguity select between MDY (2026-05-06) and DMY (2026-06-05). Invalid 2026-02-29 was flagged immediately. Observed 1 payload (POST /cdn-cgi/rum), 0ms max main-thread freeze, CLS 0.03.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:43:24.591Z"
+    },
+    "zh": {
+      "bestFor": "适合运营与财务对账人员在浏览器中批量将杂乱日期列统一为 YYYY-MM-DD，并自动标出月日歧义与无效闰年日期。",
+      "pros": [
+        "免登录即时解析中文、斜杠、连字符与 ISO-8601 混合日期（单次最多 100 行）",
+        "准确区分合法闰日（2024-02-29）与不存在日期（2026-02-29），并支持将月日歧义切换为保留待核对、月在前（M/D）或日在前（D/M）",
+        "勾选“保留时间”可完整保留带时区的时间戳，结果列按原行序输出便于回贴表格"
+      ],
+      "cons": [
+        "在线版限制 100 行纯日期列文本且仅提供剪贴板复制，整份 CSV 多列处理需另购离线 Python 脚本",
+        "加载时产生 1 条 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum），且界面目前仅提供中文"
+      ],
+      "privacyVerdict": "测试粘贴与日期规则切换期间未观察到日期文本外发；仅捕获到 1 条 Cloudflare RUM 遥测载荷（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "清空示例后输入 6 条边界日期（中文日期、05/06/2026、2026-02-29、2024-02-29、ISO 时间戳、15-08-2026），勾选“保留时间”并在 MDY（2026-05-06）与 DMY（2026-06-05）间切换，准确拦截 2026-02-29 为不存在日期。捕获 1 条外发载荷（POST /cdn-cgi/rum），最大主线程阻塞 0ms，CLS 0.03。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:43:24.591Z"
+    }
+  },
+  "xilinkglobaltrade-com-import-landed-cost-calculator": {
+    "en": {
+      "bestFor": "Small importers estimating China-to-Europe landed costs including FOB value, freight, product duty rates, anti-dumping surcharges, VAT, and per-unit totals.",
+      "pros": [
+        "Immediate live-updating landed cost calculator covering FOB value, freight and insurance, product category duty presets, destination VAT presets, and anti-dumping surcharge percentages without login",
+        "Expandable Fine-Tune section exposes overrides for exact duty %, VAT %, destination clearance cost, and unit quantity for per-unit cost calculation",
+        "Clean itemized breakdown card updates in real time with zero layout shift (CLS 0.00) and fast frame pacing (53ms max task)"
+      ],
+      "cons": [
+        "No CSV, PDF, or clipboard copy button for exporting the itemized landed cost breakdown",
+        "Emits 7 third-party marketing and telemetry payloads including Google Ads remarketing, DoubleClick, Google Analytics, and Cloudflare RUM alongside a sourcing-quote CTA and chat widget"
+      ],
+      "privacyVerdict": "Calculator inputs were not observed in outgoing form submissions during testing; however, 7 third-party advertising and analytics beacons were captured (www.google.com/rmkt/collect, analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, www.google.com/ccm/collect, ad.doubleclick.net/ccm/s/collect, and /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested FOB=$45,000, Freight=$3,800, Tyres & rubber (~4.5%), France (20% VAT), and 15% anti-dumping duty; verified live recalculation ($2,196 duty, $7,320 anti-dumping, $11,823 VAT, $800 clearance, $70,939 total / $71 per unit) and expanded Fine-Tune controls (duty, vat, dest, qty). Observed 7 marketing/analytics payloads (Google Ads, DoubleClick, GA4, /cdn-cgi/rum), max task 53ms, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:46:25.100Z"
+    },
+    "zh": {
+      "bestFor": "适合跨境进口商快速估算从中国发往欧洲的到岸总成本（含 FOB 货值、海运费、关税、反倾销税、增值税与单件成本）。",
+      "pros": [
+        "免登录即时计算 FOB 货值、运费保险、品类关税预设、欧盟/英国目的地 VAT 及反倾销附加税率",
+        "展开 Fine-Tune 面板可自定义税率、增值税率、清关配送费与采购数量，实时换算单件到岸价",
+        "右侧分项账单卡片实时更新，页面零布局偏移（CLS 0.00），最大主线程任务 53ms"
+      ],
+      "cons": [
+        "不支持将核算明细导出为 CSV、PDF 或一键复制摘要，仅限页面查看",
+        "实测触发 7 条第三方广告与分析外发请求（Google Ads 再营销、DoubleClick、GA4、Cloudflare RUM），且附带采购询盘按钮与聊天浮窗"
+      ],
+      "privacyVerdict": "本次测算中输入的货值与税率参数未观察到提交至远端表单；但页面发送了 7 条第三方广告与统计遥测载荷（www.google.com/rmkt/collect、analytics.google.com/g/collect、stats.g.doubleclick.net/g/collect、www.google.com/ccm/collect、ad.doubleclick.net/ccm/s/collect 及 /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测输入 FOB $45,000、运费 $3,800、Tyres & rubber（~4.5%）、France（20% VAT）及 15% 反倾销税，实时算出关税 $2,196、反倾销税 $7,320、VAT $11,823、清关 $800、总计 $70,939（单件 $71），并展开 Fine-Tune 核验 duty/vat/dest/qty 控件。录得 7 条广告与分析载荷，最大主线程任务 53ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:46:25.101Z"
+    }
+  },
+  "journalpromptgenerator-com": {
+    "en": {
+      "bestFor": "Writers and daily journalers generating filtered reflection prompts with follow-up questions and local favorites without signing up.",
+      "pros": [
+        "Filters 300 curated prompts across 15 categories by Category, Mood, Depth, and batch count (1, 3, 5, or 10) with shareable URL parameters",
+        "Each prompt includes 3 expandable follow-up questions, one-click Shuffle, local Favorites saving, and a companion Drawing prompts mode",
+        "Verified clean 70-character clipboard export via Copy with zero promotional watermarks or account prompts"
+      ],
+      "cons": [
+        "Offers clipboard Copy and Copy all only, without plain-text, Markdown, or PDF file export for saved Favorites",
+        "Sends 18 observed analytics and session-replay payloads to Microsoft Clarity (n.clarity.ms/collect), Google Analytics (www.google-analytics.com/g/collect), and Cloudflare RUM (/cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "Prompt filtering and Favorites bookmarking operated locally without sending journal entries to a backend; however, 18 analytics and session-recording payloads were captured to Microsoft Clarity (n.clarity.ms/collect), Google Analytics (www.google-analytics.com/g/collect), and Cloudflare RUM (/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened Filters, selected Gratitude / Curious / Medium depth, switched batch count to 3 (?depth=2&count=3), clicked Generate prompt, saved a prompt to Favorites (Favorites 1), and triggered Copy (70-char clean clipboard text, zero watermark). Observed 18 telemetry payloads (Clarity, GA4, /cdn-cgi/rum), max main-thread task 117ms, CLS 0.09.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:48:44.230Z"
+    },
+    "zh": {
+      "bestFor": "适合写作者与日记爱好者免注册按分类、情绪与深度筛选每日写作灵感，并展开追问清单或本地收藏。",
+      "pros": [
+        "内置 15 类共 300 条精选写作提示，支持按分类、情绪、深度与单次生成数量（1/3/5/10）筛选并同步至 URL 参数",
+        "每条提示提供 3 个可展开的延伸追问、一键换一条、本地 Favorites 收藏及配套绘图提示模式",
+        "实测点击 Copy 复制 70 字符纯文本至剪贴板，无任何推广水印或登录门槛"
+      ],
+      "cons": [
+        "仅支持剪贴板复制（Copy / Copy all），不提供 TXT、Markdown 或 PDF 文件导出收藏夹",
+        "实测向 Microsoft Clarity（n.clarity.ms/collect）、Google Analytics（www.google-analytics.com/g/collect）与 Cloudflare RUM（/cdn-cgi/rum）发送了 18 条分析与录屏遥测载荷"
+      ],
+      "privacyVerdict": "筛选提示词与本地收藏未观察到用户写作内容上传；但会话期间共捕获 18 条外发统计与录屏遥测请求，发往 Microsoft Clarity（n.clarity.ms/collect）、Google Analytics（www.google-analytics.com/g/collect）及 Cloudflare RUM（/cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "展开 Filters 面板选择 Gratitude / Curious / Medium，将数量切换为 3（?depth=2&count=3），点击 Generate prompt 与 Save 收藏（Favorites 变为 1），并验证 Copy 复制 70 字符无水印文本。录得 18 条外发遥测载荷（Clarity、GA4、/cdn-cgi/rum），最大主线程任务 117ms，CLS 0.09。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:48:44.230Z"
+    }
+  },
+  "fancytextgenerator-dev": {
+    "en": {
+      "bestFor": "Social media users and writers converting short names or bios (up to 500 characters) into copy-paste Unicode font styles without ads or signup.",
+      "pros": [
+        "Converts typed text live across 18 Unicode styles (Cursive, Bold, Double-Struck, Sans Bold, Small text) with clear compatibility notes per style",
+        "Verified clean one-click clipboard export via Copy Cursive text (24 chars, zero watermark, no auth prompt)",
+        "Ad-free minimalist layout with 0.00 CLS and 68ms max main-thread task"
+      ],
+      "cons": [
+        "Single-task Unicode character mapper capped at 500 characters with clipboard copy only and no custom glyph/combining-mark composer",
+        "Sends 2 observed analytics payloads to Google Analytics (www.google-analytics.com/g/collect)"
+      ],
+      "privacyVerdict": "Typed text was converted in the browser without observed text-submission requests; 2 analytics payloads were captured to Google Analytics (POST www.google-analytics.com/g/collect).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked Try an example, Clear, typed 'NoLogin Tools 2026' (18/500) into textarea, verified live Unicode rendering across Cursive/Bold/Double-Struck/Sans Bold rows, and triggered Copy Cursive text (24-char clipboard capture, zero watermark). Observed 2 payloads (GA4), max task 68ms, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:50:16.440Z"
+    },
+    "zh": {
+      "bestFor": "适合社交媒体用户与文字创作者将短文本或个人简介（500 字符以内）即时转换为可复制粘贴的 Unicode 花体样式，全程无广告免注册。",
+      "pros": [
+        "在浏览器内实时将文本转换为 18 种 Unicode 字体样式（手写体、粗体、双线体、无衬线粗体等），并标注各样式字符兼容说明",
+        "实测点击 Copy 复制 Cursive 结果（24 字符）至剪贴板，无推广水印、无登录门槛",
+        "无广告极简排版，CLS 0.00，最大主线程任务 68ms"
+      ],
+      "cons": [
+        "属于单用途 Unicode 映射工具，限制 500 字符且仅支持单条复制，不提供批量导出或自定义修饰符组合",
+        "实测发送 2 条 Google Analytics 分析请求（www.google-analytics.com/g/collect）"
+      ],
+      "privacyVerdict": "输入文本在浏览器内即时映射，未观察到正文外发；共捕获 2 条发往 Google Analytics（POST www.google-analytics.com/g/collect）的统计载荷。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "依次点击 Try an example、Clear，输入 'NoLogin Tools 2026'（18/500）验证 Cursive/Bold/Double-Struck/Sans Bold 实时渲染，并执行 Copy Cursive text（剪贴板捕获 24 字符无水印）。录得 2 条 GA4 载荷，最大主线程任务 68ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:50:16.441Z"
+    }
+  },
+  "hacker-tube-com": {
+    "en": {
+      "bestFor": "Developers and self-learners searching Hacker News-recommended technical talks and generating downloadable multi-stage video learning paths without an account.",
+      "pros": [
+        "Indexes 6,454 Hacker News-recommended videos across 150 topics with keyword search, recommender counts, topic filters, sort selector, and grid/list views without requiring login",
+        "AI and catalog learning path builder accepts custom goals and starting-level presets, saves the last 5 paths locally in the browser, and honestly declines sparse topics instead of fabricating results",
+        "Exports generated learning paths via Download path as a clean 2,147-byte text/markdown file with zero promotional watermarks or auth walls"
+      ],
+      "cons": [
+        "Narrow learning goals such as compiler design can return no path when archive coverage is insufficient, and complex generation requests take 15+ seconds",
+        "Sends backend and analytics payloads to /api/learning-paths, /api/operations/visit, /api/operations/event, stats.cadcraft.org/api/event, and /cdn-cgi/rum"
+      ],
+      "privacyVerdict": "Server-side search and learning-path generation transmit user learning-goal prompts to POST /api/learning-paths alongside first-party operation logs (/api/operations/visit, /api/operations/event) and analytics beacons to stats.cadcraft.org/api/event and /cdn-cgi/rum; recent paths stay in browser storage without signing in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched 'compilers' (returned 105 videos including Rob Pike's Lexical Scanning in Go), switched to AI learning path, tested 'learn compiler design from scratch' (returned honest coverage fallback), then built 'understand distributed systems' (2 stages, 4 HN videos) and verified Download path generated a clean 2,147-byte text/markdown Blob. Observed 17 payloads (POST /api/learning-paths, stats.cadcraft.org/api/event, /cdn-cgi/rum), max task 62ms, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:58:24.338Z"
+    },
+    "zh": {
+      "bestFor": "适合开发者与自学者免登录检索 Hacker News 社区推荐的技术演讲视频，并生成可下载 Markdown 的分阶段学习路径。",
+      "pros": [
+        "收录 150 个主题共 6,454 条 Hacker News 推荐技术视频，免账号即可关键词搜索、查看 HN 推荐数、筛选排序并切换网格/列表视图",
+        "学习路径生成器支持自定义目标与基础起点，浏览器本地保存最近 5 条路径，对视频储备不足的主题会诚实提示而非硬凑",
+        "点击 Download path 可导出 2,147 字节的纯净 text/markdown 学习路径文件，无水印无登录墙"
+      ],
+      "cons": [
+        "偏窄主题（如 compiler design）可能因片库不足无法生成路径，且路径生成耗时超过 15 秒",
+        "实测发送后端与统计外发载荷至 /api/learning-paths、/api/operations/visit、/api/operations/event、stats.cadcraft.org/api/event 与 /cdn-cgi/rum"
+      ],
+      "privacyVerdict": "搜索与学习路径生成会将学习目标发送至远端接口 POST /api/learning-paths，同时记录站点事件（/api/operations/visit、/api/operations/event）及外发统计（stats.cadcraft.org/api/event、/cdn-cgi/rum）；最近 5 条路径保存在本地浏览器且无需账号。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "搜索 'compilers' 命中 105 条视频（含 Rob Pike《Lexical Scanning in Go》）；切换 AI learning path 测试 'learn compiler design from scratch' 返回诚实空覆盖提示，随后生成 'understand distributed systems'（2 阶段 4 条视频）并核验 Download path 生成 2,147 字节无水印 text/markdown Blob。共捕获 17 条外发载荷，最大主线程任务 62ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T02:58:24.339Z"
+    }
+  },
+  "asphalt-calculators-org": {
+    "en": {
+      "bestFor": "Paving contractors, estimators, and homeowners calculating hot-mix asphalt tonnage, truckloads, paver rolldown depth, and material cost across multiple areas.",
+      "pros": [
+        "Supports both forward ('Tons for an area') and reverse ('How far a load goes') paving calculations with multi-area stacking and live Imperial/Metric unit conversion",
+        "Calculates engineering details beyond simple tonnage: mix density presets plus custom Gmm mix design, truckload remainder splits, spread rate, and loose-to-compacted paver rolldown diagram",
+        "Ad-free interface with 59ms max main-thread task, 0.05 CLS, verified Print/PDF trigger, Copy the numbers, and Copy link controls"
+      ],
+      "cons": [
+        "No structured CSV or spreadsheet bid-sheet file download beyond Print/PDF and text/link copying",
+        "Sends 3 observed page-analytics beacons to POST in.pvuv.ai/in during usage"
+      ],
+      "privacyVerdict": "Paving dimensions, mix density, and pricing inputs remained local with no calculation payloads observed leaving the browser; 3 analytics payloads were captured to POST in.pvuv.ai/in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Entered 80 ft x 25 ft x 3 in at $110/ton (computed 38.06 US tons, 3 truckloads at 15t, $4,186.60 material cost, 326 lb/yd² spread rate, 3¾ in loose paver setting), added Area 2 via + Add another area, switched to Meters and metric tons (auto-converted to 24.384 m x 7.62 m x 76.2 mm = 34.53 metric tons), toggled How far a load goes (46.3 m per 20t load), and verified Print trigger (zero auth trap). Observed 3 payloads (POST in.pvuv.ai/in), max task 59ms, CLS 0.05.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:01:55.273Z"
+    },
+    "zh": {
+      "bestFor": "适合铺装承包商、工程预算员与业主免登录核算多区域热拌沥青吨位、卡车车次、摊铺松铺厚度与材料成本。",
+      "pros": [
+        "支持正向（按面积算吨位）与反向（按载重算覆盖距离）双模式，支持叠加多个铺装区域并实时自动换算英制/公制单位",
+        "除总吨位外还输出完整施工参数：配合比密度预设与自定义 Gmm、满载/尾车车次拆分、撒布率与松铺压实剖面示意图",
+        "无广告干扰，最大主线程任务 59ms、CLS 0.05，支持打印/PDF（已实测触发）以及复制数值摘要与参数链接"
+      ],
+      "cons": [
+        "除打印/PDF 与复制文本链接外，不提供结构化 CSV 或表格报价单文件下载",
+        "实测使用期间向 POST in.pvuv.ai/in 发送了 3 条访问统计载荷"
+      ],
+      "privacyVerdict": "输入的尺寸、密度与单价参数均未观察到上传至远端服务器；会话期间捕获 3 条发往 POST in.pvuv.ai/in 的轻量访问统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测输入 80 ft × 25 ft × 3 in、单价 $110/吨（算出 38.06 美吨、3 车 15t 卡车、材料费 $4,186.60、撒布率 326 lb/yd²、松铺约 3¾ in），添加第二个区域并切换 Meters and metric tons（自动换算为 24.384 m × 7.62 m × 76.2 mm = 34.53 公吨），切换 How far a load goes（单车 20t 摊铺 46.3 m），并验证 Print 导出无登录拦截。录得 3 条载荷（POST in.pvuv.ai/in），最大主线程任务 59ms，CLS 0.05。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:01:55.274Z"
+    }
+  },
+  "packledge-site": {
+    "en": {
+      "bestFor": "DIYers and contractors estimating concrete, landscaping, and paint material quantities, bag counts, dimensioned diagrams, and browser-saved shopping lists without accounts.",
+      "pros": [
+        "Multi-category material calculator suite (Concrete, Landscaping, Paint & Wallpaper) with multi-area support, Metric/US customary unit switching, waste allowance, and pack-yield bag math",
+        "Generates and exports a clean dimensioned 500x350 SVG diagram via Download diagram (1,170,330 bytes, zero watermark) and saves estimates to local browser projects",
+        "Zero third-party trackers or analytics observed during testing, with 0ms max main-thread freeze and 0.00 CLS"
+      ],
+      "cons": [
+        "Requires clicking from the landing page into a specific calculator route before entering dimensions",
+        "Minor spacing tightness on the 'To buy 220 bags' metric card and large (~1.17 MB) exported SVG payload size"
+      ],
+      "privacyVerdict": "No third-party analytics, ad trackers, or calculation upload payloads were observed during testing; the single recorded network event was same-origin navigation (GET packledge.site/concrete/slab-calculator/), and projects stay stored in browser memory/storage.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated from / to /concrete/slab-calculator/, filled Length 5m, Width 4m, Depth 0.12m, 10% waste allowance, and 0.012 m³/bag yield, clicked Calculate materials (2.4 m³ net, 0.24 m³ waste, 2.64 m³ required, 220 bags), exported a verified clean 500x350 SVG diagram (1,170,330 bytes, zero watermark), and clicked Add to project (/project/?add=1). Observed only 1 same-origin navigation GET, 0ms max task, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:05:09.662Z"
+    },
+    "zh": {
+      "bestFor": "适合家装 DIY 用户与施工人员免账号估算混凝土、园林铺料与油漆墙纸用量、包装袋数、尺寸示意图及本地采购清单。",
+      "pros": [
+        "覆盖混凝土、园林材料与油漆壁纸的多品类算量套件，支持多区域累加、公制/美制单位切换、损耗比例与单袋产率换算",
+        "支持一键 Download diagram 导出带实测尺寸标注的 500x350 SVG 示意图（1,170,330 字节无水印），并可将算量结果加入浏览器本地项目清单",
+        "实测零第三方追踪与分析请求，最大主线程阻塞 0ms，布局偏移 CLS 0.00"
+      ],
+      "cons": [
+        "从首页需先进入具体品类计算器子页再填写尺寸",
+        "结果卡中“To buy 220 bags”文字间距略紧，且导出的 SVG 体积较大（约 1.17 MB）"
+      ],
+      "privacyVerdict": "本次测算与导出期间未观察到任何第三方分析、广告追踪或用户输入上传；仅记录到 1 条同源页面跳转（GET packledge.site/concrete/slab-calculator/），项目清单保存在本地浏览器中。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从首页进入 /concrete/slab-calculator/，填入长 5m、宽 4m、厚 0.12m、损耗 10% 与单袋产率 0.012 m³，点击 Calculate materials 算出净量 2.4 m³、损耗 0.24 m³、总需 2.64 m³（220 袋），验证 Download diagram 导出 500x350 无水印 SVG（1,170,330 字节）并点击 Add to project 跳转 /project/?add=1。仅录得 1 条同源 GET 导航，最大主线程任务 0ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:05:09.663Z"
+    }
+  },
+  "chordlilt-site": {
+    "en": {
+      "bestFor": "Musicians, students, and teachers exploring piano and guitar chords, inversions, scales, intervals, and the circle of fifths with instant playback and printable practice sheets.",
+      "pros": [
+        "Interactive music-theory suite covering Piano and Guitar chord finding (build and identify modes), inversions, scale explorer, interactive circle of fifths, and interval finder with zero login",
+        "Built-in browser audio playback with chord, arpeggiate, tempo, volume, and repeat controls plus local My Practice saving",
+        "Configurable Export dialog supporting JSON, SVG, and PDF practice sheets (custom filename, paper size, note names, scale degrees, inversions) with verified clean 840x1188 SVG export and zero trackers"
+      ],
+      "cons": [
+        "Exported diagrams and practice sheets do not include audio or MIDI file download",
+        "Generated SVG practice sheets can be large (~1.97 MB) due to embedded vector typography"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads or third-party analytics trackers were observed during chord selection, audio playback, Guitar view switching, local saving, and SVG export; practice items remain stored on the local device.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Selected D# Diminished on landing keyboard, clicked Play chord, opened /chord-explorer/?root=D%23&quality=diminished&octave=4, toggled Guitar view, clicked Save, opened Export modal (JSON/SVG/PDF options with A4 paper size and inversion toggles), and exported a verified clean 840x1188 SVG (1,967,404 bytes, zero watermark). Observed 0 outgoing payloads, 0ms max task, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:08:42.859Z"
+    },
+    "zh": {
+      "bestFor": "适合音乐学习者、演奏者与教师免登录探索钢琴与吉他和弦、转位、音阶、音程与五度圈，并实时试听及导出练习单。",
+      "pros": [
+        "涵盖钢琴/吉他和弦构建与反查、转位、音阶探索、交互式五度圈与音程查询的免账号乐理工具套件",
+        "内置浏览器实时音频回放，支持柱式和弦、琶音、速度、音量与循环播放，并可保存至本地 My Practice",
+        "提供可配置导出弹窗，支持 JSON、SVG 与 PDF 练习单（可选纸张尺寸、音名、级数与全部转位），实测导出 840x1188 无水印 SVG 且零追踪器"
+      ],
+      "cons": [
+        "导出格式聚焦图谱与练习单，不包含音频或 MIDI 文件导出",
+        "导出的 SVG 练习单因内嵌矢量元素体积偏大（约 1.97 MB）"
+      ],
+      "privacyVerdict": "本次和弦选择、音频播放、吉他视图切换、本地保存与 SVG 导出全流程未观察到任何外发网络载荷或第三方追踪器，练习记录保存在本地设备。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在首页键盘选择 D# Diminished 并点击 Play chord，进入 /chord-explorer/?root=D%23&quality=diminished&octave=4 切换 Guitar 视图、点击 Save 收藏、打开 Export 弹窗（提供 JSON/SVG/PDF 及 A4/音名/级数/转位选项）并导出 840x1188 无水印 SVG（1,967,404 字节）。全程 0 条外发载荷，最大主线程任务 0ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:08:42.860Z"
+    }
+  },
+  "monthsprig-site": {
+    "en": {
+      "bestFor": "Individuals, teams, and educators building customized printable monthly, yearly, weekly, academic, or quarterly calendars with CSV import and multi-format export.",
+      "pros": [
+        "Supports 6 calendar layouts (Monthly, Yearly, Academic, Weekly, Quarterly, Birthdays) with paper size, landscape/portrait orientation, density, margin, holiday, monochrome, and week-start controls",
+        "Includes custom event creation, CSV event import, local browser project saving, and 5 clean export formats (PDF, PNG, CSV, ICS, JSON) plus Print",
+        "Verified clean 623,339-byte A4 PDF download passing magic-byte inspection with zero login wall and low CLS (0.02)"
+      ],
+      "cons": [
+        "Calendar preview includes a small 'MonthSprig' footer label in the bottom-left corner",
+        "Emits an observed analytics event beacon to POST aicdnbox.space/api/event on load"
+      ],
+      "privacyVerdict": "Calendar titles, notes, and PDF rendering stayed on the local device with no user event payloads observed leaving the browser; 2 recorded network requests consisted of same-origin navigation (GET monthsprig.site/monthly-calendar-editor/) and 1 analytics beacon (POST aicdnbox.space/api/event).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Selected April 2027 on /, launched /monthly-calendar-editor/?month=4&year=2027, filled title ('Q2 Release Schedule') and notes ('Sprint review and QA freeze checklist'), opened Add an event modal, opened Download modal (PDF/PNG/CSV/ICS/JSON), and exported a verified clean 623,339-byte A4 PDF (zero watermark, zero auth trap). Observed 2 payloads (POST aicdnbox.space/api/event, GET /monthly-calendar-editor/), max task 150ms, CLS 0.02.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:11:30.128Z"
+    },
+    "zh": {
+      "bestFor": "适合个人、团队与教育工作者免账号定制可打印的月历、年历、周历、学年历与季度日历，并支持 CSV 导入与多格式导出。",
+      "pros": [
+        "支持月历、年历、学年历、周历、季度与生日 6 种版式，可自定义纸张尺寸、横竖排版、文本密度、页边距、节假日、黑白打印与周起始日",
+        "内置自定义日程添加、CSV 批量导入、本地项目保存，以及 PDF、PNG、CSV、ICS、JSON 五种导出格式与直接打印",
+        "实测导出 623,339 字节 A4 PDF 通过魔数校验且无登录拦截，布局偏移极低（CLS 0.02）"
+      ],
+      "cons": [
+        "日历预览左下角带有细小的 'MonthSprig' 页脚字样",
+        "实测向 POST aicdnbox.space/api/event 发送 1 条分析事件请求"
+      ],
+      "privacyVerdict": "日历标题、备注与 PDF 渲染均在本地完成，未观察到用户输入内容上传；共记录 2 条请求（同源页面导航 GET monthsprig.site/monthly-calendar-editor/ 与 1 条分析事件 POST aicdnbox.space/api/event）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在首页选择 April 2027 进入 /monthly-calendar-editor/?month=4&year=2027，填写标题（'Q2 Release Schedule'）与备注，打开 Add an event 与 Download 弹窗（含 PDF/PNG/CSV/ICS/JSON 五种格式），实测导出 623,339 字节 A4 PDF（无水印、无登录拦截）。录得 2 条载荷（POST aicdnbox.space/api/event、GET /monthly-calendar-editor/），最大主线程任务 150ms，CLS 0.02。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-13T03:11:30.129Z"
     }
   }
 }
