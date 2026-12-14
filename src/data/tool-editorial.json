@@ -1157,64 +1157,66 @@
   },
   "remove-bg": {
     "en": {
-      "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
+      "bestFor": "Quickly removing backgrounds from photos with clear foreground subjects and downloading transparent PNG cutouts without creating a Canva account.",
       "pros": [
-        "Zero login required for instant single-image background removal and preview download",
-        "Clean transparent PNG export without promotional watermarks in free preview mode",
-        "Built-in web editor supporting background color replacement and erase brush adjustments"
+        "Processes uploaded subject photos and delivers clean transparent PNG cutouts without requiring sign-in.",
+        "One-click Download returned a full 280x340 RGBA PNG (97,743 bytes) with valid magic bytes and no watermark.",
+        "Fast modal turnaround with smooth preview rendering (CLS 0.02, max freeze 155ms)."
       ],
       "cons": [
-        "High-resolution HD downloads require an account and paid credits",
-        "Images are uploaded to remote cloud servers for neural network matting inference",
-        "Standalone site displays a notice indicating upcoming sunset and migration into Canva"
+        "remove.bg now redirects to Canva's Background Remover following the Dec 2026 migration; inline manual touch-up requires opening Canva's editor.",
+        "Rejects abstract or low-contrast geometric graphics when AI subject detection cannot identify a foreground object.",
+        "Loads third-party ad/remarketing beacons and uploads images to Canva servers for processing."
       ],
-      "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
+      "privacyVerdict": "Server-side processing on Canva with 26 outgoing payloads observed during testing, including Google Ads/remarketing (googleads.g.doubleclick.net, www.google.com/rmkt/collect), Cloudflare RUM (/cdn-cgi/rum), Google GSI status, and Canva analytics (/_ajax/ae/v2/createBatch).",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Followed the remove.bg redirect to canva.com/features/background-remover; abstract sample.png was rejected for lacking a clear subject, while a 280x340 portrait/plant crop processed in ~5s and exported cleanly via Download as a 97,743-byte watermark-free PNG (CLS 0.02, max freeze 155ms).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:34:45.932Z"
     },
     "zh": {
-      "bestFor": "在无需注册登录的前提下快速消除人物或商品照片的背景，适用于对画质要求为预览分辨率的轻量场景",
+      "bestFor": "适合无需登录 Canva 账号即可快速抠除主体明确照片的背景并直接下载透明 PNG 的场景。",
       "pros": [
-        "免登录直接上传图片即可完成抠图并直接下载免抠图文件",
-        "免费预览分辨率导出为干净透明的 PNG 格式，无任何商业水印覆盖",
-        "内置在线调色与背景替换工具，支持擦除画笔微调边缘"
+        "上传主体清晰的照片后即可免登录完成 AI 抠图并生成透明背景预览。",
+        "点击 Download 直接导出 280x340 透明 PNG（97,743 字节），文件头完整且无任何水印或登录拦截。",
+        "弹窗交互流畅，布局稳定（CLS 0.02，主线程最长阻塞 155ms）。"
       ],
       "cons": [
-        "全尺寸高分辨率原图下载需要注册账号并消耗付费点数",
-        "图片需上传至远端云端服务器进行神经网络模型推理与边缘分割",
-        "网站顶部挂有将随 Canva 整合并在未来停止独立运营的公告提示"
+        "2026 年 12 月迁移后 remove.bg 会跳转至 Canva 背景移除页，局部擦除与换背景需跳转至 Canva 编辑器。",
+        "面对抽象几何图或缺乏明显前景主体的图片会报错无法识别主体。",
+        "图片需上传至 Canva 服务器处理，且页面加载了广告再营销与遥测请求。"
       ],
-      "privacyVerdict": "验证为服务端云端处理。图片数据需上传至远端接口进行抠图运算，会话期间包含 Canva 与 Google 遥测请求",
+      "privacyVerdict": "由 Canva 云端服务器处理图片；本次实测捕获 26 条外发请求，包含 Google Ads/再营销（googleads.g.doubleclick.net、www.google.com/rmkt/collect）、Cloudflare RUM（/cdn-cgi/rum）、Google GSI 状态检查及 Canva 埋点（/_ajax/ae/v2/createBatch）。",
       "alternativeTo": [
         "Adobe Photoshop 抠图",
         "Canva Pro 一键去背景",
         "PhotoRoom"
       ],
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "实测成功下载 125885 字节的 577x433 分辨率 PNG 文件，全流程记录到 17 次网络载荷外发，界面响应平稳。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测 remove.bg 跳转至 canva.com/features/background-remover；抽象几何图 sample.png 提示无法识别主体，上传 280x340 绿植裁切图后约 5 秒完成抠图，点击 Download 无登录导出 97,743 字节无水印透明 PNG（CLS 0.02，最长阻塞 155ms）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:34:45.933Z"
     },
     "ja": {
       "bestFor": "標準のプレビュー解像度で十分な場合、アカウントなしでポートレート写真や製品写真から背景をすばやく削除",
@@ -1231,20 +1233,20 @@
       "privacyVerdict": "サーバー側の処理は、Canva および Google テレメトリとともにリモート エンドポイントへの画像ペイロード送信で検証されています",
       "benchmarkNotes": "テスト画像を処理し、125885 バイトの PNG アーティファクトを解像度 577x433 でダウンロードし、17 個のネットワーク ペイロード リクエストが観察されました。",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "표준 미리보기 해상도가 충분할 때 계정 없이 인물 사진 및 제품 사진에서 배경을 빠르게 제거합니다.",
@@ -1261,20 +1263,20 @@
       "privacyVerdict": "Canva 및 Google 원격 측정과 함께 원격 엔드포인트로의 이미지 페이로드 전송을 통해 검증된 서버측 처리",
       "benchmarkNotes": "17개의 네트워크 페이로드 요청이 관찰된 테스트 이미지를 처리하고 577x433 해상도에서 125885바이트 PNG 아티팩트를 다운로드했습니다.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Eliminación rápida de fondos de retratos y fotografías de productos sin una cuenta cuando la resolución de vista previa estándar es suficiente",
@@ -1291,20 +1293,20 @@
       "privacyVerdict": "Procesamiento del lado del servidor verificado con transmisión de carga útil de imágenes a puntos finales remotos junto con la telemetría de Canva y Google",
       "benchmarkNotes": "Imagen de prueba procesada y artefacto PNG descargado de 125885 bytes con una resolución de 577x433 con 17 solicitudes de carga útil de red observadas.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Suppression rapide des arrière-plans des photos de portraits et de produits sans compte lorsque la résolution d'aperçu standard est suffisante",
@@ -1321,20 +1323,20 @@
       "privacyVerdict": "Traitement côté serveur vérifié avec la transmission de la charge utile de l'image vers des points de terminaison distants ainsi que la télémétrie Canva et Google",
       "benchmarkNotes": "Image de test traitée et artefact PNG de 125 885 octets téléchargé à une résolution de 577 x 433 avec 17 requêtes de charge utile réseau observées.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Schnelles Entfernen von Hintergründen aus Porträt- und Produktfotos ohne Konto, wenn die Standard-Vorschauauflösung ausreicht",
@@ -1351,20 +1353,20 @@
       "privacyVerdict": "Serverseitige Verarbeitung verifiziert durch Übertragung von Bildnutzdaten an entfernte Endpunkte sowie Canva- und Google-Telemetrie",
       "benchmarkNotes": "Das Testbild wurde verarbeitet und ein 125885 Byte großes PNG-Artefakt mit einer Auflösung von 577 x 433 heruntergeladen, wobei 17 Netzwerk-Nutzlastanforderungen beobachtet wurden.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Removendo rapidamente fundos de retratos e fotos de produtos sem uma conta quando a resolução de visualização padrão é suficiente",
@@ -1381,20 +1383,20 @@
       "privacyVerdict": "Processamento no lado do servidor verificado com transmissão de carga de imagem para endpoints remotos junto com Canva e telemetria do Google",
       "benchmarkNotes": "Imagem de teste processada e artefato PNG de 125.885 bytes baixado com resolução de 577x433 com 17 solicitações de carga útil de rede observadas.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
-        "depth": 18,
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 15,
         "exportFreedom": 17,
-        "privacy": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Adobe Photoshop Select Subject",
         "Canva Pro Background Remover",
         "PhotoRoom"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "tools-pdf24-org-en": {
@@ -17673,64 +17675,64 @@
   },
   "mermaid-live": {
     "en": {
-      "bestFor": "Authoring, rendering, and exporting flowcharts, sequence diagrams, and architecture maps using Mermaid diagram-as-code syntax.",
+      "bestFor": "Authoring, live-previewing, and exporting technical diagrams (flowcharts, sequence diagrams, ERDs, mindmaps, C4, Gantt) from text syntax in a full Monaco editor without signing up.",
       "pros": [
-        "Supports dozens of diagram types in a live Monaco-based code editor with real-time SVG canvas rendering",
-        "Diagram state persists directly in the client URL hash fragment via pako deflate encoding without backend storage",
-        "Verified clean 36,100-byte SVG export alongside PNG, MMD, and Markdown embed outputs with zero watermarks"
+        "Workstation-grade Monaco code editor paired with Mermaid v12.4.1 client-side AST parser and diagram compiler supporting 25+ diagram grammars.",
+        "Rich watermark-free export suite in the Actions drawer: verified 43,757-byte SVG download alongside PNG size presets, .mmd source, Copy Image, and Markdown embeds.",
+        "State serializes into compressed #pako: URL hashes with pan/zoom interactive vector canvas and low layout shift (CLS 0.02, max freeze 115ms)."
       ],
       "cons": [
-        "Top promotional banner advertises Mermaid Flow / Save diagram cloud workflow",
-        "Initial load and diagram switches can trigger brief main-thread rendering pauses (227ms max task observed)"
+        "Displays a top promotional banner for Mermaid API and a Save diagram / Edit visually CTA pointing to paid Mermaid Chart.",
+        "Sends lightweight usage analytics beacons to p.mermaid.live/api/event during editing sessions."
       ],
-      "privacyVerdict": "Diagram code and SVG rendering run in the browser with state encoded into the client #pako URL hash fragment; observed outgoing network payloads consisted of 8 analytics events sent to self-hosted Plausible (POST p.mermaid.live/api/event).",
+      "privacyVerdict": "Diagram syntax compilation and SVG rendering run client-side in the browser with compressed #pako: URL state; 7 outgoing analytics event payloads were observed to POST p.mermaid.live/api/event during testing.",
       "alternativeTo": [
         "PlantUML",
         "Draw.io",
         "Excalidraw"
       ],
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Switched between Sequence and Flowchart sample templates via the Monaco editor and SVG canvas, opened the Actions drawer, and exported a clean 36,100-byte SVG artifact; observed 227ms max long task, 0.02 CLS, and 8 payloads to POST p.mermaid.live/api/event.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-30T02:39:27.539Z"
+      "benchmarkNotes": "Switched between Sequence and Mindmap grammars, modified editor state via Monaco EditContext, expanded Actions drawer, and exported SVG via Download (43,757 bytes, clean SVG markup, zero watermark, no auth trap, CLS 0.02, max freeze 115ms). Verified client-side AST compiler and interactive vector canvas.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:40:55.761Z"
     },
     "zh": {
-      "bestFor": "适合使用 Mermaid 代码语法在线编写、实时预览与导出流程图、时序图及架构图。",
+      "bestFor": "适合开发者与架构师免登录使用文本语法编写、实时预览并导出流程图、时序图、ER 图、思维导图、C4 与甘特图等技术图表。",
       "pros": [
-        "内置 Monaco 代码编辑器与实时 SVG 画布渲染，支持二十余种图表类型与示例模板",
-        "图表状态通过 pako 压缩编码保存在浏览器 URL #pako 哈希片段中，无需后端存储",
-        "实测导出 36,100 字节纯净 SVG 矢量文件（无水印），同时提供 PNG、MMD 与 Markdown 导出"
+        "内置工作站级 Monaco 代码编辑器与 Mermaid v12.4.1 客户端 AST 语法解析/编译器，支持 25 种以上图表类型。",
+        "Actions 面板导出能力完善：实测无水印导出 43,757 字节 SVG，同时支持自定义尺寸 PNG、.mmd 源码、复制图片及 Markdown 嵌入。",
+        "图表状态通过 #pako: URL 哈希序列化，配合可缩放平移矢量画布，运行流畅（CLS 0.02，最长阻塞 115ms）。"
       ],
       "cons": [
-        "顶部横幅与 Save diagram 按钮会引导尝试 Mermaid Flow 云端工作流",
-        "页面初始化与图表切换时存在轻微主线程渲染停顿（实测最长任务 227ms）"
+        "顶部存在 Mermaid API 推广横幅，部分“Save diagram / Edit visually”入口指向付费版 Mermaid Chart。",
+        "编辑期间会向 p.mermaid.live/api/event 发送轻量级事件统计请求。"
       ],
-      "privacyVerdict": "图表源码与 SVG 渲染在浏览器端完成并通过客户端 #pako URL 哈希持久化；测试期间观测到的 8 次外发请求均发送至自托管 Plausible 统计端点（POST p.mermaid.live/api/event）。",
+      "privacyVerdict": "图表语法编译与矢量渲染均在浏览器端完成并通过 #pako: 哈希保存状态；本次实测捕获 7 条向 POST p.mermaid.live/api/event 发送的统计事件请求，未见图表源码上传。",
       "alternativeTo": [
         "PlantUML",
         "Draw.io",
         "Excalidraw"
       ],
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "在 Monaco 编辑器与 SVG 画布间切换 Sequence 与 Flowchart 示例，展开 Actions 面板并导出 36,100 字节无水印 SVG 文件；主线程最长任务 227ms，CLS 为 0.02，捕获 8 次载荷（POST p.mermaid.live/api/event）。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-30T02:39:27.540Z"
+      "benchmarkNotes": "实测切换 Sequence 与 Mindmap 模板、通过 Monaco EditContext 更新状态、展开 Actions 面板并导出 SVG（43,757 字节，矢量结构完整无水印，无登录拦截，CLS 0.02，最长阻塞 115ms），验证了其客户端 AST 编译器与交互式画布架构。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:40:55.762Z"
     },
     "ja": {
       "bestFor": "Mermaid のコードとしてのダイアグラム構文を使用した、フローチャート、シーケンス図、アーキテクチャ マップの作成、レンダリング、共有。",
@@ -17746,11 +17748,11 @@
       "privacyVerdict": "ダイアグラムのレンダリングは、ブラウザーの SVG パイプラインでローカルに実行されます。ダイアグラムの内容は URL ハッシュ フラグメント内に保持され、バックエンド API にディスパッチされることはありません。送信トラフィックは、プライバシーを尊重する Plausible 分析イベント 5 つに制限されます。",
       "benchmarkNotes": "フローチャート SVG は 350 ミリ秒以内にレンダリングされたタスクです。クライアント側の pako URL ハッシュ フラグメントにエンコードされた状態。自己ホスト型 p.mermaid.live 分析への 5 つのリクエスト。商用トラッカーはゼロです。",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17759,7 +17761,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "Mermaid 다이어그램-코드 구문을 사용하여 순서도, 시퀀스 다이어그램 및 아키텍처 맵을 작성, 렌더링 및 공유합니다.",
@@ -17775,11 +17777,11 @@
       "privacyVerdict": "다이어그램 렌더링은 브라우저 SVG 파이프라인에서 로컬로 실행됩니다. 다이어그램 콘텐츠는 URL 해시 조각 내에 보관되며 백엔드 API로 전달되지 않습니다. 나가는 트래픽은 개인 정보를 존중하는 5개의 타당한 분석 이벤트로 제한됩니다.",
       "benchmarkNotes": "350ms 길이의 작업 내에서 렌더링되는 순서도 SVG; 클라이언트 측 pako URL 해시 조각으로 인코딩된 상태. 자체 호스팅 p.mermaid.live 분석에 대한 5개 요청; 상업용 추적자가 없습니다.",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17788,7 +17790,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Crear, representar y compartir diagramas de flujo, diagramas de secuencia y mapas de arquitectura utilizando la sintaxis de diagrama como código de Mermaid.",
@@ -17804,11 +17806,11 @@
       "privacyVerdict": "La representación del diagrama se ejecuta localmente en la canalización SVG del navegador. El contenido del diagrama se mantiene dentro del fragmento hash de URL y nunca se envía a las API de backend; El tráfico saliente está limitado a 5 eventos de análisis plausibles que respetan la privacidad.",
       "benchmarkNotes": "Diagrama de flujo SVG renderizado en una tarea de 350 ms de duración; estado codificado en un fragmento hash de URL pako del lado del cliente; 5 solicitudes de análisis de p.mermaid.live autohospedados; cero rastreadores comerciales.",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17817,7 +17819,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Création, rendu et partage d'organigrammes, de diagrammes de séquence et de cartes d'architecture à l'aide de la syntaxe de diagramme en tant que code Mermaid.",
@@ -17833,11 +17835,11 @@
       "privacyVerdict": "Le rendu du diagramme s'exécute localement dans le pipeline SVG du navigateur. Le contenu du diagramme est conservé dans le fragment de hachage de l'URL et n'est jamais envoyé aux API backend ; le trafic sortant est limité à 5 événements d'analyse plausibles respectant la confidentialité.",
       "benchmarkNotes": "Organigramme SVG rendu dans une tâche d'une durée de 350 ms ; état codé dans le fragment de hachage d'URL pako côté client ; 5 demandes d'analyses p.mermaid.live auto-hébergées ; zéro tracker commercial.",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17846,7 +17848,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Erstellen, Rendern und Teilen von Flussdiagrammen, Sequenzdiagrammen und Architekturkarten mithilfe der Mermaid-Diagramm-as-Code-Syntax.",
@@ -17862,11 +17864,11 @@
       "privacyVerdict": "Das Rendern von Diagrammen wird lokal in der SVG-Pipeline des Browsers ausgeführt. Diagramminhalte werden im URL-Hash-Fragment gespeichert und niemals an Backend-APIs gesendet. Ausgehender Datenverkehr ist auf 5 datenschutzkonforme Plausible Analytics-Ereignisse beschränkt.",
       "benchmarkNotes": "Flussdiagramm SVG wurde innerhalb einer 350 ms langen Aufgabe gerendert; Zustand in clientseitigem Pako-URL-Hash-Fragment codiert; 5 Anfragen an selbst gehostete p.mermaid.live-Analysen; Keine kommerziellen Tracker.",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17875,7 +17877,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Criação, renderização e compartilhamento de fluxogramas, diagramas de sequência e mapas de arquitetura usando a sintaxe de diagrama como código Mermaid.",
@@ -17891,11 +17893,11 @@
       "privacyVerdict": "A renderização do diagrama é executada localmente no pipeline SVG do navegador. O conteúdo do diagrama é mantido no fragmento de hash da URL e nunca é enviado para APIs de back-end; o tráfego de saída é limitado a 5 eventos analíticos plausíveis que respeitam a privacidade.",
       "benchmarkNotes": "Fluxograma SVG renderizado em uma tarefa de 350 ms; estado codificado no fragmento de hash de URL pako do lado do cliente; 5 solicitações para análises p.mermaid.live auto-hospedadas; zero rastreadores comerciais.",
       "productScore": {
-        "overall": 95,
+        "overall": 91,
         "frictionless": 19,
-        "depth": 24,
+        "depth": 23,
         "exportFreedom": 19,
-        "privacy": 19,
+        "privacy": 16,
         "polish": 14
       },
       "verdictTier": "editors-choice",
@@ -17904,7 +17906,7 @@
         "Draw.io",
         "Excalidraw"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "caniemail-com": {
@@ -31248,16 +31250,17 @@
   },
   "siteage-org": {
     "en": {
-      "bestFor": "Domain owners, web historians, and developers seeking to look up website longevity, generate archival age badges, or download high-resolution certificates without registration.",
+      "bestFor": "Verifying a website's earliest online archive date across Wayback Machine, crt.sh, RDAP, and Common Crawl, and generating embeddable age badges or PNG certificates without signing up.",
       "pros": [
-        "Synthesizes domain longevity across Wayback Machine, Certificate Transparency, RDAP, and Common Crawl with immediate homepage lookup",
-        "Generates unwatermarked 4800x6400 PNG certificate downloads (3.88 MB verified) alongside selectable SVG badge styles such as FLAT"
+        "Aggregates earliest domain records from Wayback Machine, Certificate Transparency, Common Crawl, and RDAP with direct source links.",
+        "Exports a watermark-free 4800x6400 PNG longevity certificate (3.86 MB) and copy-ready HTML/Markdown SVG badge snippets with zero login.",
+        "Clean editorial layout with 0.00 CLS and responsive rendering (max freeze 90ms)."
       ],
       "cons": [
-        "Estimated founding dates may diverge from private incorporation records when early public archival snapshots are sparse",
-        "Domain correction claim flow links to an ownership verification step for disputed dates"
+        "Gold Seal styles and extended date formats (Month, Date, Age, Days) require claiming and verifying domain ownership.",
+        "Relies on public archive snapshots, so domains missing from Wayback or Common Crawl may show estimated dates."
       ],
-      "privacyVerdict": "Operates without user accounts or third-party ad trackers; observed outgoing network activity during the lookup and certificate download flow was limited to Cloudflare Web Analytics RUM beacons (POST /cdn-cgi/rum) and first-party GET requests.",
+      "privacyVerdict": "Server-side lookup against public archival and registry data; 3 outgoing payloads observed during testing including Cloudflare RUM telemetry (POST /cdn-cgi/rum) and same-origin requests to siteage.org, with no third-party ad trackers.",
       "alternativeTo": [
         "archive-org",
         "whois-com"
@@ -31265,40 +31268,41 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Looked up wikipedia.org (Online since January 13, 2001) via input and LOOK UP button, switched badge style to FLAT, clicked Copy Link, and exported a 3,886,696-byte 4800x6400 PNG certificate with zero watermark or auth trap; observed 284ms max freeze, 0.00 CLS, and 3 payloads including POST /cdn-cgi/rum.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-30T02:36:44.563Z"
+      "benchmarkNotes": "Entered github.com and clicked LOOK UP; resolved Online Since May 14, 2008 from Wayback Machine and Dec 11, 2008 from Certificate Transparency. Tested badge style controls and triggered Download certificate image, capturing a valid 4800x6400 PNG (3,861,149 bytes, no watermark, CLS 0.00, max freeze 90ms).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:37:08.558Z"
     },
     "zh": {
-      "bestFor": "适合域名持有者、网站历史研究者与开发者免注册查询网站上线年份、生成档案年龄徽章并下载高清证书。",
+      "bestFor": "适合免登录核验网站在 Wayback Machine、证书透明日志、RDAP 与 Common Crawl 中的最早建站时间，并生成可嵌入的徽章或高清证书。",
       "pros": [
-        "综合 Wayback Machine、证书透明度、RDAP 与 Common Crawl 数据，首页输入域名即可直出网站年龄认证结果",
-        "支持免费下载无水印 4800x6400 高清 PNG 证书（实测 3.88 MB）及多种可选 SVG 徽章样式（如 FLAT）"
+        "聚合 Wayback Machine、Certificate Transparency、Common Crawl 与 RDAP 多源历史记录，并提供原始出处链接。",
+        "无需登录即可一键下载 4800x6400 无水印 PNG 证书（3.86 MB），同时提供可直接复制的 HTML/Markdown 徽章代码。",
+        "排版精致，交互流畅且布局零抖动（CLS 0.00，主线程最长阻塞 90ms）。"
       ],
       "cons": [
-        "当早期公开存档稀疏时，自动估算的上线日期可能与实际注册或企业成立日期存在偏差",
-        "若需纠正估算日期，页面提供了域名所有权认领验证入口"
+        "金色认证样式及按月/日期/天数显示的徽章格式需要认领并验证域名所有权。",
+        "结果依赖公开存档快照，部分未被收录的站点仅能给出估算上线时间。"
       ],
-      "privacyVerdict": "无需注册账号且未见第三方广告追踪器；查询与导出流程中观测到的外发网络活动仅限 Cloudflare Web Analytics RUM 遥测（POST /cdn-cgi/rum）及第一方 GET 请求。",
+      "privacyVerdict": "通过服务端查询公开域名存档与注册表数据；本次实测捕获 3 条外发请求，包含 Cloudflare RUM 遥测（POST /cdn-cgi/rum）与同源请求（siteage.org），未见第三方广告追踪。",
       "alternativeTo": [],
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在首页输入 wikipedia.org 并点击 LOOK UP 获取 2001-01-13 上线证书，切换 FLAT 徽章并点击 Copy Link，随后导出 3,886,696 字节 4800x6400 PNG 证书且无水印或登录拦截；主线程最长阻塞 284ms，CLS 为 0.00，捕获 3 次载荷含 POST /cdn-cgi/rum。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-30T02:36:44.563Z"
+      "benchmarkNotes": "输入 github.com 并点击 LOOK UP，页面解析出 2008 年 5 月 14 日（Wayback Machine）与 2008 年 12 月 11 日（CT 日志）；测试徽章样式切换并点击 Download，成功下载 4800x6400 无水印 PNG 证书（3,861,149 字节，CLS 0.00，最长阻塞 90ms）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:37:08.559Z"
     },
     "ja": {
       "bestFor": "ウェブサイトの寿命を証明したり、アーカイブ期間バッジを生成したり、登録せずに高解像度の証明書をダウンロードしたいと考えているドメイン所有者、ウェブ歴史家、開発者",
@@ -31315,17 +31319,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "웹사이트 수명을 인증하거나 보관 연령 배지를 생성하거나 등록 없이 고해상도 인증서를 다운로드하려는 도메인 소유자, 웹 기록자 및 개발자",
@@ -31342,17 +31346,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Propietarios de dominios, historiadores web y desarrolladores que buscan certificar la longevidad del sitio web, generar insignias de antigüedad de archivo o descargar certificados de alta resolución sin registrarse.",
@@ -31369,17 +31373,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Propriétaires de domaines, historiens du Web et développeurs cherchant à certifier la longévité d'un site Web, à générer des badges d'âge d'archives ou à télécharger des certificats haute résolution sans inscription",
@@ -31396,17 +31400,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Domaininhaber, Webhistoriker und Entwickler, die die Langlebigkeit von Websites zertifizieren, Altersabzeichen für die Archivierung erstellen oder hochauflösende Zertifikate ohne Registrierung herunterladen möchten",
@@ -31423,17 +31427,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Proprietários de domínios, historiadores da web e desenvolvedores que buscam certificar a longevidade de sites, gerar selos de idade de arquivamento ou baixar certificados de alta resolução sem registro",
@@ -31450,17 +31454,17 @@
       "productScore": {
         "overall": 80,
         "frictionless": 18,
-        "depth": 17,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
         "archive-org",
         "whois-com"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "next-tools-dev": {
@@ -90309,6 +90313,384 @@
       "benchmarkNotes": "在首页选择 April 2027 进入 /monthly-calendar-editor/?month=4&year=2027，填写标题（'Q2 Release Schedule'）与备注，打开 Add an event 与 Download 弹窗（含 PDF/PNG/CSV/ICS/JSON 五种格式），实测导出 623,339 字节 A4 PDF（无水印、无登录拦截）。录得 2 条载荷（POST aicdnbox.space/api/event、GET /monthly-calendar-editor/），最大主线程任务 150ms，CLS 0.02。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-13T03:11:30.129Z"
+    }
+  },
+  "reedvale-audio-pages-dev-wholesale-order-form": {
+    "en": {
+      "bestFor": "Independent makers and wholesale sellers preparing printable one-page PDF order forms and line-item quotes for buyer meetings without signing up.",
+      "pros": [
+        "Immediate form workspace with SKU, unit price, quantity auto-totals, currency switcher, A4/Letter paper size, and one-click sample preset.",
+        "Built-in collapsible canvas PDF preview and direct Download PDF button producing a clean 173,016-byte watermark-free PDF.",
+        "Zero outgoing network payloads observed during form editing, preview rendering, and PDF generation (max freeze 0ms, CLS 0.03)."
+      ],
+      "cons": [
+        "Limited to 8 product rows per sheet on the free single-page builder; longer catalogs redirect to the CSV builder.",
+        "Calculates product subtotals only without built-in tax, shipping, or discount lines, and exports only PDF format."
+      ],
+      "privacyVerdict": "No outgoing network payloads were observed during form entry, canvas preview, or PDF generation in the tested session; the interface states entries stay in the current tab with no account required (bounded to the tested browser workflow).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Filled Studio name, loaded the 4-item sample order (USD 651.00 across 30 units), added a 5th row via + Add product, toggled Preview your PDF canvas, and clicked Download PDF to capture a valid 173,016-byte watermark-free PDF with 0 outgoing payloads (0ms max freeze, CLS 0.03).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:42:35.342Z"
+    },
+    "zh": {
+      "bestFor": "适合独立品牌与批发卖家免登录快速制作用于买手洽谈的单页可打印 PDF 批发订货单与报价表。",
+      "pros": [
+        "打开即可编辑商家信息、SKU、单价与数量并实时计算小计，支持币种、A4/Letter 纸张尺寸及一键加载示例。",
+        "内置可折叠的 PDF 实时预览画布，点击 Download PDF 直接导出 173,016 字节无水印标准 PDF。",
+        "实测表单填写、预览与 PDF 导出全过程捕获 0 条外发网络请求，响应流畅（最长阻塞 0ms，CLS 0.03）。"
+      ],
+      "cons": [
+        "单页免费表单最多支持 8 行商品，超长清单需跳转至 CSV 生成器。",
+        "仅计算商品小计，暂不含税费、运费或折扣计算，且仅支持导出 PDF 格式。"
+      ],
+      "privacyVerdict": "本次实测在填写表单、预览画布与生成 PDF 全程未捕获任何外发网络请求，页面提示数据仅保留在当前标签页内且无需注册（仅限于本次测试范围的观测结果）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测填写商户名、加载 4 行示例订单（合计 USD 651.00 / 30 件）、点击 + Add product 新增商品行、展开 PDF 预览画布并点击 Download PDF，无登录下载 173,016 字节无水印 PDF，0 条外发请求（最长阻塞 0ms，CLS 0.03）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:42:35.343Z"
+    }
+  },
+  "tools-quentinribierre-com": {
+    "en": {
+      "bestFor": "Freelancers and independent consultants calculating break-even and target hourly, daily, and project rates from desired salary, expenses, tax load, time off, and billable ratio without signing up.",
+      "pros": [
+        "Transparent 14-parameter financial model combining salary, expenses, tax/benefits loading, weeks off, billable share, and profit margin with synced sliders.",
+        "Computes hourly/day rates, three customizable project-size quotes, and a current-rate reality-check revenue gap while serializing state into the URL.",
+        "Zero outgoing network payloads observed during calculation and clipboard copy, with smooth zero-jank rendering (CLS 0.00)."
+      ],
+      "cons": [
+        "Fixed to USD ($) formatting without built-in currency switching.",
+        "Free version supports one active scenario at a time; multi-scenario comparison and spreadsheets require the optional $9 Pro upgrade."
+      ],
+      "privacyVerdict": "No outgoing network payloads were observed during input adjustments, live recalculation, or Copy result clipboard export in the tested session (bounded to the observed browser workflow).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated DOM inputs #salary (125000), #expenses (12000), and #billable (65%); live recalculation updated target hourly rate to $175.64 ($1,405.13/day, 1,248 billable hrs/yr, -$89,066.67 gap) and synced query params into the URL. Triggered Copy result to capture a valid 742-byte TEXT clipboard export (18 lines) with 0 outgoing network payloads (0ms max task freeze, CLS 0.00).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:44:42.185Z"
+    },
+    "zh": {
+      "bestFor": "适合自由职业者与独立顾问免登录依据目标年薪、成本、税负、休假与可计费工时比例，测算保本及目标时薪、日薪与项目报价。",
+      "pros": [
+        "提供 14 项清晰参数（年薪、成本、税负、休假周数、可计费占比与利润缓冲），数字输入框与滑块实时联动。",
+        "同步输出目标时薪、8 小时日薪、三档项目工时报价及现行时薪缺口对比，并将全部参数写入 URL 便于分享。",
+        "实测计算与复制结果全程捕获 0 条外发网络请求，界面流畅零卡顿（CLS 0.00）。"
+      ],
+      "cons": [
+        "金额单位固定为美元（$），不支持切换其他币种。",
+        "免费版仅支持单方案测算，多方案保存对比等进阶功能属于可选的 $9 付费专业版。"
+      ],
+      "privacyVerdict": "本次实测在修改参数、实时计算与点击 Copy result 复制结果全程未捕获任何外发网络请求（仅限于本次测试范围的观测结果）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测将年薪改为 125000、年度支出改为 12000、可计费占比改为 65%，实时算出目标时薪 $175.64（日薪 $1,405.13，年计费 1,248 小时，现行费率缺口 -$89,066.67）并同步至 URL；点击 Copy result 导出 742 字符（18 行）完整文本结果，0 条外发请求（0 卡顿，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:44:42.185Z"
+    }
+  },
+  "makegridfinity-cc-gridfinity-generator-online": {
+    "en": {
+      "bestFor": "3D printing enthusiasts designing custom 42mm Gridfinity storage bins, baseplates, and drawer layouts in the browser and exporting print-ready Binary STL or 3MF files without installing CAD software or signing up.",
+      "pros": [
+        "Interactive 3D WebGL viewport with Solid, Wireframe, and X-Ray shading modes plus real-time watertight manifold volume and bounding-box calculations.",
+        "Parametric controls cover X/Y grid units, height U, internal dividers, magnet socket fit, stacking lip, label shelf, M3 screw holes, and Drawer Auto-Layout.",
+        "Exports clean watermark-free Binary STL (verified 184,884 bytes / 3,696 triangles) and 3MF archives directly without sign-in."
+      ],
+      "cons": [
+        "Initial WebGL scene load exhibited a 0.14 CLS layout shift and 318ms max main-thread freeze.",
+        "Displays a bottom-right analytics consent toast on first visit and reserves batch/advanced features for an optional Pro upgrade."
+      ],
+      "privacyVerdict": "Parametric 3D mesh generation and Binary STL export completed in the browser without uploading model parameters; 1 outgoing payload (POST /cdn-cgi/rum for Cloudflare RUM) was observed during testing after declining optional analytics cookies.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 11
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Dismissed analytics banner, toggled WebGL canvas between Wireframe and Solid modes, updated #c-gx to 3 and #c-hu to 6 (recomputing bounding dimensions to 125.5 x 83.5 x 32.4 mm and volume from 79.97 to 116.31 cm3), and clicked Download Binary STL (.stl) — Free to download a valid 184,884-byte binary STL (3,696 triangles) with 1 Cloudflare RUM payload (max freeze 318ms, CLS 0.14).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:46:38.125Z"
+    },
+    "zh": {
+      "bestFor": "适合 3D 打印爱好者免登录、免装 OpenSCAD/Fusion 插件，在浏览器内参数化定制 42mm Gridfinity 收纳盒与底板并直接导出 STL/3MF 模型。",
+      "pros": [
+        "内置 3D WebGL 实时视口，支持 Solid/Wireframe/X-Ray 显示切换，并即时计算水密流形体积与外形尺寸。",
+        "参数定制丰富，涵盖网格行列、高度 U、内部分隔、磁铁孔公差、堆叠唇边、标签架、M3 螺丝孔及抽屉自动排布。",
+        "无需登录即可直接导出无水印二进制 STL（实测 184,884 字节，含 3,696 个三角面）及 3MF 归档。"
+      ],
+      "cons": [
+        "首次加载 3D 视口存在较明显布局偏移（CLS 0.14）与 318ms 主线程阻塞。",
+        "首次打开右下角会弹出分析 Cookie 询问栏，且部分进阶功能属于可选 Pro 付费项。"
+      ],
+      "privacyVerdict": "参数化三维网格构建与 STL 导出均在浏览器端完成，未见模型参数上传；拒绝可选统计后，本次实测仅捕获 1 条 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 11
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测拒绝分析弹窗、切换 3D 画布 Wireframe/Solid 模式，将宽度改为 3 格（外形尺寸实时更新为 125.5 x 83.5 x 32.4 mm，水密体积由 79.97 变为 116.31 cm³），点击 Download Binary STL 导出 184,884 字节标准二进制 STL（3,696 三角面），仅捕获 1 条 /cdn-cgi/rum（最长阻塞 318ms，CLS 0.14）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:46:38.125Z"
+    }
+  },
+  "stltostepconverter-org": {
+    "en": {
+      "bestFor": "CAD and 3D-printing users converting watertight STL meshes into simplified, coplanar-merged STEP AP214 (.step) solids in the browser for FreeCAD, Fusion 360, or SolidWorks without signing in.",
+      "pros": [
+        "Performs browser-side coplanar face merging (reduced a 12-triangle ASCII STL cube to 6 STEP faces, 50% reduction) with watertight manifold and hole-loop diagnostics.",
+        "Exports valid ISO-10303-21 STEP AP214 files (verified 6,126-byte test-cube.step) with configurable source units, angle merge tolerance, hole clearance, and pose.",
+        "Includes an interactive 3D WebGL canvas supporting color-coded Merged Faces, Solid, and Wireframe views with zero login required."
+      ],
+      "cons": [
+        "Free exports from user-uploaded STL files are capped at 5 MB and 2 exports per day (Pro upgrade is $4.99 for 50 MB).",
+        "Initial page load triggered a noticeable 0.22 CLS layout shift and loads Google Analytics alongside Cloudflare RUM telemetry."
+      ],
+      "privacyVerdict": "Uploaded STL parsing and STEP AP214 generation ran locally without uploading mesh files to a remote conversion API; 4 outgoing telemetry payloads were observed during testing (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded a 1.4 KB 12-triangle watertight ASCII STL cube (20x20x20 mm); the tool merged coplanar faces down to 6 STEP faces (50% reduction, 8.0 cm3), rendered Merged Faces/Wireframe/Solid WebGL canvas views, and exported a valid 6,126-byte ISO-10303-21 STEP AP214 file via Download STEP (.step) with 4 GA/RUM telemetry payloads (max freeze 151ms, CLS 0.22).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:48:34.453Z"
+    },
+    "zh": {
+      "bestFor": "适合 CAD 与 3D 打印用户免登录在浏览器中将水密 STL 网格进行共面合并并转换为 STEP AP214（.step）实体，便于导入 FreeCAD、Fusion 360 或 SolidWorks。",
+      "pros": [
+        "支持浏览器端共面三角面片合并（实测将 12 三角面立方体 STL 精简为 6 个 STEP 平面，减少 50%），并提供水密流形与通孔检测诊断。",
+        "导出标准 ISO-10303-21 STEP AP214 文件（实测 6,126 字节 test-cube.step），支持单位、合并角度容差、孔隙公差与朝向配置。",
+        "内置 3D WebGL 画布，支持按颜色区分共面区域的 Merged Faces、Solid 与 Wireframe 视图，免登录即用。"
+      ],
+      "cons": [
+        "用户自定义上传的 STL 免费导出限 5 MB 且每日限 2 次（$4.99 Pro 版支持 50 MB）。",
+        "首屏加载存在 0.22 CLS 布局偏移，且加载了 Google Analytics 与 Cloudflare RUM 遥测。"
+      ],
+      "privacyVerdict": "STL 网格解析与 STEP AP214 导出均在浏览器本地完成，未见模型文件上传至远端接口；本次实测捕获 4 条统计遥测请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测上传 1.4 KB 12 三角面水密 ASCII STL 立方体（20×20×20 mm），工具将其共面合并为 6 个 STEP 面（减少 50%，体积 8.0 cm³），测试 Wireframe/Merged Faces/Solid 3D 视图并导出 6,126 字节合法 ISO-10303-21 STEP AP214 文件，捕获 4 条 GA/RUM 遥测（最长阻塞 151ms，CLS 0.22）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T02:48:34.453Z"
+    }
+  },
+  "lifetally-win": {
+    "en": {
+      "bestFor": "Exploring how global and national indicators (population, life expectancy, urbanization, internet adoption, forest area, aviation) have shifted since a chosen birth year alongside 96 everyday calculators without signing up.",
+      "pros": [
+        "Combines an interactive birth-year and country world-change dashboard (24+ countries citing UN WPP, ITU, UN WUP, FAO, and ICAO) with 96 practical calculators across 6 categories.",
+        "Provides transparent methodology notes for interpolated or nearest-year data points and supports 30+ interface languages.",
+        "Clean editorial layout with 0.00 CLS, zero main-thread jank, and watermark-free permalink sharing."
+      ],
+      "cons": [
+        "Export is limited to copying a shareable URL/summary; there is no CSV, JSON, or image card download.",
+        "Loads Google AdSense beacons (pagead2.googlesyndication.com) and Cloudflare RUM alongside a Yandex Metrica consent banner."
+      ],
+      "privacyVerdict": "No user-input API uploads were observed during birth-year lookup or calculator browsing; however, 4 outgoing telemetry/ad requests were captured during testing including Google AdSense (POST pagead2.googlesyndication.com/pagead/ping) and Cloudflare RUM (POST /cdn-cgi/rum) even after declining Yandex Metrica.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Declined Yandex Metrica toast, entered birth year 1985 into numeric DOM input, and opened /zh/world-since-1985/china showing 6 sourced indicators (world population 4.87B to 8.16B, China life expectancy 65.5 to 78 yrs). Triggered Share button to capture a valid 75-byte TEXT clipboard payload, then verified 96 calculators across 6 categories on /zh/calculators with 4 AdSense/RUM payloads (0ms max freeze, CLS 0.00).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:01:34.842Z"
+    },
+    "zh": {
+      "bestFor": "适合免登录按出生年份与国家对比全球及本国人口、预期寿命、城市化、互联网普及率等历史变迁，并随时使用 96 款日常计算器。",
+      "pros": [
+        "融合“你的一生中世界变化”交互式数据面板（覆盖 24+ 国家，标注 UN WPP、ITU、UN WUP、FAO、ICAO 出处）与 6 大类共 96 款实用计算器。",
+        "每项指标附带插值与口径说明，并支持 30 多种界面语言无缝切换。",
+        "视觉排版整洁，实测零主线程卡顿与 0.00 CLS，支持无水印分享专属结果链接。"
+      ],
+      "cons": [
+        "导出能力仅支持复制分享链接文本，缺少 CSV、JSON 或图片卡片下载。",
+        "即便拒绝 Yandex Metrica 统计弹窗，仍存在 Google AdSense 与 Cloudflare RUM 外发请求。"
+      ],
+      "privacyVerdict": "查询出生年份与浏览计算器期间未见用户输入上传至业务接口；但即使点击拒绝 Yandex Metrica，本次实测仍捕获 4 条广告与遥测请求，包括 Google AdSense（POST pagead2.googlesyndication.com/pagead/ping）与 Cloudflare RUM（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测拒绝分析弹窗、输入出生年份 1985 并打开 /zh/world-since-1985/china，页面生成 6 项带出处的对比数据（世界人口 4.87B→8.16B，中国预期寿命 65.5→78 岁）；点击分享按钮复制 75 字节文本至剪贴板，并核验 /zh/calculators 下 6 大类 96 款计算器，捕获 4 条 AdSense/RUM 请求（最长阻塞 0ms，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:01:34.843Z"
+    }
+  },
+  "hometally-win-ru": {
+    "en": {
+      "bestFor": "Homeowners and DIY builders sizing household water storage, insulation, heating, off-grid power, wells, and construction materials across 110 browser-based engineering calculators without signing up.",
+      "pros": [
+        "Offers 110 specialized residential engineering calculators across 9 domains (insulation, water/wells, off-grid energy, frost depth, sewage, treatment, construction, electrical, heating) in 6 languages.",
+        "Calculates results live with explicit engineering assumptions and exports clean 11-line plain-text summaries (verified 429 bytes) plus pre-filled share links.",
+        "Zero main-thread jank and 0.00 CLS with clear visual diagrams and searchable tool library."
+      ],
+      "cons": [
+        "Displays a prominent top affiliate sponsor banner (AdGuard) and loads Google AdSense alongside Cloudflare RUM.",
+        "Exports are limited to clipboard text and shareable URLs without PDF or CSV download options."
+      ],
+      "privacyVerdict": "Calculator inputs updated locally without sending user data to backend calculation APIs; 2 outgoing ad/telemetry payloads were observed during testing (POST /cdn-cgi/rum and POST pagead2.googlesyndication.com/pagead/ping).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Edited DOM inputs #water-demand-people (6), #water-demand-use (180), and #water-demand-days (3) on the embedded household water calculator, updating daily demand to 1,080 L/day and storage to 3,240 L. Clicked Copy Result to capture a valid 429-byte (11-line) watermark-free TEXT clipboard payload and verified 110 calculators across 9 domains on /ru/calculators with 2 RUM/AdSense payloads (0ms max freeze, CLS 0.00).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:04:25.056Z"
+    },
+    "zh": {
+      "bestFor": "适合自建房业主与 DIY 装修者免登录使用 110 款住宅工程计算器，测算供水储量、保温、采暖、离网电力、水井与建材用量。",
+      "pros": [
+        "覆盖 9 大住宅工程领域共 110 款计算器（保温、供水、离网能源、冻土深度、排污、净水、建筑、供电、采暖）及 62 篇实操指南，支持 6 种语言。",
+        "所有假设条件公开透明，支持一键复制 11 行完整文本结果（实测 429 字节无水印）与携带数据的分享链接。",
+        "页面运行流畅，零主线程卡顿与 0.00 CLS，检索与分类清晰。"
+      ],
+      "cons": [
+        "顶部展示显著的 AdGuard 联盟广告横幅，且加载了 Google AdSense 与 Cloudflare RUM。",
+        "导出方式仅支持剪贴板文本与分享链接，暂不提供 PDF 或 CSV 下载。"
+      ],
+      "privacyVerdict": "所有计算参数在浏览器端即时求值，未见用户输入上传至业务接口；本次实测捕获 2 条外发广告与遥测请求（POST /cdn-cgi/rum 与 POST pagead2.googlesyndication.com/pagead/ping）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测在首页家庭用水计算器输入 6 人、180 L/天、储水 3 天，实时得出日需水量 1,080 L 与储水量 3,240 L；点击复制结果捕获 429 字节（11 行）无水印文本，并核验 /ru/calculators 下 9 大分类共 110 款工具，捕获 2 条 RUM/AdSense 请求（最长阻塞 0ms，CLS 0.00）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:04:25.057Z"
+    }
+  },
+  "crossstitchchartgenerator-com": {
+    "en": {
+      "bestFor": "Embroidery and cross-stitch makers turning photos into stitchable symbol charts with Aida fabric sizing, editable stitch grids, and printable multi-page PDF, PNG, or SVG exports without signing up.",
+      "pros": [
+        "Converts photos or sample art into configurable cross-stitch grids with adjustable stitch width, thread color count, zoomable symbol/grid canvas, and an inline stitch editor.",
+        "Exports multi-page tiled PDF charts (verified 259,166-byte 5-page %PDF-1.4 for 55x55 stitches at 14 count, 2 strands) plus B&W symbol PDF, PNG, SVG, and local project backup with zero login or watermark.",
+        "Clean craft-focused interface with 0.01 CLS, 99ms max task freeze, and automatic browser-side project saving."
+      ],
+      "cons": [
+        "Interactive studio runs inside a cross-origin iframe, which can complicate keyboard navigation and external automation.",
+        "Embeds Google AdSense (googleads.g.doubleclick.net) and reCAPTCHA iframes on the landing page, and generates full crosses only (no backstitch or fractional stitches)."
+      ],
+      "privacyVerdict": "Zero main-frame network payload egress was observed during chart generation and PDF export in the tested session, and chart rendering runs in the browser; however, the page embeds a cross-origin studio iframe plus Google AdSense (googleads.g.doubleclick.net) and reCAPTCHA iframes.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated stitch width DOM input inside the embedded canvas workspace from 70 to 55 stitches, triggered Generate my chart (updating output to 55x55 stitches, 3,025 full crosses, 15 colors), and activated Download PDF chart to capture Little-meadow-flower.pdf (259,166 bytes, valid %PDF-1.4 header, 5 pages, '55 x 55 stitches | 14 count | 2 strands', zero watermark). Main-frame egress 0 payloads; AdSense/reCAPTCHA iframes observed (max freeze 99ms, CLS 0.01).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:13:17.225Z"
+    },
+    "zh": {
+      "bestFor": "适合十字绣与手工爱好者免登录将照片转换为带符号图例、布料尺寸测算与可编辑网格的十字绣图纸，并免费导出多页 PDF、PNG 或 SVG。",
+      "pros": [
+        "支持上传图片或使用示例生成十字绣图纸，可自定义针数宽度、绣线色数，提供可缩放符号/网格画布与内置逐格编辑器。",
+        "支持免登录无水印导出多页分页 PDF（实测生成 259,166 字节 5 页 %PDF-1.4 图纸，含 55x55 针/14ct/2股参数与图例），以及黑白符号 PDF、PNG、SVG 和本地工程备份。",
+        "界面温润整洁，自动保存在当前浏览器，运行流畅（CLS 0.01，最长阻塞 99ms）。"
+      ],
+      "cons": [
+        "核心工作区嵌套在跨域 iframe 中，部分快捷操作或无障碍跳转稍显不便。",
+        "页面嵌入了 Google AdSense（googleads.g.doubleclick.net）与 reCAPTCHA iframe，且仅生成全针十字绣（暂不支持勾边或半针）。"
+      ],
+      "privacyVerdict": "本次实测在主框架未捕获外发业务请求，图纸量化与 PDF 渲染均在浏览器端完成；但页面包含跨域工作室 iframe 以及 Google AdSense（googleads.g.doubleclick.net）与 reCAPTCHA iframe。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测将画布工作区宽度输入框由 70 调整为 55 针并触发 Generate my chart（实时重建为 55×55 针、3,025 全针、15 色），随后触发 Download PDF chart 导出 Little-meadow-flower.pdf（259,166 字节，合法 %PDF-1.4，共 5 页，含 55x55 针/14ct/2股信息，无水印），主框架 0 外发请求，检测到 AdSense/reCAPTCHA iframe（最长阻塞 99ms，CLS 0.01）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-14T03:13:17.225Z"
     }
   }
 }
