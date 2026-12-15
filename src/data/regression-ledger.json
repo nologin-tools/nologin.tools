@@ -784,6 +784,17 @@
     "lastTitle": "cFIREsim",
     "lastSignals": []
   },
+  "charactercounterhq-com": {
+    "lastDeepEvalAt": "2026-12-15T02:56:42.851Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-15T02:56:42.851Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:56:42.851Z"
+  },
   "chatgpt-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-11T06:10:57.430Z",
@@ -1073,6 +1084,17 @@
     "lastTitle": "Cover Your Tracks",
     "lastSignals": []
   },
+  "craftmarginhq-com": {
+    "lastDeepEvalAt": "2026-12-15T02:54:29.000Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-12-15T02:54:29.000Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:54:29.000Z"
+  },
   "craiyon-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-12T06:21:18.494Z",
@@ -1202,6 +1224,17 @@
     "lastScanAt": "2026-12-01T06:12:07.562Z",
     "lastTitle": "Text to CSV Converter - Free Browser Tool | DataFormatKit",
     "lastSignals": []
+  },
+  "datarally-sourcecraft-site-trip-html": {
+    "lastDeepEvalAt": "2026-12-15T02:52:05.347Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 77, capable-utility)",
+      "at": "2026-12-15T02:52:05.347Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:52:05.347Z"
   },
   "db-fiddle-com": {
     "openAnomalies": [],
@@ -2540,27 +2573,17 @@
     "lastSignals": []
   },
   "invosmith-com-invoice-generator": {
-    "lastDeepEvalAt": "2026-12-02T02:38:08.009Z",
+    "lastDeepEvalAt": "2026-12-15T02:36:49.840Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified live in browser (probe_failed was transient): uploaded 325KB PNG logo, edited business name to Northwind Labs LLC, switched Classic/Trade layouts, and exported clean watermark-free 104,997-byte PDF without login. 19 telemetry/analytics beacons observed (GA4, Clarity, Cloudflare RUM, shelfcanvas).",
-      "at": "2026-12-02T02:38:08.009Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-15T02:36:49.840Z",
       "closed": [
         "probe_failed"
       ]
     },
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-12-14T06:08:42.530Z",
-        "lastSeenAt": "2026-12-14T06:08:42.530Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
-    "lastScanAt": "2026-12-14T06:08:42.530Z",
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:36:49.840Z",
     "lastTitle": "Free Online Invoice Maker — No Sign-Up | Invosmith",
     "lastSignals": [
       "probe_failed"
@@ -3566,9 +3589,16 @@
   },
   "nologin-tools": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-13T06:32:55.972Z",
+    "lastScanAt": "2026-12-15T02:38:27.762Z",
     "lastSignals": [],
-    "lastTitle": "免登录工具集 — 免费、私密、无需注册 | nologin.tools"
+    "lastTitle": "免登录工具集 — 免费、私密、无需注册 | nologin.tools",
+    "lastDeepEvalAt": "2026-12-15T02:38:27.762Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-15T02:38:27.762Z",
+      "closed": []
+    }
   },
   "npmtrends-com": {
     "openAnomalies": [],
@@ -3867,30 +3897,17 @@
     "lastSignals": []
   },
   "perplexity-ai": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-12-13T06:30:18.406Z",
-        "lastSeenAt": "2026-12-13T06:30:18.406Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-perplexity-ai-intent-1797143411433.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-perplexity-ai-outcome-1797143411433.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-13T06:30:18.406Z",
     "lastSignals": [
       "surface_lost"
     ],
     "lastTitle": "Perplexity",
-    "lastDeepEvalAt": "2026-12-02T02:36:56.451Z",
+    "lastDeepEvalAt": "2026-12-15T02:35:51.805Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified live in browser: surface_lost was false positive (contenteditable query box). Unauthenticated query 'capital of France' returned cited answer with 10 sources in 1s (first cold query showed transient sign-up prompt); 46 outgoing telemetry/API payloads observed.",
-      "at": "2026-12-02T02:36:56.451Z",
+      "outcome": "rejected",
+      "note": "Confirmed 1-query mandatory login wall ('Sign up and repeat your request.' + full-screen non-dismissible sign-in modal blocking subsequent queries); rejected id 127 via admin API.",
+      "at": "2026-12-15T02:35:51.805Z",
       "closed": [
         "surface_lost"
       ]
@@ -4835,6 +4852,17 @@
     "lastTitle": "ShareDrop — Send Files to Any Device, Any Network, No App",
     "lastSignals": []
   },
+  "shelfdelta-deed-page": {
+    "lastDeepEvalAt": "2026-12-15T02:43:46.951Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-12-15T02:43:46.951Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:43:46.951Z"
+  },
   "shields-io": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-10T02:41:35.716Z",
@@ -5690,6 +5718,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-03T02:45:54.473Z"
+  },
+  "trusthawk-ai": {
+    "lastDeepEvalAt": "2026-12-15T03:08:04.744Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-15T03:08:04.744Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T03:08:04.744Z"
   },
   "tryink-me": {
     "openAnomalies": [],
@@ -6611,6 +6650,17 @@
     "lastScanAt": "2026-12-03T06:11:58.172Z",
     "lastTitle": "Currency Converter - Currency Exchange | Xe",
     "lastSignals": []
+  },
+  "xformat-space-en": {
+    "lastDeepEvalAt": "2026-12-15T02:49:37.026Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-12-15T02:49:37.026Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-15T02:49:37.026Z"
   },
   "xiaohongshudownloader-com": {
     "lastDeepEvalAt": "2026-12-03T03:05:41.701Z",

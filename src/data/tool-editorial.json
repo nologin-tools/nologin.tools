@@ -12043,54 +12043,56 @@
   },
   "nologin-tools": {
     "en": {
-      "bestFor": "Finding verified privacy-first web utilities and productivity software that operate completely without login.",
+      "bestFor": "Finding and filtering verified no-login web utilities by task, client-side execution, offline support, open-source status, and CADES evaluation scores.",
       "pros": [
-        "Strictly curated index of tools requiring zero login or registration",
-        "Completely tracker-free static architecture delivered globally via edge CDN",
-        "Clear categorization across 11 core task dimensions with real-time health badges"
+        "Interactive No-Login Tool Finder filters 632 verified utilities client-side by keyword, 11 categories, client-side processing, offline support, open-source license, and Editor's Choice tier",
+        "Instant bilingual EN/ZH switching and zero-login access without cookie walls, popups, or ads",
+        "Accompanied by an empirical CADES audit lab and Chrome extension highlighting no-login alternatives"
       ],
       "cons": [
-        "Focuses purely on discovery and indexing rather than providing hosted computing utilities itself",
-        "Directory listings depend on third-party tools maintaining their no-login policies"
+        "Discovery and decision engine rather than a standalone file-processing or exportable workspace",
+        "Catalog accuracy depends on ongoing re-evaluation as third-party sites introduce login walls or go offline"
       ],
-      "privacyVerdict": "Zero telemetry beacons, analytical trackers, or third-party egress requests observed during browsing. Entire catalog is accessible without accounts, cookies, or identifiers.",
+      "privacyVerdict": "Observed 3 outgoing requests during testing, consisting of page navigation and Cloudflare Web Analytics RUM beacons (POST /cdn-cgi/rum). Search queries and multi-facet catalog filtering executed locally in the browser without transmitting search terms to remote APIs.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Instant static delivery with sub-100ms page transitions across category filters without client-side blocking scripts.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Navigated from homepage to /zh/finder, queried 'PDF' (narrowing 632 verified tools to 92 matches), toggled Client-Side Only (468 matches) and Editor's Choice (8 matches) quick filters, and switched cleanly to English (/finder) with 0.00 CLS and 80ms max main-thread task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:38:27.739Z"
     },
     "zh": {
-      "bestFor": "快速发掘无需注册登录、注重隐私保护的高质量独立 Web 工具与生产力软件。",
+      "bestFor": "适合按任务、纯端侧运行、离线支持、开源协议与 CADES 实测评分快速检索和筛选免登录实用工具。",
       "pros": [
-        "严格收录完全无需注册账号或手机号即可使用的实用工具",
-        "纯静态边缘交付架构，全站无商业追踪器与监控脚本",
-        "覆盖 11 大核心分类维度，提供工具健康状态与实测手记"
+        "交互式选型罗盘支持对 632 款已验证工具进行实时端侧关键词搜索，并按 11 大分类、纯客户端处理、离线运行、开源代码与编辑精选多维筛选",
+        "支持中英文即时切换，全程无登录弹窗、无广告及无 Cookie 遮挡",
+        "配套实测测评室档案与 Chrome 浏览器扩展，便于对比付费墙工具的免登录替代方案"
       ],
       "cons": [
-        "本质为导航与评测目录，本身不提供在线计算与文件处理等原生工具能力",
-        "收录工具的免登可用性依赖第三方服务商的长期政策稳定性"
+        "定位为工具发现与选型决策平台，本身不提供文件处理或结果文件导出能力",
+        "收录条目的长期可用性依赖持续巡检以应对第三方站点新增登录墙或停服"
       ],
-      "privacyVerdict": "会话期间未观测到任何商业分析追踪或三方数据回传，全站无账号门槛，纯静态边缘交付。",
+      "privacyVerdict": "本次测试仅捕获 3 次外发请求，为页面跳转与 Cloudflare Web Analytics 性能遥测（POST /cdn-cgi/rum）；关键词检索与多维筛选均在浏览器本地完成，未观察到搜索词上报或第三方广告追踪脚本。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "纯静态页面极速加载，分类切换与锚点跳转毫秒级响应，无阻断主线程的复杂脚本。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "实测从首页进入 /zh/finder 工具罗盘，输入 PDF 关键词从 632 款工具中即时筛出 92 款，依次切换「纯端侧运行」（468 款）与「编辑精选」（8 款）快捷筛选并切换至英文版 /finder，主线程最大阻塞 80ms、CLS 为 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:38:27.739Z"
     },
     "ja": {
       "bestFor": "完全にログインせずに動作する、検証済みのプライバシー優先 Web ユーティリティと生産性向上ソフトウェアを見つけます。",
@@ -12106,16 +12108,16 @@
       "privacyVerdict": "ブラウジング中にテレメトリ ビーコン、分析トラッカー、またはサードパーティの出力リクエストが観察されることはありません。カタログ全体には、アカウント、Cookie、または識別子なしでアクセスできます。",
       "benchmarkNotes": "クライアント側のブロック スクリプトを使用せずに、カテゴリー フィルター全体で 100 ミリ秒未満のページ遷移を行うインスタント静的配信。",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "로그인 없이 완벽하게 작동하는 검증된 개인 정보 보호 우선 웹 유틸리티 및 생산성 소프트웨어를 찾습니다.",
@@ -12131,16 +12133,16 @@
       "privacyVerdict": "탐색 중에 관찰된 원격 측정 비콘, 분석 추적기 또는 타사 송신 요청이 없습니다. 계정, 쿠키 또는 식별자 없이 전체 카탈로그에 액세스할 수 있습니다.",
       "benchmarkNotes": "클라이언트 측 차단 스크립트 없이 카테고리 필터 전반에 걸쳐 100ms 미만의 페이지 전환을 통해 즉각적인 정적 전달이 가능합니다.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Encontrar utilidades web y software de productividad verificados que prioricen la privacidad y que funcionen completamente sin iniciar sesión.",
@@ -12156,16 +12158,16 @@
       "privacyVerdict": "Cero balizas de telemetría, rastreadores analíticos o solicitudes de salida de terceros observadas durante la navegación. Se puede acceder a todo el catálogo sin cuentas, cookies ni identificadores.",
       "benchmarkNotes": "Entrega estática instantánea con transiciones de página de menos de 100 ms entre filtros de categorías sin secuencias de comandos de bloqueo del lado del cliente.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Trouver des utilitaires Web et des logiciels de productivité vérifiés et axés sur la confidentialité qui fonctionnent entièrement sans connexion.",
@@ -12181,16 +12183,16 @@
       "privacyVerdict": "Aucune balise de télémétrie, tracker analytique ou demande de sortie tierce observée lors de la navigation. L'ensemble du catalogue est accessible sans compte, cookie ou identifiant.",
       "benchmarkNotes": "Livraison statique instantanée avec des transitions de page inférieures à 100 ms entre les filtres de catégorie sans scripts de blocage côté client.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Suche nach verifizierten, datenschutzorientierten Webdienstprogrammen und Produktivitätssoftware, die vollständig ohne Anmeldung funktionieren.",
@@ -12206,16 +12208,16 @@
       "privacyVerdict": "Beim Surfen werden keine Telemetrie-Beacons, analytischen Tracker oder Ausgangsanfragen Dritter beobachtet. Der gesamte Katalog ist ohne Konten, Cookies oder Kennungen zugänglich.",
       "benchmarkNotes": "Sofortige statische Bereitstellung mit Seitenübergängen in weniger als 100 ms über Kategoriefilter hinweg ohne clientseitige Blockierungsskripte.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Encontrar utilitários da web e software de produtividade verificados que priorizam a privacidade e que funcionam completamente sem login.",
@@ -12231,16 +12233,16 @@
       "privacyVerdict": "Zero beacons de telemetria, rastreadores analíticos ou solicitações de saída de terceiros observados durante a navegação. Todo o catálogo pode ser acessado sem contas, cookies ou identificadores.",
       "benchmarkNotes": "Entrega estática instantânea com transições de página inferiores a 100 ms em filtros de categoria sem scripts de bloqueio do lado do cliente.",
       "productScore": {
-        "overall": 81,
-        "frictionless": 18,
+        "overall": 82,
+        "frictionless": 19,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 15,
-        "polish": 13
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "led-run": {
@@ -78054,56 +78056,56 @@
   },
   "invosmith-com-invoice-generator": {
     "en": {
-      "bestFor": "Freelancers, independent contractors, and small business owners needing to generate professional, unwatermarked PDF invoices, estimates, or receipts with real-time preview without creating an account.",
+      "bestFor": "Freelancers and small businesses drafting unwatermarked PDF invoices, estimates, and receipts with live split-pane preview without registration.",
       "pros": [
-        "Full-featured document generator supporting invoices, estimates, and receipts across multiple visual styles (Classic, Modern, Trade)",
-        "Real-time synchronized split-pane preview updating company details, line items, tax, and currency calculations as you type",
-        "Direct client-side vector PDF generation exporting a clean, high-resolution 99.8 KB PDF document free of promotional watermarks"
+        "Supports Invoice, Estimate, and Receipt document modes with live split-pane updates across Classic, Modern, and Trade templates",
+        "Handles logo upload, tax, discount, shipping, deposit, currency selection, and line-item totals directly in the browser",
+        "Exports a verified 104,267-byte unwatermarked PDF without sign-up prompts or bait traps"
       ],
       "cons": [
-        "Transmits usage analytics beacons to Google Analytics (GA4), Microsoft Clarity, Cloudflare RUM, and internal event endpoints",
-        "Requires completing business name, client name, and at least one line item before allowing document download"
+        "Emits third-party and first-party analytics beacons including Google Analytics (GA4), Microsoft Clarity, Cloudflare RUM, pvin.shelfcanvas.com, and /api/events",
+        "AI draft generation is gated behind a paid Pro tier"
       ],
-      "privacyVerdict": "Observed 20 outgoing telemetry requests to Google Analytics (GA4), Microsoft Clarity, Cloudflare RUM, and /api/events for interaction analytics. Invoice generation and PDF compilation operate client-side in browser memory without persisting financial data on remote servers.",
+      "privacyVerdict": "Observed 16 outgoing requests during testing to Google Analytics (www.google-analytics.com/g/collect), Microsoft Clarity (h.clarity.ms/collect), Cloudflare RUM (/cdn-cgi/rum), pvin.shelfcanvas.com/in, and /api/events. No invoice document contents or PDF export payloads were observed leaving the browser during the tested workflow.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 22,
+        "depth": 20,
         "exportFreedom": 18,
         "privacy": 12,
         "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Configured invoice for Acme Consulting LLC and Global Logistics Corp, set line item Cloud Security Architecture Review at $2,500.00, toggled Modern template, and downloaded a clean 99,759-byte vector PDF with 0 watermark artifacts in under 200ms.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-11T03:44:59.566Z"
+      "benchmarkNotes": "Updated logo with sample.png fixture, edited form input, switched from Trade to Modern template and Invoice to Estimate mode, and exported a clean 104,267-byte PDF via Download Estimate PDF with 0.00 CLS and 119ms max main-thread task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:36:49.818Z"
     },
     "zh": {
-      "bestFor": "需要免注册在线快速制作专业无水印 PDF 账单、估价单或收据，并支持双栏实时预览的自由职业者与小微企业主。",
+      "bestFor": "适合自由职业者和小微企业免注册在线制作带实时分屏预览、无水印的 PDF 发票、报价单与收据。",
       "pros": [
-        "支持发票、估价单、收据三种单据类型，提供经典（Classic）、现代（Modern）与商贸（Trade）多种排版模板",
-        "双栏左右对照实时渲染，输入企业抬头、客户信息、明细条目与税率时即刻同步更新总额",
-        "纯前端生成并导出无水印的高清 PDF 矢量文档（实测 99.8 KB），无需注册或捆绑付费"
+        "支持发票、报价单和收据三种文档模式，并提供 Classic、Modern、Trade 模板的实时分屏预览",
+        "内置本地 Logo 上传压缩、税率、折扣、运费、定金、多币种与明细汇总计算",
+        "实测导出 104,267 字节的干净 PDF 文件，无商业水印且无登录拦截"
       ],
       "cons": [
-        "使用过程中向 Google Analytics (GA4)、Microsoft Clarity、Cloudflare RUM 及内部事件接口发送操作遥测信标",
-        "导出前要求必须填入开票人、客户名称及至少一项明细"
+        "页面触发多项分析与遥测请求，包括 Google Analytics (GA4)、Microsoft Clarity、Cloudflare RUM、pvin.shelfcanvas.com 与 /api/events",
+        "AI 草稿生成功能标注为付费 Pro 专属"
       ],
-      "privacyVerdict": "测试期间观察到 20 次向 Google Analytics (GA4)、Microsoft Clarity、Cloudflare RUM 和 /api/events 发出的遥测请求。单据排版与 PDF 渲染均在浏览器本地内存中完成，未发现财务数据被持久化到远程服务器。",
+      "privacyVerdict": "本次测试共捕获 16 次外发请求，流向 Google Analytics、Microsoft Clarity、Cloudflare RUM、pvin.shelfcanvas.com/in 及 /api/events 等统计端点；在已测试的编辑与 PDF 导出流程中未观察到发票正文数据上传至远程服务器。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 22,
+        "depth": 20,
         "exportFreedom": 18,
         "privacy": 12,
         "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "录入 Acme Consulting LLC 开具给 Global Logistics Corp 的 2,500.00 美元安全咨询账单，切换 Modern 模板，成功导出 99,759 字节纯净无水印矢量 PDF，耗时 200 毫秒内。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-11T03:44:59.566Z"
+      "benchmarkNotes": "实测上传 sample.png 作为 Logo、修改表单输入、切换 Modern 模板与 Estimate 模式，并通过 Download Estimate PDF 导出 104,267 字节无水印 PDF，主线程最大阻塞 119ms、CLS 为 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:36:49.819Z"
     }
   },
   "carejobs-now-tools-healthcare-cover-letter-generator": {
@@ -90691,6 +90693,330 @@
       "benchmarkNotes": "实测将画布工作区宽度输入框由 70 调整为 55 针并触发 Generate my chart（实时重建为 55×55 针、3,025 全针、15 色），随后触发 Download PDF chart 导出 Little-meadow-flower.pdf（259,166 字节，合法 %PDF-1.4，共 5 页，含 55x55 针/14ct/2股信息，无水印），主框架 0 外发请求，检测到 AdSense/reCAPTCHA iframe（最长阻塞 99ms，CLS 0.01）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-14T03:13:17.225Z"
+    }
+  },
+  "shelfdelta-deed-page": {
+    "en": {
+      "bestFor": "E-commerce operators and inventory managers reconciling store and supplier CSV/TSV stock sheets, catching duplicate SKUs and stockouts without registration.",
+      "pros": [
+        "Parses dual UTF-8 CSV or TSV files up to 8 MiB each with automatic column detection, manual SKU/quantity/location mapping, and reusable SKU-pair alias CSV import",
+        "Accurately flags stockouts, quantity deltas, one-sided SKUs, and duplicate SKU rows with exact source line numbers",
+        "Exports a clean, unwatermarked 11-column UTF-8 CSV report directly in the browser with bilingual EN/ZH UI and a downloadable offline kit"
+      ],
+      "cons": [
+        "Triggered a 0.22 CLS layout shift when expanding the comparison report below the upload panel",
+        "Exports comparison reports only in CSV format without direct Excel (.xlsx) export"
+      ],
+      "privacyVerdict": "Observed 1 outgoing request during testing to Cloudflare Web Analytics RUM (POST /cdn-cgi/rum). Both uploaded inventory CSV files, column mappings, comparison results, and the exported delta CSV were processed locally in the browser with no file payloads sent to remote servers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Loaded custom 5-row store-inv.csv (containing a duplicate SKU-102) and 4-row supplier-inv.csv, mapped vendor_sku, ran Compare files (correctly classifying 1 match, 1 higher, 2 one-sided, 1 duplicate), and exported a clean 465-byte 11-column CSV with 0ms max task and 0.22 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:43:46.926Z"
+    },
+    "zh": {
+      "bestFor": "适合电商运营和库存管理人员免注册比对店铺与供应商 CSV/TSV 库存表、排查缺货与重复 SKU。",
+      "pros": [
+        "支持双份最大 8 MiB 的 UTF-8 CSV/TSV 文件比对，提供列名自动识别、手动映射 SKU/数量/库位列及自定义货号对照表导入",
+        "能准确标记供应商售罄、数量差异、单边缺失与重复 SKU 行，并附带原始行号便于复核",
+        "支持中英文切换与离线工具包下载，实测导出含 11 个审核字段的无水印 UTF-8 CSV 报告"
+      ],
+      "cons": [
+        "展开比对结果表格时产生了 0.22 的页面布局偏移（CLS）",
+        "比对报告仅支持 CSV 导出，暂不提供原生 Excel（.xlsx）格式"
+      ],
+      "privacyVerdict": "本次测试仅捕获 1 次发往 Cloudflare Web Analytics（POST /cdn-cgi/rum）的性能遥测请求；上传的两份库存 CSV 文件、列映射与差异 CSV 导出均在浏览器本地完成，未观察到库存数据外传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测加载含重复 SKU-102 的 5 行店铺 CSV 与 4 行供应商 CSV，手动映射 vendor_sku 列并执行比对，准确识别 1 条匹配、1 条增量、2 条单边缺失与 1 条重复 SKU，成功导出 465 字节 11 列 CSV 报告，主线程阻塞 0ms、CLS 0.22。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:43:46.926Z"
+    }
+  },
+  "xformat-space-en": {
+    "en": {
+      "bestFor": "Users batch-converting and compressing images, PDFs, audio, and video locally in the browser without uploading files or creating an account.",
+      "pros": [
+        "Unifies 92 browser-side converters and utilities across Video (30), Audio (16), Images (17), and Documents (29) with Cmd+K search and 17+ interface languages",
+        "Batch Image Converter supports PNG, JPG, and WebP output with adjustable quality slider, per-file downloads, and single-click ZIP bundling",
+        "Verified 112,942-byte 1600x1600 WebP output directly from the browser with zero watermarks and no sign-up walls"
+      ],
+      "cons": [
+        "Sends Google Analytics 4 telemetry beacons (POST www.google-analytics.com/g/collect) during page visits and conversions",
+        "Carrying a dropped file from the homepage across a route transition lost previewability in one test; loading files inside the tool page converted reliably (CLS 0.12)"
+      ],
+      "privacyVerdict": "Observed 18 outgoing requests to Google Analytics 4 (POST www.google-analytics.com/g/collect) across navigation and conversion steps. No uploaded image or PDF file contents were transmitted to remote servers during the tested browser-side conversion workflow.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Tested universal homepage dropzone with sample.png, navigated across Compress Image, Compress PDF, and Image Converter, batch-converted two sample JPEGs (332.1 KB combined) to WebP at 92% quality (206.0 KB combined), and verified a clean 112,942-byte 1600x1600 WebP download with 142ms max task and 0.12 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:49:37.001Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册在浏览器本地批量转换与压缩图片、PDF、音频和视频文件的用户。",
+      "pros": [
+        "集成 92 款浏览器本地处理工具，覆盖视频（30）、音频（16）、图片（17）与文档（29），支持 Cmd+K 检索与多语言界面",
+        "批量图片转换器支持 PNG/JPG/WebP 互转、质量滑块调节、单文件直出及一键打包 ZIP 下载",
+        "实测导出 112,942 字节 1600×1600 无水印 WebP 文件，全程无登录拦截"
+      ],
+      "cons": [
+        "页面访问与操作期间会向 Google Analytics 4（POST www.google-analytics.com/g/collect）发送统计请求",
+        "实测从首页拖拽文件跨路由跳转到子工具时偶发预览丢失，直接在子工具页加载文件转换正常（CLS 0.12）"
+      ],
+      "privacyVerdict": "本次测试共捕获 18 次发往 Google Analytics 4（POST www.google-analytics.com/g/collect）的统计请求；图片与 PDF 转换均在浏览器本地执行，未观察到用户文件内容上传至服务器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测首页通用上传区、图片压缩、PDF 压缩与批量图片转换器，将两张 332.1 KB 示例 JPG 以 92% 质量批量转为 WebP（共 206.0 KB），成功下载 112,942 字节 1600×1600 干净 WebP 文件，主线程最大阻塞 142ms、CLS 0.12。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:49:37.003Z"
+    }
+  },
+  "datarally-sourcecraft-site-trip-html": {
+    "en": {
+      "bestFor": "Russian-speaking travelers comparing total trip budgets across two hotel-plus-transport options with multi-currency FX conversion and CSV/PDF export.",
+      "pros": [
+        "Compares two hotel options side by side including local transport, meals, intercity travel, and contingency reserve percentage across guests and nights",
+        "Converts totals into RUB, UZS, USD, CNY, or INR using dated exchange rates with manual rate override",
+        "Exports a clean 667-byte itemized UTF-8 CSV comparison alongside clipboard copy and Print/PDF options with 0ms main-thread freeze"
+      ],
+      "cons": [
+        "Interface and CSV labels are available only in Russian and preset to four specific city routes (Kazan, Tashkent/Samarkand, Beijing, Delhi)",
+        "Sends outgoing POST requests to datarally.abdurajab-sabirov.chatgpt.site/api/mirror during session interaction"
+      ],
+      "privacyVerdict": "Observed 3 outgoing POST requests to datarally.abdurajab-sabirov.chatgpt.site/api/mirror during testing. Budget calculations and CSV export ran in the browser without requiring an account or login.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened /trip.html, selected the Beijing (/beijing.html) calculator, updated guests to 3, nights to 4, Option A nightly rate to 680 CNY, switched target currency to USD (computing 5,005 CNY / 748 USD for Option B vs 5,863 CNY / 876 USD for Option A), and exported a clean 667-byte CSV via #csv with 0ms max task and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:52:05.320Z"
+    },
+    "zh": {
+      "bestFor": "适合俄语旅行者免注册对比两家酒店叠加交通、餐饮与备用金后的旅行总预算，并进行多币种换算与 CSV/PDF 导出。",
+      "pros": [
+        "支持并排对比两套酒店加当地交通方案，按人数、晚数、房数、餐饮与备用金比例实时汇总人均和日均成本",
+        "内置 RUB、UZS、USD、CNY、INR 多币种汇率换算，并支持手动覆盖汇率",
+        "实测导出 667 字节结构化 UTF-8 CSV 明细表，同时提供复制预算与打印/PDF，主线程阻塞 0ms"
+      ],
+      "cons": [
+        "界面与导出的 CSV 字段仅提供俄语版本，且预设模板限于喀山、塔什干/撒马尔罕、北京与德里四条路线",
+        "交互期间会向 datarally.abdurajab-sabirov.chatgpt.site/api/mirror 发送 3 次外发 POST 请求"
+      ],
+      "privacyVerdict": "本次测试捕获到 3 次发往 datarally.abdurajab-sabirov.chatgpt.site/api/mirror 的外发 POST 请求；预算核算与 CSV 导出均在浏览器内免登录完成。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测从 /trip.html 进入北京路线（/beijing.html），将人数改为 3、晚数改为 4、方案 A 每晚房价改为 680 CNY 并切换结算币种为 USD（实时算出方案 B 5,005 CNY / 748 USD 优于方案 A 5,863 CNY / 876 USD），成功导出 667 字节 CSV 明细，主线程阻塞 0ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:52:05.320Z"
+    }
+  },
+  "craftmarginhq-com": {
+    "en": {
+      "bestFor": "US Etsy sellers calculating net profit, fee breakdowns, labor allowances, break-even prices, and target-margin pricing without creating an account.",
+      "pros": [
+        "Models 17 US Etsy cost parameters including listing allocation, 6.5% transaction fee, 3%+$0.25 processing fee, Offsite Ads, sales tax, labor minutes/hourly rate, packaging, and marketing",
+        "One-click Use break-even price and Use target price solvers automatically back-solve the required list price to hit a chosen profit margin",
+        "Exports a clean 1,158-byte 35-row itemized CSV breakdown alongside a printable estimate with zero outgoing network payloads observed during testing"
+      ],
+      "cons": [
+        "Fee schedule and currency are focused specifically on US USD Etsy sellers rather than multi-currency or multi-marketplace stores",
+        "Evaluates one listing scenario at a time without batch catalog CSV import"
+      ],
+      "privacyVerdict": "No outgoing network payloads, analytics beacons, or form submissions were observed during the tested calculation and CSV export flow. Bounded browser observation only; offline operation was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated price ($65), item cost ($18), expanded Labor accordion and set 45 min at $20/hr ($15 labor), clicked Use target price (back-solving list price to $58.56 for 30.0% margin / $19.07 profit), and downloaded a clean 1,158-byte 35-row CSV with 86ms max task and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:54:28.968Z"
+    },
+    "zh": {
+      "bestFor": "适合美国区 Etsy 卖家免注册核算订单净利润、平台手续费、人工成本，并反推保本价与目标利润定价。",
+      "pros": [
+        "涵盖 17 项美国区 Etsy 成本与费率参数，包括上架费、6.5% 交易费、3%+$0.25 支付手续费、站外广告费、人工工时费、包装与营销支出",
+        "内置「使用保本价」与「使用目标利润价」一键反算按钮，可根据目标利润率自动回填建议售价",
+        "实测导出 1,158 字节 35 行明细 CSV 并支持打印估值表，测试全程未捕获任何外发网络请求或追踪信标"
+      ],
+      "cons": [
+        "费率与币种仅针对美国区美元 Etsy 卖家，不支持多平台或多币种切换",
+        "仅支持单品测算，不提供批量商品 CSV 导入"
+      ],
+      "privacyVerdict": "本次测算、目标价反算与 CSV 导出全流程未观察到任何外发网络请求、统计信标或表单上报（该结论限于本次测试观察范围，未单独验证离线运行能力）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测修改售价（$65）与物料成本（$18），展开人工折叠区输入 45 分钟（$20/小时），点击 Use target price 自动反算出 30.0% 利润率所需售价 $58.56（净利 $19.07），成功下载 1,158 字节 35 行 CSV，主线程最大阻塞 86ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:54:28.969Z"
+    }
+  },
+  "charactercounterhq-com": {
+    "en": {
+      "bestFor": "Writers, editors, and developers checking grapheme character counts, word counts, UTF-8 byte limits, and reading time without registration or trackers.",
+      "pros": [
+        "Counts visible grapheme clusters accurately (handling multi-byte emoji as 1 visible character) alongside words, characters without spaces, and reading time",
+        "Includes configurable length-limit modes (visible characters, words, UTF-8 bytes) with 150/280/1,000 quick presets and over-limit indicator",
+        "Supports opening local .txt files, undo-clear recovery, clean .txt download, and observed zero outgoing network payloads during testing"
+      ],
+      "cons": [
+        "Focused strictly on text length counting without readability indices, keyword density charts, or rich-text/Markdown formatting",
+        "Download exports only the raw .txt draft without a summary metrics report"
+      ],
+      "privacyVerdict": "No outgoing network payloads, analytics beacons, or text transmissions were observed during text entry, limit checks, and .txt download. Bounded browser observation only; offline operation was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed a 205-grapheme / 28-word / 208-byte UTF-8 test draft containing emoji into the textarea, toggled 150-character (55 over limit) and 280-character (75 remaining) presets, and downloaded a clean 208-byte .txt file with 90ms max task and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:56:42.825Z"
+    },
+    "zh": {
+      "bestFor": "适合写作者、编辑和开发者免注册统计字素字符数、词数、UTF-8 字节长度与阅读时长，且无追踪脚本。",
+      "pros": [
+        "支持按可见字素簇准确计数（含多字节 Emoji 计为 1 个可见字符），同步统计词数、去空格字符数与阅读时长",
+        "提供可配置的长度上限检查（字符、词数、UTF-8 字节）及 150/280/1,000 快捷预设与超限提示",
+        "支持打开本地 .txt、清空撤销与纯净 .txt 下载，测试全程未观察到任何外发网络请求"
+      ],
+      "cons": [
+        "聚焦于字数与长度上限统计，不提供可读性评分、词频分析或 Markdown/富文本编辑",
+        "下载功能仅导出纯文本草稿，不包含统计摘要报告"
+      ],
+      "privacyVerdict": "本次文本输入、字数上限切换与 .txt 导出测试全程未捕获任何外发网络请求或统计信标（限于本次浏览器测试范围，未单独验证离线可用性）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测在文本框输入含 Emoji 的 205 字符 / 28 词 / 208 字节测试文本，依次切换 150 字符（提示超限 55 字符）与 280 字符（剩余 75 字符）预设，成功下载 208 字节无损 .txt 文件，主线程最大阻塞 90ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T02:56:42.826Z"
+    }
+  },
+  "trusthawk-ai": {
+    "en": {
+      "bestFor": "Privacy-conscious buyers, compliance teams, and developers comparing AI providers across safety, transparency, security, and privacy benchmarks without registration.",
+      "pros": [
+        "Ranks 154 AI companies across Overall Score, Safety, Transparency, Security, and Privacy with live search that simultaneously filters the table and highlights the provider on the trend chart",
+        "Dedicated /compare workbench lets users compare any two ranked AI companies side by side with per-pillar scores and source links",
+        "Completely free and ad-free with zero login walls, no pay-to-rate listings, and 0ms main-thread freeze"
+      ],
+      "cons": [
+        "Provides shareable comparison permalinks but lacks CSV or JSON dataset export for offline compliance reporting",
+        "Experienced a 0.19 CLS layout shift during initial chart and comparison view rendering"
+      ],
+      "privacyVerdict": "Observed 5 outgoing requests during testing to Cloudflare Web Analytics RUM (POST cloudflareinsights.com/cdn-cgi/rum). Searching companies on the leaderboard and viewing comparisons ran without account login or third-party ad/behavioral trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filtered 154-company leaderboard for 'Mistral' (dynamically highlighting Rank 12 Mistral AI at Score 53 / Privacy 77.1 on the chart), sorted by Privacy, opened /compare, and loaded Claude vs Gemini (/compare/anthropic-vs-google-deepmind: 71 vs 55 overall) with 0ms max task and 0.19 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T03:08:04.716Z"
+    },
+    "zh": {
+      "bestFor": "适合注重隐私与合规的团队和开发者免注册对比 154 家 AI 厂商的安全性、透明度、信息安全与隐私基准评分。",
+      "pros": [
+        "覆盖 154 家 AI 公司的综合评分、安全、透明度、信息安全与隐私四维榜单，实时搜索可同步筛选表格并在趋势图上高亮对应曲线",
+        "内置 /compare 对比工作台，支持任意两家上榜 AI 公司逐项并排比对并追溯评分来源",
+        "全程免费无广告、无付费排名、免登录，主线程阻塞 0ms"
+      ],
+      "cons": [
+        "支持生成可分享的对比页面永久链接，但不提供 CSV 或 JSON 原始榜单数据导出",
+        "图表与页面加载阶段产生 0.19 的布局偏移（CLS）"
+      ],
+      "privacyVerdict": "本次测试仅捕获 5 次发往 Cloudflare Web Analytics（POST cloudflareinsights.com/cdn-cgi/rum）的性能遥测请求；榜单检索与对比浏览均免登录完成，未观察到第三方广告或行为追踪脚本。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测在 154 家公司榜单中搜索 Mistral（趋势图即时高亮第 12 名 Mistral AI，综合 53 / 隐私 77.1），按 Privacy 排序并进入 /compare 查看 Claude vs Gemini（/compare/anthropic-vs-google-deepmind，71 分 vs 55 分），主线程阻塞 0ms、CLS 0.19。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-15T03:08:04.717Z"
     }
   }
 }
