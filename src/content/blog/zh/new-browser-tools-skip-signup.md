@@ -55,7 +55,7 @@ sourceHash: 7ab6a879581bc88a
 
 [DuckDuckGo AI Chat](/tool/duck-ai) 通过 Claude、Llama、Mistral 和 GPT-4o-mini 路由请求，走隐私优先路线。匿名化层的存在意味着 DuckDuckGo 无法把你的查询绑定到某个画像——因为根本没有画像。它是真正的无需登录，不是"前三个问题不用登录"。
 
-[Perplexity](/tool/perplexity-ai) 的 AI 搜索结果仍然允许匿名使用，尽管它会频繁提示你注册。匿名层对于需要有来源出处而不是对话式回答的研究查询来说相当实用。
+[Perplexity](https://perplexity.ai) 的 AI 搜索结果仍然允许匿名使用，尽管它会频繁提示你注册。匿名层对于需要有来源出处而不是对话式回答的研究查询来说相当实用。
 
 > "最好的隐私工具，是你真正会用的那个。"——这个原则对无需登录工具和 VPN 同样适用。
 

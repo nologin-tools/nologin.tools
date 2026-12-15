@@ -35,7 +35,7 @@ AI 聊天机器人刚成为主流的那一刻，也是它们躲进围墙的那�
 
 [DuckDuckGo AI Chat](/tool/duck-ai) 的立场更为明确。它提供 ChatGPT（GPT-4o mini）、Claude、Llama 和 Mistral——无账号，无追踪，DuckDuckGo 明确声明不保存聊天记录，也不向 AI 服务商提供用于训练的数据。他们充当你和底层模型之间的匿名代理。这和直接去 OpenAI 或 Anthropic，是截然不同的隐私立场。
 
-[Perplexity](/tool/perplexity-ai) 属于另一个类别：AI 驱动的搜索，而非对话助手。不注册也能提问并获得附带引用来源的答案。免账号版对「Pro 搜索」有每日限额，但普通查询不受限制。适合需要来源支撑的研究类任务。
+[Perplexity](https://perplexity.ai) 属于另一个类别：AI 驱动的搜索，而非对话助手。不注册也能提问并获得附带引用来源的答案。免账号版对「Pro 搜索」有每日限额，但普通查询不受限制。适合需要来源支撑的研究类任务。
 
 [Z.ai Chat](/tool/z-ai) 提供智谱 AI 的 GLM-5 和 GLM-4.7 模型——在西方不太知名的中国实验室，但模型能力不弱。无需登录。当主流西方服务对你限流时，这是个值得了解的备选项。
 

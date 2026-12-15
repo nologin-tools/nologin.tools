@@ -52,7 +52,7 @@ Most AI chat tools have moved toward requiring accounts. OpenAI, Anthropic, Goog
 
 [DuckDuckGo AI Chat](/tool/duck-ai) routes queries through Claude, Llama, Mistral, and GPT-4o-mini with a privacy-first approach. The anonymization layer means DuckDuckGo can't tie your queries to a profile because there isn't one. It's genuinely no-login, not "no-login for your first three questions."
 
-[Perplexity](/tool/perplexity-ai) still allows anonymous searches with its AI-powered results, though it aggressively prompts for signup. The anonymous tier is meaningfully useful for research queries where you want sourced answers rather than chat-style responses.
+[Perplexity](https://perplexity.ai) still allows anonymous searches with its AI-powered results, though it aggressively prompts for signup. The anonymous tier is meaningfully useful for research queries where you want sourced answers rather than chat-style responses.
 
 > "The best privacy tool is the one you actually use." — a principle that applies as much to no-login tools as it does to VPNs.
 

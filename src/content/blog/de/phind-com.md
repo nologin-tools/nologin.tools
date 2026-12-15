@@ -70,7 +70,7 @@ Abfragen wie "Welche Library sollte ich 2026 für X verwenden" sind mit traditio
 
 Die Nische, die Phind füllt — KI-synthetisierte Antworten aus aktuellen Webquellen, Fokus auf technische Inhalte, ohne Konto zugänglich — ist genuinwirklich anders als das, was bereits existiert.
 
-[Perplexity](/tool/perplexity-ai) verfolgt einen ähnlichen "KI + Websuche"-Ansatz für allgemeine Anfragen. Phindss Differenzierung liegt in der bewussten Abstimmung auf Code und Entwicklerkontext: Es weiß, wann Code-Blöcke angezeigt werden sollten, wie Stack-Traces zu lesen sind und wo technische Diskussionen zu finden sind (GitHub, Stack Overflow, offizielle Changelogs) — statt News und Meinungen.
+[Perplexity](https://perplexity.ai) verfolgt einen ähnlichen "KI + Websuche"-Ansatz für allgemeine Anfragen. Phindss Differenzierung liegt in der bewussten Abstimmung auf Code und Entwicklerkontext: Es weiß, wann Code-Blöcke angezeigt werden sollten, wie Stack-Traces zu lesen sind und wo technische Diskussionen zu finden sind (GitHub, Stack Overflow, offizielle Changelogs) — statt News und Meinungen.
 
 ## Der Trend zur Spezialisierung bei KI-Tools
 

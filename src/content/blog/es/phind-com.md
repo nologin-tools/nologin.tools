@@ -70,7 +70,7 @@ Consultas como "¿qué librería debería usar para X en 2026?" son notoriamente
 
 El nicho que Phind llena — respuestas sintetizadas por IA de fuentes web actuales, enfocadas en contenido técnico, accesibles sin cuenta — es genuinamente diferente de lo que ya existe.
 
-[Perplexity](/tool/perplexity-ai) adopta un enfoque similar de "IA + búsqueda web" para consultas generales. La diferenciación de Phind es el ajuste deliberado para código y contexto de desarrollador: entiende cuándo mostrar bloques de código, cómo leer stack traces y dónde buscar discusiones técnicas (GitHub, Stack Overflow, changelogs oficiales) en lugar de noticias y opiniones.
+[Perplexity](https://perplexity.ai) adopta un enfoque similar de "IA + búsqueda web" para consultas generales. La diferenciación de Phind es el ajuste deliberado para código y contexto de desarrollador: entiende cuándo mostrar bloques de código, cómo leer stack traces y dónde buscar discusiones técnicas (GitHub, Stack Overflow, changelogs oficiales) en lugar de noticias y opiniones.
 
 ## El giro hacia herramientas de IA especializadas
 

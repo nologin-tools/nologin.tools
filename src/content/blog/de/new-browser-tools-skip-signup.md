@@ -55,7 +55,7 @@ Die meisten KI-Chat-Tools fordern inzwischen eine Anmeldung. OpenAI, Anthropic, 
 
 [DuckDuckGo AI Chat](/tool/duck-ai) leitet Anfragen über Claude, Llama, Mistral und GPT-4o-mini mit einem Privacy-First-Ansatz. Die Anonymisierungsschicht bedeutet, dass DuckDuckGo deine Anfragen keinem Profil zuordnen kann — weil es keines gibt. Das ist wirklich ohne Login, nicht „ohne Login für deine ersten drei Fragen".
 
-[Perplexity](/tool/perplexity-ai) erlaubt noch immer anonyme Suchen mit KI-gestützten Ergebnissen, drängt aber aggressiv zur Anmeldung. Das anonyme Tier ist für Recherche-Anfragen sinnvoll nutzbar, bei denen du quellengestützte Antworten statt Chat-Stil-Responses möchtest.
+[Perplexity](https://perplexity.ai) erlaubt noch immer anonyme Suchen mit KI-gestützten Ergebnissen, drängt aber aggressiv zur Anmeldung. Das anonyme Tier ist für Recherche-Anfragen sinnvoll nutzbar, bei denen du quellengestützte Antworten statt Chat-Stil-Responses möchtest.
 
 > „Das beste Datenschutz-Tool ist das, das du tatsächlich nutzt." — Ein Prinzip, das für No-Login-Tools genauso gilt wie für VPNs.
 

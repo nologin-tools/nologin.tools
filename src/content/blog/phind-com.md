@@ -67,7 +67,7 @@ Queries like "which library should I use for X in 2026" are notoriously poor fit
 
 The niche Phind fills — AI-synthesized answers from current web sources, focused on technical content, accessible without an account — is genuinely different from what's already available.
 
-[Perplexity](/tool/perplexity-ai) takes a similar "AI + web search" approach for general queries. Phind's differentiation is the deliberate tuning for code and developer context: it understands when to show code blocks, how to read stack traces, and where to look for technical discussion (GitHub, Stack Overflow, official changelogs) rather than news and opinion.
+[Perplexity](https://perplexity.ai) takes a similar "AI + web search" approach for general queries. Phind's differentiation is the deliberate tuning for code and developer context: it understands when to show code blocks, how to read stack traces, and where to look for technical discussion (GitHub, Stack Overflow, official changelogs) rather than news and opinion.
 
 ## The Broader Shift Toward Specialized AI Tools
 

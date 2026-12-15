@@ -55,7 +55,7 @@ A maioria das ferramentas de chat com IA migrou para exigir contas. OpenAI, Anth
 
 O [DuckDuckGo AI Chat](/tool/duck-ai) encaminha consultas pelo Claude, Llama, Mistral e GPT-4o-mini com uma abordagem focada em privacidade. A camada de anonimização significa que o DuckDuckGo não consegue vincular suas consultas a um perfil porque simplesmente não existe um. É genuinamente sem login, não "sem login nas primeiras três perguntas".
 
-O [Perplexity](/tool/perplexity-ai) ainda permite buscas anônimas com seus resultados baseados em IA, embora promova cadastro de forma insistente. O nível anônimo é genuinamente útil para consultas de pesquisa onde você quer respostas com fontes em vez de respostas no estilo chat.
+O [Perplexity](https://perplexity.ai) ainda permite buscas anônimas com seus resultados baseados em IA, embora promova cadastro de forma insistente. O nível anônimo é genuinamente útil para consultas de pesquisa onde você quer respostas com fontes em vez de respostas no estilo chat.
 
 > "A melhor ferramenta de privacidade é aquela que você realmente usa." — um princípio que se aplica tanto a ferramentas sem login quanto a VPNs.
 

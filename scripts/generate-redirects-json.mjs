@@ -29,6 +29,7 @@ export const EXTRA_TOOL_CATEGORY_REDIRECTS = {
   'kivtools-com': 'development',
   'printstencil-com-pumpkin-painting-stencils-name-stencil': 'design',
   'entityminder-smoke-web-app-em-lookup': 'productivity',
+  'perplexity-ai': 'ai',
 };
 
 /**

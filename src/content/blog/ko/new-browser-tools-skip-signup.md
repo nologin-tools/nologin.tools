@@ -55,7 +55,7 @@ Photoshop 없이 PSD 파일을 편집해야 한다면 [Photopea](/tool/photopea-
 
 [DuckDuckGo AI Chat](/tool/duck-ai)은 Claude, Llama, Mistral, GPT-4o-mini를 통해 쿼리를 처리하면서 프라이버시 우선 접근 방식을 취해요. 익명화 레이어 덕분에 DuckDuckGo는 쿼리를 프로필에 연결할 수 없어요. 프로필 자체가 없으니까요. 진짜 로그인 불필요예요. "처음 세 번은 로그인 없이"가 아니에요.
 
-[Perplexity](/tool/perplexity-ai)도 여전히 익명 검색을 허용해요. 가입을 계속 권유하긴 하지만, 익명 단계도 출처 기반 답변이 필요한 조사 쿼리에는 충분히 유용해요.
+[Perplexity](https://perplexity.ai)도 여전히 익명 검색을 허용해요. 가입을 계속 권유하긴 하지만, 익명 단계도 출처 기반 답변이 필요한 조사 쿼리에는 충분히 유용해요.
 
 > "가장 좋은 프라이버시 도구는 실제로 쓰는 것이에요." — VPN에만큼 로그인 불필요 도구에도 적용되는 원칙이에요.
 

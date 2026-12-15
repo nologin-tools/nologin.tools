@@ -34,7 +34,7 @@ Vale a pena ter isso em mente quando um chatbot pede seu e-mail "só para salvar
 
 [DuckDuckGo AI Chat](/tool/duck-ai) adota uma posição ainda mais firme. Ele oferece ChatGPT (GPT-4o mini), Claude, Llama e Mistral — sem conta, sem rastreamento, e o DuckDuckGo declara explicitamente que não salva conversas nem as compartilha com provedores de IA para treinamento. Eles agem como um proxy anonimizador entre você e os modelos subjacentes. Essa é uma postura de privacidade fundamentalmente diferente de acessar diretamente a OpenAI ou a Anthropic.
 
-[Perplexity](/tool/perplexity-ai) pertence a uma categoria diferente: busca potencializada por IA em vez de assistente conversacional. Você pode fazer perguntas e obter respostas com fontes citadas sem criar uma conta. A versão sem conta tem limites diários nas buscas "Pro", mas consultas padrão são ilimitadas. Ideal para tarefas de pesquisa onde você quer respostas com fontes.
+[Perplexity](https://perplexity.ai) pertence a uma categoria diferente: busca potencializada por IA em vez de assistente conversacional. Você pode fazer perguntas e obter respostas com fontes citadas sem criar uma conta. A versão sem conta tem limites diários nas buscas "Pro", mas consultas padrão são ilimitadas. Ideal para tarefas de pesquisa onde você quer respostas com fontes.
 
 [Z.ai Chat](/tool/z-ai) oferece acesso aos modelos GLM-5 e GLM-4.7 da Zhipu AI — um laboratório chinês menos conhecido no Ocidente, mas com modelos capazes. Sem login. Vale conhecer como alternativa quando os principais serviços ocidentais limitam sua velocidade.
 

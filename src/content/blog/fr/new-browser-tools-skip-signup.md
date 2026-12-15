@@ -55,7 +55,7 @@ La plupart des outils d'IA conversationnels ont évolué vers des comptes obliga
 
 [DuckDuckGo AI Chat](/tool/duck-ai) route les requêtes via Claude, Llama, Mistral et GPT-4o-mini avec une approche privacy-first. La couche d'anonymisation signifie que DuckDuckGo ne peut pas relier tes requêtes à un profil parce qu'il n'y en a pas. C'est vraiment sans compte, pas « sans compte pour tes trois premières questions ».
 
-[Perplexity](/tool/perplexity-ai) permet toujours des recherches anonymes avec ses résultats alimentés par l'IA, même s'il sollicite agressivement l'inscription. Le niveau anonyme est vraiment utile pour les requêtes de recherche où tu veux des réponses sourcées plutôt que des réponses de type chat.
+[Perplexity](https://perplexity.ai) permet toujours des recherches anonymes avec ses résultats alimentés par l'IA, même s'il sollicite agressivement l'inscription. Le niveau anonyme est vraiment utile pour les requêtes de recherche où tu veux des réponses sourcées plutôt que des réponses de type chat.
 
 > « Le meilleur outil de confidentialité, c'est celui que tu utilises vraiment. » — un principe qui s'applique autant aux outils sans compte qu'aux VPN.
 

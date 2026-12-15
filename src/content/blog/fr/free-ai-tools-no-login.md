@@ -34,7 +34,7 @@ La plupart des services d'IA « gratuits » le sont dans le sens où tu ne paies
 
 [DuckDuckGo AI Chat](/tool/duck-ai) adopte une position encore plus claire. Il propose ChatGPT (GPT-4o mini), Claude, Llama et Mistral — sans compte, sans traçage, et DuckDuckGo précise explicitement qu'il ne sauvegarde pas les conversations ni ne les partage avec les fournisseurs d'IA à des fins d'entraînement. Ils agissent comme un proxy anonymisant entre toi et les modèles sous-jacents. C'est une posture de confidentialité fondamentalement différente de celle d'OpenAI ou Anthropic en direct.
 
-[Perplexity](/tool/perplexity-ai) appartient à une autre catégorie : la recherche augmentée par l'IA plutôt qu'un assistant conversationnel. Tu peux poser des questions et obtenir des réponses avec sources sans créer de compte. La version sans compte a des limites quotidiennes sur les recherches « Pro », mais les requêtes standards sont illimitées. Idéal pour les tâches de recherche où tu veux des sources avec les réponses.
+[Perplexity](https://perplexity.ai) appartient à une autre catégorie : la recherche augmentée par l'IA plutôt qu'un assistant conversationnel. Tu peux poser des questions et obtenir des réponses avec sources sans créer de compte. La version sans compte a des limites quotidiennes sur les recherches « Pro », mais les requêtes standards sont illimitées. Idéal pour les tâches de recherche où tu veux des sources avec les réponses.
 
 [Z.ai Chat](/tool/z-ai) donne accès aux modèles GLM-5 et GLM-4.7 de Zhipu AI — un labo chinois moins connu en Occident, mais avec des modèles compétents. Sans login. Utile à connaître comme alternative quand les grands services occidentaux te limitent en débit.
 

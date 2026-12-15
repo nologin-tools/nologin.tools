@@ -34,7 +34,7 @@ Das lohnt es sich zu bedenken, wenn ein Chatbot nach deiner E-Mail fragt, „nur
 
 [DuckDuckGo AI Chat](/tool/duck-ai) geht noch weiter. Es bietet ChatGPT (GPT-4o mini), Claude, Llama und Mistral — ohne Konto, ohne Tracking, und DuckDuckGo erklärt ausdrücklich, dass Chats weder gespeichert noch zu Trainingszwecken an KI-Anbieter weitergegeben werden. Sie fungieren als anonymisierender Proxy zwischen dir und den zugrundeliegenden Modellen. Das ist eine grundlegend andere Datenschutzhaltung als der direkte Zugang über OpenAI oder Anthropic.
 
-[Perplexity](/tool/perplexity-ai) gehört in eine andere Kategorie: KI-gestützte Suche statt Konversationsassistent. Du kannst Fragen stellen und Antworten mit zitierten Quellen erhalten, ohne ein Konto anzulegen. Die Version ohne Konto hat tägliche Limits bei „Pro"-Suchen, aber Standardanfragen sind unbegrenzt. Ideal für Rechercheaufgaben, bei denen du Antworten mit Quellen haben möchtest.
+[Perplexity](https://perplexity.ai) gehört in eine andere Kategorie: KI-gestützte Suche statt Konversationsassistent. Du kannst Fragen stellen und Antworten mit zitierten Quellen erhalten, ohne ein Konto anzulegen. Die Version ohne Konto hat tägliche Limits bei „Pro"-Suchen, aber Standardanfragen sind unbegrenzt. Ideal für Rechercheaufgaben, bei denen du Antworten mit Quellen haben möchtest.
 
 [Z.ai Chat](/tool/z-ai) bietet Zugang zu den GLM-5- und GLM-4.7-Modellen von Zhipu AI — ein chinesisches Labor, das im Westen weniger bekannt ist, aber leistungsfähige Modelle hat. Ohne Login. Gut zu kennen als Alternative, wenn westliche Hauptdienste dich ausbremsen.
 
