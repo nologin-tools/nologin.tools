@@ -43135,64 +43135,64 @@
   },
   "countlink-app": {
     "en": {
-      "bestFor": "Teachers, presenters, scrum masters, and live streamers who need a synchronized countdown timer that can be shared instantly across unlimited screens via a URL hash without a backend database or user account.",
+      "bestFor": "Teachers, workshop hosts, and streamers sharing a synchronized countdown or stopwatch across unlimited screens using a single URL hash or 5-character join code without accounts.",
       "pros": [
-        "State serialization in the URL hash fragment enables infinite viewers to synchronize deadlines using local clock math without server overhead",
-        "Dual export channels providing 1-click clipboard sync link generation and a 1,476-byte standalone offline HTML timer file download",
-        "Three display themes (Board, Minimal, Light) with realistic mechanical flip-clock animation, fullscreen mode, and audio alerts",
-        "Extensive catalog of 19 preset modes covering Pomodoro, classroom exams, standup meetings, and OBS streaming overlays"
+        "Encodes countdown targets and labels directly in the URL hash so unlimited viewers stay synchronized without registration",
+        "Includes 21 specialized timer modes (exam, OBS stream, Pomodoro, agenda, interval) plus Board, Minimal, and Light display styles",
+        "Exports clean sync links, 5-character join codes, 334-byte .ics calendar files, printable posters, and standalone offline copies without paywalls"
       ],
       "cons": [
-        "Fires 9 third-party telemetry requests across Google Analytics 4, Snowplow events, Cloudflare RUM, and Mediavine ad networks",
-        "Relies on client device clock synchronization; devices with heavily desynchronized system clocks will display offset deadlines"
+        "Loads third-party analytics and publisher widgets (Google Analytics, Cloudflare RUM, Grow/Snowplow, and Mediavine Recombee)",
+        "Floating Grow widget sits in the bottom-right corner over the timer setup area"
       ],
-      "privacyVerdict": "Timer deadlines, durations, and display preferences are encoded directly into the URL hash fragment with no timer state stored on remote servers; observed 9 third-party telemetry payloads across GA4, Snowplow, Cloudflare RUM, and Mediavine.",
+      "privacyVerdict": "Timer state is encoded client-side in the URL fragment without requiring an account, but 9 outgoing third-party telemetry and publisher tracking payloads were observed during testing (www.google-analytics.com/g/collect, /cdn-cgi/rum, some.growplow.events, and client-rapi-mediavine.recombee.com).",
       "alternativeTo": [
         "Timer.net",
         "Toggl Track",
         "Online-Stopwatch"
       ],
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Initiated a 10-minute countdown with 0ms freeze latency. Verified mechanical flip animation, copied sync link to clipboard, and downloaded a 1,476-byte standalone offline HTML timer file with 9 third-party analytics payloads recorded.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Filled event label Sprint Demo QA, started countdown (0ms max freeze, 0.06 CLS) producing hash URL #t=...&l=Sprint%20Demo%20QA and join code WRGGK, switched to Minimal view, copied 67-char sync URL to clipboard, and downloaded a clean 334-byte .ics calendar file.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:35:23.845Z"
     },
     "zh": {
-      "bestFor": "需要在无后台数据库、免登录且不限观看人数的前提下，通过网址哈希即时同步会议、课堂考试、敏捷站会或直播倒计时的教师、讲师与主播。",
+      "bestFor": "适合教师、工作坊主持人及主播，无需注册即可通过单个 URL 锚点链接或 5 位加入码在无限多屏幕上同步倒计时与秒表。",
       "pros": [
-        "将倒计时截止时间完全编码于 URL 哈希参数中，各端基于本机时钟独立推算，无需任何服务器中继",
-        "提供双重导出机制：一键复制同步链接至剪贴板，以及直接下载 1,476 字节的独立离线 HTML 计时器文件",
-        "内置翻页拟物白板（Board）、极简（Minimal）与明亮（Light）三种视觉主题，支持全屏展示与蜂鸣提示音",
-        "预置 19 种高频场景预设，覆盖番茄钟、课堂考试、站会沟通及 OBS 导播悬浮窗推流"
+        "将倒计时目标时间与标题直接编码至 URL 哈希中，无需账号即可让无限数量观众同步读秒",
+        "内置 21 种场景计时模板（考试、OBS 直播、番茄钟、多段议程等），并支持翻页板、极简和浅色三种视觉主题",
+        "免费无水印支持同步链接复制、5 位加入码、334 字节 .ics 日历文件导出、海报打印及离线单页副本下载"
       ],
       "cons": [
-        "页面加载与交互时向 Google Analytics 4、Snowplow、Cloudflare RUM 及 Mediavine 广告网络发送了 9 次统计请求",
-        "强依赖设备本地系统时钟，若接收端设备系统时间存在严重偏差可能导致显示秒数不同步"
+        "页面接入了第三方统计与内容变现追踪脚本（Google Analytics、Cloudflare RUM、Grow/Snowplow 及 Mediavine Recombee）",
+        "右下角存在 Grow 悬浮小组件，略微遮挡底部配置区"
       ],
-      "privacyVerdict": "倒计时截止时间与显示参数均序列化在 URL 哈希片段中，服务器不保留任何计时数据；实测记录到 9 次来自 GA4、Snowplow、Cloudflare RUM 与 Mediavine 的统计信标。",
+      "privacyVerdict": "计时器状态通过 URL 哈希在本地同步且无需注册，但本次实测捕获到 9 条第三方统计与广告追踪请求（含 www.google-analytics.com/g/collect、/cdn-cgi/rum、some.growplow.events 及 client-rapi-mediavine.recombee.com）。",
       "alternativeTo": [
         "Timer.net",
         "Toggl Track",
         "Online-Stopwatch"
       ],
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "启动 10 分钟倒计时，界面保持 0ms 卡顿。成功观测到机械翻页数字动画，一键复制同步链接至剪贴板，并下载了 1,476 字节的纯本地离线 HTML 计时器成品，记录到 9 次第三方分析请求。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "输入事件标题 Sprint Demo QA 并启动倒计时（主线程峰值 0ms，CLS 0.06），生成带哈希参数的同步链接与加入码 WRGGK；切换 Minimal 主题，复制 67 字符纯净同步链接，并无障碍下载 334 字节 .ics 日历文件。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:35:23.845Z"
     },
     "ja": {
       "bestFor": "バックエンド データベースやユーザー アカウントを必要とせず、URL ハッシュ経由で無制限の画面間で即座に共有できる同期カウントダウン タイマーを必要とする教師、プレゼンター、スクラム マスター、ライブ ストリーマー。",
@@ -43209,12 +43209,12 @@
       "privacyVerdict": "タイマーの期限、期間、表示設定は URL ハッシュ フラグメントに直接エンコードされ、タイマーの状態はリモート サーバーに保存されません。 GA4、Snowplow、Cloudflare RUM、Mediavine にわたる 9 つのサードパーティ製テレメトリ ペイロードを観察しました。",
       "benchmarkNotes": "0msのフリーズ待ち時間で10分間のカウントダウンを開始しました。機械的なフリップ アニメーションを確認し、同期リンクをクリップボードにコピーし、9 つのサードパーティ分析ペイロードが記録された 1,476 バイトのスタンドアロン オフライン HTML タイマー ファイルをダウンロードしました。",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43222,7 +43222,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "백엔드 데이터베이스나 사용자 계정 없이 URL 해시를 통해 무제한 화면에서 즉시 공유할 수 있는 동기화된 카운트다운 타이머가 필요한 교사, 발표자, 스크럼 마스터 및 라이브 스트리머.",
@@ -43239,12 +43239,12 @@
       "privacyVerdict": "타이머 기한, 기간 및 표시 기본 설정은 원격 서버에 타이머 상태가 저장되지 않은 채 URL 해시 조각으로 직접 인코딩됩니다. GA4, Snowplow, Cloudflare RUM 및 Mediavine에서 9개의 타사 원격 측정 페이로드를 관찰했습니다.",
       "benchmarkNotes": "0ms의 정지 대기 시간으로 10분 카운트다운을 시작했습니다. 기계적 뒤집기 애니메이션을 확인하고, 동기화 링크를 클립보드에 복사하고, 9개의 타사 분석 페이로드가 기록된 1,476바이트 독립형 오프라인 HTML 타이머 파일을 다운로드했습니다.",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43252,7 +43252,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Profesores, presentadores, scrum masters y transmisores en vivo que necesitan un temporizador de cuenta regresiva sincronizado que se pueda compartir instantáneamente en pantallas ilimitadas a través de un hash de URL sin una base de datos de backend ni una cuenta de usuario.",
@@ -43269,12 +43269,12 @@
       "privacyVerdict": "Los plazos, duraciones y preferencias de visualización del temporizador se codifican directamente en el fragmento hash de URL sin que se almacene ningún estado del temporizador en servidores remotos; observó 9 cargas útiles de telemetría de terceros en GA4, Snowplow, Cloudflare RUM y Mediavine.",
       "benchmarkNotes": "Se inició una cuenta regresiva de 10 minutos con una latencia de congelación de 0 ms. Animación de giro mecánico verificada, enlace de sincronización copiado al portapapeles y descargado de un archivo de temporizador HTML fuera de línea independiente de 1476 bytes con 9 cargas útiles de análisis de terceros registradas.",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43282,7 +43282,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Enseignants, présentateurs, scrum masters et streamers en direct qui ont besoin d'un compte à rebours synchronisé qui peut être partagé instantanément sur un nombre illimité d'écrans via un hachage d'URL sans base de données principale ni compte utilisateur.",
@@ -43299,12 +43299,12 @@
       "privacyVerdict": "Les délais, les durées et les préférences d'affichage des minuteries sont codés directement dans le fragment de hachage d'URL, sans qu'aucun état de minuterie ne soit stocké sur les serveurs distants ; observé 9 charges utiles de télémétrie tierces sur GA4, Snowplow, Cloudflare RUM et Mediavine.",
       "benchmarkNotes": "Lancement d'un compte à rebours de 10 minutes avec une latence de gel de 0 ms. Animation de retournement mécanique vérifiée, lien de synchronisation copié dans le presse-papiers et téléchargement d'un fichier de minuterie HTML hors ligne autonome de 1 476 octets avec 9 charges utiles d'analyse tierce enregistrées.",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43312,7 +43312,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Lehrer, Moderatoren, Scrum Master und Live-Streamer, die einen synchronisierten Countdown-Timer benötigen, der über einen URL-Hash ohne Backend-Datenbank oder Benutzerkonto sofort auf unbegrenzten Bildschirmen geteilt werden kann.",
@@ -43329,12 +43329,12 @@
       "privacyVerdict": "Timer-Fristen, -Dauer und Anzeigeeinstellungen werden direkt im URL-Hash-Fragment codiert, ohne dass der Timer-Status auf Remote-Servern gespeichert wird. beobachtete 9 Telemetrienutzlasten von Drittanbietern über GA4, Snowplow, Cloudflare RUM und Mediavine.",
       "benchmarkNotes": "Ein 10-minütiger Countdown mit einer Einfrierlatenz von 0 ms wurde gestartet. Verifizierte mechanische Flip-Animation, kopierte den Synchronisierungslink in die Zwischenablage und lud eine 1.476 Byte große eigenständige Offline-HTML-Timerdatei mit 9 aufgezeichneten Analysenutzlasten von Drittanbietern herunter.",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43342,7 +43342,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Professores, apresentadores, scrum masters e streamers ao vivo que precisam de um cronômetro de contagem regressiva sincronizado que possa ser compartilhado instantaneamente em telas ilimitadas por meio de um hash de URL, sem um banco de dados de back-end ou conta de usuário.",
@@ -43359,12 +43359,12 @@
       "privacyVerdict": "Os prazos, durações e preferências de exibição do cronômetro são codificados diretamente no fragmento de hash da URL, sem nenhum estado do cronômetro armazenado em servidores remotos; observou 9 cargas úteis de telemetria de terceiros em GA4, Snowplow, Cloudflare RUM e Mediavine.",
       "benchmarkNotes": "Iniciou uma contagem regressiva de 10 minutos com latência de congelamento de 0 ms. Verificou a animação de inversão mecânica, copiou o link de sincronização para a área de transferência e baixou um arquivo de timer HTML off-line autônomo de 1.476 bytes com 9 cargas úteis de análise de terceiros registradas.",
       "productScore": {
-        "overall": 83,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
-        "polish": 13
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -43372,7 +43372,7 @@
         "Toggl Track",
         "Online-Stopwatch"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "diffhero-app": {
@@ -43861,64 +43861,64 @@
   },
   "t-8ma-co": {
     "en": {
-      "bestFor": "Users and teams transferring massive files (up to 200 GB) or entire directory structures directly between desktop and mobile browsers using WebRTC peer-to-peer connections without cloud file storage or registration.",
+      "bestFor": "Desktop and mobile users transferring large files up to 200 GB, full folders up to 20,000 items, or live 64 KiB text snippets across devices via 8-character pickup codes without registration.",
       "pros": [
-        "High-capacity WebRTC peer-to-peer data streaming supporting single files up to 200 GB and folders up to 20,000 items",
-        "Triple access pathways generating an instant 8-character pickup code, a direct web link, and a mobile-scannable QR code",
-        "Zero server-side file storage; file payloads stream straight between endpoints while keeping memory on the host device",
-        "Local network autodetection allowing devices sharing the same Wi-Fi egress to discover active transfers"
+        "Supports single-file P2P transfers up to 200 GB, folder sharing up to 20,000 files, and live 64 KiB text note sharing with read-only or editable receiver permissions",
+        "Generates an 8-character code, direct URL, and downloadable 640x640 PNG QR code immediately after file selection without signup",
+        "Includes same-Wi-Fi nearby share discovery and tracks up to 3 concurrent receivers from a clean bilingual interface"
       ],
       "cons": [
-        "Requires the sender browser tab to remain open during transmission because data is streamed directly from host memory",
-        "Emits 1 HTTP event telemetry payload and WebSocket signaling packets to coordinate WebRTC peer handshakes"
+        "Sender browser tab must remain open during active file or text sharing sessions",
+        "Emits /api/events telemetry POSTs and relies on t.8ma.co/ws WebSocket signaling (plus in-memory server relay for text sharing)"
       ],
-      "privacyVerdict": "Files stream directly between devices via encrypted WebRTC peer-to-peer data channels without staging on remote servers; observed 1 /api/events telemetry POST and 5 WebSocket signaling messages with zero file contents stored upstream.",
+      "privacyVerdict": "Observed 8 outgoing payloads during file and text sharing tests (POST /api/events telemetry and SEND t.8ma.co/ws WebSocket signaling); file transfers use P2P connections without cloud staging, while text-sharing content is relayed in memory via server without persistent logging.",
       "alternativeTo": [
         "Snapdrop",
         "Sharedrop",
         "Wormhole"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Uploaded 75.5 KB fixture into input[type=file] with 89ms freeze latency and 0.00 CLS. System instantly generated pickup code TfvirAmq, rendered a scannable QR code, and copied the 25-character transfer link with 6 signaling payloads recorded.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Uploaded 325 KB sample.png into input[type=file] with 68ms max main-thread task and 0.00-0.04 CLS; immediately generated code gQz1um5q and exported a clean 14,597-byte 640x640 PNG QR code via 保存二维码 with no watermark or auth wall, then tested live text sharing (code cGiLAcc8).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:33:59.539Z"
     },
     "zh": {
-      "bestFor": "需要在电脑与手机、或多台设备之间免注册、免装客户端点对点直传超大文件（最高 200 GB）或完整文件夹的用户与协作团队。",
+      "bestFor": "需要在电脑与手机之间免注册直传最高 200 GB 大文件、最多 20,000 个文件的文件夹，或实时共享 64 KiB 文本便签的跨设备用户。",
       "pros": [
-        "基于 WebRTC 点对点直连传输架构，单文件最大支持 200 GB，文件夹支持最多 20,000 个文件批量传输",
-        "提供三种便捷接收方式：8 位提取码、直接分享链接以及手机扫码即传的二维码",
-        "文件不经过任何云端服务器中转存储，点对点加密传输，关闭发送端网页即刻中断，杜绝云端泄露隐患",
-        "支持局域网同 Wi-Fi 发现功能，处于同一网段下的多台设备可一键发现并接收附近文件"
+        "同时支持最高 200 GB 单文件、20,000 文件目录的点对点直传，以及最高 64 KiB 实时文本共享（支持只读/可编辑权限）",
+        "选定文件后无需登录即刻生成 8 位提取码、直达链接，并可导出 640×640 无水印 PNG 二维码",
+        "内置同 Wi-Fi 附近发现与最多 3 人同时接收状态监控，界面清晰且支持语言切换"
       ],
       "cons": [
-        "传输过程中发送方必须保持浏览器标签页开启，否则数据流通断开",
-        "握手阶段会向 /api/events 发送 1 次事件统计并借助 WebSocket 信令服务器完成 WebRTC 打洞协商"
+        "传输与实时文本同步期间发送端浏览器标签页需保持开启状态",
+        "实测会向 /api/events 发送事件上报，并依赖 t.8ma.co/ws WebSocket 信令（文本共享正文经服务器内存转发）"
       ],
-      "privacyVerdict": "文件数据完全通过端到端加密的 WebRTC P2P 数据通道直传，平台不存储任何文件内容；实测记录到 1 次 /api/events 事件上报与 5 次用于网络协商的 WebSocket 信令消息。",
+      "privacyVerdict": "文件与文本共享实测期间共捕获 8 条出站请求（含 POST /api/events 事件上报及 t.8ma.co/ws WebSocket 信令）；文件主体走浏览器点对点直连且不入云盘，文本共享模式说明正文经服务器转发但不写入存储或日志。",
       "alternativeTo": [
         "Snapdrop",
         "Sharedrop",
         "Wormhole"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "通过 input[type=file] 载入 75.5 KB 测试图片，界面卡顿 89ms 且 CLS 为 0.00。系统瞬时生成 8 位提取码 TfvirAmq 与二维码，并成功一键复制 25 字符的直传链接，记录到 6 次信令与事件数据包。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "向 input[type=file] 载入 325 KB sample.png（主线程峰值 68ms，CLS 0.00-0.04），即刻生成提取码 gQz1um5q 并通过“保存二维码”无障碍导出 14,597 字节 640×640 无水印 PNG 二维码；随后实测“分享文本”功能并生成实时共享码 cGiLAcc8。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:33:59.540Z"
     },
     "ja": {
       "bestFor": "ユーザーとチームは、クラウド ファイル ストレージや登録を行わずに、WebRTC ピアツーピア接続を使用してデスクトップとモバイル ブラウザ間で大量のファイル (最大 200 GB) またはディレクトリ構造全体を直接転送します。",
@@ -43935,12 +43935,12 @@
       "privacyVerdict": "ファイルは、リモート サーバーにステージングすることなく、暗号化された WebRTC ピアツーピア データ チャネルを介してデバイス間で直接ストリーミングされます。アップストリームに保存されたファイル内容がゼロの、1 つの /api/events テレメトリ POST と 5 つの WebSocket シグナリング メッセージが観察されました。",
       "benchmarkNotes": "75.5 KB フィクスチャを、89 ミリ秒のフリーズ レイテンシと 0.00 CLS で input[type=file] にアップロードしました。システムは即座にピックアップ コード TfvirAmq を生成し、スキャン可能な QR コードをレンダリングし、6 つのシグナリング ペイロードが記録された 25 文字の転送リンクをコピーしました。",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -43948,7 +43948,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "사용자와 팀은 클라우드 파일 저장이나 등록 없이 WebRTC P2P 연결을 사용하여 데스크톱과 모바일 브라우저 간에 직접 대용량 파일(최대 200GB) 또는 전체 디렉터리 구조를 전송합니다.",
@@ -43965,12 +43965,12 @@
       "privacyVerdict": "원격 서버에 스테이징하지 않고 암호화된 WebRTC P2P 데이터 채널을 통해 장치 간에 파일이 직접 스트리밍됩니다. 업스트림에 저장된 파일 내용이 없는 1개의 /api/events 원격 측정 POST 및 5개의 WebSocket 신호 메시지가 관찰되었습니다.",
       "benchmarkNotes": "89ms 고정 대기 시간 및 0.00 CLS로 75.5KB 픽스처를 입력[유형=파일]에 업로드했습니다. 시스템은 즉시 픽업 코드 TfvirAmq를 생성하고, 스캔 가능한 QR 코드를 렌더링하고, 6개의 신호 페이로드가 기록된 25자 전송 링크를 복사했습니다.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -43978,7 +43978,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Usuarios y equipos que transfieren archivos masivos (hasta 200 GB) o estructuras de directorios completas directamente entre navegadores de escritorio y móviles mediante conexiones de igual a igual WebRTC sin almacenamiento ni registro de archivos en la nube.",
@@ -43995,12 +43995,12 @@
       "privacyVerdict": "Los archivos se transmiten directamente entre dispositivos a través de canales de datos de igual a igual WebRTC cifrados sin necesidad de almacenamiento en servidores remotos; Se observó 1 POST de telemetría /api/events y 5 mensajes de señalización WebSocket sin contenido de archivo almacenado en sentido ascendente.",
       "benchmarkNotes": "Se cargó un dispositivo de 75,5 KB en la entrada [tipo = archivo] con una latencia de congelación de 89 ms y 0,00 CLS. El sistema generó instantáneamente el código de recogida TfvirAmq, generó un código QR escaneable y copió el enlace de transferencia de 25 caracteres con 6 cargas útiles de señalización registradas.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44008,7 +44008,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Utilisateurs et équipes transférant des fichiers volumineux (jusqu'à 200 Go) ou des structures de répertoires entières directement entre les navigateurs de bureau et mobiles à l'aide de connexions peer-to-peer WebRTC sans stockage ni enregistrement de fichiers dans le cloud.",
@@ -44025,12 +44025,12 @@
       "privacyVerdict": "Les fichiers sont diffusés directement entre les appareils via des canaux de données peer-to-peer WebRTC cryptés sans transfert sur des serveurs distants ; observé 1 /api/events télémétrie POST et 5 messages de signalisation WebSocket avec aucun contenu de fichier stocké en amont.",
       "benchmarkNotes": "Appareil de 75,5 Ko téléchargé dans input[type=file] avec une latence de gel de 89 ms et 0,00 CLS. Le système a généré instantanément le code de collecte TfvirAmq, a rendu un code QR scannable et a copié le lien de transfert de 25 caractères avec 6 charges utiles de signalisation enregistrées.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44038,7 +44038,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Benutzer und Teams übertragen riesige Dateien (bis zu 200 GB) oder ganze Verzeichnisstrukturen direkt zwischen Desktop- und mobilen Browsern über WebRTC-Peer-to-Peer-Verbindungen ohne Cloud-Dateispeicherung oder Registrierung.",
@@ -44055,12 +44055,12 @@
       "privacyVerdict": "Dateien werden über verschlüsselte WebRTC-Peer-to-Peer-Datenkanäle direkt zwischen Geräten gestreamt, ohne sie auf Remote-Servern bereitzustellen. beobachtete 1 /api/events-Telemetrie-POST und 5 WebSocket-Signalisierungsnachrichten mit null im Upstream gespeicherten Dateiinhalten.",
       "benchmarkNotes": "75,5-KB-Fixture in input[type=file] mit 89 ms Freeze-Latenz und 0,00 CLS hochgeladen. Das System generierte sofort den Abholcode TfvirAmq, erstellte einen scannbaren QR-Code und kopierte den 25-stelligen Übertragungslink mit 6 aufgezeichneten Signalnutzlasten.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44068,7 +44068,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Usuários e equipes transferem arquivos enormes (até 200 GB) ou estruturas de diretórios inteiras diretamente entre navegadores de desktop e móveis usando conexões ponto a ponto WebRTC sem armazenamento ou registro de arquivos na nuvem.",
@@ -44085,12 +44085,12 @@
       "privacyVerdict": "Os arquivos são transmitidos diretamente entre dispositivos por meio de canais de dados ponto a ponto WebRTC criptografados, sem preparação em servidores remotos; observou 1 /api/events telemetria POST e 5 mensagens de sinalização WebSocket com zero conteúdo de arquivo armazenado upstream.",
       "benchmarkNotes": "Carregado o fixture de 75,5 KB em input[type=file] com latência de congelamento de 89ms e 0,00 CLS. O sistema gerou instantaneamente o código de coleta TfvirAmq, renderizou um código QR escaneável e copiou o link de transferência de 25 caracteres com 6 cargas de sinalização registradas.",
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
+        "overall": 79,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44098,7 +44098,7 @@
         "Sharedrop",
         "Wormhole"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "sirenmix-com-tools": {
@@ -55149,64 +55149,64 @@
   },
   "nutilz-com-caa-record-generator": {
     "en": {
-      "bestFor": "DevOps engineers, sysadmins, and site owners needing to generate, configure, and validate RFC 8659 CAA DNS records to lock down SSL certificate issuance without an account.",
+      "bestFor": "DevOps engineers and domain administrators generating RFC 8659 DNS CAA records and validating existing CAA lines without accounts.",
       "pros": [
-        "Comprehensive Certificate Authority catalog covering Let's Encrypt, Google Trust Services, DigiCert, and custom CAs",
-        "Dual-mode architecture featuring an interactive builder and a bidirectional raw CAA record validator",
-        "Granular policy configuration for wildcard restrictions (issuewild) and incident violation reporting (iodef)",
-        "Instant single-click clipboard export formatted for BIND, Route 53, and Cloudflare DNS zone management"
+        "Covers 12 major certificate authorities plus custom CA domains, wildcard issuewild policies, and iodef reporting options with real-time configuration warnings",
+        "Includes a dedicated client-side CAA record validator tab that flags malformed flag, tag, or value syntax immediately",
+        "One-click Copy All and per-record clipboard copy produce clean DNS record syntax with zero auth prompts"
       ],
       "cons": [
-        "Lacks direct zone file (.zone) download alongside clipboard export",
-        "Contains passive Cloudflare RUM performance telemetry beacon on page load"
+        "No direct BIND zone file download button alongside clipboard copy",
+        "Emits third-party analytics and ad-measurement beacons (analytics.google.com, stats.g.doubleclick.net, and /cdn-cgi/rum)"
       ],
-      "privacyVerdict": "Observed 1 telemetry egress to Cloudflare RUM (/cdn-cgi/rum?). All CAA record generation, wildcard policy customization, and RFC 8659 syntax parsing execute locally in the browser engine without transmitting domain names or security rules to external servers.",
+      "privacyVerdict": "CAA record generation and syntax validation executed locally without uploading domain rules to an application API, while 3 third-party analytics/telemetry payloads were observed (POST /cdn-cgi/rum, POST analytics.google.com/g/collect, and POST stats.g.doubleclick.net/g/collect).",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Engineered with sub-60ms interaction latency and zero layout shift. Toggled Google Trust Services CA and executed clipboard export capturing 44 chars across 2 clean DNS record lines in 0ms with zero main thread freeze.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Added GoDaddy alongside Let's Encrypt, toggled Email (mailto:) triggering live iodef validation warning, copied 47-char 2-line CAA output via Copy All (0ms max freeze, 0.00-0.04 CLS), and verified syntax error detection on malformed lines in the Inspect Existing CAA Records tab.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:37:07.857Z"
     },
     "zh": {
-      "bestFor": "需要生成、配置并校验 RFC 8659 CAA DNS 记录以锁定 SSL/TLS 证书签发权限的 DevOps 工程师、系统管理员与网站所有者。",
+      "bestFor": "适合运维工程师与域名管理员免注册快速生成符合 RFC 8659 标准的 DNS CAA 记录并在线校验现有 CAA 语法。",
       "pros": [
-        "全面的证书颁发机构预设目录，涵盖 Let's Encrypt、Google Trust Services、DigiCert 等并支持自定义 CA 域名",
-        "双模式架构，集成交互式生成器与双向原始 CAA 记录离线语法校验器",
-        "细粒度安全策略控制，支持独立通配符限制（issuewild）与安全违规告警端点（iodef）",
-        "一键剪贴板导出，适配标准 BIND、Route 53 及 Cloudflare DNS 记录格式"
+        "内置 12 家主流 CA 勾选与自定义 CA 域名输入，支持泛域名 issuewild 策略及 iodef 违规上报配置，并实时提示配置风险",
+        "提供独立的现有 CAA 记录校验标签页，可即时识别错误的 flag、tag 或语法格式",
+        "支持一键复制全部或单条记录，实测输出纯净 47 字符 DNS 文本，无登录拦截"
       ],
       "cons": [
-        "暂未提供直接下载 .zone 格式文件的按钮，仅支持剪贴板复制",
-        "页面初次加载时包含 Cloudflare RUM 性能遥测信标"
+        "仅提供剪贴板复制，缺少直接导出 BIND 区域文件下载选项",
+        "加载了第三方分析与广告统计信标（analytics.google.com、stats.g.doubleclick.net 与 /cdn-cgi/rum）"
       ],
-      "privacyVerdict": "网络监控记录到 1 次 Cloudflare RUM 遥测请求（/cdn-cgi/rum?）。所有 CAA 记录生成、通配符策略定制与 RFC 8659 语法解析均在浏览器本地引擎执行，未向外部服务器传输域名或安全配置信息。",
+      "privacyVerdict": "CAA 规则生成与语法校验均在浏览器本地完成、未见业务接口上传域名规则，但实测捕获到 3 条第三方统计请求（POST /cdn-cgi/rum、POST analytics.google.com/g/collect 及 POST stats.g.doubleclick.net/g/collect）。",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "界面交互延迟低于 60ms 且无布局偏移。在测试中切换 Google Trust Services 授权项，通过 Copy All 按钮在 0ms 内截获 44 字符、2 行标准 DNS 记录，主线程无任何卡顿。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "勾选 GoDaddy 与 Let's Encrypt 并切换 Email (mailto:) 触发实时 iodef 缺失警告，通过 Copy All 复制 47 字符双行记录（主线程峰值 0ms，CLS 0.00-0.04）；随后在校验标签页输入畸形 CAA 文本并验证实时报错提示。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:37:07.857Z"
     },
     "ja": {
       "bestFor": "DevOps エンジニア、システム管理者、サイト所有者は、アカウントなしでの SSL 証明書の発行をロックダウンするために、RFC 8659 CAA DNS レコードを生成、構成、検証する必要があります。",
@@ -55223,20 +55223,20 @@
       "privacyVerdict": "Cloudflare RUM (/cdn-cgi/rum?) への 1 つのテレメトリ出力が観察されました。すべての CAA レコードの生成、ワイルドカード ポリシーのカスタマイズ、および RFC 8659 構文解析は、ドメイン名やセキュリティ ルールを外部サーバーに送信せずに、ブラウザ エンジンでローカルに実行されます。",
       "benchmarkNotes": "インタラクション遅延が 60 ミリ秒未満で、レイアウト シフトがゼロになるように設計されています。 Google Trust Services CA を切り替えてクリップボード エクスポートを実行し、メイン スレッドのフリーズなしで 0 ミリ秒で 2 つのクリーンな DNS レコード行にわたる 44 文字をキャプチャしました。",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정 없이 SSL 인증서 발급을 잠그기 위해 RFC 8659 CAA DNS 레코드를 생성, 구성 및 검증해야 하는 DevOps 엔지니어, 시스템 관리자 및 사이트 소유자.",
@@ -55253,20 +55253,20 @@
       "privacyVerdict": "Cloudflare RUM(/cdn-cgi/rum?)으로의 원격 측정 송신 1개를 관찰했습니다. 모든 CAA 레코드 생성, 와일드카드 정책 사용자 정의 및 RFC 8659 구문 분석은 도메인 이름이나 보안 규칙을 외부 서버로 전송하지 않고 브라우저 엔진에서 로컬로 실행됩니다.",
       "benchmarkNotes": "60ms 미만의 상호 작용 지연 시간과 레이아웃 변경이 없도록 설계되었습니다. Google Trust Services CA를 전환하고 클립보드 내보내기를 실행하여 기본 스레드 정지 없이 0ms 내에 2개의 깨끗한 DNS 레코드 줄에서 44자를 캡처했습니다.",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Ingenieros de DevOps, administradores de sistemas y propietarios de sitios que necesitan generar, configurar y validar registros DNS CAA RFC 8659 para bloquear la emisión de certificados SSL sin una cuenta.",
@@ -55283,20 +55283,20 @@
       "privacyVerdict": "Se observó 1 salida de telemetría a Cloudflare RUM (/cdn-cgi/rum?). Toda la generación de registros CAA, la personalización de políticas de comodines y el análisis de sintaxis RFC 8659 se ejecutan localmente en el motor del navegador sin transmitir nombres de dominio ni reglas de seguridad a servidores externos.",
       "benchmarkNotes": "Diseñado con una latencia de interacción inferior a 60 ms y cambio de diseño cero. Se activó la CA de Google Trust Services y se ejecutó la exportación del portapapeles capturando 44 caracteres en 2 líneas de registro DNS limpias en 0 ms sin congelación del subproceso principal.",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Ingénieurs DevOps, administrateurs système et propriétaires de sites devant générer, configurer et valider les enregistrements DNS RFC 8659 CAA pour verrouiller l'émission de certificats SSL sans compte.",
@@ -55313,20 +55313,20 @@
       "privacyVerdict": "Observation d'une sortie de télémétrie vers Cloudflare RUM (/cdn-cgi/rum?). Toutes les générations d'enregistrements CAA, la personnalisation des politiques de caractères génériques et l'analyse de la syntaxe RFC 8659 s'exécutent localement dans le moteur du navigateur sans transmettre les noms de domaine ou les règles de sécurité aux serveurs externes.",
       "benchmarkNotes": "Conçu avec une latence d'interaction inférieure à 60 ms et un décalage de disposition nul. Basculement de Google Trust Services CA et exécution de l'exportation du presse-papiers capturant 44 caractères sur 2 lignes d'enregistrement DNS propres en 0 ms sans gel du thread principal.",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "DevOps-Ingenieure, Systemadministratoren und Websitebesitzer müssen RFC 8659 CAA-DNS-Einträge generieren, konfigurieren und validieren, um die Ausstellung von SSL-Zertifikaten ohne Konto zu sperren.",
@@ -55343,20 +55343,20 @@
       "privacyVerdict": "Es wurde 1 ausgehender Telemetriedatenverkehr zu Cloudflare RUM (/cdn-cgi/rum?) beobachtet. Die gesamte Generierung von CAA-Datensätzen, die Anpassung von Wildcard-Richtlinien und die RFC 8659-Syntaxanalyse werden lokal in der Browser-Engine ausgeführt, ohne dass Domänennamen oder Sicherheitsregeln an externe Server übertragen werden.",
       "benchmarkNotes": "Entwickelt mit einer Interaktionslatenz von unter 60 ms und ohne Layoutverschiebung. Google Trust Services CA wurde umgeschaltet und ein Export aus der Zwischenablage ausgeführt, der 44 Zeichen über zwei saubere DNS-Eintragszeilen in 0 ms erfasste, ohne dass der Hauptthread einfrierte.",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Engenheiros DevOps, administradores de sistemas e proprietários de sites que precisam gerar, configurar e validar registros DNS CAA RFC 8659 para bloquear a emissão de certificados SSL sem uma conta.",
@@ -55373,20 +55373,20 @@
       "privacyVerdict": "Observou 1 saída de telemetria para Cloudflare RUM (/cdn-cgi/rum?). Toda a geração de registros CAA, personalização de políticas curinga e análise de sintaxe RFC 8659 são executadas localmente no mecanismo do navegador sem transmitir nomes de domínio ou regras de segurança para servidores externos.",
       "benchmarkNotes": "Projetado com latência de interação inferior a 60 ms e mudança zero de layout. Alternamos a CA do Google Trust Services e executamos a exportação da área de transferência, capturando 44 caracteres em 2 linhas de registro DNS limpas em 0 ms sem congelamento do thread principal.",
       "productScore": {
-        "overall": 82,
+        "overall": 77,
         "frictionless": 18,
-        "depth": 18,
+        "depth": 16,
         "exportFreedom": 17,
-        "privacy": 16,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "SSLMate CAA Record Helper",
         "Entrust CAA Generator",
         "Qualys SSL Labs"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "www-textfixhub-com": {
@@ -91017,6 +91017,330 @@
       "benchmarkNotes": "实测在 154 家公司榜单中搜索 Mistral（趋势图即时高亮第 12 名 Mistral AI，综合 53 / 隐私 77.1），按 Privacy 排序并进入 /compare 查看 Claude vs Gemini（/compare/anthropic-vs-google-deepmind，71 分 vs 55 分），主线程阻塞 0ms、CLS 0.19。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-15T03:08:04.717Z"
+    }
+  },
+  "cursive-generator-io": {
+    "en": {
+      "bestFor": "Social media creators, designers, and students generating copy-paste Unicode cursive text or transparent PNG/SVG script lettering without creating an account.",
+      "pros": [
+        "Combines 34 Unicode copy-and-paste cursive styles with 53 rendered script fonts supporting PNG and SVG downloads",
+        "Updates previews live as you type and lets users customize size, ink color, background, and saved favorites",
+        "Exports transparent 1053x253 PNG lettering (55,234 bytes) immediately with no watermark or signup gate"
+      ],
+      "cons": [
+        "Initial webfont loading produced 0.12 layout shift (CLS) and brief blank preview frames before fonts settled",
+        "Emits third-party analytics payloads to Microsoft Clarity and Google Analytics"
+      ],
+      "privacyVerdict": "Text styling and PNG rendering ran locally in the browser without sending typed input to an application backend, while 5 third-party analytics beacons were observed (POST o.clarity.ms/collect and POST www.google-analytics.com/g/collect).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed Hello World 2026 into textarea (0ms max freeze, 0.12 CLS), switched to the Cursive fonts 53 tab, and downloaded Great Vibes as a transparent 1053x253 PNG (55,234 bytes) with zero watermark or auth wall.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:39:13.488Z"
+    },
+    "zh": {
+      "bestFor": "适合社媒创作者、设计师和学生免登录生成可直接复制粘贴的 Unicode 花体字，或导出透明背景 PNG/SVG 手写体图片。",
+      "pros": [
+        "同时提供 34 种可直接复制粘贴的 Unicode 花体样式与 53 款支持 PNG/SVG 导出的真实手写字体",
+        "输入文本即实时渲染预览，支持字号、墨色、背景自定义以及收藏夹与字母描红练习",
+        "无登录拦截、无水印直接导出 1053×253 透明 PNG（55,234 字节）"
+      ],
+      "cons": [
+        "网页字体初次加载时产生 0.12 布局偏移（CLS），个别卡片渲染有短暂延迟",
+        "页面接入了 Microsoft Clarity 与 Google Analytics 第三方分析统计"
+      ],
+      "privacyVerdict": "文本转换与 PNG 渲染均在浏览器本地完成、未见业务接口上传输入文本，但实测捕获 5 条第三方统计信标（POST o.clarity.ms/collect 与 POST www.google-analytics.com/g/collect）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在输入框键入 Hello World 2026（主线程峰值 0ms，CLS 0.12），切换至 Cursive fonts 53 标签页后一键下载 Great Vibes 透明背景 PNG（1053×253，55,234 字节），无水印且无登录拦截。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:39:13.489Z"
+    }
+  },
+  "www-templuno-com-p-the-check-html": {
+    "en": {
+      "bestFor": "Job seekers auditing resume ATS readiness, matching keywords against a target job description, and comparing two resume drafts in the browser without creating an account.",
+      "pros": [
+        "Grades pasted or attached resumes against an optional job description with prioritized top-three fixes and a two-version comparison mode",
+        "Generates a clean 1080x1350 PNG score card (204,602 bytes) and print-ready one-page PDF report locally without auth gates",
+        "Offers opt-in browser-local score history tracking without requiring email submission for core results"
+      ],
+      "cons": [
+        "Page template renders a duplicated top navigation bar and hero banner inside the main body above the tool form",
+        "Emits Google Analytics telemetry beacons (www.google-analytics.com/g/collect) alongside optional email checklist prompts"
+      ],
+      "privacyVerdict": "Resume scoring, job-description matching, and 1080x1350 PNG score-card generation ran client-side without sending resume content to an application API; 3 Google Analytics payloads (POST www.google-analytics.com/g/collect) were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Pasted sample resume into #tck-input and job description into #tck-job, ran Run the Check (0ms max freeze, 0.00 CLS) receiving a 29/100 diagnostic with prioritized fixes, and exported a non-blank 204,602-byte 1080x1350 PNG via Save the score card.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:41:17.286Z"
+    },
+    "zh": {
+      "bestFor": "适合求职者免登录检测简历的 ATS 机筛适配度、比对岗位 JD 关键词匹配情况，以及对比两版简历草稿的改进效果。",
+      "pros": [
+        "支持粘贴文本或上传文件进行简历评分、岗位描述关键词匹配，并提供三项优先修改建议与双版本简历对比",
+        "无登录门槛即可在本地生成 1080×1350 无水印 PNG 评分卡（204,602 字节）与一页打印/PDF 报告",
+        "支持可选的本地历史分数记录，核心分析与导出均不强制留邮箱"
+      ],
+      "cons": [
+        "博客页面模板导致工具上方出现重复渲染的顶部导航栏与主视觉卡片",
+        "页面包含 Google Analytics 统计请求（www.google-analytics.com/g/collect）及可选邮件订阅表单"
+      ],
+      "privacyVerdict": "简历评分、JD 匹配与 1080×1350 评分卡渲染均在本地完成、未见简历内容上传至业务接口；测试期间捕获 3 条 Google Analytics 统计请求（POST www.google-analytics.com/g/collect）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #tck-input 与 #tck-job 分别输入测试简历与前端 JD 并点击 Run the Check（主线程峰值 0ms，CLS 0.00），输出 29/100 诊断结果与三项优先修复项，并通过 Save the score card 导出 204,602 字节 1080×1350 非空白 PNG。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:41:17.286Z"
+    }
+  },
+  "filemate-tools": {
+    "en": {
+      "bestFor": "Users and developers looking for a clean, bilingual (EN/ZH) browser-side hub of 38 everyday PDF, image, and developer utilities without signing up.",
+      "pros": [
+        "Bundles 38 local browser tools across PDF (8), Image (9), and Developer (21) categories with instant EN/ZH switching and search",
+        "JSON Formatter validates and pretty-prints input immediately on-device with zero login prompts or ads",
+        "Minimal telemetry footprint: observed only Cloudflare Web Analytics (/cdn-cgi/rum) with zero file or text uploads to an application API"
+      ],
+      "cons": [
+        "Image Compressor accepted the 324.8 KB PNG fixture in the file list but clicking Compress produced no output card or error message in our test",
+        "JSON Formatter offers clipboard copy without a direct .json file download button"
+      ],
+      "privacyVerdict": "Tested image and JSON inputs stayed in the browser with zero application API uploads observed; 4 Cloudflare Web Analytics beacons (POST /cdn-cgi/rum) were captured across navigation.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Navigated from /en/ to /en/image-compressor/ (uploaded 324.8 KB sample.png; Compress produced no output) and /en/json-formatter/ (formatted JSON into 2-space indented output with 0ms max freeze, 0.00 CLS, and 4 /cdn-cgi/rum payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:51:37.378Z"
+    },
+    "zh": {
+      "bestFor": "适合希望在一个免登录、清爽无广告的双语（中/英）站点中使用 38 款日常 PDF、图片与开发者小工具的用户。",
+      "pros": [
+        "聚合 38 款浏览器本地工具，涵盖 PDF（8 款）、图片（9 款）与开发工具（21 款），支持中英切换与站内搜索",
+        "JSON 格式化与校验器响应迅速，无需注册且无弹窗广告或导出付费墙",
+        "隐私表现克制：未见业务接口上传文件或文本，仅捕获 Cloudflare Web Analytics（/cdn-cgi/rum）信标"
+      ],
+      "cons": [
+        "图片压缩器可正常识别 324.8 KB PNG 测试文件，但点击 Compress 后未生成压缩结果或错误提示",
+        "JSON 格式化器仅提供剪贴板复制，缺少直接下载 .json 文件按钮"
+      ],
+      "privacyVerdict": "实测图片与 JSON 数据均在浏览器本地处理、未见任何业务后端上传请求；跨页测试共捕获 4 条 Cloudflare Web Analytics 性能统计信标（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "从首页依次测试图片压缩器（载入 324.8 KB sample.png 后点击 Compress 未输出缩略图结果）与 JSON 格式化器（输入 JSON 后即时输出 2 空格缩进结果，主线程峰值 0ms，CLS 0.00，捕获 4 条 /cdn-cgi/rum 请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:51:37.379Z"
+    }
+  },
+  "lab-awaara-cn-llms-txt-checker": {
+    "en": {
+      "bestFor": "Developers, technical writers, and SEO/GEO engineers validating live or pasted llms.txt files against the v2 specification and scaffolding starter files without login.",
+      "pros": [
+        "Runs 10 concrete llms.txt v2 spec checks (H1, summary blockquote, sections, absolute HTTPS links, duplicates, pure Markdown) with a 0-100 score and Tranco Top 500 percentile",
+        "Supports three workflows in one clean UI: live URL fetching with CORS server fallback, local pasted-file validation, and starter llms.txt generation",
+        "Provides one-click clipboard copy for generated files, Markdown audit reports, share links, and score badges with zero login prompts"
+      ],
+      "cons": [
+        "Exports via clipboard copy only without a direct llms.txt file download button",
+        "Sends analytics beacons to Google Analytics, Umami (umami.awaara.cn), and Cloudflare Insights, and uses a server fetch fallback for CORS-blocked URLs"
+      ],
+      "privacyVerdict": "Pasted llms.txt validation and generation ran locally in the browser while live URL inspection uses a server fetch fallback for CORS-blocked domains; 5 outgoing analytics beacons were observed (www.google-analytics.com/g/collect, umami.awaara.cn/api/send, cloudflareinsights.com/cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Checked live https://nologin.tools/llms.txt (scored 90/100 across 275 lines, 183 links, 14 sections, flagging 17 duplicate URLs), validated pasted Markdown (85/100), generated starter file for Acme Docs, and verified clean clipboard capture via Copy generated file (0ms max freeze, 0.11 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:54:14.007Z"
+    },
+    "zh": {
+      "bestFor": "适合开发者、技术文档作者与 SEO/GEO 工程师免注册检测线上或粘贴的 llms.txt 文件是否符合 v2 规范，并快速生成标准模板。",
+      "pros": [
+        "基于 llms.txt v2 规范执行 10 项结构与链接检查（含重复链接与纯 Markdown 校验），输出百分制评分及 Tranco Top 500 百分位参考",
+        "集线上 URL 拉取（含服务端 CORS 回退）、本地粘贴校验与入门模板生成三大标签页于一体，零注册门槛",
+        "支持一键复制生成的 llms.txt 内容、Markdown 诊断报告、分享链接与徽章代码，无登录拦截"
+      ],
+      "cons": [
+        "仅提供剪贴板复制导出，未提供直接下载 llms.txt 文件按钮",
+        "页面接入了 Google Analytics、Umami（umami.awaara.cn）与 Cloudflare Insights 统计信标，线上校验遇到跨域限制时会经服务端代拉公开文件"
+      ],
+      "privacyVerdict": "粘贴内容校验与模板生成在本地执行，线上 URL 检测在跨域受限时由服务端代拉公开文件；实测捕获 5 条分析统计请求（www.google-analytics.com/g/collect、umami.awaara.cn/api/send 与 cloudflareinsights.com/cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测校验 https://nologin.tools/llms.txt（275 行、183 条链接、14 个分节，得分 90/100 并检出 17 处重复链接），随后完成粘贴校验（85/100）、Acme Docs 模板生成与 Copy generated file 剪贴板导出（主线程峰值 0ms，CLS 0.11）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:54:14.007Z"
+    }
+  },
+  "aibeatvideo-com-lyrics-generator": {
+    "en": {
+      "bestFor": "Songwriters and rap artists drafting 8, 16, or 32-bar verses with live syllable counts, rhyme-group labels, per-bar locking, and BPM cadence estimates without signing up.",
+      "pros": [
+        "Generates three editable 8/16/32-bar starting drafts instantly with topic presets, custom topic, style selector, and BPM controls without login",
+        "Line-by-line bar editor tracks per-bar syllable count, rhyme-scheme letters (A/B/C/D), average syllables, and 4-beat duration at the chosen BPM",
+        "Lets writers lock strong bars and regenerate individual weak lines in place with zero paywall"
+      ],
+      "cons": [
+        "No one-click Copy All or TXT download button for the completed verse; the main bottom CTA funnels to the paid music video studio",
+        "Draft generation relies on local topic templates rather than incorporating the optional Writing Brief textarea, and loads multiple analytics trackers"
+      ],
+      "privacyVerdict": "Verse generation, bar locking, and syllable/rhyme analysis executed locally in the browser with no verse-content upload endpoint observed; 7 third-party telemetry and identity-probe requests were captured (analytics.google.com, stats.g.doubleclick.net, accounts.google.com/gsi/status, /cdn-cgi/rum, and in.pvuv.ai/in).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filled Writing Brief textarea, ran Generate 3 versions — free (109ms max freeze, 0.00 CLS), switched topic to My city, locked bar 1 and regenerated bar 2 in place updating average syllables from 10.1 to 10.3 at 140 BPM (1.71s per four beats).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:59:47.837Z"
+    },
+    "zh": {
+      "bestFor": "适合说唱创作者与作词人免登录起草 8/16/32 小节歌词，实时查看逐句音节数、押韵分组、锁定改写单句并测算 BPM 节奏密度。",
+      "pros": [
+        "免登录即可按主题、自定义话题、风格与 BPM 生成 3 套 8/16/32 小节说唱初稿",
+        "逐行编辑器实时统计每句音节数、押韵字母分组（A/B/C/D）以及对应 BPM 下的四拍耗时",
+        "支持单句锁定与单独重新生成弱句，核心作词与节拍校验无付费墙"
+      ],
+      "cons": [
+        "缺少一键复制全部歌词或导出 TXT 按钮，底部主按钮引导跳转至收费音乐视频工作室",
+        "歌词生成基于本地模板而非按可选 Writing Brief 语义改写，且加载了多项第三方统计脚本"
+      ],
+      "privacyVerdict": "歌词起草、单句改写与音节押韵分析均在本地完成、未见歌词内容上传接口；测试期间捕获 7 条第三方统计与登录状态探测请求（analytics.google.com、stats.g.doubleclick.net、accounts.google.com/gsi/status、/cdn-cgi/rum 与 in.pvuv.ai/in）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "填写 Writing Brief 后点击 Generate 3 versions — free（主线程峰值 109ms，CLS 0.00），切换 My city 主题并锁定第 1 句、重新生成第 2 句，平均音节由 10.1 实时更新为 10.3（140 BPM 四拍 1.71 秒）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T02:59:47.838Z"
+    }
+  },
+  "inkmilo-com": {
+    "en": {
+      "bestFor": "Authors, small businesses, crafters, and designers creating custom rubber stamps, bookplates, office seals, and monograms with exact millimeter sizing and high-res transparent PNG/SVG/PDF export without an account.",
+      "pros": [
+        "Offers 150 stamp templates across 6 categories, live surface mockups, millimeter size presets, ink textures, border styles, and a per-layer typography/position/rotation/opacity studio with undo/redo",
+        "Saves drafts to a local browser drawer and supports open/save .json project files for portable reuse",
+        "Exports crisp 2400x2400 transparent PNGs (verified 505,990 bytes), live-font SVGs, and 100%-scale US Letter/A4 PDFs with zero watermarks or signup prompts"
+      ],
+      "cons": [
+        "Initial page load triggered a 96ms main-thread task",
+        "Emits Cloudflare Web Analytics (/cdn-cgi/rum) and a first-party telemetry endpoint (/swe18/eajc4)"
+      ],
+      "privacyVerdict": "Stamp customization, local drawer persistence, and 2400x2400 PNG rendering executed client-side with zero artwork uploads observed; 5 telemetry payloads were recorded (POST /cdn-cgi/rum and POST /swe18/eajc4).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Edited Book owner text to Northwind Press on the Night Watch template (96ms max freeze, 0.00-0.01 CLS), explored Style & ink and Layers controls, saved draft to Local drawer, and downloaded a non-blank, unwatermarked 2400x2400 transparent PNG (505,990 bytes).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T03:04:56.307Z"
+    },
+    "zh": {
+      "bestFor": "适合藏书票爱好者、独立品牌、设计师与办公用户免注册定制毫米级尺寸印章，并免费导出高清透明 PNG、SVG 与 1:1 打印 PDF。",
+      "pros": [
+        "内置 6 大分类共 150 款印章模板，提供实体纸面预览、毫米尺寸预设、墨渍质感、边框样式以及支持字体/路径/坐标/旋转/透明度的图层编辑器与撤销重做",
+        "支持浏览器本地草稿抽屉（Local drawer）以及 .json 工程文件导入导出，并原生提供中英双语界面",
+        "无登录、无水印免费导出 2400×2400 透明 PNG（实测 505,990 字节）、可编辑字体 SVG 及带 50mm 标尺的 1:1 US Letter/A4 PDF"
+      ],
+      "cons": [
+        "页面首次加载存在 96ms 主线程任务峰值",
+        "实测触发 Cloudflare Web Analytics（/cdn-cgi/rum）及站点自建统计端点（/swe18/eajc4）"
+      ],
+      "privacyVerdict": "印章编辑、本地草稿保存与 2400×2400 PNG 导出均在浏览器本地完成、未见作品上传至业务接口；测试期间捕获 5 条统计请求（POST /cdn-cgi/rum 与 POST /swe18/eajc4）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 Night Watch 藏书票模板中将文字修改为 Northwind Press（主线程峰值 96ms，CLS 0.00-0.01），依次测试 Style & ink 与 Layers 图层参数并保存至本地抽屉，通过 Download free PNG 成功导出 505,990 字节 2400×2400 非空白无水印透明 PNG。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-16T03:04:56.308Z"
     }
   }
 }
