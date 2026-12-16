@@ -241,9 +241,22 @@
     "lastSignals": []
   },
   "articleformatter-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:42:39.287Z",
-    "lastTitle": "articleformatter.com | 521: Web server is down",
+    "openAnomalies": [
+      {
+        "code": "title_changed",
+        "severity": "medium",
+        "evidence": "\"articleformatter.com | 521: Web server is down\" → \"Remove special characters from your articles - Article Formatter\"",
+        "firstSeenAt": "2026-12-16T06:10:38.087Z",
+        "lastSeenAt": "2026-12-16T06:10:38.087Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-intent-1797401427847.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-outcome-1797401427847.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-16T06:10:38.087Z",
+    "lastTitle": "Remove special characters from your articles - Article Formatter",
     "lastSignals": [
       "title_changed"
     ],
@@ -306,13 +319,13 @@
   },
   "astexplorer-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:35:17.800Z",
+    "lastScanAt": "2026-12-16T06:09:42.656Z",
     "lastTitle": "AST explorer",
     "lastSignals": []
   },
   "at-use-com-tools-json-formatter": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:36:18.386Z",
+    "lastScanAt": "2026-12-16T06:10:06.206Z",
     "lastTitle": "JSON Formatter & Validator — Free Online Tool | AT USE",
     "lastSignals": []
   },
@@ -507,7 +520,7 @@
   },
   "bitibybit-com-volunteer-roster": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:36:06.681Z",
+    "lastScanAt": "2026-12-16T06:09:54.487Z",
     "lastTitle": "Volunteer Roster — free sign up sheet online",
     "lastSignals": []
   },
@@ -648,7 +661,7 @@
   },
   "bytepane-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:10:46.782Z",
+    "lastScanAt": "2026-12-16T06:12:20.359Z",
     "lastSignals": [],
     "lastTitle": "Parse JS & JSON Online: Free Validator & Beautifier | BytePane"
   },
@@ -1063,7 +1076,7 @@
   },
   "convertlo-pro": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:57.614Z",
+    "lastScanAt": "2026-12-16T06:09:25.234Z",
     "lastTitle": "Free Online File Converter — No Upload Required | Convertlo",
     "lastSignals": []
   },
@@ -1357,7 +1370,7 @@
   },
   "diffhero-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:35:07.022Z",
+    "lastScanAt": "2026-12-16T06:09:34.201Z",
     "lastTitle": "Diffhero — Free Online Diff Checker for Text & Code",
     "lastSignals": []
   },
@@ -1375,7 +1388,7 @@
   },
   "dnsleaktest-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:02.792Z",
+    "lastScanAt": "2026-12-16T06:12:37.800Z",
     "lastTitle": "DNS leak test",
     "lastSignals": []
   },
@@ -1427,7 +1440,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:53:33.422Z"
+    "lastScanAt": "2026-12-16T06:11:09.503Z",
+    "lastTitle": "Official Passport Photo Maker & AI Image Studio - Dopic",
+    "lastSignals": []
   },
   "draftlikeyou-com": {
     "lastDeepEvalAt": "2026-12-04T02:46:03.098Z",
@@ -1659,7 +1674,7 @@
   },
   "fast-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:07.318Z",
+    "lastScanAt": "2026-12-16T06:12:40.870Z",
     "lastTitle": "Internet Speed Test | Fast.com",
     "lastSignals": []
   },
@@ -1734,8 +1749,21 @@
     "lastSignals": []
   },
   "financier-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:13.961Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-12-16T06:12:46.889Z",
+        "lastSeenAt": "2026-12-16T06:12:46.889Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-financier-io-intent-1797401560992.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-financier-io-outcome-1797401560992.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-16T06:12:46.889Z",
     "lastTitle": "Financier. Better Budgeting Software",
     "lastSignals": [
       "surface_lost"
@@ -1884,7 +1912,7 @@
   },
   "fontjoy-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:10:58.058Z",
+    "lastScanAt": "2026-12-16T06:12:33.320Z",
     "lastTitle": "Fontjoy - Generate font pairings in one click",
     "lastSignals": []
   },
@@ -2035,13 +2063,13 @@
   },
   "geogebra-org-calculator": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:12:49.565Z",
+    "lastScanAt": "2026-12-16T06:13:58.255Z",
     "lastTitle": "计算器套件 - GeoGebra",
     "lastSignals": []
   },
   "geojson-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:13:15.265Z",
+    "lastScanAt": "2026-12-16T06:14:07.866Z",
     "lastTitle": "geojson.io | Powered by Mapbox",
     "lastSignals": []
   },
@@ -2247,7 +2275,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:23.281Z",
+    "lastScanAt": "2026-12-16T06:08:53.598Z",
     "lastTitle": "Create a free menu page with QR code | GrazieChef",
     "lastSignals": []
   },
@@ -2305,7 +2333,7 @@
   },
   "happyhues-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:10:52.650Z",
+    "lastScanAt": "2026-12-16T06:12:28.113Z",
     "lastTitle": "Happy Hues - Curated colors in context.",
     "lastSignals": []
   },
@@ -2480,7 +2508,7 @@
   },
   "iformat-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:12:43.617Z",
+    "lastScanAt": "2026-12-16T06:13:48.907Z",
     "lastTitle": "iFormat - Free Online File Converter, Compressor & Editor",
     "lastSignals": []
   },
@@ -2559,7 +2587,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:48:56.537Z"
+    "lastScanAt": "2026-12-16T06:10:57.248Z",
+    "lastTitle": "Free JPG to PDF Converter With a Size Limit | Page Nimble",
+    "lastSignals": []
   },
   "imagetoascii-art": {
     "openAnomalies": [],
@@ -3086,7 +3116,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:59:21.363Z"
+    "lastScanAt": "2026-12-16T06:11:29.485Z",
+    "lastTitle": "LRC to SRT Converter — LRC Workbench",
+    "lastSignals": []
   },
   "ltlfreightcalc-com": {
     "lastDeepEvalAt": "2026-11-30T02:45:39.026Z",
@@ -3351,7 +3383,7 @@
   },
   "midiplayeronline-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:38.665Z",
+    "lastScanAt": "2026-12-16T06:09:08.191Z",
     "lastTitle": "Online MIDI Player — Play .mid Files Online Free",
     "lastSignals": []
   },
@@ -3402,7 +3434,7 @@
   },
   "monkeetools-pages-dev": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:44.329Z",
+    "lastScanAt": "2026-12-16T06:13:10.029Z",
     "lastTitle": "Get Paid Faster: Free Invoice Generator, No Signup",
     "lastSignals": []
   },
@@ -4119,7 +4151,7 @@
   },
   "pixotter-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:12:30.409Z",
+    "lastScanAt": "2026-12-16T06:13:36.877Z",
     "lastTitle": "Free Online Image Compressor, Resizer & Converter | Pixotter",
     "lastSignals": []
   },
@@ -4132,7 +4164,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:56:45.226Z"
+    "lastScanAt": "2026-12-16T06:11:17.629Z",
+    "lastTitle": "SVG to PNG Converter | PlainRaster",
+    "lastSignals": []
   },
   "plasticcard-nz-tools-card-artwork-checker": {
     "lastDeepEvalAt": "2026-12-08T03:20:32.581Z",
@@ -4251,7 +4285,7 @@
   },
   "preuveenmain-ca-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:12:16.799Z",
+    "lastScanAt": "2026-12-16T06:13:28.208Z",
     "lastTitle": "PEM PRÊT · Preuve en main",
     "lastSignals": []
   },
@@ -4476,7 +4510,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T03:10:41.278Z"
+    "lastScanAt": "2026-12-16T06:11:54.732Z",
+    "lastTitle": "Free Static QR Code Generator — No Expiration, No Signup",
+    "lastSignals": []
   },
   "questionsgenerator-com": {
     "openAnomalies": [],
@@ -4756,7 +4792,7 @@
   },
   "rentry-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:27.729Z",
+    "lastScanAt": "2026-12-16T06:08:57.710Z",
     "lastTitle": "Rentry.co - Markdown Paste Service",
     "lastSignals": []
   },
@@ -4925,8 +4961,8 @@
   },
   "sharedrop-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:36:00.233Z",
-    "lastTitle": "ShareDrop — Send Files to Any Device, Any Network, No App",
+    "lastScanAt": "2026-12-16T06:09:48.415Z",
+    "lastTitle": "ShareDrop — Share & Transfer Files Online Free, No App",
     "lastSignals": []
   },
   "shelfdelta-deed-page": {
@@ -4962,7 +4998,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:12.754Z",
+    "lastScanAt": "2026-12-16T06:08:44.529Z",
     "lastTitle": "AI Image to Video Planner & Prompt Tools",
     "lastSignals": []
   },
@@ -5150,8 +5186,21 @@
     "lastTitle": "Squoosh"
   },
   "stackedit-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:20.245Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-12-16T06:12:52.725Z",
+        "lastSeenAt": "2026-12-16T06:12:52.725Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stackedit-io-intent-1797401567010.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stackedit-io-outcome-1797401567010.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-16T06:12:52.725Z",
     "lastTitle": "StackEdit – In-browser Markdown editor",
     "lastSignals": [
       "surface_lost"
@@ -5637,7 +5686,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T03:01:47.774Z"
+    "lastScanAt": "2026-12-16T06:11:35.242Z",
+    "lastTitle": "Audio Reverser — Tiny Audio Kit",
+    "lastSignals": []
   },
   "tinypng-com": {
     "openAnomalies": [],
@@ -5739,9 +5790,22 @@
     "lastScanAt": "2026-12-14T02:44:42.260Z"
   },
   "toolsphare-tech-en": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:35:11.486Z",
-    "lastTitle": "718+ Free Online Tools — PDF, Image & Text | ToolSphare",
+    "openAnomalies": [
+      {
+        "code": "login_to_continue_copy",
+        "severity": "high",
+        "evidence": "Visible copy: \"sign up to use\"",
+        "firstSeenAt": "2026-12-16T06:10:17.733Z",
+        "lastSeenAt": "2026-12-16T06:10:17.733Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-intent-1797401406324.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-outcome-1797401406324.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-16T06:10:17.733Z",
+    "lastTitle": "1220+ Free Online Tools — PDF, Image & Text | ToolSphare",
     "lastSignals": [
       "login_to_continue_copy"
     ],
@@ -5805,7 +5869,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:45:54.473Z"
+    "lastScanAt": "2026-12-16T06:10:50.141Z",
+    "lastTitle": "GLB to STL Converter (Free, Online)",
+    "lastSignals": []
   },
   "trusthawk-ai": {
     "lastDeepEvalAt": "2026-12-15T03:08:04.744Z",
@@ -5915,8 +5981,21 @@
     "lastScanAt": "2026-12-07T03:09:53.164Z"
   },
   "uicolors-app": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T02:37:51.943Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to Pro\"",
+        "firstSeenAt": "2026-12-16T06:10:27.726Z",
+        "lastSeenAt": "2026-12-16T06:10:27.726Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-intent-1797401417855.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-outcome-1797401417855.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-16T06:10:27.726Z",
     "lastTitle": "Tailwind CSS Colors - All colors + Custom color generator",
     "lastSignals": [
       "paywall_copy"
@@ -6242,7 +6321,7 @@
   },
   "worldtimebuddy-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:28.406Z",
+    "lastScanAt": "2026-12-16T06:12:58.296Z",
     "lastTitle": "Time Converter and World Clock - Conversion at a Glance - Pick best time to schedule conference calls, webinars, online meetings and phone calls.",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-23T02:45:13.334Z",
@@ -6284,7 +6363,7 @@
   },
   "www-amortio-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:10:36.659Z",
+    "lastScanAt": "2026-12-16T06:12:10.703Z",
     "lastSignals": [],
     "lastTitle": "Mortgage Calculator (2026): PITI, PMI & Amortization Schedule"
   },
@@ -6316,7 +6395,7 @@
   },
   "www-calculatorcampus-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-02T06:34:43.865Z",
+    "lastScanAt": "2026-12-16T06:09:13.072Z",
     "lastTitle": "Calculator Campus | Practical Online Calculators",
     "lastSignals": []
   },
@@ -6329,7 +6408,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T03:15:27.786Z"
+    "lastScanAt": "2026-12-16T06:12:04.107Z",
+    "lastTitle": "CPM Calculator: Calculate Cost Per Thousand Impressions",
+    "lastSignals": []
   },
   "www-dblqr-xyz": {
     "lastDeepEvalAt": "2026-11-19T02:48:35.702Z",
@@ -6695,12 +6776,12 @@
         "severity": "medium",
         "evidence": "Rolling probe produced no inspection result",
         "firstSeenAt": "2026-12-03T06:12:01.143Z",
-        "lastSeenAt": "2026-12-03T06:12:01.143Z",
-        "seenCount": 1,
+        "lastSeenAt": "2026-12-16T06:13:21.356Z",
+        "seenCount": 2,
         "evidencePaths": []
       }
     ],
-    "lastScanAt": "2026-12-03T06:12:01.143Z",
+    "lastScanAt": "2026-12-16T06:13:21.356Z",
     "lastTitle": "404: NOT_FOUND",
     "lastSignals": [
       "probe_failed"
@@ -6752,7 +6833,7 @@
   },
   "xe-com-currencyconverter": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:11:58.172Z",
+    "lastScanAt": "2026-12-16T06:13:19.597Z",
     "lastTitle": "Currency Converter - Currency Exchange | Xe",
     "lastSignals": []
   },
@@ -6776,7 +6857,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T03:05:41.701Z"
+    "lastScanAt": "2026-12-16T06:11:45.276Z",
+    "lastTitle": "Xiaohongshu Downloader – Save public XHS videos and photos",
+    "lastSignals": []
   },
   "xilinkglobaltrade-com-import-landed-cost-calculator": {
     "lastDeepEvalAt": "2026-12-13T02:46:25.132Z",
