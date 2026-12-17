@@ -241,30 +241,17 @@
     "lastSignals": []
   },
   "articleformatter-com": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"articleformatter.com | 521: Web server is down\" → \"Remove special characters from your articles - Article Formatter\"",
-        "firstSeenAt": "2026-12-16T06:10:38.087Z",
-        "lastSeenAt": "2026-12-16T06:10:38.087Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-intent-1797401427847.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-articleformatter-com-outcome-1797401427847.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-16T06:10:38.087Z",
     "lastTitle": "Remove special characters from your articles - Article Formatter",
     "lastSignals": [
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-12-03T02:42:39.287Z",
+    "lastDeepEvalAt": "2026-12-17T02:36:36.784Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
-      "at": "2026-12-03T02:42:39.287Z",
+      "outcome": "cleared",
+      "note": "Verified https://articleformatter.com/ recovered from prior 521 outage: formatted smart quotes, em dash, ellipsis, and extra spaces via #btn-format (0ms freeze, 0.00 CLS) and copied clean 48-char ASCII text via Copy Output with zero auth wall or watermark; score 72 (capable-utility) remains accurate.",
+      "at": "2026-12-17T02:36:36.784Z",
       "closed": [
         "title_changed"
       ]
@@ -609,6 +596,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-11T03:11:57.105Z"
+  },
+  "brasizecalculator-app": {
+    "lastDeepEvalAt": "2026-12-17T02:45:01.691Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-12-17T02:45:01.691Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-17T02:45:01.691Z"
   },
   "breachline-io-tools": {
     "lastDeepEvalAt": "2026-11-09T03:19:24.990Z",
@@ -1430,6 +1428,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-06T02:55:44.162Z"
+  },
+  "dogagecalculator-me": {
+    "lastDeepEvalAt": "2026-12-17T02:54:11.155Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 78, capable-utility)",
+      "at": "2026-12-17T02:54:11.155Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-17T02:54:11.155Z"
   },
   "dopic-app": {
     "lastDeepEvalAt": "2026-12-03T02:53:33.422Z",
@@ -3808,6 +3817,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-12-12T02:50:16.746Z"
   },
+  "outreach-index-com": {
+    "lastDeepEvalAt": "2026-12-17T02:41:08.808Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 71, capable-utility)",
+      "at": "2026-12-17T02:41:08.808Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-17T02:41:08.808Z"
+  },
   "packledge-site": {
     "lastDeepEvalAt": "2026-12-13T03:05:09.697Z",
     "lastResolution": {
@@ -5790,30 +5810,17 @@
     "lastScanAt": "2026-12-14T02:44:42.260Z"
   },
   "toolsphare-tech-en": {
-    "openAnomalies": [
-      {
-        "code": "login_to_continue_copy",
-        "severity": "high",
-        "evidence": "Visible copy: \"sign up to use\"",
-        "firstSeenAt": "2026-12-16T06:10:17.733Z",
-        "lastSeenAt": "2026-12-16T06:10:17.733Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-intent-1797401406324.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-toolsphare-tech-en-outcome-1797401406324.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-16T06:10:17.733Z",
     "lastTitle": "1220+ Free Online Tools — PDF, Image & Text | ToolSphare",
     "lastSignals": [
       "login_to_continue_copy"
     ],
-    "lastDeepEvalAt": "2026-12-03T02:35:11.486Z",
+    "lastDeepEvalAt": "2026-12-17T02:33:51.954Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 91, editors-choice)",
-      "at": "2026-12-03T02:35:11.486Z",
+      "outcome": "cleared",
+      "note": "Verified https://toolsphare.com/ (1,228+ tools): 'sign up to use' is an FAQ question ('Do I need to sign up to use the tools?') confirming zero sign-up. Generated QR for https://nologin.tools and downloaded clean unwatermarked 512x512 PNG (15,469 bytes) with zero auth wall; 1 GA4 beacon observed.",
+      "at": "2026-12-17T02:33:51.954Z",
       "closed": [
         "login_to_continue_copy"
       ]
@@ -5981,30 +5988,17 @@
     "lastScanAt": "2026-12-07T03:09:53.164Z"
   },
   "uicolors-app": {
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2026-12-16T06:10:27.726Z",
-        "lastSeenAt": "2026-12-16T06:10:27.726Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-intent-1797401417855.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-uicolors-app-outcome-1797401417855.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-16T06:10:27.726Z",
     "lastTitle": "Tailwind CSS Colors - All colors + Custom color generator",
     "lastSignals": [
       "paywall_copy"
     ],
-    "lastDeepEvalAt": "2026-12-03T02:37:51.943Z",
+    "lastDeepEvalAt": "2026-12-17T02:34:45.453Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
-      "at": "2026-12-03T02:37:51.943Z",
+      "outcome": "cleared",
+      "note": "Verified https://uicolors.app: generated 11-step Genoa palette from #0f766e and copied clean 231-char (13-line) Tailwind 3 hex config via clipboard with zero login/watermark. Upgrade to Pro only gates optional secondary formats (CSS/SCSS/SVG/OKLCH), matching existing editorial (score 80, highly-recommended).",
+      "at": "2026-12-17T02:34:45.453Z",
       "closed": [
         "paywall_copy"
       ]

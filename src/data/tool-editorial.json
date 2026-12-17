@@ -91342,5 +91342,165 @@
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-16T03:04:56.308Z"
     }
+  },
+  "outreach-index-com": {
+    "en": {
+      "bestFor": "Sales ops teams and researchers comparing pricing tiers, 118 product features, and team-size costs across 30 LinkedIn automation tools and 20 proxy providers without signing in.",
+      "pros": [
+        "Interactive multi-filter workbench on /linkedin-automation narrows 30 tools across pricing models, max monthly price, free plan/trial toggles, team size, and 118 feature checkboxes with shareable URL query state",
+        "Transparent multi-account cost matrix on /linkedin-automation/cost-calculator (1 to 50 accounts) and 86 verified side-by-side comparison tables on /compare with zero login wall"
+      ],
+      "cons": [
+        "Sends 27 third-party and RUM telemetry payloads (POST www.google-analytics.com/g/collect, POST u.clarity.ms/collect, POST /cdn-cgi/rum) across navigation",
+        "Landing page recorded high initial layout shift (CLS 0.95), /compare only covers 86 pre-authored pairs, and tables lack a one-click CSV or JSON export button"
+      ],
+      "privacyVerdict": "Observed 27 outgoing telemetry payloads during session navigation (POST www.google-analytics.com/g/collect, POST u.clarity.ms/collect, and POST /cdn-cgi/rum); interactive filtering on /linkedin-automation updates URL query state locally without submitting user account credentials.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 13,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested https://outreach-index.com/ across 16 steps (97 ms initial max freeze, 0.95 landing CLS; 0 ms freeze and 0.03 CLS on /linkedin-automation): filtered /linkedin-automation with max=60 and free=1 (?max=60&free=1) narrowing 30 of 30 tools to 3 matches, inspected /linkedin-automation/cost-calculator (1-50 accounts), and verified /compare/aimfox-vs-expandi (while noting Aimfox vs Bearconnect is unlisted).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:41:08.772Z"
+    },
+    "zh": {
+      "bestFor": "适合需要在免登录情况下对比 30 款 LinkedIn 自动化工具与 20 家代理服务商的定价方案、118 项功能差异及团队规模月度成本的销售运营与调研人员。",
+      "pros": [
+        "/linkedin-automation 提供多维交互筛选工作台，支持按计费模式、最高月费、免费计划/试用、团队人数及 118 项功能勾选实时筛选，并同步生成可分享的 URL 查询参数",
+        "/linkedin-automation/cost-calculator 提供 1 至 50 账号规模的成本对比表，/compare 收录 86 组双工具逐项对比页，全程无需登录"
+      ],
+      "cons": [
+        "浏览与交互期间观测到 27 次第三方与性能遥测请求（POST www.google-analytics.com/g/collect、POST u.clarity.ms/collect、POST /cdn-cgi/rum）",
+        "首页初始布局偏移较高（CLS 0.95），/compare 下拉框仅支持 86 组预置对比组合，且数据表未提供一键 CSV/JSON 导出按钮"
+      ],
+      "privacyVerdict": "本次测试期间观测到 27 次外发遥测请求（POST www.google-analytics.com/g/collect、POST u.clarity.ms/collect 与 POST /cdn-cgi/rum）；/linkedin-automation 的多维筛选仅更新 URL 查询参数，无需提交账号凭据。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 13,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "对 https://outreach-index.com/ 执行 16 步实测（首页最大卡顿 97ms、CLS 0.95；子页 /linkedin-automation 0ms 卡顿、CLS 0.03）：在 /linkedin-automation 填入最高月费 60 并勾选 Free plan（生成 ?max=60&free=1），将 30 款工具即时筛至 3 款匹配；核验 /linkedin-automation/cost-calculator 团队规模成本矩阵及 /compare/aimfox-vs-expandi 对比页（同时确认 Aimfox vs Bearconnect 暂无预置对比）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:41:08.772Z"
+    }
+  },
+  "brasizecalculator-app": {
+    "en": {
+      "bestFor": "Shoppers and fitters converting underbust and bust measurements into starting band/cup sizes across 5 international sizing systems with sister sizes and a local try-on log.",
+      "pros": [
+        "Supports 3 workflows (Quick 2-measurement estimate, 6-measurement mode, and Known-size converter) across US/Canada, UK, EU, France/Spain/Belgium, and Australia/NZ sizing systems in inches or cm",
+        "Exports a clean, unwatermarked 1,145-byte .txt fit card with international equivalents and sister sizes alongside clipboard copy, print, and a local try-on journal",
+        "Zero third-party analytics or ad scripts observed during calculation and export, with 0 ms max task freeze and 0.00 CLS"
+      ],
+      "cons": [
+        "Fit card export is plain .txt only rather than downloadable PDF or PNG image format",
+        "Sizing outputs are general starting estimates and still require checking individual brand size charts"
+      ],
+      "privacyVerdict": "Observed 2 same-origin requests (GET brasizecalculator.app/) with zero third-party analytics beacons or measurement POST uploads during calculation and .txt fit-card export; try-on journal storage stays in browser storage behind an explicit consent checkbox.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Tested https://brasizecalculator.app/ (0 ms max freeze, 0.00 CLS): entered 32 in snug underbust (#snug) and 36 in standing bust (#standing), clicked #calculate to compute 32D (US/Canada) with UK 32D / EU 70D / FR 85D / AU 10D equivalents and sister size 30DD, then opened Save fit card and downloaded a clean unwatermarked 1,145-byte .txt file via Download .txt.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:45:01.653Z"
+    },
+    "zh": {
+      "bestFor": "适合需要将上下胸围数据换算为美/加、英、欧、法、澳 5 套尺码体系初始码数、姊妹码并记录试穿笔记的用户。",
+      "pros": [
+        "支持快速双围估算、六围精确测量与已知尺码换算三种模式，覆盖英寸/厘米及 5 套国际尺码体系",
+        "支持导出无水印 1,145 字节 .txt 尺码卡（含国际换算与姊妹码），同时提供复制、打印及本地试穿日志",
+        "全程未观测到任何第三方分析或广告请求，主线程最大阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "尺码卡导出仅提供纯文本 .txt 格式，未提供独立 PDF 或 PNG 图片下载",
+        "结果属于通用初始参考码数，购买时仍需核对各品牌具体尺码表"
+      ],
+      "privacyVerdict": "本次测试仅观测到 2 次同源请求（GET brasizecalculator.app/），未发现第三方统计信标或向服务器上传测量数据的 POST 请求；试穿日志仅在明确勾选同意后保存在本地浏览器中。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测 https://brasizecalculator.app/（最大主线程阻塞 0ms，CLS 0.00）：在 #snug 输入 32 英寸、#standing 输入 36 英寸并点击 #calculate，即时得出 32D（US/Canada）及 UK 32D / EU 70D / FR 85D / AU 10D 换算与姊妹码 30DD；打开 Save fit card 弹窗并通过 Download .txt 成功下载 1,145 字节无水印纯文本尺码卡。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:45:01.654Z"
+    }
+  },
+  "dogagecalculator-me": {
+    "en": {
+      "bestFor": "Dog owners and students estimating canine-to-human or human-to-dog age equivalents by adult weight class, birthday, or breed without trackers or sign-up.",
+      "pros": [
+        "Supports bidirectional Dog-to-Human and Human-to-Dog conversion across 4 weight classes (Small, Medium, Large, Giant), years/months or birthday entry, breed search, and an SVG age curve",
+        "One-click Copy result captures a clean 183-character unwatermarked summary alongside Share result URL and Print controls",
+        "Zero third-party trackers or ad beacons observed during calculation and export, with 0.00 CLS"
+      ],
+      "cons": [
+        "No downloadable PNG, PDF, or CSV export for the age curve or full 1–16 year reference table",
+        "Uses chart-based educational interpolation rather than breed-specific veterinary mortality models"
+      ],
+      "privacyVerdict": "Observed 1 same-origin request (GET dogagecalculator.me/) with zero third-party analytics, ad beacons, or form POST uploads during calculation and clipboard copy.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested https://dogagecalculator.me/ (119 ms initial max freeze, 0.00 CLS): entered 7 years (#years) and 6 months (#months), selected Large (>22.7-45.4 kg), and clicked Calculate their age to compute 52.5 human years (interpolated AKC chart estimate); triggered #copy-result to capture 183 clean unwatermarked characters to clipboard.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:54:11.098Z"
+    },
+    "zh": {
+      "bestFor": "适合需要按成年体型、出生日期或犬种快速换算狗狗与人类年龄对应关系且追求无追踪体验的养宠人士和学习者。",
+      "pros": [
+        "支持狗龄转人龄与人龄转狗龄双向换算，覆盖小型/中型/大型/巨型 4 档体型、年月或生日输入、犬种检索及 SVG 年龄曲线图",
+        "一键 Copy result 可复制 183 字符无水印摘要，并提供链接分享与打印按钮",
+        "全程未观测到任何第三方追踪或广告请求，布局偏移 CLS 为 0.00"
+      ],
+      "cons": [
+        "年龄曲线与 1–16 岁对照表未提供 PNG、PDF 或 CSV 文件下载",
+        "计算基于 AKC 科普对照表插值估算，并非针对单一犬种的兽医寿命模型"
+      ],
+      "privacyVerdict": "本次测试仅观测到 1 次同源请求（GET dogagecalculator.me/），未发现任何第三方统计信标、广告请求或表单 POST 外传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测 https://dogagecalculator.me/（初始最大主线程阻塞 119ms，CLS 0.00）：输入 7 岁（#years）6 个月（#months）、选择 Large 体型并点击 Calculate their age，即时得出 52.5 人类岁（插值估算）；点击 #copy-result 成功复制 183 字符无水印纯文本结果。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-17T02:54:11.098Z"
+    }
   }
 }
