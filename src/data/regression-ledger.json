@@ -641,7 +641,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:40.487Z",
+    "lastScanAt": "2026-12-17T06:24:44.658Z",
     "lastTitle": "Browserleaks - Check your browser for privacy leaks",
     "lastSignals": []
   },
@@ -853,7 +853,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:16:40.714Z",
+    "lastScanAt": "2026-12-17T06:26:11.146Z",
     "lastTitle": "Free AI Chord Finder — Find Chords from Any Song (MP3, WAV)",
     "lastSignals": []
   },
@@ -977,10 +977,22 @@
     "lastSignals": []
   },
   "comparetexts-net": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:00.561Z",
+    "openAnomalies": [
+      {
+        "code": "probe_failed",
+        "severity": "medium",
+        "evidence": "Rolling probe produced no inspection result",
+        "firstSeenAt": "2026-12-17T06:24:05.173Z",
+        "lastSeenAt": "2026-12-17T06:24:05.173Z",
+        "seenCount": 1,
+        "evidencePaths": []
+      }
+    ],
+    "lastScanAt": "2026-12-17T06:24:05.173Z",
     "lastTitle": "Cloudflare Registrar",
-    "lastSignals": []
+    "lastSignals": [
+      "probe_failed"
+    ]
   },
   "compressto100kb-com": {
     "openAnomalies": [],
@@ -1009,13 +1021,13 @@
   },
   "contextwindowvramcalculator-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:13:27.098Z",
+    "lastScanAt": "2026-12-17T06:23:40.545Z",
     "lastTitle": "Context Window VRAM Calculator — KV Cache & Max Tokens",
     "lastSignals": []
   },
   "controllertester-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:12:09.077Z",
+    "lastScanAt": "2026-12-17T06:28:44.676Z",
     "lastTitle": "Controller Tester – Online Gamepad Test (Xbox, PS5, Switch)",
     "lastSignals": []
   },
@@ -1186,7 +1198,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T02:57:39.000Z"
+    "lastScanAt": "2026-12-17T06:26:52.183Z",
+    "lastTitle": "Cross Stitch Maker – Free Photo to Cross Stitch Pattern",
+    "lastSignals": []
   },
   "cssgradient-io": {
     "openAnomalies": [],
@@ -1279,8 +1293,21 @@
     "lastScanAt": "2026-12-15T02:52:05.347Z"
   },
   "db-fiddle-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:12:40.929Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to PRO\"",
+        "firstSeenAt": "2026-12-17T06:29:11.182Z",
+        "lastSeenAt": "2026-12-17T06:29:11.182Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-intent-1797488940928.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-outcome-1797488940928.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-17T06:29:11.182Z",
     "lastTitle": "DB Fiddle - SQL Database Playground",
     "lastSignals": [
       "paywall_copy"
@@ -1391,8 +1418,21 @@
     "lastSignals": []
   },
   "dochost-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:12:53.813Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to Pro\"",
+        "firstSeenAt": "2026-12-17T06:29:24.003Z",
+        "lastSeenAt": "2026-12-17T06:29:24.003Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-intent-1797488951302.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-outcome-1797488951302.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-17T06:29:24.003Z",
     "lastTitle": "HTML to URL & Markdown to HTML — Free HTML Host | dochost",
     "lastSignals": [
       "paywall_copy"
@@ -1462,7 +1502,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T02:46:03.098Z"
+    "lastScanAt": "2026-12-17T06:26:19.493Z",
+    "lastTitle": "Free AI Humanizer for Your Writing | DraftLikeYou",
+    "lastSignals": []
   },
   "drunkcalc-org": {
     "openAnomalies": [],
@@ -1599,7 +1641,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:16:02.469Z",
+    "lastScanAt": "2026-12-17T06:25:44.746Z",
     "lastTitle": "EveryTool4U — 108 Free Online Tools | PDF, Image, Video & More",
     "lastSignals": []
   },
@@ -1951,7 +1993,7 @@
   },
   "formatdrop-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:20.770Z",
+    "lastScanAt": "2026-12-17T06:24:28.050Z",
     "lastTitle": "FormatDrop — Free Online File Converter",
     "lastSignals": []
   },
@@ -2000,7 +2042,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:16:12.595Z",
+    "lastScanAt": "2026-12-17T06:25:48.907Z",
     "lastTitle": "Free Printable Graph Paper – Custom PDF Generator",
     "lastSignals": []
   },
@@ -2336,7 +2378,7 @@
   },
   "haikei-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:12:57.344Z",
+    "lastScanAt": "2026-12-17T06:29:27.558Z",
     "lastTitle": "Generate unique SVG design assets | Haikei",
     "lastSignals": []
   },
@@ -2408,7 +2450,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:56.223Z",
+    "lastScanAt": "2026-12-17T06:25:40.095Z",
     "lastTitle": "HeyUtils – 300+ Free Online Developer Tools",
     "lastSignals": []
   },
@@ -2547,7 +2589,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T03:26:08.107Z"
+    "lastScanAt": "2026-12-17T06:27:32.571Z",
+    "lastTitle": "IPTV Web Player: M3U Playlists Online, No Signup | iiPTV",
+    "lastSignals": []
   },
   "image-conversion-com": {
     "lastDeepEvalAt": "2026-11-11T09:51:08.693Z",
@@ -2719,7 +2763,7 @@
   },
   "it-tools-tech": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:04.195Z",
+    "lastScanAt": "2026-12-17T06:24:08.759Z",
     "lastTitle": "IT Tools - Handy online tools for developers",
     "lastSignals": []
   },
@@ -2816,7 +2860,7 @@
   },
   "jsoncrack-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:11:57.770Z",
+    "lastScanAt": "2026-12-17T06:28:32.673Z",
     "lastTitle": "JSON Crack | Online JSON Viewer - Transform your data into interactive graphs",
     "lastSignals": []
   },
@@ -3017,7 +3061,7 @@
   },
   "lensup-ai": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:35.003Z",
+    "lastScanAt": "2026-12-17T06:24:39.873Z",
     "lastTitle": "LensUp — 免费在线文档扫描工具（照片 → PDF）",
     "lastSignals": []
   },
@@ -3241,7 +3285,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:26.805Z",
+    "lastScanAt": "2026-12-17T06:25:22.534Z",
     "lastTitle": "16 Personalities Match | Discover Your Match",
     "lastSignals": []
   },
@@ -3273,7 +3317,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T02:55:25.351Z"
+    "lastScanAt": "2026-12-17T06:26:41.481Z",
+    "lastTitle": "MB to KB Converter – Compress Image to Any KB Size",
+    "lastSignals": []
   },
   "mdconvert-net-zh-markdown-to-word": {
     "openAnomalies": [],
@@ -3380,7 +3426,7 @@
   },
   "metadataremover-ai": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:12.980Z",
+    "lastScanAt": "2026-12-17T06:24:21.335Z",
     "lastTitle": "Metadata Remover — Remove Metadata from Images Online Free",
     "lastSignals": []
   },
@@ -3405,7 +3451,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T02:49:02.902Z"
+    "lastScanAt": "2026-12-17T06:26:29.621Z",
+    "lastTitle": "Small Text Generator – Tiny Text, Small Caps & Subscript",
+    "lastSignals": []
   },
   "mintquiet-com": {
     "lastDeepEvalAt": "2026-12-05T02:55:38.993Z",
@@ -3439,7 +3487,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T03:07:36.383Z"
+    "lastScanAt": "2026-12-17T06:27:05.933Z",
+    "lastTitle": "Free Online Monitor Test – Dead Pixels & Screen Check | MonitorTester",
+    "lastSignals": []
   },
   "monkeetools-pages-dev": {
     "openAnomalies": [],
@@ -3484,8 +3534,21 @@
     "lastSignals": []
   },
   "mp3cut-net": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:20.466Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to Premium\"",
+        "firstSeenAt": "2026-12-17T06:25:17.856Z",
+        "lastSeenAt": "2026-12-17T06:25:17.856Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mp3cut-net-intent-1797488706268.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-mp3cut-net-outcome-1797488706268.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-17T06:25:17.856Z",
     "lastTitle": "Online MP3 Cutter - Cut Songs, Make Ringtones",
     "lastSignals": [
       "paywall_copy"
@@ -3509,7 +3572,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:06.645Z",
+    "lastScanAt": "2026-12-17T06:25:06.148Z",
     "lastTitle": "Temp Mail - Free Edu / .COM Temporary Mails | MTempMail",
     "lastSignals": []
   },
@@ -3841,7 +3904,7 @@
   },
   "pairdrop-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:43.348Z",
+    "lastScanAt": "2026-12-17T06:24:47.458Z",
     "lastTitle": "PairDrop | Transfer Files Cross-Platform. No Setup, No Signup.",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-10-26T10:50:58.320Z",
@@ -3904,7 +3967,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:47.539Z",
+    "lastScanAt": "2026-12-17T06:25:36.519Z",
     "lastTitle": "PDF Annotator – Annotate PDF Online",
     "lastSignals": []
   },
@@ -4021,7 +4084,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:16:25.702Z",
+    "lastScanAt": "2026-12-17T06:25:59.508Z",
     "lastTitle": "Peptide Tracker: Free App and Web Dose Log | PeptideMate",
     "lastSignals": []
   },
@@ -4311,7 +4374,7 @@
   },
   "printable-tools-lab-pages-dev": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:13:41.422Z",
+    "lastScanAt": "2026-12-17T06:23:52.247Z",
     "lastTitle": "Free Printable PDF, Image, and QR Tools - PrintableTools Lab",
     "lastSignals": []
   },
@@ -4361,7 +4424,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:11:15.963Z",
+    "lastScanAt": "2026-12-17T06:27:50.549Z",
     "lastTitle": "Print Test Page Online – Free Printer Test Pages",
     "lastSignals": []
   },
@@ -4633,7 +4696,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:11:32.145Z",
+    "lastScanAt": "2026-12-17T06:28:00.491Z",
     "lastTitle": "Random Topic Generator — Free Ideas to Talk, Write & Speak",
     "lastSignals": []
   },
@@ -4706,7 +4769,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:11:45.937Z",
+    "lastScanAt": "2026-12-17T06:28:16.783Z",
     "lastTitle": "Browser Benchmark Companion & Tool Comparison Platform — RealTest",
     "lastSignals": []
   },
@@ -5360,7 +5423,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T03:04:53.569Z"
+    "lastScanAt": "2026-12-17T06:26:59.871Z",
+    "lastTitle": "SVG Format Converter – Batch PNG, JPG & SVG | SVG Buddy",
+    "lastSignals": []
   },
   "svgrepo-com": {
     "openAnomalies": [],
@@ -5587,7 +5652,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:14:52.978Z",
+    "lastScanAt": "2026-12-17T06:24:56.550Z",
     "lastSignals": []
   },
   "thexly-com-tools-roas-calculator": {
@@ -6179,7 +6244,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T03:20:01.827Z"
+    "lastScanAt": "2026-12-17T06:27:20.788Z",
+    "lastTitle": "Free Vocal Separator Online | Vocals & Instrumental WAV",
+    "lastSignals": []
   },
   "voltagedropcalculator-net": {
     "lastDeepEvalAt": "2026-10-31T02:52:22.041Z",
@@ -6288,7 +6355,7 @@
   },
   "wolframalpha-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:13:51.444Z",
+    "lastScanAt": "2026-12-17T06:24:00.091Z",
     "lastTitle": "Wolfram|Alpha：计算型智能",
     "lastSignals": []
   },
@@ -6447,7 +6514,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:15:37.060Z",
+    "lastScanAt": "2026-12-17T06:25:31.075Z",
     "lastTitle": "Analyse céphalométrique en ligne gratuite : Steiner et Tweed | GS Ortho",
     "lastSignals": []
   },
@@ -6486,8 +6553,8 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:11:40.913Z",
-    "lastTitle": "Free Image Split Tool — Grids & Custom Cuts | ImageSplit",
+    "lastScanAt": "2026-12-17T06:28:11.380Z",
+    "lastTitle": "Free Image Splitter Online — Grid & Custom Cuts | ImageSplit",
     "lastSignals": []
   },
   "www-indietool-io-tools-logo-fast": {
@@ -6783,7 +6850,7 @@
   },
   "www-when2meet-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-03T06:13:56.126Z",
+    "lastScanAt": "2026-12-17T06:24:04.002Z",
     "lastTitle": "When2meet",
     "lastSignals": []
   },
@@ -6867,8 +6934,21 @@
     "lastScanAt": "2026-12-13T02:46:25.132Z"
   },
   "xueboyang1985-github-io-kindle-exporter": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-04T06:12:21.536Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to PRO\"",
+        "firstSeenAt": "2026-12-17T06:29:00.807Z",
+        "lastSeenAt": "2026-12-17T06:29:00.807Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-intent-1797488924798.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-outcome-1797488924798.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-17T06:29:00.807Z",
     "lastTitle": "Kindle Highlights Exporter - Export Kindle Clippings to Markdown, CSV, JSON",
     "lastSignals": [
       "paywall_copy"
