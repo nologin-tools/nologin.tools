@@ -91502,5 +91502,275 @@
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-17T02:54:11.098Z"
     }
+  },
+  "kitrobin-com": {
+    "en": {
+      "bestFor": "Individuals, legal preparers, and teams converting exported WhatsApp TXT or ZIP chats into clean, searchable, optionally anonymized PDF records without uploading chat histories.",
+      "pros": [
+        "Parses WhatsApp TXT/ZIP exports in the browser with live PDF preview, message search highlighting, date-range filtering, and one-click sender anonymization (P1, P2...)",
+        "Generates clean searchable PDF-1.3 downloads immediately without sign-in or commercial watermarks, and supports on-device voice note transcription",
+        "Smooth UI ergonomics (56 ms max task, 0.01 CLS) with transparent one-time pricing and a built-in sample chat"
+      ],
+      "cons": [
+        "Emits first-party aggregate event telemetry (POST /api/event) during import and export steps",
+        "Free tier transcribes only the first matching voice note; batch voice transcription and offline HTML audio export require a one-time $5.99 Voice Pack"
+      ],
+      "privacyVerdict": "Observed 4 outgoing POST /api/event requests during testing for first-party aggregate step analytics; no chat text, filename, or generated PDF payload was observed leaving the browser.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded a 4-message WhatsApp TXT export, searched 'invoice' (highlighted 1/1 match), toggled sender anonymization to P1/P2/P3, opened expanded preview modal, and exported a valid 19,503-byte PDF-1.3 document via Save PDF without login (56 ms max freeze, 0.01 CLS, 4 POST /api/event requests).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:44:35.681Z"
+    },
+    "zh": {
+      "bestFor": "适合需要将 WhatsApp 导出的 TXT 或 ZIP 聊天记录在本地整理为可检索 PDF 档案（支持日期筛选与发送者匿名化）的个人与团队用户。",
+      "pros": [
+        "在浏览器内解析 WhatsApp TXT/ZIP 导出文件，支持实时 PDF 预览、关键词高亮检索、日期范围过滤及一键发送者匿名化（P1、P2…）",
+        "免登录直接导出无水印可检索 PDF-1.3 文件，并支持本地语音条转写与内置示例聊天体验",
+        "交互流畅稳定（最大主线程阻塞 56 ms，CLS 0.01），定价透明且无订阅捆绑"
+      ],
+      "cons": [
+        "在导入与导出等操作步骤会发送第一方聚合事件统计请求（POST /api/event）",
+        "免费版仅支持转写首条匹配语音，批量语音转写与带音频的离线 HTML 导出需单次付费 $5.99 购买 Voice Pack"
+      ],
+      "privacyVerdict": "测试过程中观测到 4 次 POST /api/event 第一方聚合埋点请求；未观测到聊天原文、文件名或生成的 PDF 数据上传至远程服务器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 4 条消息的 WhatsApp TXT 聊天记录，检索 'invoice' 高亮 1/1 匹配项，开启发送者匿名化替换为 P1/P2/P3，预览弹窗并点击 Save PDF 无登录导出 19,503 字节 PDF-1.3 文档（最大阻塞 56 ms，CLS 0.01，观测到 4 次 POST /api/event）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:44:35.682Z"
+    }
+  },
+  "cross-stitch-pattern-maker-org": {
+    "en": {
+      "bestFor": "Crafters and pattern designers converting photos into printable DMC cross-stitch charts with pixel-level stitch editing, thread skein estimates, and OXS/PDF export without an account.",
+      "pros": [
+        "Interactive HTML5 canvas chart editor supporting Symbols, Colour, Stitched, and Photo views with Move, Paint, Fill, Erase, Pick, Line, Text, Track, and Undo/Redo tools",
+        "Calculates stitch counts, fabric cut size, and skein estimates across 489 DMC threads with custom owned-thread filtering and clipboard shopping list export",
+        "Exports clean multi-page PDF charts (thread key plus chart grid pages), PNG, OXS, and reusable project files completely free without login or watermarks"
+      ],
+      "cons": [
+        "Sends third-party analytics pings to POST in.pvuv.ai/in during browsing and chart actions",
+        "Dense canvas toolbar and thread key sidebar are tailored to desktop viewports"
+      ],
+      "privacyVerdict": "Photo processing and PDF/chart generation run in browser memory with no image payload upload observed; 5 outgoing analytics requests to POST in.pvuv.ai/in were captured during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Tested HTML5 canvas modes (Symbols, Stitched), opened the 489-thread DMC Paint picker, switched to Girl with a Pearl Earring (120x142 stitches, 17,040 stitches / 30 skeins), exported a watermark-free 107,447-byte multi-page PDF (thread list + 6 chart pages), and copied the thread shopping list to clipboard without login (84 ms max freeze, 0.04 CLS, 5 POST in.pvuv.ai/in requests).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:48:02.865Z"
+    },
+    "zh": {
+      "bestFor": "适合手工爱好者与绣图设计师在免登录情况下将照片转换为可打印的 DMC 十字绣图纸，并进行像素级编辑、绣线用量统计与 PDF/OXS 导出。",
+      "pros": [
+        "基于 HTML5 Canvas 的交互式绣图工作台，提供符号/色块/模拟刺绣/原图四种视图，以及移动、画笔、填充、擦除、吸管、直线、文字、进度追踪与撤销重做工具",
+        "内置 489 种 DMC 绣线色库，实时计算针数、成品与裁布尺寸及绣线绞数，支持筛选自有绣线并一键复制采购清单",
+        "完全免费免登录导出无水印多页 PDF 图纸（含色表与分页网格）、PNG、OXS 及可复用工程文件"
+      ],
+      "cons": [
+        "页面访问与操作期间会向第三方统计接口 POST in.pvuv.ai/in 发送埋点请求",
+        "高密度画布工具栏与右侧色表更适合桌面端大屏操作"
+      ],
+      "privacyVerdict": "图片转换与 PDF 图纸生成均在浏览器本地完成，未观测到图片数据上传；测试期间观测到 5 次发往第三方统计端点 POST in.pvuv.ai/in 的请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 88,
+        "frictionless": 19,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测切换符号与刺绣模拟视图、打开 489 色 DMC 画笔选色器并切换《戴珍珠耳环的少女》示例图（120x142 针、17,040 针 / 约 30 绞线），免登录导出 107,447 字节无水印多页 PDF（色表 + 6 页图纸）并复制采购清单到剪贴板（最大阻塞 84 ms，CLS 0.04，观测到 5 次 POST in.pvuv.ai/in）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:48:02.865Z"
+    }
+  },
+  "spacesimulator-online": {
+    "en": {
+      "bestFor": "Astronomy learners, educators, and science enthusiasts exploring real NASA/JPL 3D planetary orbits, GPU N-body galaxy collisions, and interactive sky phenomena directly in the browser without signing in.",
+      "pros": [
+        "Renders real-time 3D WebGL solar system orbits for 9,013 NASA/JPL bodies (1800–2100 time scrubbing) plus a 543K-star GPU N-body galaxy collision simulator with lensing and black-hole injection",
+        "Includes planet search, fly-to & surface landing, astronomical telemetry readouts, synthesized planetary audio, guided tours, and auxiliary tools like Sky Calendar and Planet Hunter",
+        "Built-in Share View modal exports clean 1870x1082 PNG snapshots, shareable view links, and video recordings completely free without login or ads"
+      ],
+      "cons": [
+        "Heavy WebGL asset and shader startup caused a 1,542 ms main-thread freeze on initial load",
+        "Emits Cloudflare Web Analytics RUM beacon (POST cloudflareinsights.com/cdn-cgi/rum) and includes a small site credit caption on exported snapshots"
+      ],
+      "privacyVerdict": "All 3D WebGL and GPU gravity simulations execute in the browser without requiring sign-in; 2 outgoing requests were observed during testing (POST cloudflareinsights.com/cdn-cgi/rum and POST /api/indexnow) with no ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Searched and flew to Saturn (120,536 km diameter, 293 moons, 9.54 AU telemetry), switched to GPU Gravity Galaxy Collisions (543K stars, Antennae Galaxies NGC 4038/4039), and triggered Share View capturing a 3,323,681-byte 1870x1082 PNG snapshot without login (1,542 ms initial WebGL freeze, 0.03 CLS, 2 outgoing requests to cloudflareinsights.com/cdn-cgi/rum and /api/indexnow).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:56:33.846Z"
+    },
+    "zh": {
+      "bestFor": "适合天文学习者、教师及科普爱好者免登录在浏览器中探索基于 NASA/JPL 真实数据的 3D 太阳系轨道、GPU 多体星系碰撞模拟及实时天象。",
+      "pros": [
+        "基于 WebGL 实时渲染 9,013 个 NASA/JPL 天体轨道（支持 1800–2100 年时间轴调节）及 54.3 万恒星 GPU 引力星系碰撞模拟（支持引力透镜与黑洞投放）",
+        "支持天体检索、飞掠与着陆视角、实时天文参数面板、音频解说、导览测验以及天象日历、系外行星搜寻等专题交互工具",
+        "内置 Share View 分享面板，完全免费免登录导出 1870x1082 高清 PNG 快照、视图链接及视频录制，全程无广告"
+      ],
+      "cons": [
+        "首次加载 3D WebGL 纹理与着色器时产生 1,542 ms 的主线程阻塞",
+        "发送 Cloudflare RUM 统计信标（POST cloudflareinsights.com/cdn-cgi/rum），导出快照左下角带有小号来源标注"
+      ],
+      "privacyVerdict": "所有 3D WebGL 与 GPU 引力计算均在浏览器本地运行且无需登录；测试期间仅观测到 2 次轻量请求（POST cloudflareinsights.com/cdn-cgi/rum 与 POST /api/indexnow），无广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 87,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 18,
+        "privacy": 17,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测检索并飞掠土星（展示直径 120,536 km、293 颗卫星、9.54 AU 等实时数据），切换至 54.3 万恒星 GPU 引力星系碰撞模式（触角星系 NGC 4038/4039），并通过 Share View 免登录导出 3,323,681 字节的 1870x1082 PNG 快照（首次加载阻塞 1,542 ms，CLS 0.03，观测到 2 次出站请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:56:33.847Z"
+    }
+  },
+  "keelsum-tools-pages-dev-gst-calculator": {
+    "en": {
+      "bestFor": "Australian freelancers, sole traders, and bookkeepers quickly adding or extracting 10% ATO GST with exact cent-level rounding and one-click clipboard working copy.",
+      "pros": [
+        "Instant client-side 10% GST addition and extraction computed in integer cents with explicit formula breakdown and URL hash state (#amount=250.00)",
+        "Zero outgoing network payloads or third-party scripts observed, paired with clean 176-character clipboard export via Copy the working",
+        "Zero main-thread jank (0 ms max freeze, 0.00 CLS) and clear ATO rounding documentation without ads or account prompts"
+      ],
+      "cons": [
+        "Fixed to Australia's 10% GST rate without custom tax-rate overrides or multi-line batch calculations",
+        "Supports text clipboard export only, with no CSV or PDF receipt export"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads observed during navigation, input updates, mode switching, and clipboard export; calculation runs in browser memory without third-party trackers or sign-in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered 250.00 into the Amount input ($275.00 GST-inclusive), toggled Remove GST ($227.27 ex-GST, $22.73 GST), verified URL hash persistence (#amount=250.00), and triggered Copy the working capturing a clean 176-char (5-line) plain-text breakdown (0 ms max freeze, 0.00 CLS, 0 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:59:59.313Z"
+    },
+    "zh": {
+      "bestFor": "适合澳大利亚自由职业者、个体商户及财务人员快速计算 10% ATO GST 含税/不含税金额，精确到分并一键复制算式明细。",
+      "pros": [
+        "浏览器本地即时完成 10% GST 加税与逆算，按分精度运算并展示清晰公式与 URL 哈希状态同步（#amount=250.00）",
+        "零出站网络请求且不加载第三方脚本，点击 Copy the working 即可复制 176 字符无水印纯文本计算过程",
+        "零主线程卡顿（0 ms 最大阻塞，CLS 0.00），无广告无登录弹窗，附带清晰的 ATO 舍入规则说明"
+      ],
+      "cons": [
+        "税率固定为澳大利亚 10% GST，不支持自定义税率或多行发票批量核算",
+        "仅支持纯文本剪贴板复制，无 CSV 或 PDF 单据导出"
+      ],
+      "privacyVerdict": "页面加载、数值输入、模式切换与复制导出全过程观测到 0 次出站网络请求，无第三方追踪器且无需登录。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 Amount 输入框填入 250.00（含税 $275.00），切换至 Remove GST 模式逆算为不含税 $227.27 与税额 $22.73，确认 URL 哈希同步（#amount=250.00），并通过 Copy the working 复制 176 字符（5 行）无水印算式文本（最大阻塞 0 ms，CLS 0.00，0 出站请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T02:59:59.313Z"
+    }
+  },
+  "iepto-com-zh-hant-tools-liquidation": {
+    "en": {
+      "bestFor": "Perpetual futures traders comparing exact liquidation prices and maintenance margin tiers side by side across Binance, OKX, and Bybit before opening leveraged positions.",
+      "pros": [
+        "Compares Binance, OKX, and Bybit perpetual liquidation prices side by side using each exchange's tiered maintenance margin rates, maintenance amounts, and taker fee rules",
+        "Supports BTC, ETH, SOL, XRP, DOGE, and HYPE with coin/notional/margin position units, long/short toggle, leverage sensitivity strip (5x–100x), and shareable query-parameter links",
+        "Copies a clean 207-character summary to clipboard via 複製結果 with zero ads, zero login prompts, and 0.00 CLS"
+      ],
+      "cons": [
+        "Emits Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum) beacons, and sends calculation inputs via GET query parameters on form submit",
+        "Limited to 6 preset perpetual contracts and plain-text clipboard/link export without CSV download"
+      ],
+      "privacyVerdict": "Observed 10 outgoing requests during testing including form submission GET iepto.com/zh-hant/tools/liquidation with position parameters plus POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum analytics beacons; no account or wallet connection is required.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Set BTC short at 65,000 USDT entry, 1 BTC size, 20x leverage (3,250.00 USDT initial margin) and submitted via button[type='submit'], yielding widest liquidation at Bybit 68,025.52 USDT (4.65%) vs Binance (4.58%) and OKX (4.53%), then copied a clean 207-char summary to clipboard without login (107 ms max task, 0.00 CLS, 10 outgoing requests).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T03:13:08.283Z"
+    },
+    "zh": {
+      "bestFor": "适合永续合约交易者在开仓前免登录横向对比 Binance、OKX 与 Bybit 三家交易所的强平价格、维持保证金级距与爆仓距离。",
+      "pros": [
+        "基于 Binance、OKX 与 Bybit 各自实际的维持保证金级距、速算扣除额与吃单费率差异，并排测算强平价格与安全缓冲比例",
+        "支持 BTC、ETH、SOL、XRP、DOGE、HYPE 及币数/名义价值/保证金三种仓位单位、做多/做空切换、5x–100x 杠杆速览及可分享计算链接",
+        "点击“複製結果”即可免登录复制 207 字符无水印纯文本摘要，页面无广告且 CLS 为 0.00"
+      ],
+      "cons": [
+        "发送 Google Analytics（www.google-analytics.com/g/collect）与 Cloudflare RUM（/cdn-cgi/rum）统计信标，且点击提交时通过 GET 查询参数传回服务端",
+        "仅内置 6 种主流币种合约，仅支持文本/链接复制而无 CSV 表格导出"
+      ],
+      "privacyVerdict": "测试期间观测到 10 次出站请求，包含表单提交的 GET iepto.com/zh-hant/tools/liquidation 仓位查询参数以及 POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum 统计信标；无需登录账号或连接钱包。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测配置 BTC 65,000 USDT 20 倍做空（仓位 1 BTC，起始保证金 3,250.00 USDT）并点击提交计算，得出 Bybit 强平距离最宽为 68,025.52 USDT（4.65%），对比 Binance（4.58%）与 OKX（4.53%），随后免登录复制 207 字符无水印文本结果（最大阻塞 107 ms，CLS 0.00，观测到 10 次出站请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-18T03:13:08.283Z"
+    }
   }
 }

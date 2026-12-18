@@ -643,6 +643,12 @@
     "description": "带有人类可读解释的可视化 cron 表达式编辑器。快速构建和验证 cron 定时任务。",
     "coreTask": "编辑和理解 cron 表达式"
   },
+  "cross-stitch-pattern-maker-org": {
+    "_hash": "16d9afeb8990185c",
+    "description": "基于浏览器的十字绣图纸工作台（Tenstitch），可将照片转换为可编辑的 DMC 绣线图纸，支持刺绣效果预览、绣线绞数计算与多页 PDF/OXS 导出。",
+    "coreTask": "上传照片或载入示例图，在画布上调整针数尺寸、DMC 色板并逐针编辑，无需登录即可导出可打印 PDF 图纸或 OXS 文件。",
+    "contentUpdatedAt": "2026-12-18T02:48:03.009Z"
+  },
   "crossstitchchartgenerator-com": {
     "_hash": "4e43414f38bba144",
     "description": "免登录照片转十字绣图纸生成器，支持自定义针数宽度、绣线色数、绣布尺寸计算、在线逐格编辑，以及无水印多页 PDF、PNG 与 SVG 导出。",
@@ -1417,6 +1423,12 @@
     "description": "IcyZip 通过扫描二维码或短期私密链接精确配对两个处于打开状态的浏览器。当前 v4 客户端在配对后交换 P-256 ECDH 公钥，并通过 HKDF-SHA-256 派生独立的文字与文件加密密钥；二维码或链接中均不包含加密密钥。中继服务器仅能读取密文以及必要的连接数据、文件名、类型和大小。全程无需注册账号或安装应用，配对双方浏览器需保持在线与打开状态。云端托管服务为专有软件；其独立的端到端加密组件及测试代码开源遵循 Apache-2.0 协议。",
     "coreTask": "通过二维码或私密链接配对两个打开的浏览器，实时传输文字并发送单个文件。"
   },
+  "iepto-com-zh-hant-tools-liquidation": {
+    "_hash": "24f7ed2789f9dbd3",
+    "description": "多交易所永续合约强平价格对比计算器，基于 Binance、OKX 与 Bybit 的维持保证金级距与费率规则并排测算爆仓价与安全距离。",
+    "coreTask": "输入币种、开仓价、仓位规模、杠杆倍数与做多/做空方向，免登录并排对比三家交易所强平价并一键复制结果或分享链接。",
+    "contentUpdatedAt": "2026-12-18T03:13:08.463Z"
+  },
   "iformat-io": {
     "_hash": "735a2d718c5d22e9",
     "description": "iFormat.io 是一款免费的在线文件转换工具，支持超过 500 种格式转换。直接在浏览器中运行，无需安装或注册。可快速安全地转换图片、PDF、音视频文件及 Office 文档。\n\n支持类别：\n- 图片：JPG、PNG、WebP、HEIC、GIF、TIFF 等\n- PDF：转换、压缩、合并、拆分及提取文字\n- 音频：MP3、WAV、FLAC、AAC、OGG 等\n- 视频：MP4、AVI、MOV 及其他格式\n- 文档",
@@ -1611,6 +1623,12 @@
     "description": "专为 JSON Web Token 调试设计的浏览器工具。粘贴任意 JWT，即刻解码其 Header、Payload 和签名。支持使用密钥或公钥验证 Token 签名，兼容 HS256、RS256、ES256 等常见算法——所有处理均在浏览器本地完成，无需账号。",
     "coreTask": "直接在浏览器中解码和验证 JSON Web Token，无需将 Token 发送至任何服务器"
   },
+  "keelsum-tools-pages-dev-gst-calculator": {
+    "_hash": "c5e182bcd8a276ba",
+    "description": "轻量无追踪的澳大利亚 10% GST 税额计算器，按分精度实时计算加税与不含税金额，提供公式拆解、URL 状态同步与剪贴板复制。",
+    "coreTask": "输入金额即可即时完成澳大利亚 10% GST 加税或除税逆算，免登录一键复制完整计算过程。",
+    "contentUpdatedAt": "2026-12-18T02:59:59.459Z"
+  },
   "keyboardtester-vip": {
     "_hash": "f7d851516aa7bfac",
     "description": "在线测试 104 键全尺寸键盘，排查按键连击双击故障并验证多键无冲防鬼键。",
@@ -1636,6 +1654,12 @@
   "kitparlor-com": {
     "description": "为 Etsy、亚马逊及按需打印（POD）卖家打造的 27 款免费浏览器工具箱：涵盖平台佣金及落地成本计算器、商品图尺寸调整、打印文件检查器、无缝拼接图案生成器、合规标签制作器等。所有工具均在页面本地运行，文件与图片在本地处理，绝不上传服务器。全程免登录、无试用限制、零上传步骤。附带 34 篇深度业务与法规指南。",
     "coreTask": "调整商品图片尺寸、计算电商平台费用与成本、生成无缝图案与合规标签，纯前端本地处理免注册"
+  },
+  "kitrobin-com": {
+    "_hash": "4db7f7bc9ddb09b5",
+    "description": "基于浏览器的 WhatsApp TXT/ZIP 聊天记录转 PDF 工具，支持日期范围筛选、关键词高亮检索、发送者匿名化及本地语音条转写。",
+    "coreTask": "上传 WhatsApp 导出的 TXT 或 ZIP 文件，在实时预览中筛选或匿名化消息，无需登录直接保存为可检索 PDF。",
+    "contentUpdatedAt": "2026-12-18T02:44:35.832Z"
   },
   "kivtools-com": {
     "coreTask": "直接在浏览器中处理 JSON/API、验证 JWT/JWK、格式化代码及进行 DevOps 数据检测",
@@ -2787,6 +2811,12 @@
     "_hash": "25ec098bf0cfab0a",
     "description": "通过动态条形图观看排序算法的运行过程。并排比较冒泡排序、快速排序、归并排序等。",
     "coreTask": "可视化排序算法"
+  },
+  "spacesimulator-online": {
+    "_hash": "f1263e2812f058db",
+    "description": "基于 NASA/JPL 真实轨道数据的 3D WebGL 太阳系与宇宙模拟器，涵盖 9,013 个天体轨道、GPU 多体星系碰撞模拟、行星着陆视角及高清快照导出。",
+    "coreTask": "检索并飞掠目标行星、调节 1800–2100 年轨道时间轴、运行 GPU 星系碰撞模拟，无需登录直接保存 3D 视图快照或录屏。",
+    "contentUpdatedAt": "2026-12-18T02:56:34.009Z"
   },
   "spare-email": {
     "_hash": "21fc578bdeb8c60f",
