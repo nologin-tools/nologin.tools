@@ -21987,15 +21987,16 @@
   },
   "stackedit-io": {
     "en": {
-      "bestFor": "Full-featured in-browser Markdown authoring with synchronized preview, KaTeX math, and offline document storage.",
+      "bestFor": "Full-featured in-browser Markdown authoring with synchronized HTML preview, KaTeX math rendering, and local document storage.",
       "pros": [
-        "Comprehensive Markdown workstation supporting synchronized HTML preview, KaTeX math typesetting, and local file tree management",
-        "Verified clean Markdown file import and export (4,300-byte sample.md export) with zero outgoing network payloads observed"
+        "Split-pane Markdown editor with live synchronized HTML preview, GFM tables, KaTeX math typesetting, and local workspace persistence without login",
+        "Direct Markdown import (#import-markdown-file-input) and clean Markdown/HTML export (4,309-byte download verified) with zero outgoing payloads observed"
       ],
       "cons": [
-        "Direct PDF and Pandoc compilation formats are marked as sponsored features"
+        "Landing page only presents a START WRITING link before opening the /app# editor",
+        "PDF and Pandoc export targets are marked as sponsored features"
       ],
-      "privacyVerdict": "Observed network egress during session operation was zero outgoing payloads. Markdown parsing, live preview, and file export ran in the browser without triggering remote requests.",
+      "privacyVerdict": "Zero outgoing network payloads were observed during Markdown file import, live preview formatting, and file export in this bounded session. Offline editing relies on local browser storage, though bounded observation alone does not prove complete offline behavior across all optional cloud-sync features.",
       "alternativeTo": [
         "dillinger-io",
         "hackmd-io",
@@ -22010,20 +22011,21 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Re-verified in CADES 2.0 session: clicked START WRITING, imported 4282 bytes sample.md into PRE.editor__inner, applied Bold and Italic toolbar buttons with synchronized HTML preview (241 ms max task, 0.07 CLS), and exported 4300 bytes Markdown artifact with 0 outgoing payloads observed.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-23T02:42:18.404Z"
+      "benchmarkNotes": "Re-evaluated surface_lost anomaly: clicked START WRITING into stackedit.io/app#, imported sample.md via #import-markdown-file-input, applied Bold, Italic, and Heading toolbar buttons with synchronized preview (0 ms max freeze, 0.04 CLS), and exported a verified 4,309-byte Markdown file via Export as Markdown with 0 outgoing payloads observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:40:29.472Z"
     },
     "zh": {
-      "bestFor": "适合需要同步 HTML 预览、KaTeX 数学公式排版与本地离线文档存储的浏览器端全功能 Markdown 编辑器。",
+      "bestFor": "需要双栏实时预览、KaTeX 数学公式排版与浏览器本地存储的免登录 Markdown 编写者。",
       "pros": [
-        "功能完整的浏览器端 Markdown 工作台，支持实时同步预览、KaTeX 公式排版与本地文件树管理",
-        "实测免登录导入与导出纯净 Markdown 文件（导出 4,300 字节），会话期间零网络外发载荷"
+        "免登录提供双栏实时预览、GFM 表格、KaTeX 公式渲染及浏览器本地文档持久化",
+        "支持通过 #import-markdown-file-input 直接导入 Markdown 并干净导出（实测下载 4,309 字节文件），测试期间观测到 0 条外发网络载荷"
       ],
       "cons": [
-        "直接导出 PDF 与 Pandoc 格式转换标记为赞助（Sponsor）功能"
+        "首页仅显示 START WRITING 入口链接，需点击一次进入 /app# 编辑器",
+        "Export as PDF 与 Export with Pandoc 标记为 sponsor 付费赞助功能"
       ],
-      "privacyVerdict": "会话操作期间未观测到任何网络外发载荷（0 payloads），Markdown 解析、实时预览与文件导出均在浏览器端完成。",
+      "privacyVerdict": "本次测试期间导入 Markdown、实时排版渲染与文件导出均观测到 0 条外发网络载荷，文档保存在浏览器本地存储；需注意该结论仅针对本次已测流程，不包含可选的第三方云同步功能。",
       "alternativeTo": [
         "dillinger-io",
         "hackmd-io",
@@ -22038,9 +22040,9 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 CADES 2.0 会话中复测：点击 START WRITING 进入编辑器，导入 4,282 字节 sample.md，使用粗体与斜体工具栏确认实时 HTML 预览同步，并导出 4,300 字节 Markdown 文件，全程 0 外发请求。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-23T02:42:18.406Z"
+      "benchmarkNotes": "复核 surface_lost 异常：点击 START WRITING 进入 stackedit.io/app#，导入 sample.md 夹具，依次操作 Bold、Italic 与 Heading 工具栏按钮并确认双栏同步渲染（最大阻塞 0ms，CLS 0.04），通过 Export as Markdown 导出 4,309 字节文件，全程观测到 0 条外发载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:40:29.472Z"
     },
     "ja": {
       "bestFor": "同期プレビュー、KaTeX 数学、オフライン ドキュメント ストレージを備えたフル機能のブラウザ内 Markdown オーサリング。",
@@ -22067,7 +22069,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "동기화된 미리보기, KaTeX 수학 및 오프라인 문서 저장 기능을 갖춘 모든 기능을 갖춘 브라우저 내 마크다운 작성.",
@@ -22094,7 +22096,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Creación de Markdown en el navegador con todas las funciones con vista previa sincronizada, matemáticas KaTeX y almacenamiento de documentos sin conexión.",
@@ -22121,7 +22123,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Création Markdown complète dans le navigateur avec aperçu synchronisé, mathématiques KaTeX et stockage de documents hors ligne.",
@@ -22148,7 +22150,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Voll ausgestattetes Markdown-Authoring im Browser mit synchronisierter Vorschau, KaTeX-Mathematik und Offline-Dokumentenspeicherung.",
@@ -22175,7 +22177,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Autoria Markdown completa no navegador com visualização sincronizada, matemática KaTeX e armazenamento de documentos offline.",
@@ -22202,7 +22204,7 @@
         "hackmd-io",
         "marktext"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "rentry-co": {
@@ -28491,18 +28493,18 @@
   },
   "financier-io": {
     "en": {
-      "bestFor": "Zero-based envelope budgeting and personal account ledger tracking with offline privacy and no required account.",
+      "bestFor": "Zero-based envelope budgeting and personal account ledger tracking with offline browser storage and no required account.",
       "pros": [
-        "Offline-first zero-based envelope budgeting engine inspired by classic desktop financial software",
-        "Stores all ledgers, transactions, and categories locally in browser IndexedDB with zero cloud synchronization requirements",
-        "Native backup and restore tooling allowing full CSV/ZIP archive exports without sign-up",
-        "Minimal network footprint with only 1 first-party navigation request (GET app.financier.io/create-budget) observed during the session"
+        "Offline-first zero-based envelope budgeting workspace with multi-month ledger columns, categories, accounts, and reports without signup",
+        "Stores budgets locally in browser storage with restore-from-file and Backup Budget options built into the gear menu",
+        "Exports clean CSV-inside-ZIP budget archives (13,472 bytes verified) with zero watermarks or auth traps"
       ],
       "cons": [
-        "Free offline mode relies solely on local browser storage; clearing browser cache without a manual backup will erase local budgets",
-        "Multi-device automatic cloud synchronization requires a separate optional paid account"
+        "Landing page exhibits high initial layout shift (CLS 1.17) and links out to app.financier.io rather than embedding the app inline",
+        "Free offline mode stays strictly in local browser storage, so clearing browser data without exporting erases budgets",
+        "Multi-device cloud sync requires a separate paid subscription"
       ],
-      "privacyVerdict": "Local IndexedDB storage verified. Budget data remains stored in browser IndexedDB; observed outgoing network activity consisted of 1 first-party navigation request (GET app.financier.io/create-budget).",
+      "privacyVerdict": "Observed 2 outgoing requests during the session: first-party page navigations GET app.financier.io/create-budget and GET app.financier.io/<uuid>/budget. Budget creation, editing, and CSV/ZIP export run locally in browser storage without third-party analytics endpoints.",
       "alternativeTo": [
         "YNAB",
         "Actual Budget"
@@ -28516,23 +28518,23 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Re-verified in CADES 2.0 dogfood session: created 'Test Budget Nov 23' locally in IndexedDB, switched across Reports and Budget views, and exported budget archive (ZIP 13,498 bytes) via the budget options menu with 1 first-party navigation request observed.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-23T02:40:05.973Z"
+      "benchmarkNotes": "Re-evaluated surface_lost anomaly: clicked Create your budget into app.financier.io v1.11.2, created 'Dec 19 Test Budget' in US dollars, verified full envelope grid and budget edit modal, and triggered Export Budget (.csv) via .app-view__budget-options producing a verified 13,472-byte ZIP archive with zero auth interception (0 ms app jank, 2 first-party GET requests).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:39:14.104Z"
     },
     "zh": {
-      "bestFor": "适合注重离线隐私、希望免注册使用零基信封预算法与个人账户账本管理的用户。",
+      "bestFor": "需要零基信封预算与个人账本管理、偏好浏览器本地离线存储且免注册的个人与家庭用户。",
       "pros": [
-        "受经典桌面财务软件启发的离线优先零基信封预算引擎",
-        "所有账本、交易和分类均本地存储在浏览器 IndexedDB 中，无需云端同步或登录",
-        "内置原生导出功能，免账号即可导出完整 CSV/ZIP 预算归档备份",
-        "网络载荷极简，全流程仅观测到 1 次第一方导航请求（GET app.financier.io/create-budget）"
+        "免注册即可使用多月份零基信封预算、分类账目、账户管理与报表视图",
+        "预算数据默认保存在浏览器本地，内置文件恢复与 Backup Budget 备份功能",
+        "通过设置菜单一键导出 Export Budget (.csv)，实测生成 13,472 字节完整 ZIP 压缩包，无水印无登录拦截"
       ],
       "cons": [
-        "免费离线模式完全依赖本地浏览器存储，清理浏览器缓存前需手动备份以防数据丢失",
-        "多设备自动云同步功能需要额外开通可选付费账户"
+        "首页首屏布局偏移较高（CLS 1.17），需点击 Create your budget 跳转至 app.financier.io 进入应用",
+        "免费离线模式仅保存在当前浏览器本地，清除缓存前需手动备份",
+        "跨设备云同步需另行订阅付费账户"
       ],
-      "privacyVerdict": "已实测本地 IndexedDB 存储。预算数据保存在浏览器本地，实测仅观测到 1 次第一方导航请求（GET app.financier.io/create-budget）。",
+      "privacyVerdict": "本次测试共观测到 2 条第一方页面请求（GET app.financier.io/create-budget 与 GET app.financier.io/<uuid>/budget）；预算创建、编辑与 CSV/ZIP 导出均在浏览器本地存储中完成，不含第三方统计域名。",
       "alternativeTo": [
         "YNAB",
         "Actual Budget"
@@ -28546,9 +28548,9 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 CADES 2.0 会话中复测：免登录在本地 IndexedDB 创建「Test Budget Nov 23」预算，切换查看 Reports 与 Budget 视图，并通过齿轮菜单成功导出 13,498 字节 ZIP 预算归档，仅观测到 1 次第一方导航请求。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-23T02:40:05.974Z"
+      "benchmarkNotes": "复核 surface_lost 异常：从首页点击 Create your budget 进入 app.financier.io v1.11.2，创建美元预算 'Dec 19 Test Budget'，验证预算编辑弹窗与多月信封账本，并通过 .app-view__budget-options 触发 Export Budget (.csv) 下载 13,472 字节 ZIP 归档（应用内 0ms 卡顿，无登录拦截，仅 2 条第一方 GET 请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:39:14.105Z"
     },
     "ja": {
       "bestFor": "ゼロベースのエンベロープ予算作成と個人アカウントの台帳追跡。100% オフライン プライバシーがあり、アカウントは必要ありません。",
@@ -28577,7 +28579,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "제로 기반 봉투 예산 책정 및 100% 오프라인 개인정보 보호를 갖춘 개인 계정 원장 추적 및 필수 계정 없음.",
@@ -28606,7 +28608,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Presupuesto de sobres de base cero y seguimiento del libro mayor de cuentas personales con 100% de privacidad fuera de línea y sin necesidad de cuenta.",
@@ -28635,7 +28637,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Budgétisation des enveloppes base zéro et suivi du grand livre des comptes personnels avec 100 % de confidentialité hors ligne et aucun compte requis.",
@@ -28664,7 +28666,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Nullbasierte Umschlagsbudgetierung und persönliche Kontobuchverfolgung mit 100 % Offline-Datenschutz und kein erforderliches Konto.",
@@ -28693,7 +28695,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Orçamento de envelope base zero e rastreamento de contabilidade de conta pessoal com 100% de privacidade offline e sem necessidade de conta.",
@@ -28722,7 +28724,7 @@
         "YNAB",
         "Actual Budget"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "chatgpt-com": {
@@ -56131,18 +56133,18 @@
   },
   "dochost-io": {
     "en": {
-      "bestFor": "Developers, technical writers, and students needing to publish rendered HTML pages or Markdown files to an instant shareable link without account signup.",
+      "bestFor": "Developers, technical writers, and students publishing rendered HTML or Markdown files to an instant shareable link without account signup.",
       "pros": [
-        "Instant drag-and-drop hosting for HTML and Markdown with automatic format detection",
-        "Generates both a shareable viewing URL and a secret token-based edit URL without registration",
-        "One-click Copy link export and QR/social sharing controls work immediately after publishing"
+        "Instant drag-and-drop upload for Markdown, HTML, ZIP, PNG, and JPG with automatic format detection up to 1 MB free",
+        "Generates both a shareable viewing URL and a secret token-based edit link without registration",
+        "One-click Copy link button writes the clean 33-character URL to the clipboard with zero auth interception"
       ],
       "cons": [
         "Free links expire automatically after 3 days (Private) or 7 days (Public on Explore)",
-        "Emits multiple third-party analytics/telemetry payloads (PostHog, OpenPanel, Google Analytics, Cloudflare RUM)",
-        "Custom slugs, password protection, branding removal, and permanent hosting require Pro"
+        "Emits multiple third-party analytics and telemetry beacons (PostHog, OpenPanel, Google Analytics, Cloudflare RUM)",
+        "Custom slugs, password protection, branding removal, and permanent hosting require a paid Pro tier"
       ],
-      "privacyVerdict": "Observed 24 outgoing network payloads including POST /, POST /cdn-cgi/rum, POST openpanel.xhorizon.org/api/track, POST us.i.posthog.com/flags/, POST us.i.posthog.com/e/, and POST www.google-analytics.com/g/collect. Uploaded files are sent to dochost servers to generate share and edit links without login.",
+      "privacyVerdict": "Observed 26 outgoing network payloads during the publish flow, including POST /, POST /cdn-cgi/rum, POST openpanel.xhorizon.org/api/track, POST us.i.posthog.com/flags/, POST us.i.posthog.com/e/, and POST www.google-analytics.com/g/collect. Uploaded files are sent to dochost servers for hosted link generation.",
       "alternativeTo": [
         "Surge.sh",
         "Tiiny Host",
@@ -56158,23 +56160,23 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Re-evaluated Upgrade to Pro anomaly: uploaded sample.md fixture, selected Private visibility, clicked Get my link to publish https://dochost.co/d/ogyaihoz?v=c, and triggered Copy link for a 33-char TEXT clipboard capture (63 ms max task, 0.05 CLS, 24 outgoing payloads).",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:36:53.608Z"
+      "benchmarkNotes": "Re-evaluated Upgrade to Pro anomaly: uploaded sample.md fixture, selected Private visibility, clicked Get my link to publish https://dochost.co/d/eacnx44x?v=c plus a secret edit link, and triggered Copy link for a clean 33-char TEXT clipboard capture (0 ms max freeze, 0.06 CLS, 26 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:34:09.031Z"
     },
     "zh": {
-      "bestFor": "需要将 HTML 页面或 Markdown 文档免注册快速托管并生成可分享网页链接的开发者、技术写作者与学生。",
+      "bestFor": "需要将渲染后的 HTML 页面或 Markdown 文件免注册生成即时可分享链接的开发者、技术写作者与学生。",
       "pros": [
-        "支持免登录拖拽上传 HTML 与 Markdown 文件并自动识别格式渲染托管",
-        "发布后同时生成公开分享链接与基于密钥 Token 的原地编辑链接",
-        "支持一键 Copy link 复制链接以及二维码分享"
+        "支持 Markdown、HTML、ZIP、PNG、JPG 即传即用并自动识别格式，免费额度单文件最高 1 MB",
+        "无需注册即可同时生成分享查看链接与带密钥的编辑更新链接",
+        "一键 Copy link 按钮可直接将干净的 33 字符链接写入剪贴板，无登录拦截"
       ],
       "cons": [
-        "免费链接存在有效期限制，私密链接 3 天过期、公开链接 7 天过期",
-        "页面会向 PostHog、OpenPanel、Google Analytics 与 Cloudflare RUM 发送多项第三方分析遥测",
-        "自定义短链、密码保护、去品牌与永久保存需升级 Pro 套餐"
+        "免费链接会在 3 天（私密）或 7 天（公开）后自动过期",
+        "页面触发多项第三方统计与遥测上报（PostHog、OpenPanel、Google Analytics、Cloudflare RUM）",
+        "自定义短链、密码保护、去除品牌标识与永久托管需升级 Pro"
       ],
-      "privacyVerdict": "实测共观测到 24 次外发网络载荷，包括 POST /、POST /cdn-cgi/rum、POST openpanel.xhorizon.org/api/track、POST us.i.posthog.com/flags/、POST us.i.posthog.com/e/ 及 POST www.google-analytics.com/g/collect。上传文件传输至服务端以生成访问与编辑链接。",
+      "privacyVerdict": "发布流程中共观测到 26 条外发网络载荷，包含 POST /、POST /cdn-cgi/rum、POST openpanel.xhorizon.org/api/track、POST us.i.posthog.com/flags/、POST us.i.posthog.com/e/ 及 POST www.google-analytics.com/g/collect。上传文件会发送至 dochost 服务器以生成托管链接。",
       "alternativeTo": [
         "Surge.sh",
         "Tiiny Host",
@@ -56190,9 +56192,9 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "复测 Upgrade to Pro 提示异常：上传 sample.md 测试文件，选择 Private 可见性并点击 Get my link 成功发布 https://dochost.co/d/ogyaihoz?v=c，随后通过 Copy link 复制 33 字符 TEXT 链接（最大阻塞 63ms，CLS 0.05，24 次外发载荷）。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:36:53.608Z"
+      "benchmarkNotes": "复核 Upgrade to Pro 异常：上传 sample.md 夹具，切换为 Private 可见性，点击 Get my link 免登录发布 https://dochost.co/d/eacnx44x?v=c 并返回密钥编辑链接，点击 Copy link 捕获 33 字符纯文本剪贴板结果（最大阻塞 0ms，CLS 0.06，外发载荷 26 条）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:34:09.031Z"
     },
     "ja": {
       "bestFor": "Web 開発者、テクニカル ライター、学生は、GitHub Pages を設定したりアカウントを登録したりすることなく、インスタント パブリック リンク経由でレンダリングされた HTML ページまたは Markdown ドキュメントを公開および共有する必要があります。",
@@ -56224,7 +56226,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "GitHub 페이지를 설정하거나 계정을 등록하지 않고 즉각적인 공개 링크를 통해 렌더링된 HTML 페이지 또는 Markdown 문서를 게시하고 공유해야 하는 웹 개발자, 기술 작가 및 학생.",
@@ -56256,7 +56258,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Desarrolladores web, escritores técnicos y estudiantes que necesitan publicar y compartir páginas HTML renderizadas o documentos Markdown a través de enlaces públicos instantáneos sin configurar páginas GitHub ni registrar cuentas.",
@@ -56288,7 +56290,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Développeurs Web, rédacteurs techniques et étudiants ayant besoin de publier et de partager des pages HTML rendues ou des documents Markdown via des liens publics instantanés sans configurer de pages GitHub ni enregistrer de compte.",
@@ -56320,7 +56322,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Webentwickler, technische Redakteure und Studenten, die gerenderte HTML-Seiten oder Markdown-Dokumente über sofortige öffentliche Links veröffentlichen und teilen müssen, ohne GitHub-Seiten einzurichten oder Konten zu registrieren.",
@@ -56352,7 +56354,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Desenvolvedores da Web, escritores técnicos e estudantes que precisam publicar e compartilhar páginas HTML renderizadas ou documentos Markdown por meio de links públicos instantâneos, sem configurar páginas do GitHub ou registrar contas.",
@@ -56384,7 +56386,7 @@
         "GitHub Gist",
         "Pastebin"
       ],
-      "testedAt": "2026-11"
+      "testedAt": "2026-12"
     }
   },
   "csv-safecheck-pages-dev": {
@@ -91771,6 +91773,442 @@
       "benchmarkNotes": "实测配置 BTC 65,000 USDT 20 倍做空（仓位 1 BTC，起始保证金 3,250.00 USDT）并点击提交计算，得出 Bybit 强平距离最宽为 68,025.52 USDT（4.65%），对比 Binance（4.58%）与 OKX（4.53%），随后免登录复制 207 字符无水印文本结果（最大阻塞 107 ms，CLS 0.00，观测到 10 次出站请求）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-18T03:13:08.283Z"
+    }
+  },
+  "palettefold-pages-dev-dtf": {
+    "en": {
+      "bestFor": "DTF print shops and apparel decorators comparing gang-sheet film layouts and testing small transfer size reductions before quoting customers.",
+      "pros": [
+        "Side-by-side HTML5 Canvas gang-sheet previews update immediately as transfer width, height, copy count, and max reduction percentage change",
+        "Collapsible Sheet sizes & prices panel allows customizing roll width, cutting gap, edge margin, supplier presets, cm/GBP units, and length-to-price tables",
+        "Copy client link button generates a clean 68-character shareable URL containing dimensions and quantity without exposing supplier film costs"
+      ],
+      "cons": [
+        "No direct PDF, PNG, or CSV export on the free web calculator; branded printable customer quotes require purchasing PaletteFold Studio",
+        "Emits first-party telemetry pings (POST /api/pulse) during interactive usage"
+      ],
+      "privacyVerdict": "Observed 5 outgoing network payloads to first-party endpoint POST /api/pulse during the calculation and clipboard-copy session. Gang-sheet layout math and canvas rendering run in the browser without external ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered 10.5 in x 12 in x 14 copies (3% max reduction) in #w/#h/#q, verified live dual Canvas update comparing 108 in ($59.99, $4.29/print) vs 84 in ($49.99, $3.57/print, $10.00 saved at 1.79% reduction), expanded Sheet sizes & prices, and triggered Copy client link capturing a clean 68-char TEXT URL (0 ms max freeze, 0.01 CLS, 5 POST /api/pulse payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:42:25.046Z"
+    },
+    "zh": {
+      "bestFor": "需要对比 DTF 拼版胶片排版、测算微调图案尺寸带来的耗材节省并向客户发送确认链接的印花与服装定制商家。",
+      "pros": [
+        "双栏 HTML5 Canvas 实时绘制拼版布局，修改图案宽高、份数与最大缩比后即时更新胶片长度与单张成本",
+        "可展开 Sheet sizes & prices 面板，自定义卷材宽度、裁切间距、边距、供应商预设、cm/GBP 单位及长度价格表",
+        "Copy client link 一键复制 68 字符纯文本客户确认链接，仅展示尺寸与数量而不泄露供应商底价"
+      ],
+      "cons": [
+        "免费网页版不支持直接导出 PDF、PNG 或 CSV，带品牌报价单打印需购买 PaletteFold Studio",
+        "交互过程中会向第一方接口发送遥测请求（POST /api/pulse）"
+      ],
+      "privacyVerdict": "本次测试期间共观测到 5 条发往第一方接口 POST /api/pulse 的外发网络载荷；拼版排版计算与画布渲染在浏览器内即时完成，未观测到第三方广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #w/#h/#q 输入 10.5×12 英寸、14 份（最大缩比 3%），双栏 Canvas 实时对比 108 英寸（$59.99，单张 $4.29）与缩减 1.79% 后的 84 英寸方案（$49.99，单张 $3.57，立省 $10.00），展开 Sheet sizes & prices 校验配置项，并点击 Copy client link 捕获 68 字符干净链接（最大阻塞 0ms，CLS 0.01，5 条 POST /api/pulse 载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:42:25.047Z"
+    }
+  },
+  "geminiclear-com": {
+    "en": {
+      "bestFor": "Users removing visible Gemini or Veo corner watermarks from batches of images and videos locally in the browser without creating an account.",
+      "pros": [
+        "Batch queue supports up to 100 images or videos (PNG, JPG, WebP, MP4, MOV, WebM) with Hold to compare preview and no login requirement",
+        "Preserves original 1024x1024 dimensions and exports a clean 64,913-byte PNG via Download PNG without watermarks or auth walls",
+        "Processes image pixels inside the browser without uploading source media to remote endpoints"
+      ],
+      "cons": [
+        "Failed to decode the benchmark synthetic RGBA sample.png fixture with 'Unable to decode image', though a standard 1024x1024 JPEG succeeded",
+        "Triggers a 555 ms main-thread freeze during processing and displays cross-promotional banners for Toty.ai",
+        "Sends 17 analytics and RUM telemetry requests (Google Analytics, Cloudflare RUM, and global-api.xiaoxiaobite.com)"
+      ],
+      "privacyVerdict": "Observed 17 outgoing network payloads exclusively to analytics/telemetry endpoints (POST global-api.xiaoxiaobite.com/api/analytics/event, POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum). No media upload endpoint was observed during image decoding and PNG export.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 325 KB sample.png (failed with 'Unable to decode image' after clicking Remove watermark), replaced it with a browser-encoded 1024x1024 JPEG (15,266 bytes), clicked Remove watermark (555 ms max task, 0.02 CLS), and clicked Download PNG to export a verified 1024x1024 64,913-byte PNG with intact magic bytes and 17 analytics payloads observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:44:52.698Z"
+    },
+    "zh": {
+      "bestFor": "希望在浏览器本地批量清除 Gemini 或 Veo 图片与视频可见角标水印且不想注册账号的用户。",
+      "pros": [
+        "免登录支持单批最高 100 个 PNG、JPG、WebP、MP4、MOV、WebM 文件队列处理，并提供按住对比预览",
+        "保留原始 1024×1024 分辨率，点击 Download PNG 实测导出 64,913 字节干净 PNG 文件，无水印无登录拦截",
+        "图像处理在本地浏览器内完成，测试期间未将源图上传至远端处理接口"
+      ],
+      "cons": [
+        "处理基准测试合成的 RGBA PNG 夹具（sample.png）时报错 'Unable to decode image'，改用标准 1024×1024 JPEG 后可正常处理",
+        "图像处理时主线程阻塞达 555ms，且页面展示 Toty.ai 关联推广横幅",
+        "产生 17 条统计与遥测上报（Google Analytics、Cloudflare RUM 及 global-api.xiaoxiaobite.com）"
+      ],
+      "privacyVerdict": "本次测试共观测到 17 条外发网络载荷，全部流向统计与遥测端点（POST global-api.xiaoxiaobite.com/api/analytics/event、POST www.google-analytics.com/g/collect、POST /cdn-cgi/rum），图片解码与 PNG 导出未触发媒体上传请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 17,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "先上传 325KB sample.png 点击 Remove watermark 报 Unable to decode image；更换浏览器生成的 1024×1024 JPEG（15,266 字节）后成功执行清理（最大主线程阻塞 555ms，CLS 0.02），点击 Download PNG 导出 64,913 字节 1024×1024 完整 PNG（魔数校验通过，观测到 17 条统计上报载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:44:52.699Z"
+    }
+  },
+  "ditchpaid-blogspot-com": {
+    "en": {
+      "bestFor": "Everyday users handling sensitive PDFs, images, CSVs, and ZIP archives who want 89 single-purpose browser tools without server uploads or accounts.",
+      "pros": [
+        "Curated suite of 89 focused in-browser utilities (PDF compression, CSV charting, exact pixel resizer, ZIP inspection, HEIC conversion) with instant search and zero signup",
+        "Tested pixel resizer supports JPG/PNG/WebP/HEIC/AVIF/SVG input, crop/pad/manual-crop modes, aspect-ratio locking, and quality sliders with local Blob downloads",
+        "Every tool includes a transparent 'What it will not do' card and exported a clean 57,849-byte 800x600 JPEG with zero watermarks or auth traps"
+      ],
+      "cons": [
+        "Hosted on Blogger (blogspot.com), requiring one click from the homepage index into individual tool pages",
+        "Fires Google Analytics beacons (POST www.google-analytics.com/g/collect) during page visits despite keeping file processing in the browser"
+      ],
+      "privacyVerdict": "Observed 2 outgoing network payloads to Google Analytics (POST www.google-analytics.com/g/collect) during the session. Image decoding, pixel resizing, and Blob download generation ran in the browser without uploading source image data.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated from homepage index to Resize to exact pixels, uploaded 325 KB sample.png into #rswFile, set #rswW/#rswH with aspect lock enabled, clicked Resize the image, and clicked Download the image to export a verified 57,849-byte 800x600 JPEG via blob: URL (0 ms max freeze, 0.00 CLS, 2 GA4 payloads observed).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:47:00.543Z"
+    },
+    "zh": {
+      "bestFor": "日常需要处理含敏感信息的 PDF、图片、CSV 图表与 ZIP 压缩包、希望在浏览器标签页本地完成且无需上传或注册的用户。",
+      "pros": [
+        "集成 89 款免登录单任务浏览器工具（PDF 压缩、CSV 绘图、精确像素缩放、ZIP 解压、HEIC 转 JPG 等），首页支持即时检索",
+        "实测像素缩放工具支持 JPG/PNG/WebP/HEIC/AVIF/SVG 输入、裁切/留白/手动框选模式、锁定长宽比、输出格式及质量滑块",
+        "每个工具附带诚实的 'What it will not do' 能力边界说明，实测通过本地 Blob 导出 57,849 字节 800×600 干净 JPEG，无水印无登录拦截"
+      ],
+      "cons": [
+        "托管于 Blogspot 博客平台，需从首页工具索引点击一次进入对应工具页",
+        "虽然文件在本地处理，但页面仍向 Google Analytics 发送统计请求（POST www.google-analytics.com/g/collect）"
+      ],
+      "privacyVerdict": "本次测试共观测到 2 条发往 Google Analytics 的统计上报载荷（POST www.google-analytics.com/g/collect）；图片解码、像素缩放与 Blob 文件生成均在浏览器本地完成，未将源图上传至服务器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从首页进入 Resize to exact pixels 工具，通过 #rswFile 上传 325KB sample.png，调整 #rswW/#rswH 并点击 Resize the image，随后点击 Download the image 通过本地 blob: 链接导出 57,849 字节 800×600 JPEG（魔数校验通过，最大阻塞 0ms，CLS 0.00，观测到 2 条 GA4 载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:47:00.544Z"
+    }
+  },
+  "slangswitch-com": {
+    "en": {
+      "bestFor": "Readers and writers decoding internet or Gen Z slang into plain English—or rewriting casual phrases in reverse—without creating an account.",
+      "pros": [
+        "Immediate dual-pane Slang-to-Plain-English and Plain-English-to-Slang translator with direction swap, sample prompts, and zero signup wall",
+        "Fast server-backed translation with 1,000-character counter, light/dark theme toggle, and clean ad-free layout (0.00 CLS)"
+      ],
+      "cons": [
+        "Single-task translator with no dialect, era, formality controls, or per-term breakdown inside the output box",
+        "Plain English to Slang output can be overly mild ('everyone enjoyed it' became 'everyone was into it') and clicking Copy triggered a browser clipboard permission prompt",
+        "Sends submitted text to remote POST /api/translate along with Google Analytics and Cloudflare RUM telemetry"
+      ],
+      "privacyVerdict": "Observed 7 outgoing network payloads during two translations, including user text submissions to POST /api/translate plus telemetry beacons to POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum. Translation is server-side.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed 42-char slang sentence ('no cap this app slaps, lowkey bussin fr fr'), clicked Translate to receive 'Honestly, this app is excellent—it's actually really good.' via POST /api/translate, clicked Swap translation direction, entered 57-char plain English sentence, and translated back (54 ms max freeze, 0.00 CLS, 7 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:49:41.215Z"
+    },
+    "zh": {
+      "bestFor": "需要将网络热词与 Z 世代俚语翻译为标准英语，或将日常英语句子反向转为口语俚语且免登录的用户。",
+      "pros": [
+        "打开即用的双栏双向翻译器，支持一键切换翻译方向与快捷示例，全程无需注册登录",
+        "服务端翻译响应迅速，支持最高 1,000 字符输入、明暗主题切换与无广告界面（CLS 0.00）"
+      ],
+      "cons": [
+        "功能较为单一，缺乏地区方言、年代风格、语气强度选择或逐词释义拆分",
+        "标准英语转俚语时改写幅度偏保守，且点击 Copy 按钮在 Chromium 下触发了剪贴板权限弹窗",
+        "翻译文本会发送至远端接口 POST /api/translate，并伴随 Google Analytics 与 Cloudflare RUM 上报"
+      ],
+      "privacyVerdict": "两次双向翻译共观测到 7 条外发网络载荷，包含发往服务端接口 POST /api/translate 的用户输入文本以及 Google Analytics（POST www.google-analytics.com/g/collect）和 Cloudflare RUM（POST /cdn-cgi/rum）遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "输入 42 字符俚语句子并点击 Translate，经由 POST /api/translate 返回标准英语释义；随后点击 Swap translation direction 切换方向并输入 57 字符标准英语完成反向翻译（最大主线程阻塞 54ms，CLS 0.00，共 7 条外发载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:49:41.215Z"
+    }
+  },
+  "tslwrap-com": {
+    "en": {
+      "bestFor": "Tesla Model Y, Model 3, and Cybertruck owners previewing custom PNG wrap textures in interactive 3D before exporting a Paint Shop file.",
+      "pros": [
+        "Interactive WebGL 3D studio renders custom uploaded PNG wrap textures onto Tesla vehicle meshes with camera angles, environment lighting, Drive view, and Before/After toggle",
+        "Browseable wrap gallery plus 2D Wrap File inspector and step-by-step Tesla Toybox Paint Shop USB installation instructions without login",
+        "Export Design downloads a clean 332,574-byte 800x600 PNG with verified magic bytes and zero watermarks or auth traps"
+      ],
+      "cons": [
+        "Heavy 3D model initialization causes a 4,745 ms main-thread freeze and 0.14 CLS when switching between Wrap File and Preview modes",
+        "Emits third-party and first-party analytics beacons (dev.seoash.com/api/event, /cdn-cgi/rum, /api/track)"
+      ],
+      "privacyVerdict": "Observed 8 outgoing network payloads to analytics endpoints (POST dev.seoash.com/api/event, POST /cdn-cgi/rum, POST /api/track). Custom PNG wrap mapping and PNG export ran locally in browser WebGL without uploading the uploaded image file.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 10
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked Open 3D studio (/model-y-wrap), uploaded 325 KB sample.png into #wrap-upload verifying real-time red/green texture projection on the 3D Model Y canvas, toggled Wrap File and Preview tabs, and triggered Export Design downloading a verified 332,574-byte 800x600 PNG (4,745 ms max task during 3D load, 0.14 CLS, 8 analytics payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:52:25.846Z"
+    },
+    "zh": {
+      "bestFor": "想在浏览器 3D 场景中实时预览自定义车衣贴图并导出特斯拉 Paint Shop PNG 文件的 Model Y/3/Cybertruck 车主与设计师。",
+      "pros": [
+        "交互式 WebGL 3D 工作室支持上传自定义 PNG 贴图并实时映射至特斯拉车身，提供多角度机位、环境光照、驾驶视角及前后对比开关",
+        "内置车衣方案库、2D Wrap File 平面视图与特斯拉 Toybox Paint Shop U 盘导入指引，全程免注册登录",
+        "点击 Export Design 可直接导出 332,574 字节 800×600 干净 PNG 文件，魔数校验通过且无水印或登录拦截"
+      ],
+      "cons": [
+        "加载 3D 车型网格时主线程阻塞达 4,745ms，切换 Wrap File 与 Preview 视图出现 0.14 CLS 布局偏移",
+        "页面触发第三方与第一方统计上报（dev.seoash.com/api/event、/cdn-cgi/rum、/api/track）"
+      ],
+      "privacyVerdict": "本次测试共观测到 8 条流向统计端点的外发网络载荷（POST dev.seoash.com/api/event、POST /cdn-cgi/rum、POST /api/track）；自定义贴图渲染与 PNG 导出在本地 WebGL 中完成，未上传用户贴图文件。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 10
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 Open 3D studio 进入 /model-y-wrap，通过 #wrap-upload 上传 325KB sample.png 并在 3D Model Y 模型上实时渲染贴图，依次切换 Wrap File 与 Preview 视图，随后通过 Export Design 下载 332,574 字节 800×600 PNG（3D 加载最大阻塞 4,745ms，CLS 0.14，8 条统计载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:52:25.846Z"
+    }
+  },
+  "offloop-org-markdown-to-pdf": {
+    "en": {
+      "bestFor": "Writers and developers converting .md/.mdx documents with GFM tables, CJK text, and Mermaid diagrams into clean A4 PDF files in the browser without signup.",
+      "pros": [
+        "Immediate split-pane Markdown editor and A4 live preview supporting .md/.mdx file upload, GFM tables, checkboxes, code blocks, CJK text, and Mermaid diagrams with zero signup",
+        "Direct client-side Export PDF downloads a verified 62,857-byte binary PDF with custom output filename and zero watermarks or print-dialog workarounds"
+      ],
+      "cons": [
+        "Despite a '100% private' badge, the page fires 15 telemetry and ad-conversion payloads including p.offloop.org (PostHog proxy), www.google.com/ccm/collect, and ad.doubleclick.net/ccm/s/collect",
+        "Output layout is fixed to A4 with no custom page size, margin, theme, or header/footer typography controls"
+      ],
+      "privacyVerdict": "Observed 15 outgoing network payloads to telemetry and ad-conversion endpoints (POST api.offloop.org/public/site-context, POST p.offloop.org/flags/, POST p.offloop.org/e/, POST p.offloop.org/i/v0/e/, POST www.google.com/ccm/collect, POST ad.doubleclick.net/ccm/s/collect). Document parsing and PDF generation ran in the browser without uploading Markdown file contents.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 4,282-byte sample.md via Open Markdown file, verified live A4 GFM preview rendering, updated #markdown-pdf-filename to benchmark-report.pdf, and clicked Export PDF to download a verified 62,857-byte binary PDF passing magic-byte checks with zero watermarks (60 ms max task, 0.00 CLS, 15 telemetry/ad payloads observed).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:58:10.874Z"
+    },
+    "zh": {
+      "bestFor": "需要将含 GFM 表格、中日韩文字或 Mermaid 图表的 .md/.mdx 文档免登录转换为干净 A4 PDF 文件的开发者与技术写作者。",
+      "pros": [
+        "免注册即用的双栏 Markdown 编辑器与 A4 实时预览，支持导入 .md/.mdx 文件及 GFM 表格、待办列表、代码块、CJK 文字和 Mermaid 图表",
+        "点击 Export PDF 直接在本地生成并下载 62,857 字节真实二进制 PDF（支持自定义文件名），无水印且不依赖浏览器打印弹窗"
+      ],
+      "cons": [
+        "页面虽标注 '100% private'，但实测触发 15 条统计与广告归因上报（p.offloop.org、www.google.com/ccm/collect、ad.doubleclick.net/ccm/s/collect）",
+        "仅固定导出 A4 纸张规格，不支持自定义纸张尺寸、页边距、排版主题或页眉页脚"
+      ],
+      "privacyVerdict": "本次测试共观测到 15 条流向统计与广告归因端点的外发载荷（POST api.offloop.org/public/site-context、POST p.offloop.org/flags/、POST p.offloop.org/e/、POST p.offloop.org/i/v0/e/、POST www.google.com/ccm/collect、POST ad.doubleclick.net/ccm/s/collect）；Markdown 解析与 PDF 生成在浏览器内完成，未上传文档内容。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 4,282 字节 sample.md 夹具并验证双栏 A4 实时预览渲染，修改 #markdown-pdf-filename 为 benchmark-report.pdf，随后点击 Export PDF 导出 62,857 字节二进制 PDF（魔数校验通过、无水印，最大阻塞 60ms，CLS 0.00，观测到 15 条统计/广告归因载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T02:58:10.874Z"
+    }
+  },
+  "detectgpt-io": {
+    "en": {
+      "bestFor": "Editors, educators, and writers running quick sentence-level AI-style detection checks on drafts up to 5,000 words without creating an account.",
+      "pros": [
+        "Analyzes up to 5,000 words per scan with zero signup, supporting direct text paste, file upload, URL, Plagiarism, Image, and History tabs",
+        "Returns a clear sentence-highlighted AI writing report separating Marked AI, Lighter AI, and Not flagged segments with explicit disclaimer that style signals are not proof of authorship",
+        "Accurately separated a 54-word custom technical paragraph (0% flagged, 0 of 2 sentences) from the 62-word ChatGPT benchmark sample (100% flagged, 3 of 3 sentences)"
+      ],
+      "cons": [
+        "Result card expansion introduces notable layout shift (CLS 0.25) during repeated scans",
+        "No PDF or CSV report file export; Copy triggered a browser clipboard permission prompt during Chromium testing",
+        "Processes submitted text on remote servers (POST /_serverFn/...) alongside Google Analytics telemetry"
+      ],
+      "privacyVerdict": "Observed 3 outgoing network payloads to server-side detection endpoint POST /_serverFn/e1a9319919dcf10e500f05e4349e937a55764925475caac84031f539073b9a02 and Google Analytics (POST www.google-analytics.com/g/collect). Submitted text is analyzed remotely.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Scanned a 54-word custom paragraph (returned 0% flagged, 0 of 2 AI sentences) and the 62-word ChatGPT sample (returned 100% flagged, 3 of 3 AI sentences) via Scan -> hitting POST /_serverFn/... without signup (0 ms max freeze, 0.25 CLS during report expansion, 3 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T03:02:04.700Z"
+    },
+    "zh": {
+      "bestFor": "希望免注册对 5,000 词以内的英文草稿进行逐句 AI 风格检测的编辑、教师与创作者。",
+      "pros": [
+        "免登录支持单次最高 5,000 词检测，并提供文本、文件上传、URL、查重、图片检测与历史记录标签页",
+        "输出逐句高亮的 AI writing report，清晰区分 Marked AI、Lighter AI 与 Not flagged，并注明风格信号并非作者身份证明",
+        "实测准确区分 54 词自定义技术段落（0% 标记，0/2 句）与 62 词 ChatGPT 样本（100% 标记，3/3 句）"
+      ],
+      "cons": [
+        "报告卡片展开与更新时存在较明显的布局偏移（CLS 0.25）",
+        "不支持导出 PDF 或 CSV 报告文件，且 Copy 按钮在 Chromium 下会触发剪贴板权限弹窗",
+        "检测文本需上传至远端服务端接口（POST /_serverFn/...），并包含 Google Analytics 统计上报"
+      ],
+      "privacyVerdict": "检测过程中共观测到 3 条外发网络载荷，包含发往远端服务端接口 POST /_serverFn/e1a9319919dcf10e500f05e4349e937a55764925475caac84031f539073b9a02 的待测文本与 Google Analytics（POST www.google-analytics.com/g/collect）上报，属于服务端处理。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 15,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "先后扫描 54 词自定义技术段落（检出 0%，0/2 句）与 62 词 ChatGPT 样本（检出 100%，3/3 句），通过 Scan 按钮调用 POST /_serverFn/... 均免登录完成（最大阻塞 0ms，报告展开 CLS 0.25，共 3 条外发载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T03:02:04.700Z"
+    }
+  },
+  "mockinterviewpractice-org": {
+    "en": {
+      "bestFor": "Job seekers practicing tailored behavioral and role-specific interview answers by voice or text with structured AI rubric feedback and no required login.",
+      "pros": [
+        "Generates role-specific interview questions from custom job descriptions or 10 built-in role presets without creating an account",
+        "Supports both Speak (timed voice recording + transcription) and Type response modes with a 3-minute free timer",
+        "Delivers substantive, specific rubric feedback scoring Structure, Specificity, and Delivery (0-100) plus concrete Areas to work on"
+      ],
+      "cons": [
+        "No dedicated export or copy button to save the interview question, answer, and AI feedback report to PDF or Markdown",
+        "5-minute answer windows and resume review (PDF/DOCX/TXT) require a paid Pro tier",
+        "Sends job descriptions and responses to server-side APIs (/api/session, /api/attempts/.../evaluate) alongside Microsoft Clarity telemetry"
+      ],
+      "privacyVerdict": "Observed 6 outgoing network payloads including server-side interview endpoints (POST /api/session, POST /api/attempts, POST /api/attempts/<uuid>/evaluate) and Microsoft Clarity analytics (POST l.clarity.ms/collect). Job descriptions and interview responses are processed remotely.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered a Senior Frontend Engineer job description in #job-description, clicked Start interview (/workspace) generating a tailored TypeScript/React mentoring question, switched to Type mode, submitted a 69-word STAR response in #typed-answer, and clicked Get feedback receiving an 89/100 report (Structure 85, Specificity 85, Delivery 100) without signup (0 ms max freeze, 0.02 CLS, 6 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T03:05:52.199Z"
+    },
+    "zh": {
+      "bestFor": "希望根据目标岗位或自定义 JD 进行语音或文字模拟面试，并免登录获得结构化 AI 点评与改进建议的求职者。",
+      "pros": [
+        "免登录支持自定义粘贴 JD 或选用 10 种岗位预设，实时生成贴合岗位职责的针对性面试题",
+        "同时提供 Speak 语音录制转写与 Type 文字作答模式，免费版支持 3 分钟限时作答",
+        "AI 反馈包含总分及 Structure、Specificity、Delivery 三维百分制评分与具体改进要点，评语紧扣实答细节"
+      ],
+      "cons": [
+        "结果页缺少一键复制或导出 PDF/Markdown 面试复盘报告的按钮",
+        "5 分钟作答时长与简历评审（PDF/DOCX/TXT）需升级 Pro 会员",
+        "职位描述与回答文本需提交至服务端接口（/api/session、/api/attempts/.../evaluate），并包含 Microsoft Clarity 埋点"
+      ],
+      "privacyVerdict": "本次模拟面试全流程共观测到 6 条外发网络载荷，包含服务端会话与评测接口（POST /api/session、POST /api/attempts、POST /api/attempts/<uuid>/evaluate）及 Microsoft Clarity 遥测（POST l.clarity.ms/collect），输入内容由远端服务器处理。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #job-description 粘贴高级前端工程师 JD 并点击 Start interview 生成定制 TypeScript/React 导师辅导面试题；切换至 Type 模式在 #typed-answer 提交 69 词 STAR 回答并点击 Get feedback，免登录获得 89/100 分反馈报告（Structure 85、Specificity 85、Delivery 100；最大阻塞 0ms，CLS 0.02，6 条外发载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-19T03:05:52.200Z"
     }
   }
 }
