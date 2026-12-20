@@ -2106,15 +2106,15 @@
       "bestFor": "Testing, explaining, and exporting complex regular expressions across PCRE2, JavaScript, Python, Go, Java, .NET, and Rust flavors without signing up",
       "pros": [
         "Immediate zero-login dual CodeMirror editor with real-time match highlighting, named capture groups, and sub-millisecond PCRE2 execution",
-        "Deep token-by-token AST syntax explanation tree, multi-flavor support (8+ engines), Substitution, Extraction, Unit Tests, and Code Generator available free",
-        "Structured match export downloads clean JSON, CSV, or plain text directly in the browser with no account wall or watermark"
+        "Deep token-by-token AST syntax explanation tree, 8+ regex flavors, Substitution, Extraction, Unit Tests, Converter, and Code Generator available free",
+        "Structured match export downloads clean JSON, JSON Lines, CSV, or plain text directly in the browser with no account wall or watermark"
       ],
       "cons": [
-        "Regex Debugger now limits free sessions to the first 50 events and 4 attempts, while Benchmark Regex, Format Regex, and railroad diagrams require Regex101 Pro",
-        "Header and sidebar display Upgrade to Pro prompts and a sponsor placeholder",
+        "Regex Debugger limits free sessions to the first 50 events and 4 attempts, while Diagram, Benchmark, and Format require Regex101 Pro",
+        "Header and sidebar display Upgrade to Pro prompts alongside a GitHub Sponsor button",
         "Persistent workspace sharing and library publishing require creating an account"
       ],
-      "privacyVerdict": "During matching, debugging, and JSON export, no regex or test-string payload was sent to a processing backend; 4 first-party analytics events to POST analytics.regex101.com/api/event were observed.",
+      "privacyVerdict": "During regex matching, debugging, and JSON export, no regex pattern or test string was sent to a processing backend; 4 first-party analytics events to POST analytics.regex101.com/api/event were observed.",
       "alternativeTo": [
         "RegexBuddy",
         "RegExr",
@@ -2129,23 +2129,23 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "Evaluated a named-group email pattern in CodeMirror against a 70-char test string (2 matches, 82 steps, 300 us) with AST explanation, opened Regex Debugger (50-event preview cap), and downloaded a clean 968-byte JSON artifact via Download all matches.",
+      "benchmarkNotes": "Evaluated a named-group email pattern in CodeMirror against a 64-char test string on v14.8.0 (2 matches, 86 steps, 100 us) with live AST explanation, inspected Regex Debugger (50-event, 4-attempt preview cap), and downloaded a clean 954-byte JSON artifact via Export Matches -> Download.",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:35:04.956Z"
+      "contentUpdatedAt": "2026-12-20T02:33:48.692Z"
     },
     "zh": {
-      "bestFor": "无需注册即可在 PCRE2、JavaScript、Python、Go、Java、.NET 与 Rust 等多引擎下实时测试、解析并导出复杂正则表达式匹配结果",
+      "bestFor": "无需注册即可在 PCRE2、JavaScript、Python、Go、Java、.NET 和 Rust 等多种正则引擎下测试、解析并导出复杂正则表达式",
       "pros": [
-        "打开即用，双栏 CodeMirror 编辑器支持毫秒级实时匹配高亮、命名捕获组与步数统计，核心功能免登录",
-        "免费提供逐词 AST 语法树解释、8 种以上正则引擎方言、替换、提取、单元测试与代码生成器",
-        "支持一键导出结构化 JSON/CSV/纯文本匹配结果，实测下载无账号拦截、无水印"
+        "免登录即开即用的双 CodeMirror 编辑器，支持实时匹配高亮、命名捕获组及亚毫秒级 PCRE2 执行",
+        "免费提供逐 Token 的 AST 语法解析树、8+ 种正则引擎切换、替换、提取、单元测试、转换器与代码生成",
+        "结构化匹配导出可直接在浏览器中无水印下载干净的 JSON、JSON Lines、CSV 或纯文本文件，无账号拦截"
       ],
       "cons": [
-        "Regex Debugger 免费版目前限制仅预览前 50 个事件与 4 次尝试，Benchmark Regex、Format Regex 与铁路图需升级 Regex101 Pro",
-        "顶部与左侧边栏展示 Upgrade to Pro 升级入口及赞助商占位",
-        "云端保存工作区链接或发布至社区库需要注册账号"
+        "正则调试器（Debugger）免费版限制前 50 个事件与 4 次尝试，且铁路图（Diagram）、性能基准（Benchmark）与格式化需 Pro 订阅",
+        "顶栏和侧边栏展示 Upgrade to Pro 升级入口与 GitHub 赞助提示",
+        "持久化保存分享工作区及发布至社区库需要登录账号"
       ],
-      "privacyVerdict": "实测匹配、调试与导出期间未观察到正则或测试文本上传至服务端处理，但捕获到 4 次发往 POST analytics.regex101.com/api/event 的第一方统计上报。",
+      "privacyVerdict": "在本次正则匹配、调试与 JSON 导出测试期间，未观察到正则表达式或测试文本发送至处理后端；仅捕获到 4 次发往 POST analytics.regex101.com/api/event 的第一方统计请求。",
       "alternativeTo": [
         "RegexBuddy (桌面收费软件)",
         "RegExr",
@@ -2160,9 +2160,9 @@
         "polish": 14
       },
       "verdictTier": "editors-choice",
-      "benchmarkNotes": "在 CodeMirror 中测试含命名捕获组的邮箱正则（2 个匹配、82 步、300 微秒），验证了 AST 语法树解释、50 步预览限制的 Regex Debugger，并成功通过 Download all matches 下载 968 字节纯净 JSON 文件。",
+      "benchmarkNotes": "在 v14.8.0 的 CodeMirror 编辑器中用命名捕获组邮箱正则匹配 64 字符测试文本（2 处匹配、86 步、100 微秒），查看实时 AST 解析树与调试器（50 事件/4 次尝试预览上限），并通过 Export Matches -> Download 无拦截下载干净的 954 字节 JSON 文件。",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:35:04.957Z"
+      "contentUpdatedAt": "2026-12-20T02:33:48.693Z"
     },
     "ja": {
       "bestFor": "リアルタイムの AST 構文説明とマルチフレーバー エンジンのサポートによる複雑な正規表現の設計、テスト、デバッグ",
@@ -7625,14 +7625,14 @@
       "pros": [
         "Broad 200+ tool catalog covering PDF, image background removal, video, and file conversions accessible without login",
         "Remove Background processed an 800x600 PNG and exported a clean 2,539-byte transparent PNG via Save to device with no watermark or account gate",
-        "Result view offers optional background color/image replacement, QR phone transfer, and chaining into another tool"
+        "Result view offers optional background color/image replacement, QR phone transfer, and Send To Another Tool chaining"
       ],
       "cons": [
-        "Heavy ad-tech and analytics footprint: 107 outgoing payloads observed including PostHog, Google Analytics, DoubleClick, Pub.Network, and ID5 prebid trackers",
-        "Persistent bottom display ad banner and an optional 7-day free trial upsell card below the download button",
+        "Heavy ad-tech and analytics footprint: 93 outgoing payloads observed including PostHog, Pub.Network, ID5 prebid, and s2s.t13.io OpenRTB auction trackers",
+        "Persistent bottom display ad banner and a non-blocking 7-day free trial upsell card below the download button",
         "Files are uploaded to remote servers for processing (stated 1-hour auto-deletion)"
       ],
-      "privacyVerdict": "Server-side processing confirmed: the uploaded PNG was processed on TinyWow's backend (stated 1-hour deletion window), and 107 outgoing payloads were captured across PostHog (us.i.posthog.com), Google Analytics, DoubleClick, c.pub.network, and id5-sync.com.",
+      "privacyVerdict": "Server-side processing confirmed: the uploaded PNG was processed on TinyWow's backend (stated 1-hour deletion window), and 93 outgoing payloads were captured across PostHog (us.i.posthog.com), c.pub.network, id5-sync.com, and s2s.t13.io ad-tech endpoints.",
       "alternativeTo": [
         "Smallpdf",
         "ILovePDF",
@@ -7647,23 +7647,23 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Uploaded an 800x600 PNG fixture into Remove Background from Image, completed server-side cutout on /image/app/remove-bg, bypassed the non-blocking 7-day trial card, and downloaded a clean 2,539-byte 800x600 PNG via Download -> Save to device with 0 ms max freeze and CLS 0.10.",
+      "benchmarkNotes": "Uploaded an 800x600 PNG fixture into Remove Background from Image, completed server-side cutout on /image/app/remove-bg, bypassed the non-blocking 7-day trial upsell card, and downloaded a clean 2,539-byte 800x600 PNG via Download -> Save to device with 0 ms max freeze and CLS 0.07.",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:39:21.181Z"
+      "contentUpdatedAt": "2026-12-20T02:37:11.720Z"
     },
     "zh": {
-      "bestFor": "适合可接受云端处理与展示广告的用户，免登录快速完成 PDF、图像去背景、视频与格式转换（200+ 工具）",
+      "bestFor": "适合可接受服务端处理、需要免登录快速完成 PDF、图片、视频及文件格式转换（200+ 工具）的场景",
       "pros": [
-        "覆盖 200+ 款 PDF、图像、视频与文件实用工具，核心流程免注册登录",
-        "实测 Remove Background 处理 800x600 PNG 并通过 Save to device 下载 2,539 字节透明 PNG，无水印、无账号拦截",
-        "结果页支持更换背景色/背景图、二维码传手机以及一键流转到其他工具继续编辑"
+        "覆盖 PDF、图片抠图、视频与文件处理的 200+ 在线工具合集，无需登录即可直接上手",
+        "实测图片去背景处理 800x600 PNG 后，通过 Save to device 无水印、无登录墙直接下载 2,539 字节透明 PNG",
+        "结果页支持自定义背景色/背景图、二维码传手机以及一键流转至其他工具（Send To Another Tool）"
       ],
       "cons": [
-        "第三方广告与追踪载荷偏重：测试全程捕获 107 条外发请求，涵盖 PostHog、Google Analytics、DoubleClick、Pub.Network 与 ID5",
-        "页面底部常驻展示广告条，下载区下方带有 7 天免费试用推广卡片（不阻断免费下载）",
-        "文件需上传至远程服务器处理（站点声明 1 小时后自动删除）"
+        "广告与分析追踪负载极重：实测捕获 93 次外发请求，涵盖 PostHog、Pub.Network、ID5 Prebid 及 s2s.t13.io OpenRTB 竞价接口",
+        "页面底部常驻横幅广告，下载按钮下方展示非阻断式的 7 天免费试用推广卡片",
+        "文件需上传至远程服务器处理（页面声明上传 1 小时后自动删除）"
       ],
-      "privacyVerdict": "确认采用服务端上传处理（页面声明文件 1 小时后删除）；测试期间共捕获 107 条外发网络载荷，发往 us.i.posthog.com、analytics.google.com、stats.g.doubleclick.net、c.pub.network 及 id5-sync.com 等分析与广告追踪端点。",
+      "privacyVerdict": "已确认采用服务端处理：上传的 PNG 经由 TinyWow 后端完成抠图（页面声明 1 小时后自动删除），同时在测试过程中捕获 93 次发往 us.i.posthog.com、c.pub.network、id5-sync.com 及 s2s.t13.io 等广告与统计端点的外发请求。",
       "alternativeTo": [
         "Smallpdf",
         "ILovePDF",
@@ -7678,9 +7678,9 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "向 Remove Background 上传 800x600 PNG 样本并在 /image/app/remove-bg 完成服务端抠图，确认 7 天试用卡片不阻断导出，通过 Download -> Save to device 下载 2,539 字节无水印 800x600 PNG（CLS 0.10）。",
+      "benchmarkNotes": "在图片去背景工具上传 800x600 PNG 样本，于 /image/app/remove-bg 完成服务端抠图，跳过非阻断式 7 天试用卡片，通过 Download -> Save to device 下载干净的 2,539 字节 800x600 PNG，最大主线程卡顿 0ms、CLS 0.07。",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:39:21.181Z"
+      "contentUpdatedAt": "2026-12-20T02:37:11.721Z"
     },
     "ja": {
       "bestFor": "時折のキャプチャや広告が許容される場合の、複数カテゴリのクイック ファイル ユーティリティ (PDF、画像の背景の削除、ビデオ編集)。",
@@ -26383,17 +26383,17 @@
   },
   "svgrepo-com": {
     "en": {
-      "bestFor": "Searching, customizing colors/padding/rotation in-browser, and downloading open-licensed SVG icons across 500,000+ vectors without signing up",
+      "bestFor": "Searching, customizing colors/padding/rotation in-browser, and downloading open-licensed SVG and PNG icons across 500,000+ vectors without signing up",
       "pros": [
-        "Over 500,000 open-licensed SVG vectors searchable with 9 style filters (Monocolor, Multicolor, Duotone, Outlined, Filled, Glyph, Rounded, Sharp) and zero login",
-        "Built-in Edit Vector modal supports live palette recoloring, size/padding/thickness sliders, flip/rotation, background shapes, and Copy as code",
-        "Direct one-click DOWNLOAD SVG VECTOR delivers clean, unwatermarked SVG files with explicit license attribution"
+        "Over 500,000 open-licensed SVG vectors searchable with 9 style filters (Monocolor, Multicolor, Duotone, Outlined, Filled, Icon, Glyph, Rounded, Sharp) and zero login",
+        "Built-in Edit Vector modal supports live palette recoloring, icon size/padding/thickness/trace width sliders, flip/rotation, background shapes, undo/redo, and Copy as code",
+        "Direct Export downloads clean, unwatermarked SVG files with explicit license attribution alongside Copy SVG and Favicon & app icons options"
       ],
       "cons": [
-        "Large bottom-anchored Google AdSense display ad overlaps the lower viewport on search and icon pages (CLS 0.16)",
-        "Loads third-party analytics and ad-tech scripts (15 observed payloads to Google Analytics, DoubleClick, and pagead2.googlesyndication.com)"
+        "Large bottom-anchored Google AdSense display ad overlaps the lower viewport on search and icon pages (CLS 0.18)",
+        "Loads third-party analytics and ad-tech scripts (16 observed payloads to Google Analytics, DoubleClick, and pagead2.googlesyndication.com)"
       ],
-      "privacyVerdict": "Browsing, vector editing, and SVG downloading require no account or user file uploads, but 15 outgoing requests were observed including analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and pagead2.googlesyndication.com/pagead/ping.",
+      "privacyVerdict": "Browsing, vector editing, and SVG downloading require no account or user file uploads, but 16 outgoing requests were observed including analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and pagead2.googlesyndication.com/pagead/ping.",
       "alternativeTo": [
         "feathericons-com"
       ],
@@ -26401,40 +26401,40 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Searched 'rocket' in the header input, filtered by Duotone, opened /svg/490921/rocket, launched the Edit Vector editor (palette, size, padding, flip/rotate controls), and downloaded a clean 2,164-byte 1024x1024 SVG file with 0 ms max freeze and CLS 0.16.",
+      "benchmarkNotes": "Confirmed site recovery from prior Deployment Paused anomaly: searched 'rocket', filtered by Duotone, opened /svg/490921/rocket, launched the Edit Vector editor (palette, size, padding, flip/rotate, outline controls), and downloaded a clean 2,554-byte 1024x1024 SVG artifact via Export with 0 ms max freeze and CLS 0.18.",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:43:00.412Z"
+      "contentUpdatedAt": "2026-12-20T02:40:57.332Z"
     },
     "zh": {
-      "bestFor": "免登录检索 50 万+ 开源授权 SVG 矢量图标，并在浏览器内直接调整配色、边距与旋转后导出纯净 SVG",
+      "bestFor": "无需注册即可在 500,000+ 开源许可矢量图标中检索、在线自定义配色/边距/旋转并下载 SVG 或 PNG 图标",
       "pros": [
-        "收录 50 万+ 开源授权 SVG 图标，支持单色、多色、双色调、描边、填充等 9 种风格筛选，全程免注册",
-        "内置 Edit Vector 在线矢量编辑器，支持调色板换色、尺寸/内边距/线宽调节、翻转旋转、背景形状与代码复制",
-        "一键 DOWNLOAD SVG VECTOR 直接下载纯净无水印 SVG 文件，并清晰标明授权协议"
+        "内置 50 万+ 开源许可 SVG 矢量图标，支持 9 种风格筛选（单色、多色、双色、描边、填充等），全程免登录",
+        "内置 Edit Vector 矢量编辑器，支持实时调色板换色、尺寸/内边距/线宽/描边滑块、翻转旋转、背景形状、撤销重做及代码复制",
+        "直接点击 Export 即可无水印导出干净的 SVG 文件，并明确标注许可协议，同时提供 Copy SVG 与 Favicon/应用图标打包"
       ],
       "cons": [
-        "搜索与详情页底部出现较大面积的 Google AdSense 悬浮广告条，遮挡下方内容（CLS 0.16）",
-        "接入第三方统计与广告追踪脚本（实测捕获 15 条发往 Google Analytics、DoubleClick 与 Google AdSense 的请求）"
+        "搜索页与图标详情页底部常驻较大面积的 Google AdSense 广告条，遮挡视口底部并造成布局偏移（CLS 0.18）",
+        "加载第三方分析与广告脚本（实测捕获 16 次发往 Google Analytics、DoubleClick 与 pagead2.googlesyndication.com 的请求）"
       ],
-      "privacyVerdict": "检索、在线微调与下载 SVG 均无需登录或上传私有文件，但测试期间观测到 15 条外发网络载荷，包括 analytics.google.com、stats.g.doubleclick.net 与 pagead2.googlesyndication.com。",
+      "privacyVerdict": "检索、在线矢量编辑与 SVG 导出均无需登录或上传用户文件，但测试过程中捕获 16 次外发请求，包含 analytics.google.com/g/collect、stats.g.doubleclick.net/g/collect 与 pagead2.googlesyndication.com/pagead/ping。",
       "alternativeTo": [],
       "productScore": {
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在搜索栏检索 rocket、切换 Duotone 双色调筛选并打开 /svg/490921/rocket，启动 Edit Vector 编辑器验证调色板与几何参数控制，最终通过 DOWNLOAD SVG VECTOR 下载 2,164 字节 1024x1024 无水印 SVG（最大冻结 0ms，CLS 0.16）。",
+      "benchmarkNotes": "已验证站点从早前的 Deployment Paused 异常中完全恢复：搜索 'rocket' 并筛选 Duotone 风格，打开 /svg/490921/rocket 并启动 Edit Vector 编辑器（配色、尺寸、边距、翻转旋转、描边），点击 Export 下载干净的 2,554 字节 1024x1024 SVG 文件，最大主线程卡顿 0ms、CLS 0.18。",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-06T02:43:00.413Z"
+      "contentUpdatedAt": "2026-12-20T02:40:57.333Z"
     },
     "ja": {
       "bestFor": "Web および UI デザイン プロジェクト用の複数のビジュアル スタイルにわたるオープン ライセンスの SVG ベクター アイコンを検索してダウンロードします。",
@@ -26452,9 +26452,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -26478,9 +26478,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -26504,9 +26504,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -26530,9 +26530,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -26556,9 +26556,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -26582,9 +26582,9 @@
         "overall": 80,
         "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 19,
+        "exportFreedom": 20,
         "privacy": 12,
-        "polish": 14
+        "polish": 13
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -92209,6 +92209,392 @@
       "benchmarkNotes": "在 #job-description 粘贴高级前端工程师 JD 并点击 Start interview 生成定制 TypeScript/React 导师辅导面试题；切换至 Type 模式在 #typed-answer 提交 69 词 STAR 回答并点击 Get feedback，免登录获得 89/100 分反馈报告（Structure 85、Specificity 85、Delivery 100；最大阻塞 0ms，CLS 0.02，6 条外发载荷）。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-19T03:05:52.200Z"
+    }
+  },
+  "maqr-day": {
+    "en": {
+      "bestFor": "Generating customized static QR codes across 28 formats (URL, WiFi, vCard, UPI, WhatsApp) with frames, gradients, and logos for instant PNG, SVG, or JPG export without signing up",
+      "pros": [
+        "Supports 28 static QR code types (Website, WiFi, Contact card, WhatsApp, Email, UPI, Location, Menu) with live preview and no login wall",
+        "Rich styling controls across Templates, Frame, Colors (gradients and transparent background), Shape, Logo upload, and Advanced settings",
+        "Direct PNG, SVG, and JPG downloads up to 1024px+ with zero watermarks; exported a verified 33,690-byte 1024x1024 PNG cleanly",
+        "Smooth 0 ms jank and 0.00 CLS interface with zero display ads or popups"
+      ],
+      "cons": [
+        "Loads Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum) telemetry beacons on load",
+        "Optional Shorten link feature relies on an external shortening service rather than staying purely static"
+      ],
+      "privacyVerdict": "During QR code generation, styling, and 1024x1024 PNG export, no entered URL or QR payload was transmitted to a processing backend; 2 analytics/telemetry requests (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum) were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Entered https://nologin.tools under Website QR type, customized options in the Colors and Frame tabs, and exported a verified 33,690-byte 1024x1024 PNG via the PNG button with 0 ms max freeze and CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:42:41.244Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可生成涵盖网址、WiFi、电子名片、WhatsApp、UPI 等 28 种格式的自定义静态二维码，支持边框、渐变配色与 Logo 并直接导出 PNG/SVG/JPG",
+      "pros": [
+        "支持 28 种静态二维码类型（网址、WiFi、名片、WhatsApp、邮件、UPI、定位、菜单等），实时预览且完全免登录",
+        "提供模板、边框、配色（含渐变与透明背景）、点阵形状、Logo 上传及高级参数等完整自定义选项",
+        "直接导出无水印 PNG、SVG、JPG（支持 1024px+ 分辨率），实测成功下载干净的 33,690 字节 1024x1024 PNG 文件",
+        "界面流畅（0ms 卡顿、CLS 0.00），无弹窗与横幅广告干扰"
+      ],
+      "cons": [
+        "页面加载并发送 Google Analytics（www.google-analytics.com/g/collect）与 Cloudflare RUM（/cdn-cgi/rum）统计信标",
+        "可选的短链接功能（Shorten link）依赖外部服务，不属于纯静态离线流程"
+      ],
+      "privacyVerdict": "在本次二维码生成、样式调整与 1024x1024 PNG 导出测试期间，未观察到输入的网址或二维码内容发送至远程处理后端；共捕获 2 次统计与性能信标请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 19,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 Website 类型下输入 https://nologin.tools，依次切换 Colors 与 Frame 自定义面板，并通过 PNG 按钮导出经校验的 33,690 字节 1024x1024 PNG 文件，最大主线程卡顿 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:42:41.244Z"
+    }
+  },
+  "mcptoon-com": {
+    "en": {
+      "bestFor": "Developers converting OpenAPI/Swagger specs into runnable TypeScript or Cloudflare Workers MCP servers alongside JSON-to-TOON, MCP config linting, and AGENTS.md sync tools without signing up",
+      "pros": [
+        "Parses custom OpenAPI 3.x/Swagger JSON and YAML specs directly in the browser into typed TypeScript MCP servers (Node.js Stdio or Cloudflare Workers), client configs, tool schemas, and package.json",
+        "Includes Safe GET Only filtering, per-endpoint toggles, editable tool descriptions, auth environment variable mapping, and 6 companion AI developer tools (JSON-to-TOON, MCP Config Validator, AGENTS.md Multi-Sync, llms.txt Generator, LLM API Cost Calculator, Tailwind v3-to-v4 Upgrader)",
+        "Export Project (.mjs) downloads a clean 3,757-byte self-scaffolding Node script containing package.json, src/index.ts, .cursor/mcp.json, and tsconfig.json with zero account gate",
+        "Responsive dark UI with 0 ms main-thread freeze, 0.00 CLS, and no display ads"
+      ],
+      "cons": [
+        "Loads Microsoft Clarity (o.clarity.ms/collect) and Cloudflare RUM (/cdn-cgi/rum) telemetry before the bottom-right cookie notice is dismissed",
+        "Project export bundles files inside an executable .mjs scaffold script rather than a standard .zip archive"
+      ],
+      "privacyVerdict": "During OpenAPI parsing, endpoint filtering, and .mjs project export, no specification text or generated code was transmitted to a processing server; 5 analytics/telemetry requests to POST /cdn-cgi/rum and POST o.clarity.ms/collect were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Pasted a custom 2-endpoint OpenAPI 3.0.3 JSON spec into the workbench, toggled Safe GET Only (1/2 endpoints selected), inspected Server (.ts), Client Config, and Tool Schemas tabs, and exported a verified 3,757-byte runnable .mjs project scaffold with 0 ms max freeze and CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:44:52.066Z"
+    },
+    "zh": {
+      "bestFor": "适合开发者免登录将 OpenAPI/Swagger 规范转换为可运行的 TypeScript 或 Cloudflare Workers MCP 服务器，并配套使用 JSON 转 TOON、MCP 配置校验与 AGENTS.md 同步等工具",
+      "pros": [
+        "直接在浏览器中解析自定义 OpenAPI 3.x/Swagger（JSON/YAML）规范，实时生成 TypeScript MCP 服务端（支持 Node.js Stdio 与 Cloudflare Workers）、客户端配置、Tool Schemas 与 package.json",
+        "支持 Safe GET Only 安全过滤、单接口开关、工具描述编辑与环境变量鉴权映射，并附带 6 款 AI 开发工具（JSON 转 TOON、MCP 配置校验、AGENTS.md 同步、llms.txt 生成、LLM API 成本计算、Tailwind v3 转 v4）",
+        "Export Project (.mjs) 无账号拦截直接下载 3,757 字节自解压脚手架脚本，一次性生成完整项目文件",
+        "暗色开发者界面响应顺滑（0ms 主线程卡顿、CLS 0.00），无展示广告"
+      ],
+      "cons": [
+        "在关闭右下角 Cookie 提示前即发送 Microsoft Clarity（o.clarity.ms/collect）与 Cloudflare RUM（/cdn-cgi/rum）统计请求",
+        "项目导出采用可执行 .mjs 脚手架脚本而非标准 .zip 压缩包"
+      ],
+      "privacyVerdict": "在本次 OpenAPI 解析、接口筛选与 .mjs 项目导出测试期间，未观察到输入的接口规范或生成代码上传至后端服务器；但捕获到 5 次发往 POST /cdn-cgi/rum 与 POST o.clarity.ms/collect 的统计与遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在工作台粘贴自定义双接口 OpenAPI 3.0.3 JSON 规范，点击 Safe GET Only 过滤为 1/2 接口，依次核验 Server (.ts)、Client Config 与 Tool Schemas 输出，并导出经检验的 3,757 字节可执行 .mjs 项目脚手架，最大主线程卡顿 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:44:52.066Z"
+    }
+  },
+  "shotprompt-org": {
+    "en": {
+      "bestFor": "Turning a one-sentence video idea into a structured 4-shot storyboard prompt with camera choreography, visual DNA, and audio cues for Veo 3, Kling, Runway, or Seedance without signing up",
+      "pros": [
+        "Compiles a 1-sentence concept into a 4-shot storyboard with Optical DNA, Camera Choreography, and Soundscape cues immediately without login",
+        "Offers 23 Visual World presets, Fine-Tune model/aspect/duration selectors, 4-Shot Cards and Raw Prompt views, and 4 interface languages (EN, ZH, JA, ES)",
+        "Smooth dark UI with 0 ms max freeze and CLS 0.01"
+      ],
+      "cons": [
+        "Free no-login compilation uses template interpolation into visual presets, while Fast AI (1 cr) and Deep Think (2 cr) modes are credit-based",
+        "Export is limited to Copy Storyboard and Share Link with no direct file download, accompanied by affiliate launch links to third-party video generators",
+        "Sends Microsoft Clarity (n.clarity.ms/collect) and Cloudflare RUM (/cdn-cgi/rum) telemetry before cookie banner dismissal"
+      ],
+      "privacyVerdict": "During free 4-shot storyboard compilation and Raw Prompt inspection, no user prompt was sent to a remote generation API; 4 analytics/telemetry payloads to POST n.clarity.ms/collect and POST /cdn-cgi/rum were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered a custom coffee pour-over concept into the hero prompt box, clicked Generate 4-Shot Storyboard without logging in to compile 4 timed shots with visual/audio DNA, and toggled to Raw Prompt view with 0 ms max freeze and CLS 0.01.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:47:12.008Z"
+    },
+    "zh": {
+      "bestFor": "无需注册即可将一句话视频创意编译为含镜头调度、视觉基因与音效提示的 4 镜 AI 视频分镜脚本（适配 Veo 3、可灵、Runway、Seedance）",
+      "pros": [
+        "免登录即可将一句话创意编译为含光学视觉基因、镜头运动与音效线索的 4 镜分镜提示词",
+        "内置 23 种视觉风格预设、模型/画幅/时长微调选项、4 镜卡片与原始提示词双视图，并支持中英日西 4 种语言",
+        "深色工作室界面流畅稳定（最大卡顿 0ms、CLS 0.01）"
+      ],
+      "cons": [
+        "免费免登录模式采用模板插值编译，Fast AI（1 积分）与 Deep Think（2 积分）AI 重写模式需消耗积分",
+        "导出仅提供复制分镜与分享链接，不支持直接下载文本/Markdown 文件，且结果页带有第三方视频平台推广链接",
+        "在关闭 Cookie 提示前即向 Microsoft Clarity（n.clarity.ms/collect）与 Cloudflare RUM（/cdn-cgi/rum）发送统计请求"
+      ],
+      "privacyVerdict": "在本次免费分镜编译与原始提示词查看测试期间，未观察到用户输入的创意文本发送至远程生成接口；但捕获到 4 次发往 POST n.clarity.ms/collect 与 POST /cdn-cgi/rum 的统计遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 73,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页提示词输入框填入自定义手冲咖啡场景，免登录点击 Generate 4-Shot Storyboard 生成带时间轴与视听 DNA 的 4 镜分镜，并切换至 Raw Prompt 视图核验完整输出，最大卡顿 0ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:47:12.008Z"
+    }
+  },
+  "image26-org": {
+    "en": {
+      "bestFor": "Generating and downloading clean 1024x1024 AI images from natural-language prompts without signing up when server-side image synthesis is acceptable",
+      "pros": [
+        "Generates original 1024x1024 photorealistic AI images directly from the landing page prompt box with zero login required",
+        "Direct Download button exports a clean, unwatermarked 2.1 MB (2,121,791-byte) 1024x1024 PNG without bait-and-switch sign-in gates",
+        "Supports resolution and aspect-ratio controls, reference image attachment, and curated prompt studies in a clean ad-free dark interface"
+      ],
+      "cons": [
+        "Server-side generation sends user prompts to POST /api/generate alongside telemetry to Google Analytics, Cloudflare RUM (/cdn-cgi/rum), and /api/events",
+        "Higher resolutions (2K/4K) and sustained usage rely on credit-based paid accounts, and export is limited to PNG"
+      ],
+      "privacyVerdict": "Server-side AI processing confirmed: user prompts are submitted to POST /api/generate for remote image rendering, and 9 total outgoing payloads were observed including POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum, and POST /api/events.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered a 65-character Japanese moss garden prompt, clicked Generate without signing in, rendered a 1024x1024 image in ~12 seconds via POST /api/generate, and downloaded a verified unwatermarked 2,121,791-byte 1024x1024 PNG via Download with 0 ms max freeze and CLS 0.07.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:54:49.106Z"
+    },
+    "zh": {
+      "bestFor": "适合可接受服务端 AI 推理、希望免登录根据自然语言提示词快速生成并下载无水印 1024x1024 PNG 图片的用户",
+      "pros": [
+        "首页输入框即可免登录直接根据自然语言提示词生成原创 1024x1024 写实 AI 图片",
+        "点击 Download 即可无账号拦截、无水印下载干净的 2.1 MB（2,121,791 字节）1024x1024 PNG 原图",
+        "支持分辨率与画幅选择、参考图上传及精选提示词案例，深色无广告界面简洁利落"
+      ],
+      "cons": [
+        "采用服务端生成，提示词会发往 POST /api/generate，同时加载 Google Analytics、Cloudflare RUM（/cdn-cgi/rum）与 /api/events 统计请求",
+        "更高分辨率（2K/4K）与高频使用依赖付费积分账户，且仅支持 PNG 单格式导出"
+      ],
+      "privacyVerdict": "已确认采用服务端 AI 处理：用户提示词通过 POST /api/generate 发送至远程服务器渲染，测试期间共捕获 9 次外发请求，包含 POST www.google-analytics.com/g/collect、POST /cdn-cgi/rum 与 POST /api/events。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 15,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页输入 65 字符日式苔藓庭院提示词并免登录点击 Generate，约 12 秒经 POST /api/generate 生成 1024x1024 图像，通过 Download 导出无水印的 2,121,791 字节 1024x1024 PNG，最大主线程卡顿 0ms、CLS 0.07。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T02:54:49.106Z"
+    }
+  },
+  "gradetargetcalc-com": {
+    "en": {
+      "bestFor": "Students calculating required final exam scores, what-if course grade tables, weighted grades, and semester/cumulative GPAs without signing up or ad clutter",
+      "pros": [
+        "Immediate zero-login Final Grade Calculator in the hero with coursework vs. exam point contribution bar and a 50%-100% What-if final exam outcomes table",
+        "Bundles 10+ focused academic calculators including Weighted Grades, Semester & Cumulative GPA, Grade Percentage, Drop Lowest Grade, Grade Statistics, and Retake GPA",
+        "Clean, ad-free interface with dark/light theme toggle, 0 ms main-thread freeze, CLS 0.05, and zero third-party analytics or ad trackers observed"
+      ],
+      "cons": [
+        "No built-in CSV, PDF, or one-click copy-summary export for calculated grade scenarios",
+        "The Target course grade (%) label wraps onto two lines in the three-column input row, slightly offsetting vertical input alignment"
+      ],
+      "privacyVerdict": "During grade entry and calculation, no user inputs were sent to a remote backend; only 1 self-origin request (GET gradetargetcalc.com/) was observed with zero third-party analytics or ad tracking beacons.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered current grade 82%, target grade 88%, and final exam weight 40% into the Final Grade Calculator, clicked Calculate, and verified the exact 97.00% required score (49.20 pts coursework + 38.80 pts final exam) alongside the 50%-100% What-if table at 0 ms max freeze and CLS 0.05.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:00:03.001Z"
+    },
+    "zh": {
+      "bestFor": "适合学生免登录、无广告干扰地计算期末考试所需最低分、不同卷面分数的课程总评对照表、加权成绩与学期/累计 GPA",
+      "pros": [
+        "首屏即开即用的期末成绩计算器，输出精确所需分数、平时分与期末分占比条以及 50%-100% 假设分数对照表",
+        "内置 10+ 项学术成绩工具，覆盖加权成绩、学期/累计 GPA、百分制换算、剔除最低分、成绩统计与重修 GPA 等",
+        "界面清爽无广告且支持浅色/深色切换，主线程卡顿 0ms、CLS 0.05，测试全程未观察到任何第三方统计或广告追踪请求"
+      ],
+      "cons": [
+        "计算结果仅在页面展示，未提供 CSV/PDF 导出或一键复制结果摘要按钮",
+        "三列输入栏中 Target course grade (%) 标签换行导致输入框垂直对齐略有错位"
+      ],
+      "privacyVerdict": "在本次成绩录入与计算测试期间，未观察到任何成绩数据上传至后端服务器；仅记录到 1 次同源页面请求（GET gradetargetcalc.com/），无任何第三方分析或广告追踪信标。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在期末成绩计算器输入当前成绩 82%、目标成绩 88%、期末权重 40% 并点击 Calculate，准确得出所需最低分 97.00%（平时 49.20 分 + 期末 38.80 分）及 50%-100% 假设结果表，最大卡顿 0ms、CLS 0.05。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:00:03.001Z"
+    }
+  },
+  "cantein-com-pages-amino-acid-calculator": {
+    "en": {
+      "bestFor": "Comparing a day of logged meals against WHO minimum and optimal targets across all 9 essential amino acids using 115 USDA FoodData Central foods without signing up",
+      "pros": [
+        "Tracks all 9 essential amino acids (Histidine, Isoleucine, Leucine, Lysine, Methionine+cysteine, Phenylalanine+tyrosine, Threonine, Tryptophan, Valine) against both WHO minimums and scaled optimal targets",
+        "Includes 115 USDA FoodData Central foods organized by Breakfast, Lunch, Dinner, and Snacks, custom protein-gram entry, US Navy body-fat estimation, and a Protein by Weight mode",
+        "Highlights the top 3 amino acid shortfalls and ranks gap-closing food combinations immediately with no account required"
+      ],
+      "cons": [
+        "Hosted on a Shopify storefront that emits heavy e-commerce and ad telemetry (52 outgoing payloads observed to Shopify Monorail, PostHog us.i.posthog.com, and www.googleadservices.com)",
+        "No CSV, PDF, or clipboard report export for daily amino acid logs",
+        "Dynamic result expansion and tab switching caused noticeable layout shifts (CLS 0.37 on food add, 0.96 on tab switch)"
+      ],
+      "privacyVerdict": "Profile inputs and food log calculations executed locally in the browser without submitting nutrition entries to a calculation API, but the surrounding Shopify storefront transmitted 52 analytics and conversion payloads to cantein.com/.well-known/shopify/monorail, us.i.posthog.com, otlp-http-production.shopifysvc.com, and www.googleadservices.com.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered age 30 and weight 165 lb, searched 'eggs' in the USDA food selector, added 2 large whole eggs to Breakfast (13 g protein; updated all 9 amino acid progress bars and identified Leucine 5.1 g short, Lysine 3.8 g short, Histidine 1.3 g short), and switched to Protein by Weight with 67 ms max freeze and CLS 0.96.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:03:53.104Z"
+    },
+    "zh": {
+      "bestFor": "适合免登录将全天饮食对照 WHO 最低标准与最佳蛋白目标，量化 9 种必需氨基酸摄入缺口（内置 115 种 USDA 食物数据）",
+      "pros": [
+        "完整核算 9 种必需氨基酸（组氨酸、异亮氨酸、亮氨酸、赖氨酸等），同时标注 WHO 最低线与按体重/活动量缩放的最佳目标",
+        "内置 115 种 USDA FoodData Central 常见食材（按早/午/晚/加餐记录），支持自定义蛋白质克数录入、美国海军体脂率估算及按体重估算蛋白质模式",
+        "免账号实时标出缺口最大的 3 种氨基酸，并排序推荐补齐缺口的食物组合"
+      ],
+      "cons": [
+        "托管在 Shopify 品牌电商站点内，产生大量电商与广告遥测请求（实测捕获 52 次发往 Shopify Monorail、PostHog 与 Google Ads 的请求）",
+        "不支持将每日氨基酸分析记录导出为 CSV/PDF 或一键复制摘要",
+        "添加食物和切换标签时页面布局偏移明显（添加食物 CLS 0.37，切换模式 CLS 0.96）"
+      ],
+      "privacyVerdict": "本次个人参数与饮食记录计算在浏览器本地完成，未观察到饮食内容发送至计算接口；但所在的 Shopify 商城页面共发送了 52 次分析与广告转化请求（含 Shopify Monorail、us.i.posthog.com 与 www.googleadservices.com）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "输入年龄 30、体重 165 磅，在食物库搜索 eggs 并为早餐添加 2 枚全蛋（13g 蛋白），实时更新全部 9 项必需氨基酸进度条并识别出亮氨酸缺口 5.1g、赖氨酸缺口 3.8g、组氨酸缺口 1.3g，随后切换至 Protein by weight 模式，最大卡顿 67ms、CLS 0.96。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:03:53.106Z"
+    }
+  },
+  "basepic-com": {
+    "en": {
+      "bestFor": "Hosting images, videos, and files up to 2 GB without signing up to get instant short links, direct URLs, embed snippets, and quick in-browser photo editing",
+      "pros": [
+        "Uploads images, videos, and arbitrary files without login (stated 2 GB per file, 20 GB/day) with selectable retention (1 day, 7 days, 30 days, 1 year, or permanent)",
+        "Generates short links, direct file URLs, Markdown, HTML, and BBCode embed codes plus clean unwatermarked direct download (verified 332,574-byte 800x600 PNG)",
+        "Includes a full-screen built-in photo editor with live RGB histogram, rotate/straighten, crop, resize, filters, adjustments, blur, layers, frames, and format export"
+      ],
+      "cons": [
+        "Server-side file hosting uploads content to PUT /api/otpremanje/jednim alongside analytics to Google Analytics, analiza.metoda.rs/api/collect, and /api/dogadjaj",
+        "Result card expansion and editor transition triggered measurable layout shift (CLS 0.17) alongside an optional email notification prompt"
+      ],
+      "privacyVerdict": "Server-side hosting confirmed: the uploaded PNG was stored via PUT /api/otpremanje/jednim to generate a public link (basepic.com/BPTrfcFC/sample.png), and 9 outgoing payloads were observed including POST www.google-analytics.com/g/collect, POST analiza.metoda.rs/api/collect, and POST /api/dogadjaj.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 19,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded an 800x600 PNG fixture via the photo uploader without signing in, received live short link basepic.com/BPTrfcFC and direct URL plus Markdown/HTML/BBCode embeds, opened the built-in photo editor with RGB histogram, and downloaded a clean unwatermarked 332,574-byte 800x600 PNG with 79 ms max freeze and CLS 0.17.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:08:28.632Z"
+    },
+    "zh": {
+      "bestFor": "适合免登录快速上传图片、视频或任意文件（单文件上限 2 GB），即时获取短链接、直链、嵌入代码并进行在线图片编辑",
+      "pros": [
+        "免登录上传图片、视频及任意文件（页面标注单文件 2 GB、每日 20 GB），支持 1 天、7 天、30 天、1 年与永久保留选项",
+        "自动生成短链接、直链、Markdown/HTML/BBCode 嵌入代码，并支持无水印原图下载（实测下载 332,574 字节 800x600 PNG）",
+        "内置全屏照片编辑器，提供实时 RGB 直方图、旋转拉直、裁切、缩放、滤镜、调色、模糊、图层、相框与格式导出"
+      ],
+      "cons": [
+        "作为在线图床会将文件上传至服务端 PUT /api/otpremanje/jednim，同时发送 Google Analytics、analiza.metoda.rs/api/collect 与 /api/dogadjaj 统计请求",
+        "上传结果展开与编辑器加载存在布局偏移（CLS 0.17），并在结果卡中展示可选的邮件通知注册框"
+      ],
+      "privacyVerdict": "已确认采用服务端托管：测试 PNG 通过 PUT /api/otpremanje/jednim 上传以生成公开链接（basepic.com/BPTrfcFC/sample.png），测试期间共捕获 9 次外发请求，包含 POST www.google-analytics.com/g/collect、POST analiza.metoda.rs/api/collect 与 POST /api/dogadjaj。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 19,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "免登录上传 800x600 PNG 样本后即时生成短链 basepic.com/BPTrfcFC、直链与多格式嵌入代码，进入内置 RGB 直方图照片编辑器，并通过下载按钮无水印导出 332,574 字节 800x600 PNG，最大卡顿 79ms、CLS 0.17。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-20T03:08:28.632Z"
     }
   }
 }
