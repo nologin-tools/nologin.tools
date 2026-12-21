@@ -5621,64 +5621,66 @@
   },
   "languagetool-org": {
     "en": {
-      "bestFor": "Checking multilingual spelling, punctuation, and grammatical syntax in short texts without mandatory account creation",
+      "bestFor": "Writers and editors checking multilingual spelling, subject-verb agreement, and grammar in short passages up to 2,000 characters without creating an account.",
       "pros": [
-        "Instant web editor accessible without registration supporting over 30 languages",
-        "Detailed rule-based error cards explaining quantifier misuse, agreement errors, and typos",
-        "Convenient one-click copy button to retrieve corrected text directly to clipboard"
+        "Immediate web editor on the landing page with automatic language detection (switched from Chinese to English automatically) and color-coded inline underlines",
+        "Accurately flagged all 4 deliberate subject-verb agreement, pluralization, and spelling errors in the test sentence with descriptive rule cards",
+        "Companion Paraphrasing Tool accessible without signup (up to 1,250 characters and 3 anonymous paraphrases across Standard, Fluent, Humanize, Formal, and Academic modes)"
       ],
       "cons": [
-        "Free anonymous tier enforces a 2,000 character limit per check",
-        "Sentence paraphrasing features are locked behind an account paywall",
-        "Text is transmitted to remote server endpoints for grammar analysis alongside analytics trackers"
+        "Anonymous grammar checks are capped at 2,000 characters per submission, with Picky Mode and unlimited paraphrasing gated behind Premium accounts",
+        "Heavy advertising and analytics tracking: observed 12+ outgoing requests to Google Ads/DoubleClick remarketing, Google Analytics, and Matomo endpoints",
+        "Anonymous editor offers clipboard copy only, with no standalone DOCX or TXT file download"
       ],
-      "privacyVerdict": "Server-side processing verified with text payload transmission to api.languagetool.org/v2/check alongside analytics telemetry",
+      "privacyVerdict": "Server-side grammar checking transmits user text over HTTPS and fires substantial third-party tracking; 12+ outgoing payloads were captured to www.google.com/ccm/collect, ad.doubleclick.net/ccm/s/collect, www.google.com/rmkt/collect/1013216392/, analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and analytics.languagetoolplus.com/matomo/piwik.php.",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Checked 28-character Chinese sample text in under 150ms latency with 1 grammar diagnostic flagged and clean clipboard export verified.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered a 94-character English sentence with 4 planted errors into .welcome-editor__textarea; auto-detected English and surfaced 4 categorized error cards (have, mistake, mispelled, grammer) within the 2,000-character free quota, verified the /paraphrasing-tool workbench (0/3 quota), and tested the Copy export button with 0.00 CLS and 85ms max main-thread task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:39:03.595Z"
     },
     "zh": {
-      "bestFor": "在免注册登录的情况下，对包含多国语言的短文本进行即时拼写、标点和语法纠错检查",
+      "bestFor": "需要免登录对 2,000 字符以内短文进行多语言拼写、主谓一致与语法纠错的写作者与编辑。",
       "pros": [
-        "无需登录即可直接在网页端使用，支持超过 30 种语言的自动检测与纠错",
-        "提供详尽的语法诊断卡片，准确标出数量词搭配、错别字与语序问题",
-        "顶部自带一键复制按钮，校对后可直接将干净文本拷贝至剪贴板"
+        "首页打开即见编辑器，自动识别语言（由中文自动切换至英文）并以红/黄下划线实时标注语法与拼写错误",
+        "实测准确检出测试句中全部 4 处主谓一致、单复数及拼写错误，并在右侧生成对应规则说明卡片",
+        "配套改写工具（Paraphrasing Tool）同样支持免登录试用（单次上限 1,250 字符、免费 3 次，含 Standard/Formal/Academic 等语气）"
       ],
       "cons": [
-        "免费免登模式单次文本检测上限为 2000 个字符",
-        "AI 句子重写（Paraphrase）深度功能需注册并购买高级版",
-        "文本数据需发送至远端 API 接口进行语法规则匹配，并伴随统计遥测请求"
+        "免登录语法检查存在单次 2,000 字符上限，Picky Mode 与无限改写需升级付费账号",
+        "广告与分析追踪较重，实测捕获 12 次以上发往 Google Ads/DoubleClick、Google Analytics 与 Matomo 的遥测请求",
+        "免登录网页编辑器仅提供剪贴板复制，不支持直接导出 DOCX 或 TXT 文件"
       ],
-      "privacyVerdict": "验证为服务端云端分析。待检测文本发送至 api.languagetool.org/v2/check 接口，并伴随第三方遥测请求",
+      "privacyVerdict": "语法检查依赖云端处理并伴随较多第三方广告与分析追踪：本次测试捕获 12 次以上发往 www.google.com/ccm/collect、ad.doubleclick.net/ccm/s/collect、www.google.com/rmkt/collect/1013216392/、analytics.google.com/g/collect、stats.g.doubleclick.net/g/collect 及 analytics.languagetoolplus.com/matomo/piwik.php 的外发请求。",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "实测对 28 字符的中文测试句进行语法检查，耗时低于 150ms，准确命中数量词误用，28 字符文本剪贴板提取正常。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 .welcome-editor__textarea 输入含 4 处预设错误的 94 字符英文测试句，自动识别为英语并检出全部 4 项错误（have、mistake、mispelled、grammer，免费额度显示 94/2000 字符），访问 /paraphrasing-tool 确认免登录改写额度（0/3），实测 Copy 剪贴板按钮；全程 CLS 为 0.00、主线程最大任务 85ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:39:03.595Z"
     },
     "ja": {
       "bestFor": "必須のアカウント作成なしで、短いテキストの多言語のスペル、句読点、文法構文をチェック",
@@ -5695,20 +5697,20 @@
       "privacyVerdict": "サーバー側の処理は、分析テレメトリと並行して api. languagetool.org/v2/check へのテキスト ペイロード送信によって検証されました",
       "benchmarkNotes": "28 文字の中国語サンプル テキストを 150 ミリ秒未満の遅延でチェックし、1 つの文法診断フラグが付けられ、クリーンなクリップボード エクスポートが検証されました。",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "필수 계정 생성 없이 짧은 텍스트에서 다국어 철자, 구두점, 문법 구문을 확인합니다.",
@@ -5725,20 +5727,20 @@
       "privacyVerdict": "분석 원격 측정과 함께 api.언어tool.org/v2/check로 텍스트 페이로드 전송을 통해 검증된 서버 측 처리",
       "benchmarkNotes": "1개의 문법 진단 플래그가 지정되고 깨끗한 클립보드 내보내기가 확인되어 150ms 미만의 대기 시간으로 28자 중국어 샘플 텍스트를 확인했습니다.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Comprobación de ortografía, puntuación y sintaxis gramatical multilingüe en textos breves sin necesidad de crear una cuenta",
@@ -5755,20 +5757,20 @@
       "privacyVerdict": "Procesamiento del lado del servidor verificado con transmisión de carga útil de texto a api.languagetool.org/v2/check junto con telemetría analítica",
       "benchmarkNotes": "Texto de muestra de chino de 28 caracteres verificado con una latencia inferior a 150 ms con 1 diagnóstico gramatical marcado y exportación limpia del portapapeles verificada.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Vérification de l'orthographe, de la ponctuation et de la syntaxe grammaticale multilingues dans des textes courts sans création de compte obligatoire",
@@ -5785,20 +5787,20 @@
       "privacyVerdict": "Traitement côté serveur vérifié avec transmission de la charge utile de texte à api.lingualtool.org/v2/check parallèlement à la télémétrie analytique",
       "benchmarkNotes": "Vérification d'un exemple de texte chinois de 28 caractères avec une latence inférieure à 150 ms avec 1 diagnostic de grammaire signalé et une exportation propre du presse-papiers vérifiée.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Überprüfung mehrsprachiger Rechtschreibung, Zeichensetzung und grammatikalischer Syntax in kurzen Texten ohne obligatorische Kontoerstellung",
@@ -5815,20 +5817,20 @@
       "privacyVerdict": "Serverseitige Verarbeitung verifiziert durch Text-Payload-Übertragung an api.lingualtool.org/v2/check sowie Analysetelemetrie",
       "benchmarkNotes": "28-stelliger chinesischer Beispieltext mit einer Latenzzeit von weniger als 150 ms überprüft, wobei 1 Grammatikdiagnose markiert und der Export in die saubere Zwischenablage überprüft wurde.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Verificação de ortografia, pontuação e sintaxe gramatical multilíngue em textos curtos sem criação obrigatória de conta",
@@ -5845,20 +5847,20 @@
       "privacyVerdict": "Processamento no lado do servidor verificado com transmissão de carga útil de texto para api.languagetool.org/v2/check juntamente com telemetria analítica",
       "benchmarkNotes": "Texto de amostra chinês de 28 caracteres verificado com latência inferior a 150 ms com 1 diagnóstico gramatical sinalizado e exportação limpa da área de transferência verificada.",
       "productScore": {
-        "overall": 79,
-        "frictionless": 18,
+        "overall": 73,
+        "frictionless": 17,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 13,
+        "exportFreedom": 15,
+        "privacy": 10,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "Grammarly",
         "QuillBot",
         "Ginger Software"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "coolors-co": {
@@ -15609,58 +15611,60 @@
   },
   "mockaroo-com": {
     "en": {
-      "bestFor": "Developers, QA test engineers, database designers, and data scientists requiring realistic synthetic mock datasets in CSV, JSON, SQL, or Excel",
+      "bestFor": "Developers, QA engineers, and database designers generating structured synthetic test datasets up to 1,000 rows in CSV, JSON, SQL, or Excel without signing up.",
       "pros": [
-        "Over 140 specialized data types including names, addresses, IP addresses, regex patterns, and relational formulas",
-        "Generates and exports up to 1,000 rows per dataset in CSV, JSON, SQL, and Excel formats without login",
-        "Completely clean unwatermarked file downloads with zero bait traps or forced account registration"
+        "Immediate schema builder supporting 140+ field types, per-column null percentages, inline formula transforms, line-ending options, and BOM toggles",
+        "Clear schema validation caught duplicate column naming ('ip_address') during preview before generation",
+        "Direct unwatermarked file exports across CSV, JSON, SQL, and Excel up to 1,000 rows without account creation (verified 1,949-byte 25-row CSV download)"
       ],
       "cons": [
-        "Datasets exceeding 1,000 rows require upgrading to a paid subscription or hosting the private Docker image",
-        "Dispatches Google Analytics telemetry payloads during schema configuration and export generation"
+        "Free anonymous exports are capped at 1,000 rows per run, while saving schemas and higher volumes require paid plans or self-hosted Docker",
+        "Schema generation runs server-side via POST /rest/schemas/download alongside Google Analytics and Cloudflare RUM telemetry"
       ],
-      "privacyVerdict": "All generated records are purely synthetic mock data with zero real user PII processed or stored; network traffic shows 5 Google Analytics telemetry calls with zero commercial ad trackers.",
+      "privacyVerdict": "Synthetic dataset generation posts schema definitions to Mockaroo's backend (POST /rest/schemas/download); 7 outgoing payloads were captured during the session including www.google-analytics.com/j/collect, www.google-analytics.com/g/collect, /cdn-cgi/rum, and /rest/schemas/download.",
       "alternativeTo": [
         "Faker.js",
         "GenerateData",
         "JSON-Generator"
       ],
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Generated 1,000 rows of synthetic mock data and exported a clean 62435 bytes unwatermarked CSV file with 0 auth interception and 5 Google Analytics requests.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Configured a 7-column schema (added and renamed secondary_ip after validating duplicate-column warning), set num_rows to 25, opened live PREVIEW, and triggered GENERATE DATA to download a clean 1,949-byte CSV artifact with zero auth interception, 0.01 CLS, and 52ms max main-thread task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:40:54.470Z"
     },
     "zh": {
-      "bestFor": "需要快速生成高质量真实感测试数据（CSV、JSON、SQL 或 Excel）的前后端开发工程师、测试工程师与数据库架构师",
+      "bestFor": "需要免登录快速生成 1,000 行以内 CSV、JSON、SQL 或 Excel 结构化合成测试数据的开发者、测试工程师与数据库设计人员。",
       "pros": [
-        "提供超过 140 种高度拟真的数据类型，覆盖姓名、地址、IPv4、正则表达式与自定义公式关联",
-        "无需注册登录即可直接生成并下载最多 1,000 行包含完整表头的测试数据",
-        "导出的文件完全无水印、无截断、无恶意诱导付费弹窗"
+        "首页即用字段 Schema 构建器，支持 140+ 数据类型、逐列空值比例、公式转换、换行符与 BOM 选项",
+        "内置清晰的字段校验机制，在预览阶段即时提示重复列名（ip_address）错误",
+        "免登录直接导出无水印 CSV、JSON、SQL 与 Excel 文件（最高 1,000 行），实测下载 1,949 字节 25 行干净 CSV"
       ],
       "cons": [
-        "单次导出超过 1,000 行数据需订阅付费会员或部署私有 Docker 镜像",
-        "在配置字段与生成数据过程中会向 Google Analytics 发送遥测数据"
+        "免费免登录单次导出上限为 1,000 行，保存 Schema 或更大规模生成需付费订阅或自托管 Docker 镜像",
+        "数据生成通过服务端接口 POST /rest/schemas/download 完成，且伴随 Google Analytics 与 Cloudflare RUM 遥测"
       ],
-      "privacyVerdict": "生成的全部为随机合成的虚拟测试数据，不涉及用户敏感隐私存储；网络仅捕获到 5 次向 Google Analytics 发送的访问遥测，无第三方商业广告追踪器。",
+      "privacyVerdict": "合成测试数据生成需将 Schema 配置提交至服务端（POST /rest/schemas/download）；本次会话共捕获 7 次外发请求，包含 www.google-analytics.com/j/collect、www.google-analytics.com/g/collect、/cdn-cgi/rum 与 /rest/schemas/download。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "免登录生成 1,000 行模拟数据并成功导出 62435 bytes 无水印纯净 CSV 格式文件，全程 0 拦截，捕获 5 次谷歌分析请求。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "配置 7 列 Schema（验证重复列名报错后新增并重命名 secondary_ip 列），将 num_rows 设为 25，打开实时 PREVIEW 预览并点击 GENERATE DATA 下载 1,949 字节无水印 CSV 文件，无登录拦截，CLS 为 0.01、主线程最大任务 52ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:40:54.471Z"
     },
     "ja": {
       "bestFor": "CSV、JSON、SQL、または Excel の現実的な合成モック データセットを必要とする開発者、QA テスト エンジニア、データベース デザイナー、データ サイエンティスト",
@@ -15676,12 +15680,12 @@
       "privacyVerdict": "生成されたすべてのレコードは、実際のユーザー PII が処理または保存されていない、純粋に合成されたモック データです。ネットワーク トラフィックでは、商用広告トラッカーがゼロの Google Analytics テレメトリ コールが 5 件示されています。",
       "benchmarkNotes": "1,000 行の合成モック データを生成し、0 認証インターセプトと 5 つの Google Analytics リクエストを含むクリーンな 62435 バイトの透かしなしの CSV ファイルをエクスポートしました。",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15689,7 +15693,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "CSV, JSON, SQL 또는 Excel의 현실적인 합성 모의 데이터 세트가 필요한 개발자, QA 테스트 엔지니어, 데이터베이스 디자이너 및 데이터 과학자",
@@ -15705,12 +15709,12 @@
       "privacyVerdict": "생성된 모든 기록은 실제 사용자 PII가 처리되거나 저장되지 않은 순수 합성 모의 데이터입니다. 네트워크 트래픽에 상업용 광고 추적기가 없는 5개의 Google Analytics 원격 측정 호출이 표시됩니다.",
       "benchmarkNotes": "1,000행의 합성 모의 데이터를 생성하고 인증 차단이 0이고 Google Analytics 요청이 5개인 깨끗한 62435바이트의 워터마크가 없는 CSV 파일을 내보냈습니다.",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15718,7 +15722,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Desarrolladores, ingenieros de pruebas de control de calidad, diseñadores de bases de datos y científicos de datos que requieren conjuntos de datos simulados sintéticos realistas en CSV, JSON, SQL o Excel.",
@@ -15734,12 +15738,12 @@
       "privacyVerdict": "Todos los registros generados son datos simulados puramente sintéticos sin ninguna PII de usuario real procesada o almacenada; El tráfico de red muestra 5 llamadas de telemetría de Google Analytics sin rastreadores de anuncios comerciales.",
       "benchmarkNotes": "Generé 1000 filas de datos simulados sintéticos y exporté un archivo CSV limpio sin marca de agua de 62435 bytes con 0 intercepciones de autenticación y 5 solicitudes de Google Analytics.",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15747,7 +15751,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Développeurs, ingénieurs de test QA, concepteurs de bases de données et scientifiques de données nécessitant des ensembles de données synthétiques réalistes au format CSV, JSON, SQL ou Excel.",
@@ -15763,12 +15767,12 @@
       "privacyVerdict": "Tous les enregistrements générés sont des données fictives purement synthétiques sans aucun PII d'utilisateur réel traité ou stocké ; le trafic réseau affiche 5 appels de télémétrie Google Analytics sans aucun tracker publicitaire commercial.",
       "benchmarkNotes": "Génération de 1 000 lignes de données synthétiques fictives et exportation d'un fichier CSV propre et sans filigrane de 62 435 octets avec 0 interception d'authentification et 5 requêtes Google Analytics.",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15776,7 +15780,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Entwickler, QA-Testingenieure, Datenbankdesigner und Datenwissenschaftler, die realistische synthetische Scheindatensätze in CSV, JSON, SQL oder Excel benötigen",
@@ -15792,12 +15796,12 @@
       "privacyVerdict": "Bei allen generierten Datensätzen handelt es sich um rein synthetische Scheindaten, bei denen keine echten Benutzer-PII verarbeitet oder gespeichert werden. Der Netzwerkverkehr zeigt 5 Google Analytics-Telemetrieaufrufe ohne kommerzielle Anzeigen-Tracker.",
       "benchmarkNotes": "Generierte 1.000 Zeilen synthetischer Scheindaten und exportierte eine saubere 62435 Byte große CSV-Datei ohne Wasserzeichen mit 0 Auth-Interceptions und 5 Google Analytics-Anfragen.",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15805,7 +15809,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Desenvolvedores, engenheiros de teste de controle de qualidade, designers de banco de dados e cientistas de dados que exigem conjuntos de dados simulados sintéticos realistas em CSV, JSON, SQL ou Excel",
@@ -15821,12 +15825,12 @@
       "privacyVerdict": "Todos os registros gerados são dados simulados puramente sintéticos, com zero PII reais do usuário processadas ou armazenadas; o tráfego de rede mostra cinco chamadas de telemetria do Google Analytics sem nenhum rastreador de anúncios comerciais.",
       "benchmarkNotes": "Gerou 1.000 linhas de dados simulados sintéticos e exportou um arquivo CSV limpo de 62.435 bytes sem marca d’água com 0 interceptação de autenticação e 5 solicitações do Google Analytics.",
       "productScore": {
-        "overall": 70,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -15834,7 +15838,7 @@
         "GenerateData",
         "JSON-Generator"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "flexboxfroggy-com": {
@@ -39799,52 +39803,56 @@
   },
   "lanternpathbooks-com-free-tools": {
     "en": {
-      "bestFor": "Generating customizable printable classroom worksheets, certificates, chore charts, and flashcards without registration.",
+      "bestFor": "Parents, teachers, and homeschoolers generating printable word searches, maths worksheets, tracing sheets, routine/chore charts, flashcards, and certificates without signing up.",
       "pros": [
-        "Comprehensive suite of client-side printable generators (maths, spelling, name tracing, chore charts, certificates)",
-        "Includes customizable question volume and toggleable answer keys formatted for print",
-        "Zero account creation or email gates; instant print stylesheet and PDF export support"
+        "Multi-tool printable suite covering 9+ configurable classroom and household generators accessible from the /free/tools/ hub",
+        "Word Search Maker generates custom grids instantly with difficulty, grid-size presets, custom titles, toggleable answer keys, and layout reshuffling",
+        "Print or save as PDF invokes a clean print stylesheet with zero registration gate or commercial watermark"
       ],
       "cons": [
-        "Relies on the browser's native print-to-PDF dialog rather than generating direct binary PDF downloads"
+        "Relies on the browser print dialog (window.print) rather than exporting standalone downloadable PDF or SVG files",
+        "Displays an optional analytics cookie consent banner at initial load and emits Cloudflare Insights RUM beacons"
       ],
-      "privacyVerdict": "All worksheet algorithms and text manipulations execute client-side; observed 2 Cloudflare Insights RUM telemetry beacons with zero worksheet data egress.",
+      "privacyVerdict": "During the tested word-search workflow, no entered word lists or puzzle titles were observed leaving the browser; 2 outgoing POST requests to cloudflareinsights.com/cdn-cgi/rum were captured for page telemetry, and declining optional analytics via 'No thanks' left the generator functional.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Configured a 30-question Year 4 multiplication sprint worksheet with answer key, randomized new questions in under 16ms, and triggered print preview without UI freeze.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Navigated from /free/tools/ to /educators/word-search-maker/, dismissed analytics prompt ('No thanks'), entered 6 astronomy words into #wsm-words with custom title 'Astronomy Week 3' in #wsm-title, toggled #wsm-show-answers, reshuffled via 'New layout', and verified print trigger via 'Print or save as PDF' with 0.00 CLS and <60ms frame pacing.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:36:04.441Z"
     },
     "zh": {
-      "bestFor": "免注册直接生成并打印数学作业纸、奖状、字帖、日常行为表与识字闪卡的教育与育儿场景。",
+      "bestFor": "需要免登录生成可打印词汇搜索、数学练习单、描红字帖、日常/家务表、闪卡与奖状的家长、教师与在家教育者。",
       "pros": [
-        "内置多种针对家长与教师的纯前端打印生成器（加减乘除、拼写练习、字帖、行为打卡表、奖状）",
-        "支持自定义题目数量与混题范围，并内置一键开关的配套答案解析页",
-        "免注册免邮箱，适配 A4/Letter 打印样式表，支持原生浏览器直接另存为 PDF"
+        "免费工具聚合页提供 9 款以上可配置教学与家庭可打印生成器，覆盖数学、拼写、描红、家务表、词汇搜索与奖状",
+        "词汇搜索生成器支持自定义词表、标题、难度、网格尺寸、答案显示开关及一键重新排版",
+        "“Print or save as PDF”直接调用纯净打印样式，全程无账号拦截或商业水印"
       ],
       "cons": [
-        "依赖浏览器原生打印弹窗另存为 PDF，未提供直接下载二进制 PDF 文件的功能"
+        "依赖浏览器原生打印对话框（window.print）另存为 PDF，未提供直接二进制 PDF/SVG 文件下载",
+        "首次访问底部出现可选分析 Cookie 同意条，并观测到 Cloudflare Insights RUM 遥测请求"
       ],
-      "privacyVerdict": "题目生成与排版逻辑完全在浏览器本地执行；仅捕获 2 次 Cloudflare Insights RUM 性能监测请求，无任何作业内容外发。",
+      "privacyVerdict": "本次测试词表输入与网格生成期间未观测到用户输入内容外发，捕获 2 次发往 cloudflareinsights.com/cdn-cgi/rum 的页面性能遥测 POST 请求；点击“No thanks”拒绝可选分析后所有生成功能正常。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "成功配置含答案解析的 30 题四年级乘法冲刺练习单，重算题目响应时间小于 16ms，并顺利触发打印对话框。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "从 /free/tools/ 进入 /educators/word-search-maker/，点击“No thanks”关闭分析提示，在 #wsm-words 输入 6 个天文词并在 #wsm-title 设为“Astronomy Week 3”，开启 #wsm-show-answers 答案开关、执行“New layout”重排并触发“Print or save as PDF”打印导出，全程 CLS 为 0.00、主线程任务 <60ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:36:04.441Z"
     },
     "ja": {
       "bestFor": "カスタマイズ可能な印刷可能な教室ワークシート、証明書、雑用表、フラッシュカードを登録なしで生成します。",
@@ -39859,16 +39867,16 @@
       "privacyVerdict": "すべてのワークシート アルゴリズムとテキスト操作はクライアント側で実行されます。ワークシートデータの送信がゼロの 2 つの Cloudflare Insights RUM テレメトリ ビーコンが観察されました。",
       "benchmarkNotes": "解答キー付きの 30 問の Year 4 の掛け算スプリント ワークシートを構成し、16 ミリ秒未満で新しい質問をランダム化し、UI をフリーズさせることなく印刷プレビューをトリガーしました。",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록 없이 사용자 정의 가능한 인쇄 가능한 교실 워크시트, 인증서, 집안일 차트 및 플래시카드를 생성합니다.",
@@ -39883,16 +39891,16 @@
       "privacyVerdict": "모든 워크시트 알고리즘과 텍스트 조작은 클라이언트 측에서 실행됩니다. 워크시트 데이터 송신이 전혀 없는 2개의 Cloudflare Insights RUM 원격 측정 비콘이 관찰되었습니다.",
       "benchmarkNotes": "답안이 포함된 30개의 질문으로 구성된 4년차 곱셈 스프린트 워크시트를 구성하고 16ms 이내에 새로운 질문을 무작위로 선택했으며 UI 정지 없이 인쇄 미리보기를 실행했습니다.",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Generar hojas de trabajo, certificados, tablas de tareas y tarjetas didácticas imprimibles y personalizables sin necesidad de registrarse.",
@@ -39907,16 +39915,16 @@
       "privacyVerdict": "Todos los algoritmos de hojas de cálculo y manipulaciones de texto se ejecutan en el lado del cliente; Se observaron 2 balizas de telemetría RUM de Cloudflare Insights sin salida de datos de la hoja de trabajo.",
       "benchmarkNotes": "Configuré una hoja de trabajo de sprint de multiplicación del año 4 de 30 preguntas con clave de respuestas, aleatorizó nuevas preguntas en menos de 16 ms y activó la vista previa de impresión sin congelar la interfaz de usuario.",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Génération de feuilles de travail de classe imprimables personnalisables, de certificats, de tableaux de tâches et de cartes mémoire sans inscription.",
@@ -39931,16 +39939,16 @@
       "privacyVerdict": "Tous les algorithmes de feuille de calcul et manipulations de texte s'exécutent côté client ; observé 2 balises de télémétrie Cloudflare Insights RUM avec aucune sortie de données de feuille de calcul.",
       "benchmarkNotes": "Configuration d'une feuille de travail de sprint de multiplication de 30 questions pour l'année 4 avec corrigé, nouvelles questions randomisées en moins de 16 ms et déclenchement de l'aperçu avant impression sans gel de l'interface utilisateur.",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Erstellen Sie ohne Registrierung anpassbare druckbare Arbeitsblätter, Zertifikate, Aufgabendiagramme und Lernkarten für den Unterricht.",
@@ -39955,16 +39963,16 @@
       "privacyVerdict": "Alle Arbeitsblattalgorithmen und Textmanipulationen werden clientseitig ausgeführt. beobachtete 2 Cloudflare Insights RUM-Telemetrie-Beacons ohne Arbeitsblattdatenausgang.",
       "benchmarkNotes": "Konfigurierte ein 30-Fragen-Multiplikations-Sprint-Arbeitsblatt für die 4. Klasse mit Antwortschlüssel, randomisierte neue Fragen in weniger als 16 ms und löste eine Druckvorschau ohne Einfrieren der Benutzeroberfläche aus.",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Geração de planilhas de sala de aula personalizáveis ​​para impressão, certificados, gráficos de tarefas e flashcards sem registro.",
@@ -39979,16 +39987,16 @@
       "privacyVerdict": "Todos os algoritmos de planilha e manipulações de texto são executados no lado do cliente; observou 2 beacons de telemetria RUM do Cloudflare Insights com zero saída de dados de planilha.",
       "benchmarkNotes": "Configurei uma planilha de sprint de multiplicação de 30 perguntas do Ano 4 com chave de resposta, aleatorizei novas perguntas em menos de 16 ms e acionei a visualização de impressão sem congelamento da interface do usuário.",
       "productScore": {
-        "overall": 84,
-        "frictionless": 18,
+        "overall": 77,
+        "frictionless": 16,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "exportFreedom": 15,
+        "privacy": 15,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "controllertester-co": {
@@ -92595,6 +92603,492 @@
       "benchmarkNotes": "免登录上传 800x600 PNG 样本后即时生成短链 basepic.com/BPTrfcFC、直链与多格式嵌入代码，进入内置 RGB 直方图照片编辑器，并通过下载按钮无水印导出 332,574 字节 800x600 PNG，最大卡顿 79ms、CLS 0.17。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-20T03:08:28.632Z"
+    }
+  },
+  "redactlocal-site": {
+    "en": {
+      "bestFor": "Users redacting sensitive names, account numbers, or images from short PDFs (up to 3 pages free) in the browser without uploading files to a server.",
+      "pros": [
+        "True flattening redaction: rasterizes pages locally via HTML5 Canvas so underlying PDF text layers and metadata are destroyed rather than merely covered",
+        "Zero-friction workflow with immediate file picker, sample bank statement loader, click-to-remove boxes, and Clear all reset",
+        "Direct unwatermarked PDF export without login or email collection, plus a companion image redaction route (/redact-image)"
+      ],
+      "cons": [
+        "Free tier is limited to 3 pages at 150 DPI; longer documents and 300 DPI output require a $9 one-time Pro license key",
+        "Fires lightweight first-party event pings (POST /e) during usage, so it is not completely zero-beacon"
+      ],
+      "privacyVerdict": "PDF loading, canvas redaction, and flattened PDF assembly ran in the browser without uploading document bytes; 2 lightweight outgoing POST /e event beacons were observed during the tested session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.pdf into RedactLocal editor, drew 1 redaction box over the header text on canvas ('1 redaction(s) on 1 page(s)'), and exported a clean 32,098-byte PDF via 'Export redacted PDF' whose binary strings confirmed the original text layer was stripped, with 0ms max freeze and 0.03 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:42:38.554Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器本地对 3 页以内敏感 PDF（姓名、账号、图像）进行永久涂黑脱敏且不上传服务器的用户。",
+      "pros": [
+        "真正栅格化扁平导出：通过本地 Canvas 将页面转为图像重建 PDF，彻底清除底层隐藏文本与元数据而非仅叠加黑框",
+        "打开即用，提供本地文件选择、示例账单测试、单击删除红框与一键清空（Clear all），全程无账号拦截",
+        "免登录直接下载无水印 PDF，并附带图片脱敏页面（Redact an image）"
+      ],
+      "cons": [
+        "免费版限制最多 3 页且输出分辨率为 150 DPI，更多页数与 300 DPI 需一次性付费 $9 解锁 Pro",
+        "使用过程中向第一方端点 POST /e 发送轻量事件统计请求，并非绝对零外发"
+      ],
+      "privacyVerdict": "PDF 加载、画布涂黑与扁平化重组均在浏览器本地完成，未观测到文档内容上传；测试期间捕获 2 次发往第一方端点 POST /e 的轻量事件遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 sample.pdf 至编辑器，在画布上框选 1 处遮罩（显示 1 redaction(s) on 1 page(s)），点击“Export redacted PDF”导出 32,098 字节无水印 PDF，经文本层检查确认原始文字已彻底清除；主线程阻塞 0ms，CLS 为 0.03。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:42:38.555Z"
+    }
+  },
+  "numbergauge-com": {
+    "en": {
+      "bestFor": "Founders, operators, and marketers modeling automation ROI, Zapier/Make/n8n costs, email list value, SaaS LTV/churn, and affiliate program profitability without signup.",
+      "pros": [
+        "Six focused business calculators under one roof covering automation payback, platform cost comparisons, email ROI, subscription LTV/churn, and affiliate margin stress tests",
+        "Encodes parameters directly into query strings (?r=1200&h=60) for instant scenario sharing alongside Print / PDF output",
+        "Transparent privacy disclosure and clean, ad-free layout with dark/light theme switcher and multi-currency display (USD, EUR, GBP, KRW)"
+      ],
+      "cons": [
+        "Does not export tabular CSV or JSON data files, relying on shareable URLs and browser Print / PDF",
+        "Emits cookie-less Cloudflare Web Analytics beacons (POST cloudflareinsights.com/cdn-cgi/rum) and includes a disclosed affiliate link in the footer"
+      ],
+      "privacyVerdict": "Calculator inputs and projections run locally in the browser without uploading financial figures; 8 outgoing requests were recorded during navigation including cookie-less Cloudflare Web Analytics beacons (POST cloudflareinsights.com/cdn-cgi/rum) disclosed on the homepage.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened /automation-payback-calculator/ from the hub, updated #runsPerMonth to 1200 and #hourlyCost to 60, confirmed live recalculation (payback period shifted from 8 days to 3 days, $7,108/mo net benefit, 102.0 h/mo freed, URL updated to ?r=1200&h=60), and triggered Print / PDF cleanly with 0ms freeze and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:44:41.210Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录测算自动化回本周期、Zapier/Make/n8n 平台成本对比、邮件列表价值、SaaS LTV/流失率与联盟分润利润的创业者与运营人员。",
+      "pros": [
+        "聚合 6 款实用商业测算工具，覆盖自动化回本、平台费用对比、邮件价值与主题预览、订阅 LTV/流失及联盟利润压力测试",
+        "参数实时编码至 URL 查询串（如 ?r=1200&h=60）方便一键分享测算场景，并支持 Print / PDF 输出",
+        "首页坦诚披露隐私与统计方案，界面纯净无广告，支持深浅色切换及 USD/EUR/GBP/KRW 多币种展示"
+      ],
+      "cons": [
+        "未提供 CSV 或 JSON 原始数据文件导出，结果留存依赖分享链接与浏览器打印另存为 PDF",
+        "触发无 Cookie 的 Cloudflare Web Analytics 统计请求（POST cloudflareinsights.com/cdn-cgi/rum），页脚包含已明示的联盟推广链接"
+      ],
+      "privacyVerdict": "所有计算公式与参数均在浏览器本地运行，未上传任何业务财务数据；导航与测算过程中捕获 8 次外发请求，包含首页已明示的无 Cookie Cloudflare Web Analytics 遥测（POST cloudflareinsights.com/cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "从主页进入 /automation-payback-calculator/，将 #runsPerMonth 设为 1200、#hourlyCost 设为 60，验证结果实时重算（回本周期由 8 天变为 3 天、月净收益 $7,108、释放 102.0 小时/月，URL 自动更新为 ?r=1200&h=60），并无拦截触发 Print / PDF；全程主线程阻塞 0ms、CLS 为 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:44:41.210Z"
+    }
+  },
+  "tools-jaekee-com-en": {
+    "en": {
+      "bestFor": "Travelers and friend groups splitting multi-currency trip expenses, building packing checklists, budgeting travel costs, and checking passport validity without an account.",
+      "pros": [
+        "Six practical travel utilities in English and Korean: multi-currency expense splitter, packing list generator, trip budget calculator, savings planner, cash planner, and passport validity checker",
+        "Expense splitter supports 15+ currencies, custom exchange rates, equal/shares/exact-amount splitting, transfer minimization, and localStorage auto-save with one-click Clear",
+        "Clean 467-character Markdown summary clipboard export and Print output with zero watermarks, login prompts, or third-party trackers"
+      ],
+      "cons": [
+        "Exchange rates must be entered manually rather than fetched automatically, and results export via clipboard text or Print rather than CSV/JSON files",
+        "Includes a promotional link box for the creator's $12 printable travel journal below the calculator"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads were observed during navigation and expense-splitting tests; state persists only in browser localStorage with a Clear reset button. This bounded observation does not independently verify offline ServiceWorker support.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Navigated from /en/ to /en/travel/expense-splitter/, entered 'Tokyo Hotel' for $360 paid by Person 1 across 3 travelers, added a second expense slot, confirmed real-time settlement output (2 transfers of $120.00 to Person 1), and copied a clean 467-character 14-line Markdown report via 'Copy text' with 0 observed payloads, 0.00 CLS, and <60ms tasks.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:46:47.315Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录进行多币种旅行分账、生成行李清单、规划旅行预算与储蓄及检查护照有效期的自由行旅客与同行好友。",
+      "pros": [
+        "提供英韩双语 6 款实用旅行计算器：多币种分账、行李清单、旅行预算、储蓄计划、换汇现金规划与护照有效期检查",
+        "分账工具支持 15+ 币种、自定义汇率、均摊/按份/精确金额拆分与最少转账路径计算，并支持 localStorage 自动保存及一键清空",
+        "支持一键复制 467 字符纯净 Markdown 结算文本与打印输出，全程无登录墙、无水印且未发现追踪请求"
+      ],
+      "cons": [
+        "汇率需手动填写而不自动拉取实时行情，导出仅支持剪贴板文本和打印，不支持 CSV/JSON 文件下载",
+        "计算器下方附有作者自营的 $12 可打印旅行手账推广区块"
+      ],
+      "privacyVerdict": "在导航与多币种分账测试范围内未观测到任何外发网络请求（0 payload），输入状态仅存于本地 localStorage 并提供 Clear 清除按钮；该限定测试不能单独证明断网离线能力。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "从 /en/ 进入 /en/travel/expense-splitter/，录入由 Person 1 垫付的 360 美元“Tokyo Hotel”消费并新增第二笔条目，验证实时结算结果（Person 2 与 Person 3 各向 Person 1 转账 120.00 USD），点击“Copy text”复制 467 字符 14 行无水印 Markdown 摘要，外发请求为 0，CLS 为 0.00，主线程无卡顿。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:46:47.316Z"
+    }
+  },
+  "thumbnailsnap-com": {
+    "en": {
+      "bestFor": "Video creators turning their own photos or screenshots into 16:9 YouTube, 9:16 Shorts, TikTok, or Reels thumbnails with custom text overlays and unwatermarked PNG/JPG export without signing up.",
+      "pros": [
+        "Own-photo thumbnail editor runs locally in the browser canvas ('Local draft (this browser only)') with zero signup or commercial watermark",
+        "Supports YouTube (1280x720), Shorts, TikTok, Reels, and custom ratios with Bold/Clean/Contrast typography presets, text placement, and size sliders",
+        "Direct clean PNG and JPG downloads verified at full 1280x720 resolution (312,145-byte PNG) without login traps"
+      ],
+      "cons": [
+        "Headline AI thumbnail generation ('Generate thumbnail · 4 credits') and cloud project saving require creating an account ('Create your free account')",
+        "Emits Google Analytics (www.google-analytics.com/g/collect) and first-party event pings (POST /api/events)"
+      ],
+      "privacyVerdict": "Own-photo cropping, text rendering, and PNG export ran locally in browser canvas without uploading the source image; 5 outgoing telemetry payloads were observed to www.google-analytics.com/g/collect and POST /api/events. AI generation features require signing in and server-side processing.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 13,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Tested both workflows: clicking 'Generate thumbnail' triggered a mandatory account modal, while uploading sample.png opened the local canvas editor, rendered '2026 TEST' in Bold preset across the 1280x720 YouTube canvas, and exported a clean 312,145-byte unwatermarked 1280x720 PNG with 0ms max freeze and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:50:29.693Z"
+    },
+    "zh": {
+      "bestFor": "需要将自有照片或截图免登录制作成 YouTube（16:9）、Shorts、TikTok 或 Reels 封面图并叠加文字、导出无水印 PNG/JPG 的视频创作者。",
+      "pros": [
+        "自有图片封面编辑器完全在浏览器画布本地运行（标注 Local draft），无需注册且无商业水印",
+        "支持 YouTube（1280×720）、Shorts、TikTok、Reels 等画幅比例，内置 Bold/Clean/Contrast 文字预设、位置与字号滑块",
+        "免登录直接导出全分辨率 PNG 与 JPG，实测下载 312,145 字节 1280×720 无水印 PNG 文件"
+      ],
+      "cons": [
+        "主推的 AI 生成封面功能（Generate thumbnail · 4 credits）与云端项目保存需强制注册登录账号",
+        "捕获 Google Analytics（www.google-analytics.com/g/collect）及第一方事件统计（POST /api/events）请求"
+      ],
+      "privacyVerdict": "自有图片裁剪、文字叠加与 PNG 导出在本地画布完成，未上传图片文件；会话期间捕获 5 次发往 www.google-analytics.com/g/collect 与 POST /api/events 的遥测请求。AI 生图功能则需登录并依赖云端处理。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 13,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "分别测试两条路径：点击“Generate thumbnail”弹出强制注册弹窗；上传 sample.png 后进入本地画布编辑器，输入“2026 TEST”并切换 Bold 样式，实测导出 312,145 字节 1280×720 无水印 PNG，主线程阻塞 0ms，CLS 为 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:50:29.693Z"
+    }
+  },
+  "www-coordmap-com": {
+    "en": {
+      "bestFor": "Travelers, GIS analysts, and developers looking up GPS coordinates, converting between DD/DMS/DDM/UTM/MGRS formats, estimating elevation, and measuring map distances or areas without signing up.",
+      "pros": [
+        "Broad 14-tool geospatial suite covering address-to-GPS lookup, reverse geocoding, DEM elevation, distance/area measurement, batch geocoding, and UTM/MGRS converters",
+        "Instant coordinate conversion showing WGS84 decimal degrees, DMS, DDM, and auto-zoned UTM (EPSG:32610) alongside administrative boundaries on an interactive map",
+        "Generous anonymous daily quota (300 queries/day) with zero account creation required"
+      ],
+      "cons": [
+        "Relies on server-side geocoding and IP-based daily quota endpoints (POST /api/getDayUserWebIp, POST /api/maxIp/getUseNum) with a 300-query limit",
+        "Loads Google Analytics, Google Funding Choices consent/ad scripts (fundingchoicesmessages.google.com), and Cloudflare RUM beacons (18 outgoing payloads observed)"
+      ],
+      "privacyVerdict": "Forward geocoding and daily quota enforcement use server-side API calls; 18 outgoing payloads were observed across the session including POST www.coordmap.com/api/getDayUserWebIp, POST www.coordmap.com/api/maxIp/getUseNum, Google Funding Choices endpoints (fundingchoicesmessages.google.com), Google Analytics, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched 'Golden Gate Bridge' from the homepage, navigated to /longitude-latitude-finder?q=Golden+Gate+Bridge returning 37.819578, -122.478492 (DMS 37°49'10.48\"N, 122°28'42.57\"W; EPSG:32610 545899.12, 4185925.22 m; quota decremented from 300 to 298/300), verified /find-elevation DEM interface, and triggered 'Download history' without auth walls (128ms max task, 0.01 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:55:15.213Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录查询地点 GPS 经纬度、在 DD/DMS/DDM/UTM/MGRS 坐标格式间转换、查询海拔高度及测算地图距离/面积的地理信息从业者与开发者。",
+      "pros": [
+        "集成 14 款地理空间工具，涵盖正向/反向地理编码、海拔查询、距离与面积测量、批量地理编码及 UTM/MGRS 坐标转换",
+        "查询结果在交互式地图上标注位置，同时输出 WGS84 十进制度、度分秒（DMS）、度分（DDM）、自动分带 UTM（EPSG:32610）及行政区划",
+        "免登录每日提供 300 次免费查询额度，无强制注册门槛"
+      ],
+      "cons": [
+        "依赖服务端地理编码与基于 IP 的每日限额接口（POST /api/getDayUserWebIp、POST /api/maxIp/getUseNum），存在 300 次/日上限",
+        "加载了 Google Analytics、Google Funding Choices 广告合规脚本（fundingchoicesmessages.google.com）及 Cloudflare RUM 遥测（共捕获 18 次外发请求）"
+      ],
+      "privacyVerdict": "地理编码查询与每日限额统计依赖服务端接口；本次会话捕获 18 次外发请求，包含 POST www.coordmap.com/api/getDayUserWebIp、POST www.coordmap.com/api/maxIp/getUseNum、fundingchoicesmessages.google.com、Google Analytics 及 /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 18,
+        "exportFreedom": 15,
+        "privacy": 11,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页检索“Golden Gate Bridge”，跳转 /longitude-latitude-finder 并准确返回 37.819578, -122.478492（DMS 37°49'10.48\"N, 122°28'42.57\"W；EPSG:32610 545899.12, 4185925.22 m；剩余额度更新为 298/300），切换至 /find-elevation 验证海拔测算界面并触发“Download history”导出，无登录墙拦截，最大主线程任务 128ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T02:55:15.214Z"
+    }
+  },
+  "designdetails-io": {
+    "en": {
+      "bestFor": "UI/UX designers and front-end builders exploring real website sections, remixing typography and color scales interactively, and assembling moodboards with exportable AI design briefs without signing up.",
+      "pros": [
+        "Interactive Typography & Color Remix Studio (/remix/<site>) with live font swapping, type-scale ratios (e.g. 1.333 Perfect fourth), base size/line-height controls, light/dark toggle, Shuffle, and Copy to Figma",
+        "Infinite zoomable Moodboard Canvas (/board) works anonymously on-device with pre-built templates (SaaS marketing site, Design studio, Online shop, Blank), sticky notes, Tidy layout, and live AI prompt generation with .md export",
+        "Intent-based section search ('Search by Design Intention') plus MCP integration (/mcp) and zero-jank UI (0ms max freeze, 0.02 CLS)"
+      ],
+      "cons": [
+        "Cloud saving of moodboards and browsing the complete font catalog prompt optional account creation ('Sign in to see every font Free')",
+        "Emits Google Analytics (www.google-analytics.com/g/collect) plus first-party analytics and web vitals beacons (16 outgoing payloads observed)"
+      ],
+      "privacyVerdict": "Moodboard edits remain local on-device until explicitly saved, while library search and reference media load from Design Details servers; 16 outgoing telemetry payloads were captured including www.google-analytics.com/g/collect, /6054cc6aaa20a95f/view, /6054cc6aaa20a95f/event, and /94273a80b0dc4c16/vitals.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Executed design-intention search ('pricing table with three tiers' via #overlay-query), opened /typography and launched /remix/demandespeciale-ca (verified 75% canvas, Inter/Geist Mono font swapper, 1.333 scale, Copy to Figma, Export), then opened /board with the 26-reference 'SaaS marketing site' template and triggered the .md AI prompt download inside the canvas iframe with 0ms max freeze and 0.02 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:00:42.355Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录研究真实网站设计细节、在线调试字体与配色比例系统，并搭建可视化情绪板导出 AI 设计提示词（.md）的 UI/UX 设计师与前端开发者。",
+      "pros": [
+        "内置交互式排版与配色重混工作室（/remix/<site>），支持实时切换标题/正文字体、调节字阶比例（如 1.333）、基准字号/行高、明暗切换、随机搭配及 Copy to Figma",
+        "无限缩放情绪板画布（/board）支持免登录本地试玩（含 SaaS 官网、设计工作室、电商与空白模板）、便签批注、一键整理（Tidy）及实时生成可下载的 .md AI 设计规范提示词",
+        "支持按设计意图语义检索页面区块，提供 MCP 接入（/mcp），全程流畅零卡顿（最大任务 0ms，CLS 0.02）"
+      ],
+      "cons": [
+        "跨设备云端保存画布及浏览全部字体索引需登录免费账号",
+        "加载了 Google Analytics 及第一方访问/性能遥测（实测捕获 16 次外发请求）"
+      ],
+      "privacyVerdict": "情绪板编辑内容在未主动保存前仅留存本地设备，站点图库与检索数据由服务端提供；本次测试共捕获 16 次外发请求，包含 www.google-analytics.com/g/collect、/6054cc6aaa20a95f/view、/6054cc6aaa20a95f/event 及 /94273a80b0dc4c16/vitals。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "通过 #overlay-query 执行设计意图检索（pricing table with three tiers），进入 /typography 并打开 /remix/demandespeciale-ca 验证交互式字体比例画布、Copy to Figma 与 Export 入口，随后进入 /board 加载含 26 项参考的 SaaS 模板并在画布 iframe 内触发 .md 设计提示词导出，全程最大阻塞 0ms、CLS 0.02。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:00:42.355Z"
+    }
+  },
+  "refundplot-com": {
+    "en": {
+      "bestFor": "US W-2 earners and self-employed taxpayers estimating 2022–2026 federal tax refunds, W-4 withholding adjustments, capital gains, and quarterly taxes with transparent IRS-sourced formulas without signing up.",
+      "pros": [
+        "Eight ad-free US tax calculators (refund, federal income, W-4 withholding, capital gains, self-employment, brackets, estimated quarterly, state) supporting 2022–2026 and OBBBA deductions",
+        "Breaks down withholding gap vs. refundable credits with actionable biweekly W-4 Step 4(c) guidance and expandable step-by-step math",
+        "Encodes exact calculation state into client-side URL hash snapshots (#s=v1...) copied cleanly via Copy link without sending tax numbers to a backend"
+      ],
+      "cons": [
+        "Does not export standalone PDF or CSV tax summaries, relying on reproducible URL hash snapshots",
+        "State selector covers 10 major US states plus a generic fallback, and two stray Chinese labels ('标准扣除') appear inside the English IRS constants box"
+      ],
+      "privacyVerdict": "Tax figures calculate in the browser and persist inside the client-side URL hash fragment (#s=v1...) rather than query parameters or API uploads; 3 outgoing requests were recorded including POST /cdn-cgi/rum for Cloudflare Web Analytics.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened /tax-refund-calculator/, switched filing status to Married filing jointly, entered $115,000 into #f-income and $18,500 into #f-withheld, clicked Calculate producing $9,060.00 estimated refund and $348.46/paycheck W-4 guidance, and copied a clean 414-character #s=v1 snapshot URL via Copy link with 0ms freeze and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:03:50.004Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录测算 2022–2026 年美国联邦退税额、W-4 预扣税调整、资本利得税及自雇季度预缴税并查看 IRS 公式推导的纳税人。",
+      "pros": [
+        "集成 8 款无广告美国税务计算器（退税、联邦个税、W-4 预扣、资本利得、自雇税、税率档位、季度预缴与州税），支持 2022–2026 税年及 OBBBA 新扣除项",
+        "区分预扣差额与可退抵免项，给出可执行的双周薪 W-4 Step 4(c) 调整建议及可展开的逐步公式拆解",
+        "计算参数编码保存在本地 URL 锚点快照（#s=v1...），点击 Copy link 即可无水印复现，不向服务端上传财务数据"
+      ],
+      "cons": [
+        "未提供独立 PDF 或 CSV 税务明细导出，仅支持 URL 快照链接分享",
+        "州税下拉仅内置 10 个主要州及通用选项，且英文常数核验卡片中残留两处未翻译的中文词条（“标准扣除”）"
+      ],
+      "privacyVerdict": "税务金额在浏览器端本地计算并编码至客户端 URL Hash（#s=v1...），未向服务端提交个人收入数据；测试期间仅捕获 3 次请求，包含发往 POST /cdn-cgi/rum 的 Cloudflare 页面遥测。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 17,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "进入 /tax-refund-calculator/，切换报税身份为 Married filing jointly，在 #f-income 输入 115000、#f-withheld 输入 18500 并点击 Calculate，即时输出 $9,060.00 预估退税及双周 $348.46 的 W-4 建议，通过 Copy link 复制 414 字符 #s=v1 快照链接，全程阻塞 0ms、CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:03:50.005Z"
+    }
+  },
+  "webnaa-com-tools-en": {
+    "en": {
+      "bestFor": "Web developers, site owners, and SEO practitioners needing a 45-tool bilingual (English/Arabic) suite for favicons, DNS/SPF/DMARC diagnostics, meta tags, schema markup, developer formatters, and image utilities without signing up.",
+      "pros": [
+        "Broad 45-tool hub cleanly organized into Websites & SEO (18), Developer tools (21), and Images & files (6) with instant search and English/Arabic language toggle",
+        "Favicon & ICO Generator supports both letter/emoji styling and logo image uploads with live browser tab, Google SERP, and iPhone home-screen previews plus copyable <head> HTML",
+        "Direct unwatermarked multi-asset ZIP export (130,844 bytes) and standalone favicon.ico download with zero account gates"
+      ],
+      "cons": [
+        "Loads Google Analytics, DoubleClick stats (stats.g.doubleclick.net), Cloudflare RUM, and first-party hit tracking (POST /wn-live/hit.php)",
+        "Includes an optional Sign up button and floating feedback/theme controls on every tool page"
+      ],
+      "privacyVerdict": "Favicon generation from the uploaded PNG ran without posting image bytes to a server, though network/SEO tools in the suite rely on server lookups; 11 outgoing telemetry payloads were recorded to POST /wn-live/hit.php, POST /cdn-cgi/rum, POST analytics.google.com/g/collect, and POST stats.g.doubleclick.net/g/collect.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened /tools/en/favicon-generator/ from the 45-tool hub, tested letter input ('NL' in #f-text), switched to 'From your logo' and uploaded sample.png, verified live preview rendering, and triggered 'Download all files (ZIP)' producing a valid 130,844-byte unwatermarked ZIP bundle with 0ms max freeze and 0.01 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:06:35.416Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录一站式使用 45 款网站 SEO、DNS/SPF/DMARC 检测、Favicon 图标生成、开发者格式化与图片文件工具的建站者与开发者（支持英阿双语）。",
+      "pros": [
+        "涵盖 45 款实用工具，按 Websites & SEO（18）、Developer tools（21）与 Images & files（6）清晰分类，支持即时搜索与英/阿双语切换",
+        "Favicon 与 ICO 生成器同时支持文字/表情与 Logo 图片上传，实时呈现浏览器标签、Google 搜索结果与 iPhone 桌面预览及可直接复制的 <head> 代码",
+        "免登录直接打包下载 130,844 字节无水印多尺寸图标 ZIP 包或单独 favicon.ico 文件"
+      ],
+      "cons": [
+        "加载了 Google Analytics、DoubleClick 统计（stats.g.doubleclick.net）、Cloudflare RUM 与第一方统计（POST /wn-live/hit.php）",
+        "顶部保留可选注册入口，页面两侧附带悬浮反馈与主题开关按钮"
+      ],
+      "privacyVerdict": "本次实测 Favicon 图片生成未将上传的 PNG 发往服务端，但套件内的 DNS/SEO 类工具依赖服务端查询；会话期间捕获 11 次遥测请求，发往 POST /wn-live/hit.php、POST /cdn-cgi/rum、POST analytics.google.com/g/collect 及 POST stats.g.doubleclick.net/g/collect。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 17,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 11,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "从 45 工具合集页进入 /tools/en/favicon-generator/，先在 #f-text 测试“NL”文字图标，随后切换“From your logo”上传 sample.png 并触发“Download all files (ZIP)”，成功下载 130,844 字节有效无水印 ZIP 图标压缩包；主线程阻塞 0ms、CLS 0.01。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:06:35.417Z"
+    }
+  },
+  "headshotlane-com-real-estate-email-signature": {
+    "en": {
+      "bestFor": "Real estate agents and brokers building clean, watermark-free HTML and plain-text email signatures with brokerage disclosures and optional hosted headshot URLs without signing up.",
+      "pros": [
+        "Generates clean, email-client-safe inline-styled HTML table markup (734 bytes) with zero vendor attribution links, tracking pixels, or watermarks",
+        "Supports 8 real-estate-specific fields including brokerage name, hosted portrait URL, and brokerage-required legal disclosures alongside live plain-text fallback",
+        "Offers both rich/plain clipboard copy and direct .html and .txt file downloads without account creation"
+      ],
+      "cons": [
+        "Single-layout template with no visual color picker, font selector, or local portrait image hosting/upload",
+        "Includes a persistent sidebar card promoting $24 headshot packs and sends aggregate copy/download counts to POST /api/events (honoring DNT/GPC)"
+      ],
+      "privacyVerdict": "Entered contact fields stayed inside the browser tab and were not sent upstream; 2 lightweight POST /api/events requests were observed for aggregate action counts, which the page discloses can be disabled via Do Not Track or Global Privacy Control.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 17,
+        "depth": 13,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Populated name ('Elena Vance'), role ('Senior Listing Agent'), brokerage ('Pacific Harbor Realty'), and email ('elena@pacificharbor.example'), confirmed real-time #signature-text-preview output, and exported a clean 734-byte table-based HTML file via 'Download .html' with zero watermarks, 0ms freeze, and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:10:31.479Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录生成无水印、兼容主流邮箱客户端的 HTML 与纯文本房产经纪邮件签名（含机构名称、合规免责声明及外链头像）的房产经纪人与顾问。",
+      "pros": [
+        "生成干净的邮件客户端安全内联样式 HTML 表格代码（734 字节），不含任何品牌尾标、追踪像素或商业水印",
+        "针对房产行业内置 8 项结构化字段（含经纪机构、外链头像 URL 与法规免责声明），同步实时输出纯文本版本",
+        "免登录支持富文本/纯文本一键复制及直接下载 .html 与 .txt 文件"
+      ],
+      "cons": [
+        "仅提供单一版式模板，不支持自定义配色、字体样式或本地上传托管头像图片",
+        "右侧常驻 $24 付费职业照套餐推广卡片，并向 POST /api/events 上报不含字段内容的聚合操作计数（遵循 DNT/GPC）"
+      ],
+      "privacyVerdict": "表单填写的个人联系信息仅留存当前浏览器标签页，未上传服务端；测试期间捕获 2 次发往 POST /api/events 的聚合复制/下载计数请求，页面注明开启 DNT 或 GPC 可关闭该统计。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 17,
+        "depth": 13,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "依次填入姓名（Elena Vance）、职位（Senior Listing Agent）、机构（Pacific Harbor Realty）与邮箱（elena@pacificharbor.example），验证 #signature-text-preview 实时更新，点击“Download .html”下载 734 字节纯净内联表格 HTML 签名，无水印或品牌链接；主线程阻塞 0ms，CLS 为 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-21T03:10:31.479Z"
     }
   }
 }
