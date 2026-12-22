@@ -12839,17 +12839,17 @@
   },
   "webhook-site": {
     "en": {
-      "bestFor": "Developers and QA engineers testing webhook integrations, payment callbacks, and HTTP payloads in real time without registration",
+      "bestFor": "Developers and QA engineers inspecting live HTTP webhook payloads, custom responses, and email/DNS hooks without registration.",
       "pros": [
-        "Generates an instant unique webhook URL, email address, and DNSHook without registration",
-        "Streams incoming HTTP requests and headers in real time via WebSocket",
-        "Allows one-click copying of request payloads and auto-generated cURL replay commands"
+        "Immediately provisions a unique HTTP endpoint, emailhook.site address, and DNSHook subdomain with zero login",
+        "Supports editing default HTTP status code, Content-Type, CORS headers, and custom JSON response body via the Edit URL drawer",
+        "Receives and logs incoming requests in real time over WebSocket (up to 50 inbox items on the free tier) with one-click URL copying"
       ],
       "cons": [
-        "Batch CSV export is restricted to paid subscribers",
-        "Incoming payloads are transmitted and stored on Webhook.site backend servers"
+        "Clicking CSV Export navigates to a Webhook.site subscription-required error page rather than downloading free request logs",
+        "Noticeable layout shift during load and modal transitions (0.52 CLS) alongside Google Analytics telemetry"
       ],
-      "privacyVerdict": "Observed 9 outgoing network payloads including WebSocket communication and Google Analytics telemetry. Webhooks sent to the generated endpoint are received and stored on Webhook.site backend infrastructure before streaming to the client.",
+      "privacyVerdict": "Server-hosted webhook relay: incoming HTTP payloads are received and stored on Webhook.site servers and streamed over ws.webhook.site/socket.io/. Observed egress also included Google Analytics telemetry (POST www.google-analytics.com/g/collect) and token/verify requests.",
       "alternativeTo": [
         "RequestBin",
         "Beeceptor",
@@ -12858,27 +12858,28 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Received and rendered 69 bytes POST request in 0.003 s via WebSocket channel; CSV export requires subscription while raw body copying operates freely.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated live endpoint d714c1a2-b697-4eda-a825-38e00b3b0838: customized default response body to JSON via Edit modal, verified curl POST returned the custom JSON and incremented INBOX (1/50), and confirmed CSV Export hits a subscription wall (126ms max freeze, 0.52 CLS).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:38:20.498Z"
     },
     "zh": {
-      "bestFor": "需要免注册即时测试与调试 Webhook 接入、支付回调及 HTTP 接口的开发者和测试人员",
+      "bestFor": "适合免注册实时调试 HTTP Webhook 回调、自定义响应内容以及临时邮件/DNS 钩子的开发者与测试工程师。",
       "pros": [
-        "免注册秒级生成专属 Webhook 接收 URL、邮件地址及 DNSHook",
-        "基于 WebSocket 实时推送并展示完整 HTTP 请求头与原始 Body 内容",
-        "支持一键复制请求负载与自动生成的 cURL 重放指令"
+        "打开即自动分配专属 HTTP 回调 URL、emailhook.site 邮箱和 DNSHook 域名，无需注册",
+        "支持通过 Edit 抽屉自定义默认状态码、Content-Type、CORS 响应头与 JSON 响应体并即时生效",
+        "通过 WebSocket 实时接收并展示入站请求（免费额度支持收件箱 50 条记录）及一键复制链接"
       ],
       "cons": [
-        "批量 CSV 导出功能被限制在付费订阅中",
-        "接收到的网络请求负载会上传并暂存于 Webhook.site 服务端"
+        "点击顶部 CSV Export 会直接跳转至付费订阅提示页，免费用户无法批量导出 CSV",
+        "页面加载与弹窗交互期间存在明显布局偏移（CLS 0.52），并伴随 Google Analytics 统计上报"
       ],
-      "privacyVerdict": "会话期间捕获到 9 次外发网络负载，包含 WebSocket 长连接与 Google Analytics 遥测。发往测试端点的 Webhook 请求会经过服务端接收与存储，随后实时推送至浏览器前端。",
+      "privacyVerdict": "服务端托管的 Webhook 中继工具，入站 HTTP 请求载荷会在 Webhook.site 服务器接收存储并通过 ws.webhook.site/socket.io/ 推送；实测同时观测到 Google Analytics（POST www.google-analytics.com/g/collect）与 token/verify 外发请求。",
       "alternativeTo": [
         "RequestBin",
         "Beeceptor",
@@ -12887,14 +12888,15 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "通过 WebSocket 通道在 0.003 s 内实时接收并渲染 69 bytes 的 POST 请求；批量 CSV 导出受订阅限制，但单条原始数据复制完全免费。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "复测实时端点 d714c1a2-b697-4eda-a825-38e00b3b0838：在 Edit 抽屉修改默认响应为自定义 JSON 并保存，curl POST 实测返回该 JSON 且收件箱增至 INBOX (1/50)；点击 CSV Export 触发付费订阅拦截页，最大阻塞 126ms、CLS 0.52。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:38:20.499Z"
     },
     "ja": {
       "bestFor": "Webhook の統合、支払いコールバック、HTTP ペイロードを登録なしでリアルタイムでテストする開発者と QA エンジニア",
@@ -12912,9 +12914,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -12923,7 +12925,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "등록 없이 실시간으로 웹훅 통합, 결제 콜백, HTTP 페이로드를 테스트하는 개발자 및 QA 엔지니어",
@@ -12941,9 +12943,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -12952,7 +12954,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Desarrolladores e ingenieros de control de calidad que prueban integraciones de webhooks, devoluciones de llamadas de pago y cargas útiles HTTP en tiempo real sin registrarse",
@@ -12970,9 +12972,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -12981,7 +12983,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Développeurs et ingénieurs QA testant les intégrations de webhooks, les rappels de paiement et les charges utiles HTTP en temps réel et sans inscription",
@@ -12999,9 +13001,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -13010,7 +13012,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Entwickler und QA-Ingenieure testen Webhook-Integrationen, Zahlungsrückrufe und HTTP-Nutzlasten in Echtzeit ohne Registrierung",
@@ -13028,9 +13030,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -13039,7 +13041,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Desenvolvedores e engenheiros de controle de qualidade testando integrações de webhook, retornos de chamada de pagamento e cargas HTTP em tempo real sem registro",
@@ -13057,9 +13059,9 @@
       "productScore": {
         "overall": 72,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
+        "depth": 16,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 12
       },
       "verdictTier": "capable-utility",
@@ -13068,7 +13070,7 @@
         "Beeceptor",
         "Pipedream"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "it-tools-tech": {
@@ -23997,56 +23999,60 @@
   },
   "sortvisualizer-com": {
     "en": {
-      "bestFor": "Auditory and visual side-by-side simulation of 17 sorting algorithms with multi-language code implementations.",
+      "bestFor": "Interactive visual and auditory simulation of 15+ sorting algorithms with multi-language code references.",
       "pros": [
-        "Supports 17 sorting algorithms ranging from Quicksort and Mergesort to exotic variants (Pancake, Bitonic, Stooge, Bogo) plus custom algorithm scripting",
-        "Real-time audio frequency synthesis and high-framerate bar animations depicting comparative element swaps",
-        "Complete algorithm implementations provided in 5 languages (C, C++, Java, Python, JavaScript) with asymptotic complexity analysis"
+        "Covers logarithmic, quadratic, and exotic sorting algorithms (Quick, Merge, Heap, Bubble, Bitonic, Radix, Shell, Pancake) accessible directly from the sidebar without signup",
+        "Adjustable element count slider (10 to 1000 elements) with shuffle, play/stop, and audio tone controls running smoothly at 0ms max main-thread freeze",
+        "Includes multi-language implementation snippets and complexity notes below the interactive visualizer"
       ],
       "cons": [
-        "Does not support exporting algorithm animations as standalone GIF or WebM video recordings"
+        "No built-in video, GIF, or SVG export for saving sorting animations",
+        "Adjusting the element-count slider resets the array into sorted order, requiring a manual shuffle click before re-running"
       ],
-      "privacyVerdict": "Observed network egress is strictly bounded to Cloudflare RUM performance beacons (/cdn-cgi/rum?). Algorithm simulation, audio tone synthesis, and bar animations execute in the browser without accounts or logins.",
+      "privacyVerdict": "Observed network egress during navigation and Quick Sort execution consisted solely of 2 Cloudflare RUM beacons (POST /cdn-cgi/rum); no ad trackers or user-data uploads were captured during the tested flow.",
       "alternativeTo": [
         "visualgo-net",
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Executed Quicksort across 100 array bars with 0 ms main thread freeze and fluid audio synthesis; inspected C/Python implementation snippets.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated Quick Sort on /quicksort/: adjusted #slider from 100 to 250 elements, triggered #shuffle-btn and #run-btn, and observed live blue-cursor sweep with 0ms max freeze, 0.01 CLS, and 2 Cloudflare /cdn-cgi/rum payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:36:27.087Z"
     },
     "zh": {
-      "bestFor": "17 种经典与趣味排序算法的视听同步动态模拟，配备 5 种语言参考源码与渐进复杂度分析。",
+      "bestFor": "适合希望免登录直观演示 15+ 种经典排序算法动画、音频反馈与多语言代码实现的开发者和学习者。",
       "pros": [
-        "完整收录 17 种排序算法（快速、归并、堆排、希尔、基数、双调、煎饼、Bogo 排序等）以及用户自定义算法沙盒",
-        "内置 Web Audio 频率合成器，柱状图高度动态变幻伴随音频音调实时起伏，视听结合直观感受算法效率",
-        "内置 C、C++、Java、Python 与 JavaScript 5 种语言的完整算法实现，并标注最好、平均与最差时间空间复杂度"
+        "侧边栏直接提供快速排序、归并、堆排、冒泡、双调、基数、希尔、煎饼排序等 15+ 种算法可视化，全程免注册",
+        "支持 10–1000 元素数量滑块调节、打乱、播放/停止与音频开关，实测 250 元素运行主线程最大阻塞 0ms",
+        "可视化区下方附带多语言代码实现与复杂度说明，便于对照学习"
       ],
       "cons": [
-        "未提供将动态排序过程直接录制导出为本地 GIF 动图或 WebM 视频文件的功能"
+        "不支持将排序动画导出为 GIF、WebM 或 SVG 文件",
+        "拖动元素数量滑块会将条形重置为有序状态，需再次点击打乱按钮后才能演示无序排序"
       ],
-      "privacyVerdict": "网络观测仅记录到 Cloudflare RUM 性能监测请求（/cdn-cgi/rum?）。算法推演、音频合成与柱状图渲染全部在浏览器内运行，免注册登录。",
+      "privacyVerdict": "在导航及快速排序可视化测试期间，仅观测到 2 条 Cloudflare RUM 性能信标（POST /cdn-cgi/rum），未发现广告追踪器或用户数据上传。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 0ms 主线程卡顿下顺畅完成 100 根数据柱的快速排序动态推演，音频音调同步律动，C 与 Python 源码切换展示完好。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "复测 /quicksort/ 页面：将 #slider 从 100 调至 250 元素，依次触发 #shuffle-btn 与 #run-btn，实时蓝色扫描光标流畅运行，最大主线程阻塞 0ms、CLS 0.01、观测到 2 条 /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:36:27.088Z"
     },
     "ja": {
       "bestFor": "多言語コード実装による 17 の並べ替えアルゴリズムの聴覚と視覚の並列シミュレーション。",
@@ -24061,12 +24067,12 @@
       "privacyVerdict": "観察されたネットワーク下りは、Cloudflare RUMパフォーマンスビーコン(/cdn-cgi/rum?)に厳密に制限されています。アルゴリズム シミュレーション、オーディオ トーン合成、バー アニメーションは、アカウントやログインを必要とせずにブラウザーで実行されます。",
       "benchmarkNotes": "0 ms のメインスレッド フリーズと流動的なオーディオ合成を使用して、100 個のアレイ バーにわたってクイックソートを実行しました。 C/Python 実装スニペットを検査しました。",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24074,7 +24080,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "다중 언어 코드 구현을 통한 17가지 정렬 알고리즘의 청각 및 시각적 병렬 시뮬레이션입니다.",
@@ -24089,12 +24095,12 @@
       "privacyVerdict": "관찰된 네트워크 송신은 Cloudflare RUM 성능 비콘(/cdn-cgi/rum?)으로 엄격하게 제한됩니다. 알고리즘 시뮬레이션, 오디오 톤 합성 및 바 애니메이션은 계정이나 로그인 없이 브라우저에서 실행됩니다.",
       "benchmarkNotes": "0ms 메인 스레드 정지 및 유연한 오디오 합성을 사용하여 100개의 배열 막대에 걸쳐 Quicksort를 실행했습니다. C/Python 구현 조각을 검사했습니다.",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24102,7 +24108,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Simulación auditiva y visual en paralelo de 17 algoritmos de clasificación con implementaciones de código en varios idiomas.",
@@ -24117,12 +24123,12 @@
       "privacyVerdict": "La salida de red observada está estrictamente limitada a las balizas de rendimiento de Cloudflare RUM (/cdn-cgi/rum?). La simulación de algoritmos, la síntesis de tonos de audio y las animaciones de barras se ejecutan en el navegador sin cuentas ni inicios de sesión.",
       "benchmarkNotes": "Se ejecutó Quicksort en 100 barras de matriz con congelación del hilo principal de 0 ms y síntesis de audio fluida; Inspeccionamos fragmentos de implementación de C/Python.",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24130,7 +24136,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Simulation côte à côte auditive et visuelle de 17 algorithmes de tri avec implémentations de code multilingue.",
@@ -24145,12 +24151,12 @@
       "privacyVerdict": "La sortie réseau observée est strictement limitée aux balises de performance Cloudflare RUM (/cdn-cgi/rum?). La simulation d'algorithmes, la synthèse de tonalités audio et les animations de barres s'exécutent dans le navigateur sans compte ni connexion.",
       "benchmarkNotes": "Tri rapide exécuté sur 100 barres de tableau avec gel du fil principal de 0 ms et synthèse audio fluide ; extraits d’implémentation C/Python inspectés.",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24158,7 +24164,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Auditive und visuelle Parallelsimulation von 17 Sortieralgorithmen mit mehrsprachigen Code-Implementierungen.",
@@ -24173,12 +24179,12 @@
       "privacyVerdict": "Der beobachtete ausgehende Netzwerkverkehr ist strikt auf Cloudflare RUM-Leistungsbeacons (/cdn-cgi/rum?) beschränkt. Algorithmussimulation, Audiotonsynthese und Balkenanimationen werden im Browser ohne Konten oder Anmeldungen ausgeführt.",
       "benchmarkNotes": "Quicksort über 100 Array-Balken mit 0 ms Haupt-Thread-Freeze und flüssiger Audiosynthese ausgeführt; überprüfte C/Python-Implementierungsschnipsel.",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24186,7 +24192,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Simulação auditiva e visual lado a lado de 17 algoritmos de classificação com implementações de código multilíngue.",
@@ -24201,12 +24207,12 @@
       "privacyVerdict": "A saída de rede observada é estritamente limitada aos beacons de desempenho RUM da Cloudflare (/cdn-cgi/rum?). Simulação de algoritmo, síntese de tom de áudio e animações de barra são executadas no navegador sem contas ou logins.",
       "benchmarkNotes": "Executou Quicksort em 100 barras de array com congelamento de thread principal de 0 ms e síntese de áudio fluida; trechos de implementação C/Python inspecionados.",
       "productScore": {
-        "overall": 84,
+        "overall": 80,
         "frictionless": 18,
         "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -24214,7 +24220,7 @@
         "algorithm-visualizer-org",
         "pythontutor-com"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "dnsleaktest-com": {
@@ -93089,6 +93095,222 @@
       "benchmarkNotes": "依次填入姓名（Elena Vance）、职位（Senior Listing Agent）、机构（Pacific Harbor Realty）与邮箱（elena@pacificharbor.example），验证 #signature-text-preview 实时更新，点击“Download .html”下载 734 字节纯净内联表格 HTML 签名，无水印或品牌链接；主线程阻塞 0ms，CLS 为 0.00。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-21T03:10:31.479Z"
+    }
+  },
+  "chart-video": {
+    "en": {
+      "bestFor": "Data analysts, content creators, and presenters creating watermark-free animated bar races and trend charts from CSV or Excel tables.",
+      "pros": [
+        "Supports 11 animated chart types (Bar race, Bars, Line, Area, Pie, Counter, Bubbles, and more) with CSV, TSV, Excel (.xlsx), JSON, or pasted table input without signup",
+        "Full timeline studio with 16:9, 9:16, 1:1, and 4:5 aspect ratios, column-role mapping, Style/Timing/Audio panels, and local project resume",
+        "Clean multi-format export modal offering MP4, GIF, PNG, SVG, and transparent WebM up to 4K/60fps with zero watermarks"
+      ],
+      "cons": [
+        "Fires third-party analytics and RUM beacons (Ahrefs, Google Analytics, Cloudflare RUM) during editing sessions",
+        "Recorded elevated cumulative layout shift (0.72 CLS) when transitioning into the studio and export views"
+      ],
+      "privacyVerdict": "Pasted CSV chart data and 1080x1080 PNG rendering executed in the browser with no table-data upload observed; however, 13 analytics and performance telemetry payloads were captured to analytics.ahrefs.com/api/event, www.google-analytics.com/g/collect, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Pasted a 4-row x 5-column CSV table into the Bar race studio, switched aspect ratio from 16:9 to 1:1, and exported a 1080x1080 PNG (49,838 bytes) passing magic-byte, watermark, and non-blank canvas checks with 0ms max freeze and 0.72 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:41:20.699Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册将 CSV/Excel 表格制作成无水印动态柱状图竞赛和趋势视频的数据分析师与内容创作者。",
+      "pros": [
+        "支持 11 种动态图表类型（条形竞赛、柱状、折线、面积、饼图、计数器、气泡图等），可直接粘贴表格或导入 CSV/TSV/Excel/JSON",
+        "内置完整时间轴工作台，提供 16:9、9:16、1:1、4:5 画幅切换、列角色映射、样式/节奏/音频面板与本地项目续编",
+        "导出面板提供 MP4、GIF、PNG、SVG 与透明背景 WebM（最高 4K/60fps），实测无水印、无登录拦截"
+      ],
+      "cons": [
+        "编辑会话期间会向 Ahrefs、Google Analytics 与 Cloudflare RUM 发送第三方统计与性能信标",
+        "进入编辑器及切换视图过程中测得较高累计布局偏移（CLS 0.72）"
+      ],
+      "privacyVerdict": "粘贴的 CSV 数据解析与 1080x1080 PNG 渲染均在浏览器端完成，未观测到表格数据上传；但会话期间捕获了 13 条发往 analytics.ahrefs.com/api/event、www.google-analytics.com/g/collect 与 /cdn-cgi/rum 的统计及 RUM 信标。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 Bar race 工作台粘贴 4 行×5 列 CSV 数据，将画幅由 16:9 切至 1:1，成功导出 1080x1080 PNG（49,838 字节），魔数校验通过且无水印，最大主线程阻塞 0ms、CLS 0.72。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:41:20.699Z"
+    }
+  },
+  "fuelcostcalculatorhq-com": {
+    "en": {
+      "bestFor": "Drivers, commuters, and road-trip groups calculating round-trip fuel cost, per-person splits, and multi-unit consumption without signup.",
+      "pros": [
+        "Instant live calculation supporting distance units (Miles/km), fuel economy units (MPG US/UK, L/100km), and pump price units with zero account or ad clutter",
+        "Includes round-trip distance doubling, rider cost splitting, repeated-trip budgeting, and currency labels inside a clean collapsible panel",
+        "Exports a clean plain-text fuel cost summary via Download (265 bytes verified) alongside one-click Copy estimate"
+      ],
+      "cons": [
+        "Focused strictly on manual trip math with no route/map distance lookup or live fuel-price feed",
+        "Export is limited to plain text and clipboard copy rather than CSV or PDF expense receipts"
+      ],
+      "privacyVerdict": "No outgoing network payloads or third-party tracking beacons were observed during the tested calculation, cost-splitting, and plain-text Download flow; this bounded observation supports clean runtime behavior without proving offline capability.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered 420 miles with return journey checked (840 mi), 28 US MPG, $3.50/gal, and 3 riders; calculator rendered $105.00 total ($35.00/person, 113.56 L / 30 US gal) and exported a verified 265-byte plain-text summary with 52ms max freeze, 0.06 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:43:55.826Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册快速测算单程/往返油费、AA 人均分摊与多单位油耗换算的自驾车主与通勤族。",
+      "pros": [
+        "即开即算，支持英里/公里、美制/英制 MPG 与油价单位切换，全程无账号门槛与广告干扰",
+        "内置往返里程翻倍勾选，以及可折叠的人均分摊、多趟次预算与币种标签设置",
+        "支持一键 Copy estimate 与 Download 导出纯文本油费清单（实测 265 字节，无水印无拦截）"
+      ],
+      "cons": [
+        "仅覆盖手动输入参数的油费计算，不支持地图路线测距或实时油价获取",
+        "导出格式仅支持纯文本与剪贴板，未提供 CSV 或 PDF 报销单导出"
+      ],
+      "privacyVerdict": "在输入里程、切换往返、多人分摊及点击 Download 导出期间未观测到任何外发网络载荷或第三方追踪信标；该有界观测结果不单独证明离线运行能力。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测输入 420 英里并勾选往返（840 英里）、28 US MPG、$3.50/加仑与 3 人分摊，实时算出总计 $105.00（人均 $35.00、113.56 升），Download 成功导出 265 字节纯文本摘要，最大阻塞 52ms、CLS 0.06、外发载荷 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:43:55.826Z"
+    }
+  },
+  "pdfree-io": {
+    "en": {
+      "bestFor": "Knowledge workers and teams needing a fast, watermark-free browser suite of 20+ PDF compression, merge, split, OCR, and conversion tools without accounts.",
+      "pros": [
+        "Packs 20+ PDF utilities (merge, split, compress, JPG/Word/Excel/PPT conversion, OCR, watermark, metadata, encrypt, compare) behind zero login or daily caps",
+        "Compression tool exposes target-KB sizing, Light/Standard/Maximum/Screen presets, image quality slider, 96/150/Original DPI toggles, accessibility-tag retention, and batch ZIP output",
+        "Processed and downloaded sample-compressed.pdf in under 1 second with verified %PDF- magic bytes and zero watermarks"
+      ],
+      "cons": [
+        "Sends first-party /api/analytics and Cloudflare RUM (cloudflareinsights.com/cdn-cgi/rum) telemetry beacons during sessions",
+        "Auto-redirected to the localized /zh/ route based on browser locale rather than keeping the root path"
+      ],
+      "privacyVerdict": "Uploaded sample.pdf was inspected and compressed locally in the browser with no document upload observed; however, 10 telemetry payloads were captured to POST /api/analytics and POST cloudflareinsights.com/cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.pdf (610 B) to /zh/yasuo-pdf/, switched to Maximum profile and 150 DPI web preset, and triggered local compression exporting a valid 610-byte %PDF- artifact with zero watermark, 138ms max freeze, 0.00 CLS, and 10 analytics/RUM beacons.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:48:12.982Z"
+    },
+    "zh": {
+      "bestFor": "适合希望免注册、无每日次数限制地在浏览器本地完成 PDF 压缩、合并、拆分、OCR 与格式转换的办公和个人用户。",
+      "pros": [
+        "集成合并、拆分、压缩、转图片/Word/Excel/PPT、OCR、水印、元数据、加密与对比等 20+ 项 PDF 工具，全程免登录且无水印",
+        "压缩模块提供目标 KB 设置、轻度/标准/最大/屏幕四档预设、图片质量滑块、96/150/原始 DPI 切换、无障碍标签保留与多文件批量 ZIP 处理",
+        "本地 1 秒内完成压缩并自动下载，导出的 sample-compressed.pdf 通过 %PDF- 魔数校验且无水印"
+      ],
+      "cons": [
+        "使用期间会发送第一方 /api/analytics 与 Cloudflare RUM（cloudflareinsights.com/cdn-cgi/rum）统计信标",
+        "访问根路径会根据浏览器语言自动跳转至 /zh/ 本地化子路径"
+      ],
+      "privacyVerdict": "上传的 sample.pdf 在浏览器本地完成解析与压缩，未观测到 PDF 文件上传；但测试会话期间捕获了 10 条发往 POST /api/analytics 与 POST cloudflareinsights.com/cdn-cgi/rum 的统计与性能信标。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "在 /zh/yasuo-pdf/ 上传 610 B 的 sample.pdf，切换至「最大」档与「网页 150 DPI」并触发压缩，成功导出通过魔数校验的 610 字节 PDF 文件，无水印、最大阻塞 138ms、CLS 0.00、观测到 10 条统计/RUM 信标。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:48:12.985Z"
+    }
+  },
+  "airesumechecker-org": {
+    "en": {
+      "bestFor": "Job seekers auditing resumes against ATS readability, measurable impact, and job-description keyword gaps without uploading files or creating an account.",
+      "pros": [
+        "Audits pasted text or PDF/DOCX resumes locally without login, producing a transparent 4-part score (ATS/Parse 30%, Structure 25%, Impact 25%, Clarity 20%) and source-line fix hints",
+        "Compares resumes against an optional job description with literal matched/missing keyword breakdowns and raw ATS-extracted text inspection",
+        "Provides multiple watermark-free exports (Copy report, verified 1,341-byte Download text report, Save report as PDF, Download extracted text) plus explicit opt-in consent before sending a single bullet to Workers AI"
+      ],
+      "cons": [
+        "Job description matching uses literal term coverage rather than semantic similarity",
+        "Optional AI bullet rewriting requires sending the chosen bullet to Cloudflare Workers AI"
+      ],
+      "privacyVerdict": "Core resume scoring, JD keyword matching, and text report generation ran in the browser with no resume payload upload observed; only 2 Cloudflare RUM beacons (POST /cdn-cgi/rum) were captured. Optional AI bullet rewriting stays disabled unless explicitly opted in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Pasted an engineering resume and Senior Frontend Engineer JD via Paste text, ran Check my resume — Free to obtain a 92/100 score (53% JD match, 8 matched / 7 missing keywords, Source line 11 hint), and downloaded a 1,341-byte text report with 63ms max freeze, 0.00 CLS, and 2 /cdn-cgi/rum beacons.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:58:41.627Z"
+    },
+    "zh": {
+      "bestFor": "适合免注册、在不上传整份简历的前提下检测 ATS 解析可读性、量化成果与岗位关键词缺口的求职者。",
+      "pros": [
+        "支持免登录上传 PDF/DOCX 或粘贴文本，在浏览器本地给出透明四维评分（ATS 解析 30%、结构 25%、影响力 25%、清晰度 20%）及定位到具体行号的修改建议",
+        "支持附带岗位描述（JD）对比，清晰列出匹配与缺失关键词，并可查看解析器提取的原始文本",
+        "提供 Copy report、Download text report（实测 1,341 字节）、Save report as PDF 与提取文本下载；可选的 AI 单条润色默认关闭且明确勾选同意后才发送"
+      ],
+      "cons": [
+        "岗位关键词匹配基于字面词覆盖，而非语义级匹配",
+        "可选的 AI 改写单条经历功能需将选定条目发送至 Cloudflare Workers AI 服务端"
+      ],
+      "privacyVerdict": "核心简历评分、JD 关键词比对与报告导出均在浏览器端完成，未观测到简历文本外发；测试期间仅捕获 2 条 Cloudflare RUM 信标（POST /cdn-cgi/rum），可选 AI 改写需手动勾选授权才会请求服务端。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "通过 Paste text 粘贴工程师简历与前端岗位 JD，点击 Check my resume — Free 后即时输出 92/100 评分（JD 匹配率 53%、8 个命中/7 个缺失关键词及第 11 行改进提示），并成功下载 1,341 字节纯文本报告，最大阻塞 63ms、CLS 0.00、仅 2 条 /cdn-cgi/rum 信标。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-22T02:58:41.627Z"
     }
   }
 }
