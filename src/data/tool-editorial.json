@@ -10531,62 +10531,62 @@
   },
   "fffuel-co": {
     "en": {
-      "bestFor": "Generating trendy SVG design assets, colorful organic shapes, fluid blobs, gradients, and subtle vector textures.",
+      "bestFor": "Generating customizable SVG stickers, blobs, patterns, and color palettes for web design and branding without signing in.",
       "pros": [
-        "Collection of over 20 interactive SVG generators (blobs, waves, noise, squiggles, gradients)",
-        "Instantly tweak randomness, complexity, colors, and contrast with real-time vector preview",
-        "One-click copy of clean SVG code or direct file download without login or watermarks"
+        "Bundles dozens of specialized SVG and color generators (including eeecho, ssshape, cccolor, and pppalette) behind a fast, login-free launcher.",
+        "In eeecho, live text edits, poster/sticker mode switching, palette shuffling, and multi-parameter sliders (echoes, spacing, outline, tilt, drift) export a clean 3,121-byte 1154x481 SVG with zero watermarks."
       ],
       "cons": [
-        "Specialized in decorative visual assets rather than full UI layout or photo editing",
-        "SVG export styling is tailored primarily to modern web design aesthetics"
+        "Sub-tool navigation triggers measurable layout shift (CLS 0.23) and displays a persistent top sponsor banner.",
+        "Pages emit Plausible Analytics and Cloudflare RUM telemetry beacons during normal navigation."
       ],
-      "privacyVerdict": "100% client-side vector math. Procedural generation algorithms run entirely in your browser. No design choices or generated vectors are stored on servers.",
+      "privacyVerdict": "No generated artwork or text input was transmitted to a remote rendering server during the tested ssshape and eeecho sessions; however, 5 outgoing telemetry POST requests were observed to plausible.io/api/event and /cdn-cgi/rum.",
       "alternativeTo": [
         "Figma vector generator plugins",
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Generated fluid SVG geometric shapes, organic blobs, and SVG gradient noise: parametric sliders responsive, one-click inline SVG and CSS export.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Navigated from fffuel.co to /ssshape/ and /eeecho/, typed 'NoLogin' into #eeecho-text, switched to sticker mode, ran shuffle, and clicked download to capture a valid 3,121-byte (1154x481) SVG with no watermark or auth trap; max main-thread task 102 ms, CLS 0.23.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:36:14.080Z"
     },
     "zh": {
-      "bestFor": "一键生成潮流 SVG 矢量设计素材、有机流体水滴（Blob）、平滑波浪与背景渐变噪点纹理。",
+      "bestFor": "免登录快速生成可定制的 SVG 贴纸、流体图形、背景纹理与配色方案。",
       "pros": [
-        "汇聚 20+ 款高质感矢量生成器（水滴形、波浪线、渐变网格、噪点粒子与有机涂鸦）",
-        "提供直观的复杂度、随机种子与配色调色盘滑块，参数调节实时以矢量呈现",
-        "一键直接复制原生纯净的 SVG 代码或下载文件，免登录且绝无试用水印"
+        "聚合数十款免登录 SVG 与色彩生成器（如 eeecho、ssshape、cccolor、pppalette），即开即用。",
+        "在 eeecho 中修改文字、切换 sticker 模式、随机配色并调节多重轮廓参数后，可直接导出 3,121 字节（1154x481）无水印矢量 SVG，并支持一键复制 SVG。"
       ],
       "cons": [
-        "专精于网页背景装饰与界面插画质感点缀，不替代全功能排版作图软件",
-        "图形调性偏向现代极简科技与潮流扁平风格"
+        "子工具切换过程中存在较明显的布局偏移（实测 CLS 0.23），顶部有常驻赞助横幅。",
+        "页面访问会向 Plausible 与 Cloudflare RUM 发送统计遥测请求。"
       ],
-      "privacyVerdict": "已验证 100% 纯前端程序化生成。几何数学算法完全在本地浏览器执行，生成的矢量设计直接输出至剪贴板，零隐私外泄。",
+      "privacyVerdict": "在 ssshape 与 eeecho 实测流程中未观察到将输入文本或生成的矢量图形上传至远端接口的载荷，但捕获到 5 条发往 plausible.io/api/event 与 /cdn-cgi/rum 的统计 POST 请求。",
       "alternativeTo": [
         "Figma 收费矢量插件",
         "Canva 素材库",
         "图库付费矢量背景"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "实测生成有机流体、几何波纹与噪点渐变 SVG：多参数滑块交互流畅，一键直接导出干净的 SVG 代码与 CSS 背景样式。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "从主页依次进入 /ssshape/ 与 /eeecho/，在 #eeecho-text 输入 NoLogin、切换 sticker 模式、点击 shuffle 并下载 SVG，获得 3,121 字节（1154x481）无水印合法 SVG；主线程最长任务 102ms，CLS 0.23。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:36:14.081Z"
     },
     "ja": {
       "bestFor": "トレンディな SVG デザイン アセット、カラフルな有機的な形状、流体ブロブ、グラデーション、微妙なベクター テクスチャを生成します。",
@@ -10602,12 +10602,12 @@
       "privacyVerdict": "100% クライアント側のベクトル計算。手続き型生成アルゴリズムは完全にブラウザ内で実行されます。デザインの選択や生成されたベクトルはサーバーに保存されません。",
       "benchmarkNotes": "生成された流体 SVG 幾何学的形状、有機ブロブ、および SVG グラデーション ノイズ: パラメトリック スライダーの応答性、ワンクリックのインライン SVG および CSS エクスポート。",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10615,7 +10615,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "트렌디한 SVG 디자인 자산, 다채로운 유기적 모양, 유동적인 얼룩, 그라디언트 및 미묘한 벡터 텍스처를 생성합니다.",
@@ -10631,12 +10631,12 @@
       "privacyVerdict": "100% 클라이언트 측 벡터 수학. 절차적 생성 알고리즘은 브라우저에서 완전히 실행됩니다. 디자인 선택이나 생성된 벡터는 서버에 저장되지 않습니다.",
       "benchmarkNotes": "생성된 유동적인 SVG 기하학적 모양, 유기적 얼룩 및 SVG 그라데이션 노이즈: 반응형 파라메트릭 슬라이더, 원클릭 인라인 SVG 및 CSS 내보내기.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10644,7 +10644,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Generando activos de diseño SVG de moda, formas orgánicas coloridas, manchas fluidas, degradados y texturas vectoriales sutiles.",
@@ -10660,12 +10660,12 @@
       "privacyVerdict": "100% matemática vectorial del lado del cliente. Los algoritmos de generación de procedimientos se ejecutan completamente en su navegador. No se almacenan opciones de diseño ni vectores generados en los servidores.",
       "benchmarkNotes": "Formas geométricas SVG fluidas generadas, manchas orgánicas y ruido de gradiente SVG: controles deslizantes paramétricos sensibles, exportación de SVG y CSS en línea con un solo clic.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10673,7 +10673,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Génération d'actifs de conception SVG tendance, de formes organiques colorées, de blobs fluides, de dégradés et de textures vectorielles subtiles.",
@@ -10689,12 +10689,12 @@
       "privacyVerdict": "Mathématiques vectorielles 100 % côté client. Les algorithmes de génération procédurale s'exécutent entièrement dans votre navigateur. Aucun choix de conception ni vecteur généré n'est stocké sur les serveurs.",
       "benchmarkNotes": "Génération de formes géométriques SVG fluides, de blobs organiques et de bruit de dégradé SVG : curseurs paramétriques réactifs, exportation SVG et CSS en ligne en un clic.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10702,7 +10702,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Generieren Sie trendige SVG-Designelemente, farbenfrohe organische Formen, fließende Kleckse, Farbverläufe und subtile Vektortexturen.",
@@ -10718,12 +10718,12 @@
       "privacyVerdict": "100 % clientseitige Vektorberechnung. Algorithmen zur prozeduralen Generierung werden vollständig in Ihrem Browser ausgeführt. Auf Servern werden keine Designentscheidungen oder generierten Vektoren gespeichert.",
       "benchmarkNotes": "Erzeugt fließende geometrische SVG-Formen, organische Kleckse und SVG-Gradientenrauschen: reagierende parametrische Schieberegler, Inline-SVG- und CSS-Export mit einem Klick.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10731,7 +10731,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Gerando ativos de design SVG modernos, formas orgânicas coloridas, bolhas fluidas, gradientes e texturas vetoriais sutis.",
@@ -10747,12 +10747,12 @@
       "privacyVerdict": "Matemática vetorial 100% do lado do cliente. Algoritmos de geração processual são executados inteiramente em seu navegador. Nenhuma escolha de design ou vetores gerados são armazenados nos servidores.",
       "benchmarkNotes": "Formas geométricas SVG fluidas geradas, blobs orgânicos e ruído gradiente SVG: controles deslizantes paramétricos responsivos, exportação SVG e CSS inline com um clique.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 12
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -10760,7 +10760,7 @@
         "Canva asset library",
         "Shutterstock vector graphics"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "jwt-io": {
@@ -20221,16 +20221,16 @@
   },
   "realtimecolors-com": {
     "en": {
-      "bestFor": "Testing and visualizing web color palettes, contrast ratios, and typography pairings directly applied to a realistic landing page template.",
+      "bestFor": "Testing five-role website color palettes and typography pairings live on realistic page sections and exporting CSS, Tailwind, SCSS, or ZIP bundles.",
       "pros": [
-        "Contextual live simulation mapping primary, secondary, and accent colors across actual webpage components",
-        "Comprehensive export options covering CSS custom properties, Tailwind CSS configuration, SCSS, and modern OKLCH tokens",
-        "Instant URL-based state sharing and spacebar palette randomization without account registration"
+        "Updates live page sections, contrast indicators, and URL query state (?colors=...&fonts=...) immediately on HEX color edits and light/dark theme inversion with 0.00 CLS.",
+        "Export modal covers CSS, Tailwind CSS, SCSS, OKLAB/OKLCH formats, shades, gradients, QR, and custom-named ZIP downloads (2,273-byte clean ZIP verified with no auth gate)."
       ],
       "cons": [
-        "Template preview focuses on a software landing page archetype and does not include e-commerce or dashboard views"
+        "An open swatch color picker popover stays layered above the Export modal if not closed first.",
+        "Page sessions transmit Google Analytics telemetry beacons to www.google-analytics.com/g/collect."
       ],
-      "privacyVerdict": "The color engine recalculates styles locally through CSS custom variables in the browser DOM. Network egress is restricted to 1 Google Analytics pageview beacon, with zero tracking cookies or authentication requirements.",
+      "privacyVerdict": "Color edits, theme toggles, and ZIP bundle generation remained in URL state and client runtime with no palette payload sent to an API; however, 2 outgoing analytics POST requests were captured to www.google-analytics.com/g/collect.",
       "alternativeTo": [
         "Coolors",
         "Colormind",
@@ -20238,27 +20238,28 @@
       ],
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Instantaneous DOM color re-theming with 70 ms max long task; generated clean CSS variables and Tailwind configuration tokens; 1 Google Analytics beacon recorded.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Opened the Primary color picker, entered #e11d48, toggled dark mode via #theme, opened #export, switched to the Download tab, entered nologin_palette, and downloaded a valid 2,273-byte ZIP archive with zero watermark or auth wall; max main-thread task 63 ms, CLS 0.00.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:40:29.339Z"
     },
     "zh": {
-      "bestFor": "在真实完整的网页排版与 UI 组件中实时预览调色方案、文字对比度与字体排版搭配。",
+      "bestFor": "在真实网页版式与深浅主题下实时预览五色系统与字体搭配，并免登录导出 CSS、Tailwind、SCSS 或 ZIP 配色包。",
       "pros": [
-        "情境化真实模拟，将主色、背景色、次要色与强调色即时注入真实网页模块中直观呈现",
-        "极其强大的导出能力，完整输出原生 CSS 变量、Tailwind CSS 配置、SCSS 及现代 OKLCH 格式",
-        "完全无需登录，按空格键或骰子即可随机生成配色，所有参数实时同步至 URL 便于团队分享"
+        "修改 HEX 主色或切换深浅模式后，页面组件、对比度标识与 URL 参数（?colors=...&fonts=...）即时同步更新，实测 CLS 0.00。",
+        "导出面板涵盖 CSS、Tailwind CSS、SCSS、OKLAB/OKLCH、渐变、二维码及自定义命名 ZIP 下载（实测下载 2,273 字节无水印 ZIP 包，无登录拦截）。"
       ],
       "cons": [
-        "内置的真实模板主要偏向 SaaS 落地页形态，较少涉及复杂多表格的管理后台或电商布局"
+        "若未先关闭色板弹窗直接打开导出弹窗，取色器浮层会遮挡导出面板局部区域。",
+        "访问与交互期间会向 www.google-analytics.com/g/collect 发送 Google Analytics 统计请求。"
       ],
-      "privacyVerdict": "调色逻辑与动态样式注入完全通过浏览器 DOM 中的 CSS 自定义变量在本地计算。网络监控仅捕获 1 次发往 Google Analytics 的基础访问信标，无广告像素或数据收集机制。",
+      "privacyVerdict": "本次配色修改、深浅切换与 ZIP 导出均未观察到将配色数据提交至远端接口的载荷，但捕获到 2 条发往 www.google-analytics.com/g/collect 的统计 POST 请求。",
       "alternativeTo": [
         "Coolors",
         "Colormind",
@@ -20266,15 +20267,16 @@
       ],
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "整页换色渲染耗时 70 ms，瞬时输出规范 CSS 变量与 Tailwind 配置；无强制登录与水印限制；仅捕获 1 次 Google Analytics 访问量统计信标。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "打开 Primary 取色器输入 #e11d48、切换深色主题、进入 Export 的 Download 标签并输入文件名 nologin_palette 后触发下载，成功获取 2,273 字节合法 ZIP 包，无水印与登录墙；主线程最长任务 63ms，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:40:29.340Z"
     },
     "ja": {
       "bestFor": "リアルなランディング ページ テンプレートに直接適用される Web カラー パレット、コントラスト比、タイポグラフィの組み合わせをテストして視覚化します。",
@@ -20290,10 +20292,10 @@
       "benchmarkNotes": "最大 70 ミリ秒の長いタスクによる瞬時の DOM カラー再テーマ。生成されたクリーンな CSS 変数と Tailwind 構成トークン。 1 Google Analytics ビーコンが記録されました。",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20302,7 +20304,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "현실적인 랜딩 페이지 템플릿에 직접 적용되는 웹 색상 팔레트, 명암비 및 타이포그래피 쌍을 테스트하고 시각화합니다.",
@@ -20318,10 +20320,10 @@
       "benchmarkNotes": "최대 70ms의 긴 작업으로 즉각적인 DOM 색상 재구성; 깨끗한 CSS 변수 및 Tailwind 구성 토큰을 생성했습니다. 1개의 Google Analytics 비콘이 기록되었습니다.",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20330,7 +20332,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Probar y visualizar paletas de colores web, relaciones de contraste y combinaciones de tipografías aplicadas directamente a una plantilla de página de destino realista.",
@@ -20346,10 +20348,10 @@
       "benchmarkNotes": "Cambio de tema de color DOM instantáneo con una tarea de duración máxima de 70 ms; generé variables CSS limpias y tokens de configuración Tailwind; 1 baliza de Google Analytics registrada.",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20358,7 +20360,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Tester et visualiser les palettes de couleurs Web, les taux de contraste et les associations typographiques directement appliqués à un modèle de page de destination réaliste.",
@@ -20374,10 +20376,10 @@
       "benchmarkNotes": "Re-thème instantané des couleurs DOM avec une tâche longue de 70 ms maximum ; généré des variables CSS propres et des jetons de configuration Tailwind ; 1 balise Google Analytics enregistrée.",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20386,7 +20388,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Testen und Visualisieren von Web-Farbpaletten, Kontrastverhältnissen und Typografiepaarungen, direkt angewendet auf eine realistische Landingpage-Vorlage.",
@@ -20402,10 +20404,10 @@
       "benchmarkNotes": "Sofortige Neugestaltung der DOM-Farbe mit einer maximal 70 ms langen Aufgabe; generierte saubere CSS-Variablen und Tailwind-Konfigurationstoken; 1 Google Analytics-Beacon aufgezeichnet.",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20414,7 +20416,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Teste e visualização de paletas de cores da web, taxas de contraste e combinações de tipografia aplicadas diretamente a um modelo de página de destino realista.",
@@ -20430,10 +20432,10 @@
       "benchmarkNotes": "Remodelação instantânea de cores DOM com tarefa de duração máxima de 70 ms; gerou variáveis ​​​​CSS limpas e tokens de configuração do Tailwind; 1 farol do Google Analytics registrado.",
       "productScore": {
         "overall": 84,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 14,
         "polish": 13
       },
       "verdictTier": "highly-recommended",
@@ -20442,7 +20444,7 @@
         "Colormind",
         "Color Hunt"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "colorhunt-co": {
@@ -36129,17 +36131,16 @@
   },
   "mdconvert-net-zh-markdown-to-word": {
     "en": {
-      "bestFor": "Converting Markdown documents with headings, lists, and tables into Word-compatible .doc files in the browser without signing in.",
+      "bestFor": "Quickly converting pasted or uploaded Markdown files into HTML-backed .doc files with a live side-by-side preview.",
       "pros": [
-        "Split-pane Markdown editor and live Word preview supporting both .md file uploads and direct typing",
-        "Instant .doc download with inline-styled HTML tables and zero login prompts or watermarks",
-        "Navigation bar provides sibling converters for Word, PDF, and HTML to Markdown"
+        "Loads sample.md via the visible file upload button and updates the side-by-side Word preview immediately without any login gate.",
+        "Triggers direct .doc download with zero watermarks and includes light/dark theme switching plus sister Word, PDF, and HTML tabs."
       ],
       "cons": [
-        "Exports HTML-wrapped .doc files rather than native binary OOXML .docx archives",
-        "Sends third-party analytics and RUM telemetry to Google Analytics, Microsoft Clarity, and Cloudflare RUM"
+        "Exports HTML markup wrapped inside a .doc filename (<!doctype html>...) rather than native binary .docx OOXML.",
+        "Markdown horizontal rules (---) render as literal dashes in preview and page loads send Cloudflare RUM, Google Analytics, and Microsoft Clarity beacons."
       ],
-      "privacyVerdict": "No Markdown document content uploads were observed during file loading, editing, or .doc export, though 5 analytics and RUM beacons were captured (Google Analytics, Microsoft Clarity, and Cloudflare /cdn-cgi/rum).",
+      "privacyVerdict": "No Markdown document upload payload to a remote conversion API was observed during the tested upload, edit, and .doc download flow; however, 5 outgoing telemetry POST beacons were captured to /cdn-cgi/rum, www.google-analytics.com/g/collect, and n.clarity.ms/collect.",
       "alternativeTo": [
         "Pandoc",
         "Typora",
@@ -36147,30 +36148,29 @@
         "Dillinger"
       ],
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Uploaded sample.md and typed a custom Markdown table into the textarea; live preview rendered cleanly and the 下载 .doc button exported an 844-byte Word-compatible HTML .doc artifact with zero watermarks (max task 144ms, CLS 0.09).",
+      "benchmarkNotes": "Uploaded sample.md, edited textarea input, toggled theme from dark to light, and clicked '下载 .doc' to download a 244-byte HTML-wrapped .doc artifact with zero auth interception, 0.00 CLS, and 148 ms max main-thread task.",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-08T02:39:30.087Z"
+      "contentUpdatedAt": "2026-12-23T02:34:45.547Z"
     },
     "zh": {
-      "bestFor": "无需登录即可在浏览器中将包含标题、列表与表格的 Markdown 文档快速转换为 Word 兼容 .doc 文件。",
+      "bestFor": "免登录快速将粘贴或上传的 Markdown 文档实时预览并导出为 Word 兼容的 .doc 文件。",
       "pros": [
-        "双栏 Markdown 编辑与实时 Word 预览，支持上传 .md 文件或直接粘贴编辑",
-        "点击下载 .doc 即可直接导出包含表格样式的文档，无登录拦截且无水印",
-        "顶部导航集成 Word/PDF/HTML 与 Markdown 互转工具，切换便捷"
+        "支持通过页面按钮上传 sample.md 并在右侧 Word 预览面板即时渲染，全程无登录门槛。",
+        "点击“下载 .doc”直接导出无水印文件，提供深浅色主题切换及 Word、PDF、HTML 互转导航。"
       ],
       "cons": [
-        "导出的 .doc 实为 Word 可打开的 HTML 封装文档，而非原生 OOXML .docx 格式",
-        "页面加载了 Google Analytics、Microsoft Clarity 与 Cloudflare RUM 统计遥测请求"
+        "导出产物本质为 HTML 封装的 .doc 文件（<!doctype html>...），而非原生 OOXML .docx 格式。",
+        "预览中将 Markdown 分隔线 --- 按字面文本渲染，且页面会发送 Cloudflare RUM、Google Analytics 与 Microsoft Clarity 统计请求。"
       ],
-      "privacyVerdict": "在上传示例文件、编辑正文与导出 .doc 期间未观察到文档正文外发，但捕获到 5 条统计与性能遥测请求（Google Analytics、Microsoft Clarity 与 Cloudflare /cdn-cgi/rum）。",
+      "privacyVerdict": "本次上传、编辑与导出流程中未观察到将 Markdown 正文提交至远端转换接口的载荷，但捕获到 5 条发往 /cdn-cgi/rum、www.google-analytics.com/g/collect 与 n.clarity.ms/collect 的遥测 POST 请求。",
       "alternativeTo": [
         "Pandoc",
         "Typora",
@@ -36178,17 +36178,17 @@
         "Dillinger"
       ],
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "实测上传 sample.md 并在输入框写入自定义表格，右侧实时预览正常更新；点击“下载 .doc”产出 844 字节无水印 Word 兼容 HTML 文档（主线程峰值 144ms，CLS 0.09）。",
+      "benchmarkNotes": "实测上传 sample.md、修改 textarea 内容、切换深浅主题并点击“下载 .doc”，成功导出 244 字节 HTML 封装 .doc 文件，无登录拦截，CLS 0.00，主线程最长任务 148ms。",
       "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-08T02:39:30.087Z"
+      "contentUpdatedAt": "2026-12-23T02:34:45.547Z"
     },
     "ja": {
       "bestFor": "ライター、ドキュメント作成者、技術チームは、アカウントを作成したり外部サーバーにテキストをアップロードしたりせずに、Markdown ノートを編集可能な Word 互換ドキュメントに変換します。",
@@ -36205,10 +36205,10 @@
       "privacyVerdict": "ドキュメントの変換と HTML から Word への生成は、ブラウザーのメモリ内でローカルに実行されます。テスト中の外部ネットワーク アクティビティは、/cdn-cgi/rum? への POST リクエストが 1 件観察されたことに限定されていました。 (Cloudflareのパフォーマンス監視);ソース テキストまたはドキュメント ペイロードがデバイス外に送信されることはありませんでした。",
       "benchmarkNotes": "ファイルアップロード入力を介して、テーブルとブロッククォートを含む 87 行の Markdown ベンチマーク フィクスチャを使用して監査されました。同期された Word プレビューは、インターフェイスがフリーズすることなく 157 ミリ秒以内にレンダリングされました。 [Download .doc] ボタンをクリックして、Cloudflare RUM への 1 つの POST リクエストを観察しながら、6766 バイトの Word 互換ドキュメント BLOB の直接ダウンロードを確認しました。",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -36236,10 +36236,10 @@
       "privacyVerdict": "문서 변환 및 HTML-to-Word 생성은 브라우저 메모리 내에서 로컬로 실행됩니다. 테스트 중 외부 네트워크 활동은 /cdn-cgi/rum?에 대한 관찰된 POST 요청 1개로 제한되었습니다. (Cloudflare 성능 모니터링) 소스 텍스트나 문서 페이로드가 장치 외부로 전송되지 않았습니다.",
       "benchmarkNotes": "파일 업로드 입력을 통해 테이블과 인용문이 포함된 87줄 Markdown 벤치마크 픽스쳐를 사용하여 감사되었습니다. 인터페이스 정지 없이 157ms 이내에 렌더링된 동기화된 Word 미리 보기.下载 .doc 버튼을 클릭하여 6766바이트 Word 호환 문서 Blob의 직접 다운로드를 확인하는 동시에 Cloudflare RUM에 대한 1개의 POST 요청을 관찰했습니다.",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -36267,10 +36267,10 @@
       "privacyVerdict": "La conversión de documentos y la generación de HTML a Word se ejecutan localmente dentro de la memoria del navegador. ¿La actividad de la red externa durante las pruebas se limitó a 1 solicitud POST observada en /cdn-cgi/rum? (Monitoreo del rendimiento de Cloudflare); No se transmitieron textos de origen ni cargas útiles de documentos fuera del dispositivo.",
       "benchmarkNotes": "Auditado utilizando un dispositivo de referencia Markdown de 87 líneas que contiene tablas y citas en bloque a través de la entrada de archivos. Vista previa sincronizada de Word renderizada en 157 ms sin congelar la interfaz. Se hizo clic en el botón 下载 .doc para verificar la descarga directa de un blob de documento compatible con Word de 6766 bytes, mientras se observaba 1 solicitud POST a Cloudflare RUM.",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -36298,10 +36298,10 @@
       "privacyVerdict": "La conversion de documents et la génération HTML vers Word s'exécutent localement dans la mémoire du navigateur. L'activité du réseau externe pendant les tests était limitée à 1 requête POST observée vers /cdn-cgi/rum? (Surveillance des performances Cloudflare) ; aucun texte source ou charge utile de document n'a été transmis hors appareil.",
       "benchmarkNotes": "Audité à l'aide d'un appareil de référence Markdown de 87 lignes contenant des tableaux et des citations via une entrée de téléchargement de fichier. Aperçu Word synchronisé rendu dans un délai de 157 ms sans gel de l'interface. J'ai cliqué sur le bouton 下载 .doc pour vérifier le téléchargement direct d'un blob de document compatible Word de 6 766 octets, tout en observant 1 requête POST vers Cloudflare RUM.",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -36329,10 +36329,10 @@
       "privacyVerdict": "Die Dokumentkonvertierung und die HTML-zu-Word-Generierung werden lokal im Browserspeicher ausgeführt. Die externe Netzwerkaktivität während des Tests war auf eine beobachtete POST-Anfrage an /cdn-cgi/rum beschränkt? (Cloudflare-Leistungsüberwachung); Es wurden keine Quelltext- oder Dokumentnutzlasten außerhalb des Geräts übertragen.",
       "benchmarkNotes": "Geprüft mit einem 87-Zeilen-Markdown-Benchmark-Gerät, das Tabellen und Blockzitate über die Datei-Upload-Eingabe enthält. Die synchronisierte Word-Vorschau wurde innerhalb von 157 ms gerendert, ohne dass die Benutzeroberfläche einfrierte. Klicken Sie auf die Schaltfläche „.doc“, um den direkten Download eines 6766 Byte großen Word-kompatiblen Dokument-Blobs zu überprüfen und gleichzeitig eine POST-Anfrage an Cloudflare RUM zu beobachten.",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -36360,10 +36360,10 @@
       "privacyVerdict": "A conversão de documentos e a geração de HTML para Word são executadas localmente na memória do navegador. A atividade da rede externa durante o teste foi limitada a 1 solicitação POST observada para /cdn-cgi/rum? (Monitoramento de desempenho Cloudflare); zero texto de origem ou cargas úteis de documentos foram transmitidos para fora do dispositivo.",
       "benchmarkNotes": "Auditado usando um dispositivo de benchmark Markdown de 87 linhas contendo tabelas e blockquotes por meio de entrada de upload de arquivo. Visualização sincronizada do Word renderizada em 157 ms sem congelamento da interface. Clicou no botão 下载 .doc para verificar o download direto de um blob de documento compatível com Word de 6766 bytes, enquanto observa 1 solicitação POST para Cloudflare RUM.",
       "productScore": {
-        "overall": 72,
+        "overall": 71,
         "frictionless": 18,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 13,
         "polish": 13
       },
@@ -93311,6 +93311,318 @@
       "benchmarkNotes": "通过 Paste text 粘贴工程师简历与前端岗位 JD，点击 Check my resume — Free 后即时输出 92/100 评分（JD 匹配率 53%、8 个命中/7 个缺失关键词及第 11 行改进提示），并成功下载 1,341 字节纯文本报告，最大阻塞 63ms、CLS 0.00、仅 2 条 /cdn-cgi/rum 信标。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-22T02:58:41.627Z"
+    }
+  },
+  "solidcanvas-app": {
+    "en": {
+      "bestFor": "Creating, customizing millimeter-accurate parametric 3D CAD models in the browser and exporting watertight STL, GLB, or 2K PNG files without signing in.",
+      "pros": [
+        "Runs Sculta WebAssembly (0.4.6) directly in the browser to rebuild watertight 3D CAD meshes in real time as millimeter parameter sliders change (e.g. stand width 78 mm to 111 mm across 256 triangles).",
+        "Exports a verified 12,884-byte binary STL (84-byte header plus 256x50-byte triangles) alongside GLB PBR Color and 2K PNG render options with zero login wall or watermarks."
+      ],
+      "cons": [
+        "The remote AI Text-to-CAD endpoint returned 'The AI service is busy' during our prompt test, making AI prompt generation dependent on backend capacity.",
+        "Initial landing page WebAssembly exhibit loading caused a 551 ms main-thread task freeze, and pages emit Cloudflare RUM beacons."
+      ],
+      "privacyVerdict": "Parametric template slider edits and binary STL export executed in browser WebAssembly without uploading model geometry, while AI prompt runs and telemetry generated 22 outgoing POST payloads including /j8b/run, /n55/tn586, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Submitted an enclosure prompt (hit transient AI busy notice), opened the phone-stand parametric template in studio, adjusted Stand width slider from 78 mm to 111 mm on the WebGL canvas, and clicked Export STL to download a watertight 12,884-byte binary STL (256 tris) with zero auth wall; 0.01 CLS and 551 ms initial WASM load task.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:45:08.624Z"
+    },
+    "zh": {
+      "bestFor": "免登录在浏览器中编辑毫米级参数化 3D CAD 模型，并直接导出可用于 3D 打印的水密 STL、GLB 或 2K PNG 文件。",
+      "pros": [
+        "内置 Sculta WebAssembly (0.4.6) 几何引擎，拖动毫米级参数滑块（如支架宽度从 78 mm 调至 111 mm）即可在 WebGL 画布实时重建 256 面片水密网格。",
+        "点击 Export STL 免登录无水印直接下载 12,884 字节标准二进制 STL（84 字节头 + 256×50 字节三角面片），并同步提供 GLB 与 2K PNG 导出。"
+      ],
+      "cons": [
+        "文本生成 CAD 的远端 AI 服务在本次实测中返回“The AI service is busy”，AI 生成可用性受后端负载影响。",
+        "首页加载 WebAssembly 3D 展品时出现 551 ms 主线程长任务，且包含 Cloudflare RUM 统计请求。"
+      ],
+      "privacyVerdict": "参数化模板的滑块重建与 STL 导出在浏览器本地 WebAssembly 中完成，但 AI 文本生成接口与页面遥测共产生 22 条外发 POST 请求（包括 /j8b/run、/n55/tn586 与 /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 18,
+        "depth": 21,
+        "exportFreedom": 19,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "先测试主页文本生成外壳（返回 AI 服务繁忙提示），随后进入手机支架参数化模板工作室，将 Stand width 由 78 mm 调整为 111 mm 并触发 Export STL，成功导出 12,884 字节水密二进制 STL（256 tris），无登录拦截；CLS 0.01，首页初始 WASM 加载主线程任务 551 ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:45:08.625Z"
+    }
+  },
+  "nomadburn-com": {
+    "en": {
+      "bestFor": "Modeling monthly cashflow, savings runway, and break-even remote income across 17 digital nomad cities with tax and hidden-friction buffers.",
+      "pros": [
+        "Recomputes monthly burn, runway, break-even income, and line-item cashflow ($450 rent, $640 tax reserve, $96 payment loss, $1,199 net cashflow) instantaneously across 17 city profiles and 6 presets without login.",
+        "Respects opt-in analytics consent: clicking Reject on the consent dialog kept Google Analytics disabled with zero GA requests captured."
+      ],
+      "cons": [
+        "Sharing is limited to a Copy result link button with no CSV, JSON, or PDF budget export.",
+        "The optional 'Explain my burn rate' diagnostic sends scenario parameters to a backend endpoint with a 30-second cooldown."
+      ],
+      "privacyVerdict": "Core runway calculations update live in the browser and Google Analytics remained inactive after clicking Reject; however, clicking 'Explain my burn rate' and loading the page produced 2 outgoing POST requests to /api/diagnose and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Dismissed analytics via Reject, entered $25,000 savings and $3,200 monthly income, selected Comfortable lifestyle in Chiang Mai (computed $0/mo burn, Infinite runway, $1,643/mo break-even), and triggered 'Explain my burn rate' (POST /api/diagnose); 0 ms max task, 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:47:57.603Z"
+    },
+    "zh": {
+      "bestFor": "免登录测算 17 个数字游民热门城市的月度烧钱率、存款续航周期与收支平衡收入，涵盖税费预留及隐性摩擦成本。",
+      "pros": [
+        "内置 17 座城市与 6 种场景预设，修改存款、收入与生活方式后即时重算月支出、续航时长、保本收入及分项现金流（房租、联合办公、预留税费、汇损等），全程免登录。",
+        "尊重隐私选择：点击底部弹窗的 Reject 拒绝分析后，全程未捕获 Google Analytics 请求。"
+      ],
+      "cons": [
+        "仅提供“Copy result link”链接分享，不支持导出 CSV、JSON 或 PDF 预算表。",
+        "“Explain my burn rate”诊断建议需调用后端接口，且带有 30 秒冷却限制。"
+      ],
+      "privacyVerdict": "核心现金流与续航测算在浏览器内实时更新，且拒绝分析弹窗后未触发 Google Analytics；点击诊断按钮与页面访问共产生 2 条外发 POST 请求（/api/diagnose 与 /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 13,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "拒绝分析弹窗后输入 25,000 美元存款与 3,200 美元月收入并切换 Comfortable lifestyle（清迈实测月净现金流 $1,199、保本收入 $1,643/月），随后触发 Explain my burn rate 调用 /api/diagnose；主线程 0 ms 卡顿，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:47:57.604Z"
+    }
+  },
+  "subtitle-donecove-com-en-tools-srt-converter": {
+    "en": {
+      "bestFor": "Converting UTF-8 SRT subtitle files or pasted cues into WebVTT captions or plain-text transcripts without uploading files or signing in.",
+      "pros": [
+        "Converts pasted SRT cues into valid WebVTT (adding the WEBVTT header, changing millisecond commas to dots, and stripping inline <i> HTML tags) and downloads a clean 139-byte file immediately.",
+        "Supports both file input (up to 500 KB and 5,000 cues) and direct paste with a Load example button and English/Chinese UI."
+      ],
+      "cons": [
+        "Limited to single-file UTF-8 SRT input and only VTT or TXT output formats (no batch mode, ASS/SBV export, or timestamp shifting).",
+        "Sends usage telemetry and Cloudflare RUM beacons (/api/metrics and /cdn-cgi/rum) during interaction."
+      ],
+      "privacyVerdict": "Subtitle parsing and VTT/TXT generation ran inside the browser tab with no subtitle file upload observed; however, 5 outgoing telemetry POST requests were recorded to /api/metrics and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Pasted a two-cue SRT block with comma timestamps and <i> tags into #srt-input, clicked Convert SRT, and downloaded a 139-byte WebVTT artifact with zero auth interception; also switched #srt-format to txt and re-converted cleanly with 0 ms jank and 0.00 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:50:43.771Z"
+    },
+    "zh": {
+      "bestFor": "免登录将 UTF-8 格式的 SRT 字幕文件或粘贴文本快速转换为 WebVTT 网页字幕或纯文本 TXT 对白。",
+      "pros": [
+        "实测粘贴含逗号毫秒时间戳与 <i> 标签的 SRT 字幕后，准确补齐 WEBVTT 文件头、转换毫秒小数点并清理内联标签，一键无水印下载 139 字节输出文件。",
+        "同时支持本地文件选择（单文件最高 500 KB / 5,000 条）与直接粘贴，附带示例载入及中英文界面切换。"
+      ],
+      "cons": [
+        "仅支持单文件 UTF-8 SRT 输入及 VTT/TXT 两种输出格式，不含批量转换、时间轴偏移或 ASS 等格式。",
+        "页面使用过程会向 /api/metrics 与 /cdn-cgi/rum 发送统计与性能遥测请求。"
+      ],
+      "privacyVerdict": "字幕解析与格式转换在当前标签页内完成，未观察到将字幕原文上传至远端转换接口；但捕获到 5 条发往 /api/metrics 与 /cdn-cgi/rum 的遥测 POST 请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #srt-input 粘贴含两条时间轴与 <i> 标签的 SRT 文本，点击 Convert SRT 并触发下载得到 139 字节合规 WebVTT 文件，无登录拦截；随后切换 #srt-format 为 txt 复测成功，主线程 0 ms 卡顿，CLS 0.00。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:50:43.771Z"
+    }
+  },
+  "guruowl-com-apkg-viewer": {
+    "en": {
+      "bestFor": "Opening Anki .apkg and .colpkg flashcard decks directly in the browser to search cards, inspect media and cloze notes, and run FSRS spaced-repetition reviews without logging in.",
+      "pros": [
+        "Parses .apkg and .colpkg packages up to 100 MB in-browser (tested with the 199 KB 15-card sample deck), rendering sanitized Basic, Cloze, Vocabulary, and embedded-image cards cleanly.",
+        "Includes live full-text card search (#apkg-search filtered 2 matching cards for 'water') plus an interactive FSRS study mode with Space flip, 1–4 rating intervals (1m/6m/10m/9d), and Z undo."
+      ],
+      "cons": [
+        "Does not offer direct CSV or JSON export inside the viewer itself (links to a separate APKG to CSV tool instead).",
+        "Sends 13 first-party proxied analytics/feature-flag beacons (/relay-p/event, /relay-g/*, /cdn-cgi/rum) and displays a top mobile-app banner."
+      ],
+      "privacyVerdict": "Deck parsing, card search, image rendering, and FSRS review sessions executed in the browser with no .apkg file upload observed; however, 13 outgoing telemetry and feature-flag POST requests were captured to /relay-p/event, guruowl.com/relay-g/*, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Loaded the 199 KB 15-card guruowl-sample.apkg, searched 'water' in #apkg-search (2 matches), toggled Show answer on a Cloze card, started FSRS browser review, and pressed Space to reveal the heart-diagram card answer and 1–4 interval buttons; max main-thread task 175 ms, CLS 0.11.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:58:41.248Z"
+    },
+    "zh": {
+      "bestFor": "免登录在浏览器中直接打开 Anki 的 .apkg / .colpkg 牌组文件，检索全部卡片、预览图片与完形填空题并开展 FSRS 间隔重复复习。",
+      "pros": [
+        "支持在浏览器内解析最大 100 MB 的 .apkg/.colpkg 牌组（实测加载 199 KB 15 卡示例包），完整渲染基础卡、完形填空、词汇卡及内嵌插图。",
+        "自带实时全文检索（#apkg-search 搜索 water 精准命中 2 张卡）与 FSRS 复习模式，支持 Space 翻面、1–4 级评分间隔（1m/6m/10m/9d）与 Z 撤销。"
+      ],
+      "cons": [
+        "查看器页面本身不提供 CSV/JSON 导出按钮，需跳转至同站独立的 APKG to CSV 工具。",
+        "页面会发送 13 条自有域名中转分析/特性开关请求（/relay-p/event、/relay-g/*、/cdn-cgi/rum），顶部带有移动端 App 推广条。"
+      ],
+      "privacyVerdict": "牌组解析、检索与 FSRS 复习均在浏览器内完成，未观察到上传 .apkg 文件的载荷；但捕获到 13 条发往 /relay-p/event、guruowl.com/relay-g/* 与 /cdn-cgi/rum 的分析与配置 POST 请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测加载 199 KB 共 15 张卡的 guruowl-sample.apkg，在 #apkg-search 检索 water 并展开完形填空答案，随后进入 Start review 按 Space 翻开心脏插图卡片显示 1–4 级 FSRS 评分按钮；主线程最长任务 175 ms，CLS 0.11。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T02:58:41.248Z"
+    }
+  },
+  "acronymgenerator-online": {
+    "en": {
+      "bestFor": "Creating batch acronyms from up to 50 phrases or brainstorming lockable word-by-word backronyms across Business, Tech, Education, Motivational, and Creative styles.",
+      "pros": [
+        "Processes multi-line phrase batches locally (tested two phrases returning CADES and OSBUD with word-like ratings, stop-word skipping, and optional periods) with zero login friction.",
+        "Backronym mode supports 2–8 letter inputs across five thematic styles with per-word lock, per-word replace, Undo last change, and Refresh unlocked words."
+      ],
+      "cons": [
+        "Export is limited to copy-to-clipboard actions (Copy all, Copy short name, Copy phrase) with no TXT or CSV file download.",
+        "Backronym generator is restricted to 2–8 English letters from a built-in vocabulary list."
+      ],
+      "privacyVerdict": "Phrase-to-acronym and Tech backronym generation ran client-side with no entered phrases uploaded to an external API; 4 observed outgoing requests consisted only of page navigation GETs and POST /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 14,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered two full phrases in #ac-input and clicked Generate acronym (returned CADES and OSBUD with Copy all button), then switched to Backronyms, entered CADES under Tech, and clicked Generate phrases to produce lockable backronym drafts; 0 ms max task, 0.02 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T03:00:30.835Z"
+    },
+    "zh": {
+      "bestFor": "免登录批量生成最多 50 组短语缩写，或按商务、科技、教育、励志、创意五种风格逐词锁定与替换生成反向首字母缩略语（Backronym）。",
+      "pros": [
+        "支持单次最多 50 行批量生成缩写（实测两行短语输出 CADES 与 OSBUD，附带“类词度”评分、停用词过滤与句点格式选项），全程免登录无广告。",
+        "反向缩略语模式支持 2–8 个英文字母与五种风格方向，并可逐词锁定、单词替换、撤销及仅刷新未锁定词汇。"
+      ],
+      "cons": [
+        "导出方式仅限剪贴板复制（Copy all / Copy short name / Copy phrase），不支持导出 TXT 或 CSV 文件。",
+        "反向缩略语模式限定 2–8 位英文字母且基于内置词库组合。"
+      ],
+      "privacyVerdict": "短语缩写与科技风反向缩略语均在浏览器本地生成，未观察到将输入文本上传至远端接口；捕获的 4 条外发请求仅为页面导航 GET 与 POST /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 14,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #ac-input 输入两行短语点击 Generate acronym 生成 CADES 与 OSBUD；切换至 Backronyms 输入 CADES 并选 Tech 点击 Generate phrases 生成可逐词锁定替换的候选短语；主线程 0 ms 卡顿，CLS 0.02。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T03:00:30.836Z"
+    }
+  },
+  "imageto3dlab-com": {
+    "en": {
+      "bestFor": "Converting PNG, SVG, or photo artwork into multicolor Bambu Studio and OrcaSlicer .3MF 3D-print files with live WebGL build-plate preview and pre-assigned AMS filament slots.",
+      "pros": [
+        "Extrudes uploaded sample.png onto an interactive 256x256 mm WebGL PEI build plate with Solid/Wireframe toggle, 0.16 mm multi-layer Z-stepped anti-clipping, and 4 active AMS filament slots without signing in.",
+        "Downloads a valid 2,099,619-byte multi-part .3MF ZIP archive containing 3D/3dmodel.model (25.7 MB uncompressed) and Metadata/model_settings.config with zero auth wall or watermark."
+      ],
+      "cons": [
+        "Free anonymous tier caps exports at 3 four-color .3MF files per day; 8 AMS colors, 180 px resolution, and keychain holes require paid plans ($4.99 Starter / $29 Lifetime).",
+        "Initial 3D WebGL preview setup caused a 556 ms main-thread freeze, and the site fires Google Analytics, in.pvuv.ai, Cloudflare RUM, and a /_serverFn POST during usage."
+      ],
+      "privacyVerdict": "Uploaded PNG extrusion and 2.1 MB .3MF archive generation ran inside the browser session, while 9 outgoing POST requests were observed to /_serverFn/b50b5ef2..., www.google-analytics.com/g/collect, in.pvuv.ai/in, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.png to the WebGL previewer, toggled Solid/Wireframe, updated width slider to 80 mm, clicked Download Slicer .3MF to capture a 2,099,619-byte valid .3MF ZIP (3D/3dmodel.model + Metadata/model_settings.config), and opened Full Studio Settings; 0.00 CLS, 556 ms initial freeze.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T03:02:59.064Z"
+    },
+    "zh": {
+      "bestFor": "免登录将 PNG、SVG 等平面图像转换为适配 Bambu Studio / OrcaSlicer 的多色 .3MF 3D 打印文件，并支持 WebGL 打印盘实时预览与 AMS 耗材槽映射。",
+      "pros": [
+        "上传 sample.png 后即时在 256×256 mm WebGL 打印盘上生成 0.16 mm 多层 Z 轴防穿模实体模型，支持实体/线框切换与 4 通道 AMS 耗材槽预览，全程免登录。",
+        "点击 Download Slicer .3MF 直接导出 2,099,619 字节标准 .3MF 压缩包（内含 25.7 MB 的 3D/3dmodel.model 与 Metadata/model_settings.config），无登录拦截与水印。"
+      ],
+      "cons": [
+        "免费免登录版限制每日 3 次 4 色 .3MF 导出；8 色 AMS、180 px 全分辨率及钥匙扣穿孔需付费升级（$4.99 起 / $29 买断）。",
+        "首屏 WebGL 3D 预览加载存在 556 ms 主线程长任务，且包含 Google Analytics、in.pvuv.ai、Cloudflare RUM 及 /_serverFn 后端请求。"
+      ],
+      "privacyVerdict": "图像 3D 挤出与 2.1 MB .3MF 打包在浏览器内完成，但本次测试共捕获 9 条外发 POST 请求，发往 /_serverFn/b50b5ef2...、www.google-analytics.com/g/collect、in.pvuv.ai/in 与 /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测上传 sample.png 至 WebGL 预览器、切换 Solid/Wireframe、调整宽度滑块至 80 mm 并点击 Download Slicer .3MF，成功下载 2,099,619 字节合法 .3MF 文件（经 unzip 校验含 3D/3dmodel.model 与 Metadata/model_settings.config），随后进入 Full Studio Settings；CLS 0.00，初始主线程卡顿 556 ms。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-23T03:02:59.065Z"
     }
   }
 }

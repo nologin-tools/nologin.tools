@@ -15,6 +15,12 @@
     "coreTask": "在浏览器内实现 Netscape 与 JSON 格式 Cookie 的双向转换与下载",
     "contentUpdatedAt": "2026-12-09T03:01:02.401Z"
   },
+  "acronymgenerator-online": {
+    "_hash": "2cb63658a64b6078",
+    "description": "双模式缩写与反向缩略语（Backronym）生成器，支持一次最多 50 行短语批量缩写、停用词过滤与五种风格逐词锁定替换。",
+    "coreTask": "将多行短语批量生成缩写或按风格逐词微调生成反向缩略语",
+    "contentUpdatedAt": "2026-12-23T03:00:31.003Z"
+  },
   "aftertherelationship-com-no-contact": {
     "_hash": "dda20d2d50d124ca",
     "description": "免登录断联期“未发送消息”草稿箱与情绪缓冲工具，本地暂存倾诉文本并支持导出 1080x1920 PNG 打卡卡片。",
@@ -1354,6 +1360,12 @@
     "coreTask": "按 8 种标准轮班模式生成多月多班组排班日历，并导出 CSV 或可打印 PDF 排班表",
     "contentUpdatedAt": "2026-12-12T03:06:31.256Z"
   },
+  "guruowl-com-apkg-viewer": {
+    "_hash": "b5e1a8bc55daf1b2",
+    "description": "浏览器端 Anki .apkg 与 .colpkg 牌组查看器，支持最大 100 MB 文件本地解析，完整渲染基础卡、完形填空及内嵌图片，提供全文搜索与本地 FSRS 间隔复习。",
+    "coreTask": "在浏览器中打开 Anki .apkg 牌组、检索卡片并进行 FSRS 间隔复习",
+    "contentUpdatedAt": "2026-12-23T02:58:41.418Z"
+  },
   "hacker-tube-com": {
     "_hash": "56b135774e69ce16",
     "description": "收录 150 个主题共 6,454 条 Hacker News 推荐技术视频的检索平台，内置免登录学习路径生成器与 Markdown 导出功能。",
@@ -1541,6 +1553,12 @@
     "description": "无需注册的浏览器端 JPG/PNG 转 PDF 工具，支持自动裁边、页面排序、实时清晰度预览及按目标 KB/MB 体积上限压缩导出。",
     "coreTask": "上传 JPG 或 PNG 图片，按需自动裁边并设置目标 PDF 体积上限，检查压缩后的实时预览并直接下载生成的 PDF 文件。",
     "contentUpdatedAt": "2026-12-03T02:48:56.663Z"
+  },
+  "imageto3dlab-com": {
+    "_hash": "d138fac5245d534f",
+    "description": "面向 Bambu Studio 与 OrcaSlicer 的浏览器端 2D 图像转多色 .3MF 工具，提供 256×256 mm WebGL 打印盘实时预览、免费 4 槽 AMS 耗材映射与 Z 轴防穿模导出（每日 3 次免费免登录导出）。",
+    "coreTask": "将 2D 图片转换为支持多色切片的 .3MF 3D 打印模型文件",
+    "contentUpdatedAt": "2026-12-23T03:02:59.252Z"
   },
   "imagetoascii-art": {
     "_hash": "402511cd1318505e",
@@ -2186,6 +2204,12 @@
     "seoDescription": "发现数百款无需登录即可使用的工具。按分类浏览，按隐私或价格筛选，精准找到你需要的——无需注册账号。",
     "seoFocusKeyword": "免费工具无需登录",
     "seoTaskPhrase": "无需登录浏览隐私工具"
+  },
+  "nomadburn-com": {
+    "_hash": "b6065ffa98adc1e6",
+    "description": "面向远程工作者的数字游民资金续航与城市成本计算器，涵盖 17 座城市，支持税费预留、联合办公、签证机票缓冲与汇损测算。",
+    "coreTask": "测算 17 座数字游民城市的月支出、资金续航与收支平衡收入",
+    "contentUpdatedAt": "2026-12-23T02:47:57.767Z"
   },
   "npmtrends-com": {
     "_hash": "9c85077ee9f94f35",
@@ -2933,6 +2957,12 @@
     "coreTask": "根据出生日期与评估日期精确计算历龄（年、月、日）并复制评估结果",
     "contentUpdatedAt": "2026-11-22T03:07:31.390Z"
   },
+  "solidcanvas-app": {
+    "_hash": "f862a54a3d10dedf",
+    "description": "基于 Sculta WebAssembly 的浏览器参数化 3D CAD 工作室，支持文本生成 CAD、毫米级参数化模板实时调节，并可免登录直接导出水密 STL、GLB 与 2K PNG。",
+    "coreTask": "通过实时毫米参数滑块定制 3D CAD 模型并导出水密 STL 文件",
+    "contentUpdatedAt": "2026-12-23T02:45:08.792Z"
+  },
   "songluna-com-tools-bpm-tapper": {
     "_hash": "a577bda17e092bc9",
     "description": "免登录浏览器 BPM 节拍测速工具，支持点击或空格键敲击测算精确 BPM、半速/倍速、节拍器试听以及多种音符延迟毫秒数。",
@@ -3052,6 +3082,12 @@
   "subsuperscript-com": {
     "description": "将普通文本转换为可直接复制粘贴的 Unicode 上标或下标。公式模式可在保留普通文本可读性的同时转换指数、下角标与科学记数法；微型文字模式则全面转换支持的字符。提供实时预览、字符对照表与一键复制功能，免登录即用。",
     "coreTask": "输入或粘贴文本，选择上标或下标模式，实时预览 Unicode 效果并一键复制，免登录使用"
+  },
+  "subtitle-donecove-com-en-tools-srt-converter": {
+    "_hash": "5b46105050889ce2",
+    "description": "浏览器端 UTF-8 SRT 字幕转换工具，支持粘贴文本或上传本地 .srt 文件（最高 500 KB / 5,000 条），快速转为 WebVTT 网页字幕或纯文本 TXT 对白。",
+    "coreTask": "将 SRT 字幕文件或文本转换为 WebVTT 或纯文本 TXT 格式",
+    "contentUpdatedAt": "2026-12-23T02:50:43.941Z"
   },
   "sunsettoday-app": {
     "_hash": "0e4eb6f7684bc0aa",
