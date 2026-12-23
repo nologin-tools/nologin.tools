@@ -69,7 +69,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:11.853Z",
+    "lastScanAt": "2026-12-23T06:06:54.773Z",
     "lastTitle": "Free Apple Health export to Excel converter (last 30 days, no upload)",
     "lastSignals": []
   },
@@ -529,7 +529,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:24.565Z",
+    "lastScanAt": "2026-12-23T06:16:43.165Z",
     "lastTitle": "Bingo Print Pack - Answers, clues and complete caller sheets",
     "lastSignals": []
   },
@@ -621,8 +621,8 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:02.017Z",
-    "lastTitle": "Chart Link: free chart maker for SVG and PNG | Boring Utils",
+    "lastScanAt": "2026-12-23T06:08:56.605Z",
+    "lastTitle": "Free graph maker, no sign-up: bar, line, pie | Boring Utils",
     "lastSignals": []
   },
   "bracketree-com": {
@@ -706,7 +706,7 @@
   },
   "bytepriva-com-merge-pdf": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T02:41:16.311Z",
+    "lastScanAt": "2026-12-23T06:13:21.321Z",
     "lastTitle": "Free Merge PDF Files Online - No Signup, No Watermark",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-12-09T02:41:16.311Z",
@@ -765,7 +765,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:49.058Z",
+    "lastScanAt": "2026-12-23T06:11:06.669Z",
     "lastTitle": "PDF to ICS Converter — Review and Export Calendar Events",
     "lastSignals": []
   },
@@ -965,7 +965,7 @@
   },
   "claude-resets-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:29:09.485Z",
+    "lastScanAt": "2026-12-23T06:18:23.862Z",
     "lastTitle": "Claude 用量重置追踪：距上次 Claude 重置的天数",
     "lastSignals": []
   },
@@ -1059,7 +1059,7 @@
   },
   "compressto100kb-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T02:38:53.333Z",
+    "lastScanAt": "2026-12-23T06:12:54.321Z",
     "lastTitle": "Compress Image to 100KB Online — Free, Private, No Upload",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-12-09T02:38:53.333Z",
@@ -1278,7 +1278,7 @@
   },
   "cssgradient-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:48.896Z",
+    "lastScanAt": "2026-12-23T06:17:18.392Z",
     "lastTitle": "CSS Gradient – Generator, Maker, and Background",
     "lastSignals": []
   },
@@ -1302,7 +1302,7 @@
   },
   "cubic-bezier-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:56.761Z",
+    "lastScanAt": "2026-12-23T06:17:41.676Z",
     "lastTitle": "cubic-bezier(.17,.67,.83,.67) ✿ cubic-bezier.com",
     "lastSignals": []
   },
@@ -1345,7 +1345,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:27:31.431Z",
+    "lastScanAt": "2026-12-23T06:14:06.357Z",
     "lastTitle": "Cutwisp: video tools that run in your browser, no upload",
     "lastSignals": []
   },
@@ -1466,7 +1466,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:27:26.583Z",
+    "lastScanAt": "2026-12-23T06:13:47.604Z",
     "lastTitle": "Devtoolry — Free PDF, Image & Developer Tools in Your Browser",
     "lastSignals": []
   },
@@ -1658,7 +1658,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:12.153Z",
+    "lastScanAt": "2026-12-23T06:16:00.407Z",
     "lastTitle": "Speech Memorizer – Free Practice to Memorize a Speech",
     "lastSignals": []
   },
@@ -1989,7 +1989,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:27.225Z",
+    "lastScanAt": "2026-12-23T06:21:24.650Z",
     "lastTitle": "Flag Maker – Free Online Flag Creator | Flag Maker Free",
     "lastSignals": []
   },
@@ -2190,10 +2190,36 @@
       "at": "2026-11-25T02:49:58.790Z",
       "closed": []
     },
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:28.386Z",
-    "lastTitle": "Robux Tax Calculator (2026): After Tax & Price With Tax",
-    "lastSignals": []
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-12-23T06:10:04.384Z",
+        "lastSeenAt": "2026-12-23T06:10:04.384Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-gamedevtool-com-roblox-tax-calculator-intent-1798006183434.png"
+        ]
+      },
+      {
+        "code": "title_changed",
+        "severity": "medium",
+        "evidence": "\"Robux Tax Calculator (2026): After Tax & Price With Tax\" → \"Deployment Paused\"",
+        "firstSeenAt": "2026-12-23T06:10:04.384Z",
+        "lastSeenAt": "2026-12-23T06:10:04.384Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-gamedevtool-com-roblox-tax-calculator-intent-1798006183434.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-23T06:10:04.384Z",
+    "lastTitle": "Deployment Paused",
+    "lastSignals": [
+      "surface_lost",
+      "title_changed"
+    ]
   },
   "gantt-chart-io": {
     "openAnomalies": [],
@@ -2269,7 +2295,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:24:06.653Z",
+    "lastScanAt": "2026-12-23T06:11:51.856Z",
     "lastTitle": "Painting Estimate Follow-Up Message Builder | Estimate Desk",
     "lastSignals": []
   },
@@ -2857,7 +2883,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:57.417Z",
+    "lastScanAt": "2026-12-23T06:11:13.124Z",
     "lastTitle": "ImgFlow — Your images never leave your device",
     "lastSignals": []
   },
@@ -2961,7 +2987,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:27:37.254Z",
+    "lastScanAt": "2026-12-23T06:14:26.291Z",
     "lastTitle": "Timeline Maker — Create Beautiful Timelines Online",
     "lastSignals": []
   },
@@ -3004,7 +3030,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:36.701Z",
+    "lastScanAt": "2026-12-23T06:10:40.071Z",
     "lastTitle": "Pay Raise Calculator: New Hourly Pay, Salary and Inflation",
     "lastSignals": []
   },
@@ -3231,7 +3257,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:19.631Z",
+    "lastScanAt": "2026-12-23T06:09:43.317Z",
     "lastTitle": "AgentFEM × Morph Lab — Flexible Rod Inverse Design",
     "lastSignals": []
   },
@@ -3798,7 +3824,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:23:14.032Z",
+    "lastScanAt": "2026-12-23T06:09:23.994Z",
     "lastTitle": "Morse Code Translator: Text, Audio & WAV | Morsecove",
     "lastSignals": []
   },
@@ -3894,7 +3920,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:03.641Z",
+    "lastScanAt": "2026-12-23T06:20:06.908Z",
     "lastTitle": "Font Generator (𝓒𝓸𝓹𝔂 & 𝓟𝓪𝓼𝓽𝓮) – 60 Fancy Fonts & Symbols",
     "lastSignals": []
   },
@@ -4101,7 +4127,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:22.727Z",
+    "lastScanAt": "2026-12-23T06:21:05.517Z",
     "lastTitle": "12-Character Password Generator | Free Online Tool | ODLUCK",
     "lastSignals": []
   },
@@ -4156,7 +4182,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:29:55.114Z",
+    "lastScanAt": "2026-12-23T06:19:28.867Z",
     "lastTitle": "PDF Merger - Combine and Reorder PDF Pages Online",
     "lastSignals": []
   },
@@ -4509,7 +4535,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:51.521Z",
+    "lastScanAt": "2026-12-23T06:08:29.530Z",
     "lastTitle": "SVG Cut-File Checker for Cricut, Silhouette & Laser — Free",
     "lastSignals": []
   },
@@ -4653,7 +4679,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:27:46.598Z",
+    "lastScanAt": "2026-12-23T06:14:49.433Z",
     "lastTitle": "Pool Calculator: Salt, Chlorine, pH & Volume | Pool Care Calculators",
     "lastSignals": []
   },
@@ -4717,7 +4743,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:34.699Z",
+    "lastScanAt": "2026-12-23T06:21:30.639Z",
     "lastTitle": "Graph Paper Generator — Custom PDF, PNG & SVG | PrintableGrid",
     "lastSignals": []
   },
@@ -4770,8 +4796,20 @@
     "lastSignals": []
   },
   "privacytests-org": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-09T02:34:03.396Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-12-23T06:12:12.692Z",
+        "lastSeenAt": "2026-12-23T06:12:12.692Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-privacytests-org-outcome-1798006311984.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-23T06:12:12.692Z",
     "lastTitle": "What are the best private browsers in 2026?",
     "lastSignals": [
       "surface_lost"
@@ -5114,7 +5152,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:40.547Z",
+    "lastScanAt": "2026-12-23T06:17:08.534Z",
     "lastTitle": "n8n Community Nodes Ranked + AI Recipes | RecipeAgents",
     "lastSignals": []
   },
@@ -5760,7 +5798,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:29.263Z",
+    "lastScanAt": "2026-12-23T06:07:38.572Z",
     "lastTitle": "Strikethrough Text Generator – Crossed Out Text, Copy & Paste",
     "lastSignals": []
   },
@@ -5926,7 +5964,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:39.253Z",
+    "lastScanAt": "2026-12-23T06:08:02.461Z",
     "lastTitle": "Free Tattoo Font Generator – Real-Size Preview & Stencil",
     "lastSignals": []
   },
@@ -6106,7 +6144,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:17.705Z",
+    "lastScanAt": "2026-12-23T06:16:07.067Z",
     "lastTitle": "Tier List Maker - Tier Versus",
     "lastSignals": []
   },
@@ -6240,7 +6278,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:18.729Z",
+    "lastScanAt": "2026-12-23T06:07:00.459Z",
     "lastTitle": "ToolMight | Free Developer Tools & Algorithm Visualizers",
     "lastSignals": []
   },
@@ -6407,7 +6445,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:43.809Z",
+    "lastScanAt": "2026-12-23T06:22:09.457Z",
     "lastTitle": "MySQL to PostgreSQL SQL translator (free, in-browser) for Laravel raw queries | TuskShift",
     "lastSignals": []
   },
@@ -6851,7 +6889,7 @@
   },
   "wormhole-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:29:23.113Z",
+    "lastScanAt": "2026-12-23T06:18:36.951Z",
     "lastTitle": "Wormhole - 简单、私密的文件共享",
     "lastSignals": []
   },
@@ -6874,7 +6912,7 @@
   },
   "www-allsubconverter-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:29:04.628Z",
+    "lastScanAt": "2026-12-23T06:18:19.220Z",
     "lastTitle": "Free Online Subtitle Converter & Editor | AllSubConverter",
     "lastSignals": []
   },
@@ -6962,7 +7000,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:28:05.791Z",
+    "lastScanAt": "2026-12-23T06:15:38.457Z",
     "lastTitle": "English to Somali Translator & Practical Somali Learning Guide",
     "lastSignals": []
   },
@@ -6994,7 +7032,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:30:12.011Z",
+    "lastScanAt": "2026-12-23T06:20:39.915Z",
     "lastTitle": "冷蔵庫は搬入できる？幅・階段の確認と経路シミュレーション｜HikkoshiNote",
     "lastSignals": []
   },
@@ -7293,7 +7331,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:27:55.947Z",
+    "lastScanAt": "2026-12-23T06:15:13.656Z",
     "lastTitle": "Wall Paint Calculator: Gallons, Cans & Cost",
     "lastSignals": []
   },
@@ -7432,7 +7470,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-08T06:22:01.361Z",
+    "lastScanAt": "2026-12-23T06:06:15.142Z",
     "lastTitle": "Etsy & Gumroad Fee Calculator 2026 — Profit, Returns & Break-Even Price",
     "lastSignals": []
   },
@@ -7450,7 +7488,7 @@
   },
   "zerowidthcleaner-com-zero-width-space": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-09T06:29:31.141Z",
+    "lastScanAt": "2026-12-23T06:19:14.713Z",
     "lastTitle": "Zero Width Space — Find and Remove Invisible Characters",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-27T02:34:35.270Z",
