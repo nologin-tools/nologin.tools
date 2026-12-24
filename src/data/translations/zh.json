@@ -196,6 +196,12 @@
     "coreTask": "打开 .aup4/.aup3 工程文件，播放混音并导出为 WAV 或 MP3 格式。",
     "description": "直接在浏览器中打开 Audacity 工程文件（Audacity 4 的 .aup4 与 Audacity 3 的 .aup3）：查看所有轨道与音频片段、播放混音、导出 WAV 或 MP3、对受损工程运行恢复报告，并能将 .aup4 降级以便 Audacity 3.7 重新打开。工程通过编译为 WebAssembly 的 SQLite 在本地解析，零数据上传。打开、播放和导出混音完全免费；工程修复、降级和分轨导出功能为 19 美元单次买断许可。所有功能均无需注册账号。"
   },
+  "autosubtitles-app": {
+    "_hash": "65f975ebb138c5c7",
+    "description": "基于浏览器的自动字幕生成与动态字幕工作室，内置本地 Whisper 语音模型、时间轴字幕编辑与 28+ 动态预设，支持免登录导出无水印 SRT 与视频。",
+    "coreTask": "在浏览器本地转写音视频、在时间轴编排动态字幕并免登录导出 SRT 或带字幕视频。",
+    "contentUpdatedAt": "2026-12-24T02:57:15.703Z"
+  },
   "badqualityimagemaker-com": {
     "_hash": "af73eec58b276929",
     "description": "基于浏览器的本地图片降质工具，支持模糊、像素化、压缩降噪与复古滤镜效果。",
@@ -223,6 +229,18 @@
     "description": "浏览器端 3D 打印成本计算器，支持单色/多色切片对比、批量生产规划与本地 CSV/PDF 报价导出。",
     "coreTask": "配置耗材与生产费率或导入切片文件，对比单盘成本并导出报价 CSV。",
     "contentUpdatedAt": "2026-11-18T02:54:15.248Z"
+  },
+  "beeconvert-app": {
+    "_hash": "00d7609263c3d9f9",
+    "description": "基于浏览器的多格式本地文件转换与处理工具套件，内置 450 余项功能，支持图片、音视频、PDF、文档与表格转换及场景预设，无需上传文件或注册账号。",
+    "coreTask": "在浏览器本地免上传转换与压缩图片、音视频、PDF 及文档文件。",
+    "contentUpdatedAt": "2026-12-24T02:39:18.240Z"
+  },
+  "beekit-app": {
+    "_hash": "86cc4c3707d54633",
+    "description": "基于浏览器的图片、视频、音频与创意制作工具套件，内置 450 余项本地处理功能，支持缩放、裁剪、压缩、去背景、水印与 3D 制作工具，无需上传文件或注册账号。",
+    "coreTask": "在浏览器本地免上传编辑、缩放、压缩与处理图片及音视频文件。",
+    "contentUpdatedAt": "2026-12-24T02:42:40.228Z"
   },
   "best-reactiontest-com": {
     "_hash": "b7263a8f278cd6dd",
@@ -1038,6 +1056,12 @@
     "description": "免费中英双语浏览器工具箱，集成 38 款本地运行的 PDF、图片与开发者实用工具，免登录即可处理日常文件与文本。",
     "coreTask": "在浏览器本地使用 JSON 格式化、Base64 编解码及各类 PDF 与图片实用工具，无需注册账号。",
     "contentUpdatedAt": "2026-12-16T02:51:37.561Z"
+  },
+  "filemetawipe-com": {
+    "_hash": "337b94c42b18ce02",
+    "description": "基于浏览器的批量文件元数据检测与清除工具，支持图片、视频、PDF、Office 文档与 CSV 的本地检查、清理、复检与打包导出。",
+    "coreTask": "免登录在浏览器本地批量检测并移除图片、文档与 CSV 文件中的隐藏元数据。",
+    "contentUpdatedAt": "2026-12-24T02:54:12.618Z"
   },
   "fileontap-com": {
     "_hash": "bca43d73d1ddcd05",
@@ -2340,6 +2364,12 @@
     "coreTask": "上传本地 PDF 文档，使用手绘涂鸦、几何图形及文本框进行批注，并一键无水印导出下载批注后的 PDF 文件。",
     "contentUpdatedAt": "2026-11-05T03:08:23.762Z"
   },
+  "pdfdark-org-invert-pdf-colors": {
+    "_hash": "d49ebb5c57b98136",
+    "description": "基于浏览器的 PDF 颜色反转工具，支持将浅色文档转为 Midnight、Sepia、Solarized、OLED 深色主题或将深色课件转为白底打印版，同时保留图片自然色彩。",
+    "coreTask": "在浏览器本地反转 PDF 浅深色模式并直接下载转换后的 PDF 文件。",
+    "contentUpdatedAt": "2026-12-24T02:50:31.995Z"
+  },
   "pdfinjpgumwandeln-com": {
     "coreTask": "纯前端在浏览器中直接将 PDF 转换为 JPG 图片，或将多张 JPG 合并为 PDF",
     "description": "基于浏览器的 PDF 与 JPG 互相转换工具，无需注册即可快速处理。支持 PDF 转 JPG、JPG 转 PDF 及相关图片文档整理流程。"
@@ -2462,6 +2492,12 @@
     "description": "管道与圆管切口模板生成器，可计算展开切割曲线并导出 1:1 可打印 PDF 与 DXF 轮廓。",
     "coreTask": "输入待切管外径、配合管外径和夹角，生成 1:1 可打印 PDF 或 DXF 管道切口模板。",
     "contentUpdatedAt": "2026-11-21T02:45:04.626Z"
+  },
+  "pitchdetector-com": {
+    "_hash": "95d1a3805c5c4d9a",
+    "description": "基于浏览器的在线音高检测与音频分析工具集，支持实时麦克风调音、手动赫兹转音名及本地音频文件音高时间线分析，并提供 CSV/JSON 数据导出。",
+    "coreTask": "免登录通过麦克风或本地音频文件检测音名、赫兹频率、音分偏差与音高曲线，并导出 CSV/JSON 数据。",
+    "contentUpdatedAt": "2026-12-24T03:06:26.617Z"
   },
   "pixelarthive-com": {
     "_hash": "68a4a4bcfa0a795d",
@@ -3702,6 +3738,12 @@
     "description": "无需注册的交互式双败淘汰赛对阵图生成器，支持自定义8支队伍名称并生成打印布局。",
     "coreTask": "输入自定义队伍名称生成8队双败淘汰赛对阵图并支持打印。",
     "contentUpdatedAt": "2026-11-14T02:50:53.287Z"
+  },
+  "www-blockskinlab-com": {
+    "_hash": "62ba2c3135369283",
+    "description": "基于浏览器的图片转 Minecraft 皮肤工具套件，支持拖拽定位身体模板、实时 3D 角色预览、64×64/128×128 PNG 导出以及基岩版/Java 版与手臂模型转换。",
+    "coreTask": "免登录将任意图片映射为 64×64 或 128×128 Minecraft 皮肤，实时 3D 预览并导出本地 PNG。",
+    "contentUpdatedAt": "2026-12-24T03:02:31.579Z"
   },
   "www-brisqnex-com": {
     "_hash": "4b54f225996330b4",
