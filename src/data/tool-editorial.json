@@ -41961,64 +41961,64 @@
   },
   "findthescam-net": {
     "en": {
-      "bestFor": "Checking quick domain safety indicators, WHOIS age, and SSL certificate validity without creating an account.",
+      "bestFor": "Quickly checking basic domain age and shareable lookup URLs when you can tolerate heavy ad overlays and incomplete verification signals.",
       "pros": [
-        "Evaluates domain age, SSL validity, DNS records, and Safe Browsing indicators in a single lookup",
-        "Generates shareable public permalink reports with positive and negative risk signal breakdowns",
-        "Zero registration required to query public web reputation scores"
+        "Runs domain lookup via POST /web-analyzer without requiring sign-up or account creation",
+        "Returns domain registration age (6 years, 11 months, 21 days for excalidraw.com) and a public permalink report URL"
       ],
       "cons": [
-        "Heavily crowded with display advertisements and intrusive full-screen interstitial popups",
-        "Loads multiple Google Analytics (GA4) trackers and Google AdSense telemetry beacons",
-        "Can produce false-positive caution warnings on established domains when server geolocation is omitted"
+        "Top drop-down ad banner covered the header search input and bottom sticky ads produced 0.13 CLS on the landing page",
+        "Marked excalidraw.com as 42/100 High Risk after Safe Browsing (Not checked), SSL Certificate (Not verified), and Server Location (Not detected) failed to populate",
+        "Emitted 20 outgoing network payloads including Google Analytics, Google AdSense, and Google Funding Choices"
       ],
-      "privacyVerdict": "Searched domains are submitted to the backend server via POST /web-analyzer; observed 4 Google Analytics payloads across two measurement IDs alongside Google AdSense and Funding Choices network requests.",
+      "privacyVerdict": "Submitted domains are sent to the backend via POST findthescam.net/web-analyzer; observed 20 outgoing payloads during the lookup including www.google-analytics.com/g/collect, pagead2.googlesyndication.com/pagead/ping, and fundingchoicesmessages.google.com.",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
-      "benchmarkNotes": "Queried excalidraw.com, processed domain validation via POST /web-analyzer in 2.3s, generated an 82/100 trust score with technical WHOIS breakdown, and navigated around an interstitial overlay ad.",
-      "testedAt": "2026-09"
+      "verdictTier": "emergency-only",
+      "benchmarkNotes": "Re-evaluated excalidraw.com via header domain form (POST /web-analyzer -> /check-website/excalidraw.com); returned 42/100 High Risk with Safe Browsing 'Not checked', SSL 'Not verified', Server Location 'Not detected', domain age 6y 11m 21d; landing CLS 0.13 with top/bottom ad overlays and 20 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:38:24.418Z"
     },
     "zh": {
-      "bestFor": "免注册快速查询陌生域名的注册年限、SSL 证书状态与基础风险评级的用户。",
+      "bestFor": "无需注册快速查看域名注册年限与公开报告链接，但需忍受较重广告遮挡与部分安全信号缺失。",
       "pros": [
-        "单次查询即可汇总域名年龄、SSL 证书有效性、DNS 解析记录及安全信誉指标",
-        "生成公开可分享的检测结果永久链接，并分类列出正面与风险信号细节",
-        "无需注册账号或绑定手机即可查看全量技术诊断报告"
+        "无需注册即可通过 POST /web-analyzer 发起域名查询",
+        "可提取域名注册年限（如 excalidraw.com 显示 6 年 11 个月 21 天）并生成可分享的永久报告链接"
       ],
       "cons": [
-        "页面充斥大量展示广告，且在浏览报告时会弹出阻断视线的全屏插页广告",
-        "内嵌两个不同 ID 的 Google Analytics（GA4）统计信标与 Google AdSense 广告代码",
-        "在未抓取到服务器地理位置时容易对正规老牌站点给出偏保守的警告评级"
+        "顶部下拉广告横幅遮挡导航栏输入框，配合底部悬浮广告导致首页 CLS 达到 0.13",
+        "实测查询 excalidraw.com 时安全浏览、SSL 证书与服务器位置均未检出，误判为 42/100 高风险",
+        "单次查询捕获 20 次外发请求，包含 Google Analytics、Google AdSense 与 Funding Choices 遥测"
       ],
-      "privacyVerdict": "查询的域名通过 POST /web-analyzer 提交至后端服务器进行分析；测试期间捕获到涵盖两个统计 ID 的 4 次 GA4 数据信标，以及 Google AdSense 广告与隐私授权弹窗请求。",
+      "privacyVerdict": "待查询域名会通过 POST findthescam.net/web-analyzer 发送至服务端；本次查询共捕获 20 次外发载荷，包含 www.google-analytics.com/g/collect、pagead2.googlesyndication.com/pagead/ping 及 fundingchoicesmessages.google.com。",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
-      "benchmarkNotes": "输入 excalidraw.com 进行检测，后端在 2.3 秒内完成扫描并生成 82/100 信任分及 WHOIS 详单，成功关闭弹出的插页广告查阅完整报告。",
-      "testedAt": "2026-09"
+      "verdictTier": "emergency-only",
+      "benchmarkNotes": "复测通过顶部输入框提交 excalidraw.com（POST /web-analyzer 跳转至 /check-website/excalidraw.com），返回 42/100 High Risk，其中 Safe Browsing 显示 Not checked、SSL 显示 Not verified、Server Location 显示 Not detected，仅域名年龄（6 年 11 月 21 天）正常；首页广告导致 CLS 0.13，共 20 次外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:38:24.418Z"
     },
     "ja": {
       "bestFor": "アカウントを作成せずに、ドメインの安全性インジケーター、WHOIS の有効期間、SSL 証明書の有効性を簡単にチェックします。",
@@ -42035,20 +42035,20 @@
       "privacyVerdict": "検索されたドメインは、POST /web-analyzer 経由でバックエンド サーバーに送信されます。 Google AdSense およびファンディング チョイスのネットワーク リクエストとともに、2 つの測定 ID にわたって 4 つの Google Analytics ペイロードが観察されました。",
       "benchmarkNotes": "excalidraw.com にクエリを実行し、POST /web-analyzer によるドメイン検証を 2.3 秒で処理し、技術的な WHOIS の内訳を含む 82/100 の信頼スコアを生成し、インタースティシャル オーバーレイ広告をナビゲートしました。",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "계정을 만들지 않고도 빠른 도메인 안전 표시기, WHOIS 연령, SSL 인증서 유효성을 확인할 수 있습니다.",
@@ -42065,20 +42065,20 @@
       "privacyVerdict": "검색된 도메인은 POST /web-analyzer를 통해 백엔드 서버에 제출됩니다. Google 애드센스 및 Funding Choices 네트워크 요청과 함께 두 개의 측정 ID에서 4개의 Google Analytics 페이로드를 관찰했습니다.",
       "benchmarkNotes": "excalidraw.com에 쿼리하고, 2.3초에 POST /web-analyzer를 통해 도메인 검증을 처리하고, 기술적인 WHOIS 분석으로 82/100 신뢰 점수를 생성하고, 삽입 오버레이 광고를 탐색했습니다.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Verificación rápida de indicadores de seguridad del dominio, antigüedad de WHOIS y validez del certificado SSL sin crear una cuenta.",
@@ -42095,20 +42095,20 @@
       "privacyVerdict": "Los dominios buscados se envían al servidor backend mediante POST /web-analyzer; observó cuatro cargas útiles de Google Analytics en dos ID de medición junto con las solicitudes de red de Google AdSense y Funding Choices.",
       "benchmarkNotes": "Consultó excalidraw.com, procesó la validación del dominio mediante POST/web-analyzer en 2,3 segundos, generó una puntuación de confianza de 82/100 con desglose técnico de WHOIS y navegó por un anuncio intersticial superpuesto.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Vérification rapide des indicateurs de sécurité du domaine, de l'âge WHOIS et de la validité du certificat SSL sans créer de compte.",
@@ -42125,20 +42125,20 @@
       "privacyVerdict": "Les domaines recherchés sont soumis au serveur backend via POST /web-analyzer ; observé 4 charges utiles Google Analytics sur deux ID de mesure parallèlement aux requêtes réseau Google AdSense et Funding Choices.",
       "benchmarkNotes": "J'ai interrogé excalidraw.com, traité la validation du domaine via POST/web-analyzer en 2,3 secondes, généré un score de confiance de 82/100 avec une ventilation technique WHOIS et navigué autour d'une annonce interstitielle superposée.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Überprüfen Sie schnelle Domain-Sicherheitsindikatoren, WHOIS-Alter und Gültigkeit des SSL-Zertifikats, ohne ein Konto zu erstellen.",
@@ -42155,20 +42155,20 @@
       "privacyVerdict": "Gesuchte Domains werden per POST /web-analyzer an den Backend-Server übermittelt; beobachtete 4 Google Analytics-Nutzlasten über zwei Mess-IDs hinweg neben Google AdSense- und Funding Choices-Netzwerkanfragen.",
       "benchmarkNotes": "Fragte excalidraw.com ab, verarbeitete die Domain-Validierung über POST /web-analyzer in 2,3 Sekunden, generierte einen Vertrauenswert von 82/100 mit technischer WHOIS-Aufschlüsselung und navigierte um eine Interstitial-Overlay-Anzeige herum.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Verificando indicadores rápidos de segurança de domínio, idade WHOIS e validade do certificado SSL sem criar uma conta.",
@@ -42185,20 +42185,20 @@
       "privacyVerdict": "Os domínios pesquisados ​​são enviados ao servidor backend via POST /web-analyzer; observou quatro cargas úteis do Google Analytics em dois IDs de medição junto com solicitações de rede do Google AdSense e do Funding Choices.",
       "benchmarkNotes": "Consultado excalidraw.com, processou a validação de domínio via POST /web-analyzer em 2,3s, gerou uma pontuação de confiança de 82/100 com detalhamento técnico do WHOIS e navegou em torno de um anúncio de sobreposição intersticial.",
       "productScore": {
-        "overall": 70,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 13,
-        "polish": 12
+        "overall": 60,
+        "frictionless": 14,
+        "depth": 11,
+        "exportFreedom": 14,
+        "privacy": 11,
+        "polish": 10
       },
-      "verdictTier": "capable-utility",
+      "verdictTier": "emergency-only",
       "alternativeTo": [
         "Scamadviser",
         "URLVoid",
         "VirusTotal"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "imagecompressortokb-com": {
@@ -44623,18 +44623,17 @@
   },
   "betterhabitsdaily-com-tracker": {
     "en": {
-      "bestFor": "Developers and focused professionals who want a minimalist, account-free daily habit and streak tracker with gamified XP leveling that stores all data locally in the browser.",
+      "bestFor": "Tracking daily habits, streaks, and categorized challenges directly in the browser without creating an account.",
       "pros": [
-        "Instant friction-free start with pre-configured developer habits (deep work, code side project, walk breaks)",
-        "Gamified habit building featuring an XP progression bar, daily streak counters, and categorized challenges",
-        "Zero cloud accounts or backend syncing required; all habits and completion history persist locally in localStorage",
-        "Zero paywalls or functional restrictions on habit creation"
+        "Loads directly into a working habit tracker with preset task, custom habit input (+ Add), XP bar, and daily streak counter with zero login prompts",
+        "Persists custom habits, completion state, streak count, and XP locally inside localStorage under the bhd-tracker key",
+        "Zero main-thread freeze (0ms) and 0.00 CLS across habit creation, category filtering, and check-off actions"
       ],
       "cons": [
-        "Lacks a built-in one-click JSON or CSV data backup and export button on the interface",
-        "Emits PostHog telemetry payloads (with masked IP) and Cloudflare RUM for anonymous traffic monitoring"
+        "No built-in JSON or CSV export/import button to back up or migrate localStorage habit history across devices",
+        "Emits PostHog analytics and Cloudflare RUM beacons (POST us.i.posthog.com/e/, POST us.i.posthog.com/i/v0/e/, POST /cdn-cgi/rum) despite claiming nothing leaves the browser"
       ],
-      "privacyVerdict": "Habit lists, streak counts, and XP progression are stored strictly inside the browser's localStorage under the bhd-tracker key; observed 5 PostHog telemetry payloads (with ip=0) and 1 Cloudflare RUM request with zero habit details sent upstream.",
+      "privacyVerdict": "Habit entries, streak count, and XP state persisted locally in browser localStorage (bhd-tracker); during the tested flow, 4 analytics/RUM payloads were sent to PostHog (us.i.posthog.com/e/, us.i.posthog.com/i/v0/e/) and Cloudflare RUM (/cdn-cgi/rum).",
       "alternativeTo": [
         "Everyday",
         "Habitica",
@@ -44645,27 +44644,27 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Added preset developer habit into bhd-tracker with 0ms freeze latency and 0.01 CLS. Checked off task to trigger 1-day streak and 5 XP, completed 30-minute walk challenge (+20 XP), and verified local persistence across 6 PostHog and RUM telemetry payloads.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Re-evaluated adding custom habit 'Read 20 pages of technical docs' via + Add, toggling completion (0/2 to 1/2 done, 1-day streak, 5/100 XP), and switching Daily Challenges to Fitness; 0ms max freeze, 0.00 CLS, localStorage key bhd-tracker verified, 4 analytics/RUM payloads observed.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:36:20.491Z"
     },
     "zh": {
-      "bestFor": "希望在浏览器中免登录、免配置跟踪日常专注习惯与连续打卡天数，并通过经验值（XP）与日常挑战进行轻量游戏化激励的开发者与效率工作者。",
+      "bestFor": "无需注册账号、直接在浏览器中记录每日习惯、连续打卡天数与分类挑战的轻量追踪。",
       "pros": [
-        "即开即用零配置，内置专为开发者定制的高频习惯（深度工作 2 小时、编码副业项目、散步休息）",
-        "融入轻量游戏化机制，具备经验值（XP）等级进度条、每日连续打卡计数器与多分类挑战任务",
-        "无需注册任何云端账户，所有打卡状态与完成历史均加密保存在本地浏览器的 localStorage 中",
-        "完全免费无内购，无习惯添加数量限制与功能封锁"
+        "首屏即进入可用习惯清单，支持自定义新增（+ Add）、勾选打卡、XP 经验条与连续天数统计，全程无登录拦截",
+        "自定义习惯、打卡记录、连击数与经验值均写入浏览器 localStorage（bhd-tracker 键）",
+        "新增、筛选与勾选全程 0ms 主线程冻结与 0.00 CLS，界面响应干脆"
       ],
       "cons": [
-        "界面暂未提供一键导出 JSON 或 CSV 本地备份的快捷下载按钮",
-        "页面会向 PostHog（附带 ip=0 掩码）及 Cloudflare RUM 发送匿名性能与访问监测数据包"
+        "页面缺少内置 JSON 或 CSV 备份导出/导入按钮，无法直接跨设备迁移本地记录",
+        "尽管页面宣称数据不离开浏览器，实测仍发送了 PostHog 与 Cloudflare RUM 统计请求（us.i.posthog.com 与 /cdn-cgi/rum）"
       ],
-      "privacyVerdict": "习惯列表、打卡天数与经验值均严格保存在浏览器本地的 localStorage（bhd-tracker 键）中；实测仅记录到 5 次发往 PostHog 的匿名访问上报（已启用 ip=0 匿名化）与 1 次 Cloudflare RUM 请求，未泄露任何个人打卡内容。",
+      "privacyVerdict": "实测习惯条目、连击数与 XP 状态保存在本地 localStorage（bhd-tracker）；测试期间捕获 4 次分析与性能遥测请求，发往 PostHog（us.i.posthog.com/e/、us.i.posthog.com/i/v0/e/）与 Cloudflare RUM（/cdn-cgi/rum）。",
       "alternativeTo": [
         "Everyday",
         "Habitica",
@@ -44676,13 +44675,14 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "一键添加开发者预设习惯至 bhd-tracker，界面卡顿 0ms 且 CLS 为 0.01。完成打卡触发 1 天连续记录并获取 5 XP，顺利提交 30 分钟户外散步挑战（+20 XP），在 6 次 PostHog 与 RUM 匿名统计下确认本地数据持久化正常。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "复测通过 + Add 新增习惯“Read 20 pages of technical docs”并完成勾选（0/2 更新至 1/2 done、1 day streak、5/100 XP），切换 Daily Challenges 至 Fitness 分类；实测 0ms 最大冻结、0.00 CLS，验证 localStorage 键 bhd-tracker，观测到 4 次分析/RUM 外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:36:20.492Z"
     },
     "ja": {
       "bestFor": "すべてのデータをブラウザーにローカルに保存する、ゲーム化された XP 平準化を備えたミニマリストでアカウント不要の毎日の習慣とストリーク トラッカーを求める開発者と専門家。",
@@ -44702,9 +44702,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44713,7 +44713,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "모든 데이터를 브라우저에 로컬로 저장하는 게임화된 XP 레벨링 기능을 갖춘 미니멀하고 계정 없는 일상 습관 및 연속 추적기를 원하는 개발자 및 집중 전문가.",
@@ -44733,9 +44733,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44744,7 +44744,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Desarrolladores y profesionales enfocados que desean un rastreador de rachas y hábitos diarios minimalista y sin cuentas con nivelación de XP gamificada que almacene todos los datos localmente en el navegador.",
@@ -44764,9 +44764,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44775,7 +44775,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Développeurs et professionnels ciblés qui souhaitent une habitude quotidienne minimaliste et sans compte et un suivi des séquences avec une mise à niveau XP gamifiée qui stocke toutes les données localement dans le navigateur.",
@@ -44795,9 +44795,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44806,7 +44806,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Entwickler und fokussierte Profis, die einen minimalistischen, kontofreien täglichen Gewohnheits- und Streak-Tracker mit gamifiziertem XP-Leveling wünschen, der alle Daten lokal im Browser speichert.",
@@ -44826,9 +44826,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44837,7 +44837,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Desenvolvedores e profissionais focados que desejam um hábito diário minimalista e sem conta e um rastreador de sequências com nivelamento XP gamificado que armazena todos os dados localmente no navegador.",
@@ -44857,9 +44857,9 @@
         "overall": 72,
         "frictionless": 17,
         "depth": 13,
-        "exportFreedom": 15,
+        "exportFreedom": 14,
         "privacy": 15,
-        "polish": 12
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -44868,7 +44868,7 @@
         "Streaks",
         "Loop Habit Tracker"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "utilbear-com": {
@@ -94005,6 +94005,552 @@
       "benchmarkNotes": "展开手动频率转换面板并填入 523.25 Hz，跳转至 /audio-file-pitch-detector/ 本地分析 1.00 秒 440 Hz WAV 样本（精准识别为 440.0 Hz · A4，中位数 440.0 Hz，有声时长 1.0 秒），点击 Download CSV 导出 1,089 字节清洁 CSV 文件。测得最大长任务 145ms、首页 CLS 0.17、外发 GA4/AdSense 载荷 6 条。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-24T03:06:26.467Z"
+    }
+  },
+  "timesheetcalculatorapp-com": {
+    "en": {
+      "bestFor": "Calculating weekly, biweekly, semi-monthly, or monthly work hours, unpaid breaks, overtime, and gross pay for one or more people with clean CSV export.",
+      "pros": [
+        "Supports four pay periods, Federal and California overtime rules, automatic unpaid break deductions, overnight shifts, multiple shifts per day, and multi-person rows with zero login",
+        "Verified clean 744-byte CSV download containing daily start/end times, decimal hours, overtime breakdown, and USD gross pay with no watermark or auth trap",
+        "Saves timesheet periods locally under localStorage key hourbrief:timesheet-calculator:v1 and offers Copy totals plus Print / Save as PDF"
+      ],
+      "cons": [
+        "Initial page load recorded 0.14 CLS and 107ms max task latency",
+        "Professional styled PDF export requires a one-time paid upgrade while CSV and browser print remain free",
+        "Emits Cloudflare RUM (/cdn-cgi/rum) and pvuv analytics (POST in.pvuv.ai/in) beacons during usage"
+      ],
+      "privacyVerdict": "Timesheet inputs, calculations, localStorage persistence (hourbrief:timesheet-calculator:v1), and CSV generation stayed in the browser with no timesheet data uploaded; 3 telemetry payloads were observed to /cdn-cgi/rum and in.pvuv.ai/in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered $45/hr USD rate across 5 prefilled 09:00-17:30 shifts (30 min auto break), added a second person row, saved period to localStorage, clicked Copy totals, and downloaded a 744-byte UTF-8 CSV confirming 40:00 regular hours and $1,800.00 gross pay (107ms max freeze, 0.14 CLS, 3 RUM/analytics payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:40:05.448Z"
+    },
+    "zh": {
+      "bestFor": "免登录核算周/双周/半月/月度工时、无薪休息扣减、加班倍率与多人薪资汇总，并直接导出标准 CSV 明细。",
+      "pros": [
+        "支持四种发薪周期、联邦/加州加班规则、自动扣减休息时长、跨夜班次、单日多班次及多人并行核算，全程免登录",
+        "实测 Download CSV 导出 744 字节标准 CSV 文件，完整包含起止时间、十进制工时、加班统计与薪资总额，无水印或登录拦截",
+        "支持将当前周期保存至 localStorage（hourbrief:timesheet-calculator:v1），并提供 Copy totals 与浏览器打印/另存 PDF"
+      ],
+      "cons": [
+        "首屏加载观测到 0.14 CLS 与 107ms 最大主线程阻塞",
+        "排版增强版 Professional PDF 需一次性付费解锁，免费版提供 CSV 导出与基础打印",
+        "使用期间观测到 Cloudflare RUM（/cdn-cgi/rum）与 pvuv 统计（POST in.pvuv.ai/in）外发请求"
+      ],
+      "privacyVerdict": "工时录入、计算、本地存储（hourbrief:timesheet-calculator:v1）与 CSV 生成均在浏览器内完成，未观测到工时数据上传；测试期间捕获 3 次遥测请求，发往 /cdn-cgi/rum 与 in.pvuv.ai/in。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "设置时薪 $45 USD，核算 5 个 09:00-17:30 班次（自动扣减 30 分钟休息），测试新增多人行、保存周期至 localStorage、复制汇总并下载 744 字节 CSV（核验 40:00 常规工时与 $1,800.00 总薪资）；实测 107ms 最大冻结、0.14 CLS、3 次分析/RUM 外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:40:05.449Z"
+    }
+  },
+  "dingyuejia-com": {
+    "en": {
+      "bestFor": "Comparing verified AI subscription reseller prices and delivery/risk metadata across 12 models, plus running a no-login OpenAI IP, DNS, timezone, and endpoint latency check.",
+      "pros": [
+        "Interactive quote comparator covers 12 AI models, 174 merchants, and 1,529 quotes with search, sort, delivery type, speed, stock, and low-risk filters plus statistical outlier exclusion without login",
+        "Built-in /openai-ip-check diagnostic tests public IP region, ChatGPT official region eligibility, timezone delta, DNS resolver match, WebRTC ICE support, and live response times to chatgpt.com, openai.com, and api.openai.com",
+        "Provides one-click report summary copy (复制摘要) on the IP diagnostic page and transparent disclosure of third-party check endpoints"
+      ],
+      "cons": [
+        "Price comparison tables display inline sponsor banners (广告) and offer no CSV or JSON export button",
+        "Emits Umami and pvuv analytics payloads (POST gateway.umami.is/api/send, POST in.pvuv.ai/in) across page navigation",
+        "Interface is primarily Chinese-only and initial landing recorded a 209ms max main-thread task"
+      ],
+      "privacyVerdict": "Search and price-comparison filters query first-party server routes (GET dingyuejia.com/search, GET /product/chatgpt-plus), while /openai-ip-check contacts IPWho, Cloudflare STUN, Surfshark, and OpenAI endpoints on demand; 17 total payloads were observed including POST gateway.umami.is/api/send and POST in.pvuv.ai/in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched 'Claude' (/search?q=Claude), applied quote filters on /product/chatgpt-plus (162 verified quotes, ¥71.68 lowest valid vs ¥54 outlier flagged), then ran /openai-ip-check returning 100/100 consistency score and latencies (chatgpt.com 618ms, openai.com 467ms, api.openai.com 363ms) and clicked 复制摘要; 209ms landing / 54ms check max freeze, 0.03-0.10 CLS, 17 payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:44:00.651Z"
+    },
+    "zh": {
+      "bestFor": "免登录比价 12 款主流 AI 会员代充报价与交付风控条件，并一键检测 OpenAI 出口 IP、DNS、时区一致性与官方端点连通耗时。",
+      "pros": [
+        "比价工作台覆盖 12 个模型、174 家商家与 1529 条报价，免登录支持关键词搜索、排序、交付方式、到账时间、仅看有货与低风险筛选，并自动剔除异常低价",
+        "内置 /openai-ip-check 工具实测可一键检测公网出口 IP、ChatGPT 官方地区支持、时区差、DNS 解析区域、WebRTC 与 chatgpt.com/openai.com/api.openai.com 响应延迟",
+        "IP 检测报告支持一键“复制摘要”，并明确披露第三方检测端点与不保存历史记录的隐私说明"
+      ],
+      "cons": [
+        "报价列表页含内嵌商家推广横幅（广告），且比价表格缺少 CSV/JSON 导出按钮",
+        "页面浏览期间发送了 Umami 与 pvuv 统计载荷（POST gateway.umami.is/api/send、POST in.pvuv.ai/in）",
+        "站点以中文界面为主，首页首次加载存在 209ms 主线程长任务"
+      ],
+      "privacyVerdict": "搜索与比价筛选访问站点服务端接口（GET dingyuejia.com/search、GET /product/chatgpt-plus），/openai-ip-check 点击触发后按需连接 IPWho、Cloudflare STUN、Surfshark 及 OpenAI 端点；全程观测到 17 次外发载荷，含 POST gateway.umami.is/api/send 与 POST in.pvuv.ai/in 统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 13,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "首页搜索“Claude”进入 /search?q=Claude，在 /product/chatgpt-plus 测试“应用筛选”（162 条有效核验报价，最低有效价 ¥71.68 并标注 ¥54 异常低价）；随后在 /openai-ip-check 点击“开始检测”输出 100/100 环境一致性报告与站点耗时（chatgpt.com 618ms、openai.com 467ms、api.openai.com 363ms）并点击“复制摘要”；首页最大冻结 209ms、检测页 54ms，CLS 0.03-0.10，共 17 次外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:44:00.651Z"
+    }
+  },
+  "project-desk-toolkit-netlify-app-capacity-calculator": {
+    "en": {
+      "bestFor": "Estimating weekly team available hours, planned workload, and per-person capacity bottlenecks without sign-up or trackers.",
+      "pros": [
+        "Pre-populates a 3-person working example and computes both team totals and per-person over-capacity gaps (working hours minus leave, meetings, and other work) up to 10 people",
+        "Triggers browser Print / save as PDF cleanly with zero auth trap or watermark",
+        "Recorded 0ms main-thread freeze, 0.00 CLS, and zero third-party analytics or ad scripts"
+      ],
+      "cons": [
+        "No CSV or JSON export and no localStorage persistence, so refreshing clears entered rows",
+        "Limited to single-week hour planning for up to 10 people without multi-week sprint scheduling"
+      ],
+      "privacyVerdict": "Observed only 1 initial page request (GET project-desk-toolkit.netlify.app/capacity-calculator/) across 6 turns; no analytics beacons or form-input payloads were transmitted during edits, calculations, or print export.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Renamed Person A to 'Frontend Lead', added a 4th team member row via 'Add a person', updated project hours to 28, clicked 'Calculate capacity' (100 available / 56 planned / 4h gap on Frontend Lead), and verified 'Print / save as PDF' trigger; 0ms max freeze, 0.00 CLS, 1 GET payload total.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:46:04.122Z"
+    },
+    "zh": {
+      "bestFor": "免登录、无追踪快速测算团队单周可用工时、计划负荷与个人超载缺口。",
+      "pros": [
+        "内置 3 人示例，支持扩展至最多 10 人，按“总工时 − 请假 − 会议 − 其他事务”实时核算团队总量与个人超负荷缺口",
+        "实测 Print / save as PDF 正常触发浏览器打印/导出流程，无登录拦截或水印",
+        "全程 0ms 主线程冻结、0.00 CLS，无任何第三方统计或广告脚本"
+      ],
+      "cons": [
+        "缺少 CSV/JSON 文件导出与 localStorage 本地保存，刷新页面后输入即清空",
+        "仅覆盖单周最多 10 人的工时规划，不支持多周排期或成本核算"
+      ],
+      "privacyVerdict": "6 轮操作全程仅观测到 1 次初始页面请求（GET project-desk-toolkit.netlify.app/capacity-calculator/），编辑、计算与打印导出期间无任何表单载荷外发或第三方统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "将 Person A 改为“Frontend Lead”并点击 Add a person 新增第 4 行，调整项目工时为 28 后点击 Calculate capacity（输出 100 可用工时 / 56 计划工时 / Frontend Lead 超载 4 小时），随后验证 Print / save as PDF 触发；0ms 最大冻结、0.00 CLS、全程仅 1 次 GET 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:46:04.123Z"
+    }
+  },
+  "nuzzle-mom-en-tools-due-date-calculator": {
+    "en": {
+      "bestFor": "Calculating estimated due dates and gestational weeks/days by care-team due date (40w/41w conventions) or last menstrual period without trackers or sign-up.",
+      "pros": [
+        "Supports both care-team assigned due date (explicitly choosing 40-week or 41-week conventions) and last-period estimates with 21-35 day cycle adjustment and custom reference dates",
+        "Recorded zero third-party trackers, 54ms max main-thread task, and 0.00 CLS with clear clinical disclaimers",
+        "Explicitly keeps all date entries in the open page without submitting or saving user data"
+      ],
+      "cons": [
+        "No one-click Copy result, Print view, or ICS milestone calendar export button on the results card",
+        "Header Download and Pricing buttons promote the companion Nuzzle mobile app rather than web export features"
+      ],
+      "privacyVerdict": "Observed only 1 initial page request (GET nuzzle.mom/en/tools/due-date-calculator) across 6 turns; zero analytics beacons or date-input payloads were transmitted during calculation.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 13,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Switched to 'Estimate from my last period', entered 2026-08-15 with regular cycle confirmation, clicked Calculate to compute May 22, 2027 due date and 18 weeks + 6 days on Dec 25, 2026, and checked for export controls (none present beyond app Download CTA); 54ms max freeze, 0.00 CLS, 1 GET payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:49:36.399Z"
+    },
+    "zh": {
+      "bestFor": "免登录、无追踪按医生预产期（支持 40 周/41 周标准）或末次月经与周期长度核算预产期及指定日期的孕周孕天。",
+      "pros": [
+        "支持“已有产检预产期（可选 40 周/41 周口径）”与“末次月经推算（支持 21-35 天规律周期调节）”双模式，并可指定任意参考日期核算孕周",
+        "全程未观测到任何第三方统计脚本，最大主线程冻结 54ms、CLS 0.00，医学口径说明严谨清晰",
+        "页面明确声明所有日期仅留存在当前页面内，不提交也不保存任何个人记录"
+      ],
+      "cons": [
+        "结果卡片缺少一键复制摘要、打印视图或 ICS 里程碑日历导出功能",
+        "顶部导航栏的 Download 与 Pricing 按钮面向配套移动端 App 而非网页端导出功能"
+      ],
+      "privacyVerdict": "6 轮交互仅捕获 1 次初始页面请求（GET nuzzle.mom/en/tools/due-date-calculator），计算期间未向服务端上传日期参数，也未观测到任何第三方分析追踪请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 13,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "切换至 Estimate from my last period 模式，录入 2026-08-15 并勾选规律周期确认后点击 Calculate，准确输出 2027-05-22 预产期及 2026-12-25 当日 18 周 + 6 天孕周；核验页面无数据导出控件（顶部 Download 为 App 下载入口）；54ms 最大冻结、0.00 CLS、仅 1 次 GET 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:49:36.400Z"
+    }
+  },
+  "dafontonline-com": {
+    "en": {
+      "bestFor": "Previewing custom text in free fonts with plain-English license notes and generating copy-paste Unicode font styles without creating an account.",
+      "pros": [
+        "Homepage 'Type Anything' box renders custom input live across real fonts (Dorblue, Bagel Fat One, Lazy Dog, Satisfy) alongside font pairing, comparison, and license lookup tools",
+        "Dedicated /font-generator/ produces 100+ categorized Unicode styles (Gothic, Cursive, Bold, Glitch, Symbols) with clean one-click Copy and shareable design link export",
+        "Zero main-thread freeze (0ms) and low layout shift (0.00-0.02 CLS) across tested interactions"
+      ],
+      "cons": [
+        "Triggers an intrusive full-screen Google AdSense vignette modal over the generator workspace alongside large display banners and inline ad chips",
+        "Emitted 33 third-party ad and analytics payloads across navigation (Google Analytics, Google AdSense, Google Funding Choices, and Cloudflare RUM)"
+      ],
+      "privacyVerdict": "Live font preview and Unicode styling run locally in the browser without uploading typed text to a first-party API; however, 33 outgoing payloads were observed to www.google-analytics.com/g/collect, pagead2.googlesyndication.com/pagead/ping, fundingchoicesmessages.google.com, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed 'NoLogin Tools' into homepage #hero-in live font previewer, opened /font-generator/ (full-screen Google AdSense vignette modal appeared over the page), typed 'NoLogin Tools 2026' into #daf-tg-1, filtered Gothic (9 Fraktur/Bold Gothic/Glitch styles), and exported via 'Copy link to this design' (80-char clean clipboard capture, zero watermark); 0ms max freeze, 0.00-0.02 CLS, 33 ad/analytics payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:52:27.237Z"
+    },
+    "zh": {
+      "bestFor": "免登录实时预览免费字体效果、核查授权说明，并快速生成 100+ 风格的可复制 Unicode 花体字。",
+      "pros": [
+        "首页 TYPE ANYTHING 输入框支持实时在真实字体（Dorblue、Bagel Fat One、Lazy Dog、Satisfy）中渲染自定义文本，并提供字体配对、对比与人工核验授权页",
+        "/font-generator/ 提供 100+ 分类 Unicode 字体样式（Gothic、Cursive、Bold、Glitch 等），支持一键复制与分享设计链接",
+        "测试全程 0ms 主线程冻结，CLS 保持在 0.00–0.02"
+      ],
+      "cons": [
+        "进入生成器页面后弹出全屏 Google AdSense 插屏广告遮挡视口，且页内存在大尺寸展示广告与文内广告链接",
+        "浏览与操作期间捕获 33 次第三方广告与分析请求（Google Analytics、AdSense、Funding Choices 与 Cloudflare RUM）"
+      ],
+      "privacyVerdict": "实时字体预览与 Unicode 样式转换均在浏览器端完成，未观测到输入文本上传至服务端 API；但测试期间捕获 33 次外发载荷，发往 www.google-analytics.com/g/collect、pagead2.googlesyndication.com/pagead/ping、fundingchoicesmessages.google.com 及 /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 16,
+        "privacy": 12,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在首页 #hero-in 实时渲染“NoLogin Tools”，进入 /font-generator/ 时弹出全屏 AdSense 插屏广告，在 #daf-tg-1 输入“NoLogin Tools 2026”并筛选 Gothic 分类（生成 9 种哥特/花体样式），验证“Copy link to this design”剪贴板导出（80 字符无水印）；实测 0ms 最大冻结、0.00–0.02 CLS、33 次广告/统计载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:52:27.238Z"
+    }
+  },
+  "dictjet-com": {
+    "en": {
+      "bestFor": "Transcribing audio and video files up to 30 minutes free without sign-up and exporting clean SRT, VTT, and TXT files.",
+      "pros": [
+        "Decodes MP3, M4A, WAV, OGG, FLAC, MP4, and MOV locally in the browser (verified 1.0s, 1 ch, 48000 Hz on sample.wav) before sending 16 kHz mono slices to the recognizer without requiring an account",
+        "Transparent 30-minute free window per file (up to 3 files/day) with verified 521-byte .srt download, plus .vtt, .txt, Copy text, and companion subtitle editor/converter tools",
+        "Clearly documents its hybrid cloud architecture, free caps, and optional one-time $4.99 pay-per-file unlock with zero deceptive popups or ads"
+      ],
+      "cons": [
+        "Requires server-side recognition via POST /api/job/.../free rather than fully offline transcription, and caps free runs at 30 minutes / 3 files per day",
+        "Emits Google Analytics (www.google-analytics.com/g/collect), Cloudflare RUM (/cdn-cgi/rum), and pvuv analytics (in.pvuv.ai/in) payloads"
+      ],
+      "privacyVerdict": "Original audio/video files are decoded locally in the browser while 16 kHz mono WAV slices are sent to POST /api/job/<id>/free for cloud speech recognition; observed 15 outgoing payloads including Google Analytics (www.google-analytics.com/g/collect), /cdn-cgi/rum, and in.pvuv.ai/in.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.wav (decoded locally as 1.0s, 1 ch, 48000 Hz) and ran 'Transcribe 30 minutes free' (POST /api/job/jkrtvj8vy82ce7w37exte/free completed in free window with 1 slice); loaded sample clip (0:24, 60 words, 5 cues) and downloaded clean 521-byte .srt file with valid timestamps and zero watermark; 100ms max freeze, 0.00-0.09 CLS, 15 payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:56:38.015Z"
+    },
+    "zh": {
+      "bestFor": "免登录免费转写 30 分钟以内音视频（每天最多 3 个文件），并直接导出无水印 SRT、VTT 与 TXT 字幕/文稿。",
+      "pros": [
+        "浏览器本地解码 MP3/M4A/WAV/OGG/FLAC/MP4/MOV（实测 sample.wav 识别为 1.0s、单声道、48000 Hz），仅上传 16 kHz 单声道切片，全程免注册",
+        "单文件前 30 分钟免费（每日 3 次），实测 Download .srt 导出 521 字节标准时间轴字幕且无水印，同时提供 .vtt/.txt/复制及字幕编辑与格式转换工具",
+        "首页坦诚说明混合云切片机制、免费额度与 $4.99 按文件一次性解锁选项，无诱导弹窗或广告"
+      ],
+      "cons": [
+        "语音识别需依赖服务端接口（POST /api/job/.../free）而非离线 Whisper，免费额度限制为单文件 30 分钟且每日 3 个文件",
+        "测试期间发送了 Google Analytics（www.google-analytics.com/g/collect）、Cloudflare RUM（/cdn-cgi/rum）与 pvuv（in.pvuv.ai/in）遥测请求"
+      ],
+      "privacyVerdict": "原始音视频文件在浏览器内本地解码，随后将 16 kHz 单声道切片通过 POST /api/job/<id>/free 发送至云端识别；全程观测到 15 次外发载荷，包含 Google Analytics、Cloudflare RUM 与 pvuv 统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 18,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 sample.wav（本地解码为 1.0s、1 ch、48000 Hz）并点击 Transcribe 30 minutes free 完成免费窗口识别（POST /api/job/jkrtvj8vy82ce7w37exte/free）；随后运行内置示例音频（0:24、60 词、5 条字幕）并验证 Download .srt 下载 521 字节无水印规范 SRT 文件；100ms 最大冻结、0.00–0.09 CLS、15 次外发载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:56:38.016Z"
+    }
+  },
+  "audiobookspeedcalculator-net": {
+    "en": {
+      "bestFor": "Quickly calculating adjusted audiobook listening time, hours saved, and multi-speed comparison tables with opt-in analytics.",
+      "pros": [
+        "Updates listening duration, percentage saved, estimated days at 2h/day, and a 1.25x–2.00x speed comparison table immediately with preset lengths and speed buttons",
+        "Honors opt-in consent: Google Analytics (G-X0RVS4D5VV) stayed off after clicking Decline analytics, with 0 outgoing payloads observed during calculation",
+        "Zero login prompts and zero display advertisements"
+      ],
+      "cons": [
+        "Single-purpose calculator with no Copy result, shareable permalink state, or batch reading-list playlist totaler",
+        "Recorded 0.11 initial CLS rising to 0.18 CLS when dismissing the top analytics consent banner"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads were observed during the tested calculation session after clicking Decline analytics; Google Analytics (G-X0RVS4D5VV) is opt-in and only loads if accepted, while font/CDN assets load on page visit.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 12,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked Decline analytics, entered 18h 30m in #input-hours and clicked 1.75x preset; verified 10h 34m new listening time (57% of original), 7h 56m saved (~5.3 days at 2h/day), and speed table (1.25x 14h 48m to 2.00x 9h 15m); 65ms max freeze, 0.11-0.18 CLS, 0 outgoing payloads after decline.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:58:28.547Z"
+    },
+    "zh": {
+      "bestFor": "免登录快速换算有声书倍速播放后的总时长、节省时间与多档倍速对比表，且支持拒绝分析统计。",
+      "pros": [
+        "输入时长并选择预设倍速或滑块后，实时计算折后时长、节省比例、按每日 2 小时估算天数及 1.25x–2.00x 多档对比表",
+        "真正落实分析脚本默认关闭：点击 Decline analytics 后全程未触发 Google Analytics（G-X0RVS4D5VV），测试期间观测到 0 次外发载荷",
+        "无登录拦截、无弹窗与展示广告"
+      ],
+      "cons": [
+        "功能偏单一，缺少一键复制结果、分享链接参数或多本有声书清单累计计算",
+        "初始加载 CLS 为 0.11，关闭顶部统计同意栏后累计 CLS 升至 0.18"
+      ],
+      "privacyVerdict": "点击 Decline analytics 后，本次计算测试期间未观测到任何外发请求载荷（0 payloads）；页面声明 Google Analytics（G-X0RVS4D5VV）仅在用户同意后加载，字体与样式 CDN 随页面加载。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 12,
+        "exportFreedom": 13,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 Decline analytics 后在 #input-hours 填入 18（18h 30m）并点选 1.75x，核验输出新时长 10h 34m（原时长 57%）、节省 7h 56m（每日听 2 小时约 5.3 天）及 1.25x–2.00x 对比表；实测最大冻结 65ms、CLS 0.11–0.18、拒绝统计后 0 次外发载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T02:58:28.547Z"
+    }
+  },
+  "randomobject-app": {
+    "en": {
+      "bestFor": "Generating drawing prompts, classroom flashcard drills, and randomized batches of illustrated objects, words, letters, names, numbers, or dice without sign-up.",
+      "pros": [
+        "Covers six generator types (374 illustrated objects, 549 curated words, letters, names, numbers, and dice) with category search, 1-20 batch sizing, unique-result tracking, card zoom, and EN/ZH/ES UI",
+        "Flip cards mode turns generated batches into interactive tap-to-reveal classroom prompts while localStorage persists seen items and batch history (randomobject:v1:v3seen, randomobject:v1:v3hist)",
+        "Butter-smooth 0ms max freeze, 0.00-0.03 CLS, zero ads, and URL hash state (#type=words&count=12)"
+      ],
+      "cons": [
+        "No printable PDF worksheet or CSV/JSON batch export beyond clipboard Copy / Copy all",
+        "Emits one Plausible analytics event (POST plausible.io/api/event) on page visit"
+      ],
+      "privacyVerdict": "Prompt generation, non-repeating tracking, and batch history run locally in browser localStorage (randomobject:v1:v3seen, randomobject:v1:v3hist); only 1 outgoing analytics payload was observed (POST plausible.io/api/event).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated batch size to 6 and clicked Generate (Batch #002), toggled Flip cards On, switched to '🎉 12 words' preset (#type=words&count=12, Batch #003, 549 curated words) and verified tap-to-flip cards and localStorage keys; 0ms max freeze, 0.00-0.03 CLS, 1 Plausible payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:01:49.201Z"
+    },
+    "zh": {
+      "bestFor": "免登录快速生成绘画灵感、课堂翻卡练习与多品类随机素材（374 个配图物件、549 个词汇、字母、姓名、数字与骰子）。",
+      "pros": [
+        "集成图片物件、词汇、字母、姓名、数字与骰子六种模式，支持 1–20 批量生成、分类检索、去重开关、卡片缩放与中/英/西三语界面",
+        "Flip cards 翻卡模式支持课堂点击揭晓答案，并通过 localStorage（randomobject:v1:v3seen、v3hist）本地记录已出现项与历史批次",
+        "全程 0ms 最大冻结、CLS 0.00–0.03，无广告弹窗，且通过 URL 哈希保留当前配置（#type=words&count=12）"
+      ],
+      "cons": [
+        "除复制按钮（Copy / Copy all）外，缺少 CSV/JSON 或可打印课堂练习纸导出功能",
+        "页面访问期间发送了 1 次 Plausible 统计事件（POST plausible.io/api/event）"
+      ],
+      "privacyVerdict": "随机抽取、去重与批次历史均在本地 localStorage（randomobject:v1:v3seen、randomobject:v1:v3hist）完成；测试全程仅捕获 1 次 Plausible 统计外发载荷（POST plausible.io/api/event）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "将数量改为 6 并点击 Generate（Batch #002），开启 Flip cards 翻卡模式，随后切换至“🎉 12 words”预设（#type=words&count=12、Batch #003、549 个词库）核验翻卡内容与本地存储键；实测 0ms 最大冻结、0.00–0.03 CLS、仅 1 次 Plausible 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:01:49.201Z"
+    }
+  },
+  "fancyfont-tools": {
+    "en": {
+      "bestFor": "Transforming short names, bios, and phrases into 182 Unicode text styles and 27 nickname frames with local favorites and zero trackers or ads.",
+      "pros": [
+        "Renders 182 Unicode styles across 9 categories (Script, Gothic, Bold & Italic, Sans & Mono, Small, Enclosed, Wide, Flipped, Effects) plus 27 nickname frames live with instant style search and 'Letters only' compatibility badges",
+        "Persists starred styles in localStorage (fontdrafts:favorites) with Edit and Copy controls and zero sign-up prompts",
+        "Recorded 0ms max freeze, 0.01 CLS, zero ads, and 0 outgoing network payloads across all 5 tested turns"
+      ],
+      "cons": [
+        "Input box is capped at 120 characters, limiting it to short bios, headings, and usernames",
+        "Only supports per-card clipboard copy without bulk TXT or CSV export"
+      ],
+      "privacyVerdict": "Zero outgoing network payloads (0 payloads) were observed across the tested 5-turn text-styling and localStorage favorites workflow, with no third-party analytics or ad scripts detected; offline capability was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Typed 'NoLogin Tools 2026' (18/120 chars) into textarea, filtered Gothic then Script (verified 𝒩ℴℓℴℊ𝒾𝓃 𝒯ℴℴ𝓁𝓈 2026 and 𝓝𝓸𝓛𝓸𝓰𝓲𝓷 𝓣𝓸𝓸𝓵𝓼 2026), starred a style, filtered by 'Bold', and opened Favorites 1 confirming localStorage key fontdrafts:favorites; 0ms max freeze, 0.01 CLS, 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:03:40.205Z"
+    },
+    "zh": {
+      "bestFor": "免登录、无广告无追踪将昵称、简介或短标题实时转换为 182 种 Unicode 样式与 27 种昵称边框并本地收藏。",
+      "pros": [
+        "实时渲染 182 种 Unicode 样式（涵盖 Script、Gothic、Bold & Italic、Sans & Mono、Small、Enclosed、Wide、Flipped、Effects 九大分类）与 27 种装饰框，支持搜索样式并标注 Letters only 兼容提示",
+        "支持将常用样式星标收藏至本地 localStorage（fontdrafts:favorites），提供快速复制与编辑，全程免登录",
+        "实测 0ms 最大冻结、0.01 CLS、无任何广告与弹窗，5 轮交互全程 0 次外发载荷"
+      ],
+      "cons": [
+        "输入框限制最多 120 个字符，仅适合昵称、签名与短句场景",
+        "仅提供单卡片复制功能，缺少批量 TXT 或 JSON 导出"
+      ],
+      "privacyVerdict": "5 轮文本转换与本地收藏测试全程观测到 0 次外发网络载荷（0 payloads），未检测到任何第三方分析或广告脚本；未单独执行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 17,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 textarea 输入“NoLogin Tools 2026”（18/120 字符），依次切换 Gothic 与 Script 分类（验证输出 𝒩ℴℓℴℊ𝒾𝓃 𝒯ℴℴ𝓁𝓈 2026 等样式），收藏样式并搜索 Bold 后进入 Favorites 1 核验 localStorage 键 fontdrafts:favorites；实测 0ms 最大冻结、0.01 CLS、0 次外发载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:03:40.205Z"
+    }
+  },
+  "catandmeow-com-tools-cat-age-calculator": {
+    "en": {
+      "bestFor": "Converting a cat's age or birthday into approximate human years, AAHA/AAFP care stages, and a next-birthday countdown without sign-up.",
+      "pros": [
+        "Supports both Years & months and exact Birthday calculation with next-birthday countdown, AAHA/AAFP life-stage classification, and stage-specific care tips without login",
+        "Encodes calculation parameters into a shareable URL (#age?mode=birthday&birthDate=2021-04-10) with zero main-thread freeze (0ms) and no display ads",
+        "Includes interactive milestone buttons and transparent notes explaining that human-year conversion is approximate"
+      ],
+      "cons": [
+        "Result expansion on tab switches produced 0.16 CLS despite 0.00 landing CLS",
+        "No Copy result or printable care-card export, and saving profiles to My Cats requires an optional account",
+        "Emitted 10 payloads including Google Analytics (analytics.google.com/g/collect), DoubleClick (stats.g.doubleclick.net/g/collect), Google conversion tracking, and Cloudflare RUM"
+      ],
+      "privacyVerdict": "Age calculations run locally and update the URL fragment (#age?mode=birthday&birthDate=2021-04-10); during the session, 10 outgoing payloads were observed including analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, www.google.com/measurement/conversion, and /cdn-cgi/rum.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Entered 7 years in #age-years and clicked 'See their age', switched to Birthday tab, entered 2021-04-10 in #age-birthday and clicked 'See their age' -> Young adult, 5 years 8 months 15 days, approx. 39 human years, next birthday April 10, 2027 (106 days away); 0ms max freeze, 0.16 CLS on result expansion, 10 analytics/ad payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:06:52.199Z"
+    },
+    "zh": {
+      "bestFor": "免登录根据猫咪年龄或出生日期换算人类等效年龄、AAHA/AAFP 生命阶段护理建议与下次生日倒计时。",
+      "pros": [
+        "免登录支持“年+月”与“出生日期”双模式计算，输出精确日历年龄、人类等效年龄、AAHA/AAFP 阶段分类与下次生日倒计时",
+        "计算参数自动写入可分享 URL（#age?mode=birthday&birthDate=2021-04-10），全程 0ms 主线程冻结且无展示广告",
+        "附带年龄对照卡与科学口径说明，清晰提示等效年龄仅为参考"
+      ],
+      "cons": [
+        "切换选项卡并展开结果区后 CLS 升至 0.16（初始加载为 0.00）",
+        "缺少一键复制或可打印护理卡导出，且保存至 My Cats 档案需要注册账号",
+        "测试期间发送了 10 次外发载荷，包含 Google Analytics、DoubleClick、Google 转化追踪与 Cloudflare RUM"
+      ],
+      "privacyVerdict": "猫龄换算在浏览器内完成并将参数写入 URL 片段（#age?mode=birthday&birthDate=2021-04-10）；测试全程捕获 10 次外发载荷，发往 analytics.google.com/g/collect、stats.g.doubleclick.net/g/collect、www.google.com/measurement/conversion 与 /cdn-cgi/rum。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #age-years 输入 7 点击 See their age，随后切换 Birthday 标签填入 2021-04-10 并提交，准确计算 Young adult、5 年 8 个月 15 天（约 39 岁人类年龄）及下次生日 2027-04-10（倒计时 106 天）；实测 0ms 最大冻结、结果展开时 CLS 0.16、10 次分析/广告追踪载荷。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-25T03:06:52.199Z"
     }
   }
 }
