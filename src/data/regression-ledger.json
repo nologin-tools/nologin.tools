@@ -56,7 +56,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:28:48.942Z",
+    "lastScanAt": "2026-12-25T06:06:28.217Z",
     "lastTitle": "About to text your ex? Write it here first",
     "lastSignals": []
   },
@@ -119,7 +119,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:59.743Z",
+    "lastScanAt": "2026-12-25T06:10:20.906Z",
     "lastTitle": "AION 2 Pets: 206 Companions, Farming Map & Insight Guide",
     "lastSignals": []
   },
@@ -307,13 +307,13 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:26.015Z",
+    "lastScanAt": "2026-12-25T06:09:48.308Z",
     "lastTitle": "Aspect Ratio Calculator - Resize Images & Videos by Ratio",
     "lastSignals": []
   },
   "aspectratiocalculator-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:25:04.217Z",
+    "lastScanAt": "2026-12-25T06:05:55.887Z",
     "lastTitle": "Aspect Ratio Calculator - Images & Video Dimensions",
     "lastSignals": []
   },
@@ -366,13 +366,13 @@
   },
   "audiomass-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:30:08.834Z",
+    "lastScanAt": "2026-12-25T06:07:44.552Z",
     "lastTitle": "AudioMass - Audio Editor",
     "lastSignals": []
   },
   "audiotrimmer-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:08:48.245Z",
+    "lastScanAt": "2026-12-25T06:11:07.287Z",
     "lastTitle": "Online Mp3 Cutter - Audio Trimmer",
     "lastSignals": []
   },
@@ -554,7 +554,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:25:44.347Z",
+    "lastScanAt": "2026-12-25T06:06:24.534Z",
     "lastTitle": "Invoice Generator UK and US: Free PDF Invoice in a Minute | Billsmith",
     "lastSignals": []
   },
@@ -603,7 +603,7 @@
   },
   "bizntools-com-data-json-to-csv-converter": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:09:02.205Z",
+    "lastScanAt": "2026-12-25T06:11:19.108Z",
     "lastTitle": "JSON to CSV Converter: Private and Precise | BiznTools",
     "lastSignals": []
   },
@@ -707,7 +707,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:08:12.480Z",
+    "lastScanAt": "2026-12-25T06:10:34.074Z",
     "lastTitle": "Free Security & Attack Surface Tools | BreachLine",
     "lastSignals": []
   },
@@ -972,7 +972,7 @@
   },
   "choicervoicer-games": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:30:18.424Z",
+    "lastScanAt": "2026-12-25T06:07:53.186Z",
     "lastTitle": "Play Choicer Voicer Online Free – Voice Imitation Game",
     "lastSignals": []
   },
@@ -1028,8 +1028,8 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:25:32.077Z",
-    "lastTitle": "Classroom Noise Monitor – Free Shy Animal Noise Meter",
+    "lastScanAt": "2026-12-25T06:06:11.789Z",
+    "lastTitle": "Classroom Noise Monitor – Paper Animal Noise Meter & Timer",
     "lastSignals": []
   },
   "claude-resets-com": {
@@ -1592,7 +1592,7 @@
   },
   "discrete-logarithm-tomasz-slapinski-pl": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:11.726Z",
+    "lastScanAt": "2026-12-25T06:08:46.542Z",
     "lastTitle": "Logarytm dyskretny (DLP) — Baby-step Giant-step",
     "lastSignals": []
   },
@@ -1836,7 +1836,7 @@
   },
   "excalideck-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:29:58.299Z",
+    "lastScanAt": "2026-12-25T06:07:34.158Z",
     "lastTitle": "Excalideck | Weapon for Legendary Slides",
     "lastSignals": []
   },
@@ -1946,10 +1946,9 @@
       ]
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T02:38:34.435Z",
-    "lastSignals": [
-      "probe_failed"
-    ]
+    "lastScanAt": "2026-12-25T06:08:33.887Z",
+    "lastSignals": [],
+    "lastTitle": "How to match Etsy deposits to your bank statement · Fee Lantern"
   },
   "feltandwood-com-tool": {
     "lastDeepEvalAt": "2026-11-06T03:07:14.754Z",
@@ -2012,10 +2011,25 @@
     "lastScanAt": "2026-12-24T02:53:51.704Z"
   },
   "fileontap-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:25.360Z",
-    "lastTitle": "Private Image & PDF Tools — No Upload | FileOnTap",
-    "lastSignals": []
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Buy Credits\"",
+        "firstSeenAt": "2026-12-25T06:08:58.264Z",
+        "lastSeenAt": "2026-12-25T06:08:58.264Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-fileontap-com-intent-1798178926662.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-fileontap-com-outcome-1798178926662.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-25T06:08:58.264Z",
+    "lastTitle": "Bank Statement Converter – PDF to Excel & CSV | FileOnTap",
+    "lastSignals": [
+      "paywall_copy"
+    ]
   },
   "financier-io": {
     "openAnomalies": [],
@@ -2885,11 +2899,9 @@
   },
   "ignlab-net": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T02:35:51.133Z",
+    "lastScanAt": "2026-12-25T06:08:18.053Z",
     "lastTitle": "IgnLab — Free Web Tools, Browser Games & Indie Directories",
-    "lastSignals": [
-      "surface_lost"
-    ],
+    "lastSignals": [],
     "lastDeepEvalAt": "2026-12-11T02:35:51.133Z",
     "lastResolution": {
       "outcome": "editorial-updated",
@@ -3050,7 +3062,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:29:10.555Z",
+    "lastScanAt": "2026-12-25T06:06:47.480Z",
     "lastTitle": "Free Invoice Generator — Create PDF Invoices | Invoiceize",
     "lastSignals": []
   },
@@ -3251,7 +3263,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:37.592Z",
+    "lastScanAt": "2026-12-25T06:09:58.473Z",
     "lastTitle": "Keyboard Tester - Free Online Keyboard Test for Every Key",
     "lastSignals": []
   },
@@ -3277,7 +3289,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:28:56.258Z",
+    "lastScanAt": "2026-12-25T06:06:34.558Z",
     "lastTitle": "Kitbun — Free browser tools. Your files never leave your device.",
     "lastSignals": []
   },
@@ -3475,7 +3487,7 @@
   },
   "lite-datasette-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:29.444Z",
+    "lastScanAt": "2026-12-25T06:09:01.947Z",
     "lastTitle": "Datasette",
     "lastSignals": []
   },
@@ -3596,8 +3608,8 @@
   },
   "makehalftone-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:47.842Z",
-    "lastTitle": "Halftone Generator — Make Print-Ready Dot Patterns",
+    "lastScanAt": "2026-12-25T06:09:14.908Z",
+    "lastTitle": "Halftone Generator — Free Print SVG & 300 DPI PNG",
     "lastSignals": []
   },
   "mamatool-com": {
@@ -3626,7 +3638,7 @@
   },
   "markany-ai": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:09:15.399Z",
+    "lastScanAt": "2026-12-25T06:11:32.514Z",
     "lastTitle": "Markdown Converter – Files to MD & MD to Files | MarkAny",
     "lastSignals": []
   },
@@ -4527,7 +4539,7 @@
   },
   "pdftomdconverter-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:16.974Z",
+    "lastScanAt": "2026-12-25T06:09:39.865Z",
     "lastTitle": "pdf to md converter",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-09T02:43:08.683Z",
@@ -4713,7 +4725,7 @@
   },
   "piccollages-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:30:29.017Z",
+    "lastScanAt": "2026-12-25T06:08:04.476Z",
     "lastTitle": "照片拼贴工具-免费在线拼图制作器-九宫格长图拼接网格布局模板-本地处理100%隐私安全-高清PNG导出 | PicCollages",
     "lastSignals": []
   },
@@ -4790,7 +4802,7 @@
   },
   "play-rust-lang-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:30:38.109Z",
+    "lastScanAt": "2026-12-25T06:08:13.395Z",
     "lastTitle": "Rust Playground",
     "lastSignals": []
   },
@@ -4974,7 +4986,7 @@
   },
   "privacy-sexy": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:25:00.256Z",
+    "lastScanAt": "2026-12-25T06:05:51.897Z",
     "lastTitle": "privacy.sexy - Maximize Your Privacy and Security",
     "lastSignals": []
   },
@@ -5010,7 +5022,7 @@
   },
   "privnote-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:57.292Z",
+    "lastScanAt": "2026-12-25T06:09:23.742Z",
     "lastSignals": [],
     "lastTitle": "Privnote - Send notes that will self-destruct after being read"
   },
@@ -5259,7 +5271,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:49.696Z",
+    "lastScanAt": "2026-12-25T06:10:11.062Z",
     "lastTitle": "The Rasterbator — Free Online Wall Poster Maker & PDF",
     "lastSignals": []
   },
@@ -5293,7 +5305,7 @@
   },
   "ray-so": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:25:24.426Z",
+    "lastScanAt": "2026-12-25T06:06:02.717Z",
     "lastTitle": "Create beautiful images of your code",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-28T02:40:48.198Z",
@@ -5530,7 +5542,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:08:06.421Z",
+    "lastScanAt": "2026-12-25T06:10:26.062Z",
     "lastTitle": "Rumi ke Jawi – Tukar Melayu ke Jawi Secara Percuma",
     "lastSignals": []
   },
@@ -5747,7 +5759,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:29:36.276Z",
+    "lastScanAt": "2026-12-25T06:07:13.520Z",
     "lastTitle": "AI Image to Sketch Generator | SketchPhotoAI",
     "lastSignals": []
   },
@@ -5862,7 +5874,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:08:34.626Z",
+    "lastScanAt": "2026-12-25T06:10:54.207Z",
     "lastTitle": "Sprite Sheet Cutter – Free PNG Frame Export | SpriteFuse",
     "lastSignals": []
   },
@@ -5919,7 +5931,7 @@
   },
   "stayput-dev": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:33.241Z",
+    "lastScanAt": "2026-12-25T06:09:05.205Z",
     "lastTitle": "Stayput: Free File Tools That Never Upload Your Files",
     "lastSignals": []
   },
@@ -6010,7 +6022,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:29:23.910Z",
+    "lastScanAt": "2026-12-25T06:07:00.726Z",
     "lastTitle": "StyleGPT – AI Ghost Mannequin Apparel Product Photo Studio",
     "lastSignals": []
   },
@@ -6221,7 +6233,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:08:22.225Z",
+    "lastScanAt": "2026-12-25T06:10:43.724Z",
     "lastTitle": "Tesla Wrap 3D Preview & PNG Fixer — Free, No Signup",
     "lastSignals": []
   },
@@ -6454,7 +6466,7 @@
   },
   "tldraw-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:12.157Z",
+    "lastScanAt": "2026-12-25T06:09:32.701Z",
     "lastSignals": [],
     "lastTitle": "tldraw • very good free whiteboard",
     "lastDeepEvalAt": "2026-11-09T02:40:32.942Z",
@@ -6756,7 +6768,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-10T06:29:49.530Z",
+    "lastScanAt": "2026-12-25T06:07:26.161Z",
     "lastTitle": "Uncrop Image Online Free: Expand Any Photo | uncrop.si",
     "lastSignals": []
   },
@@ -6805,7 +6817,7 @@
   },
   "utilbear-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:07:02.311Z",
+    "lastScanAt": "2026-12-25T06:09:27.625Z",
     "lastTitle": "UtilBear – Fast, Private Online Tools",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-09T02:35:38.538Z",
@@ -7074,7 +7086,7 @@
   },
   "wordtojpg-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-11T06:06:03.659Z",
+    "lastScanAt": "2026-12-25T06:08:41.967Z",
     "lastTitle": "Word to JPG Converter Online Free | Convert DOCX to Images",
     "lastSignals": []
   },
@@ -7482,8 +7494,21 @@
     "lastScanAt": "2026-12-16T02:41:17.329Z"
   },
   "www-textfixhub-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-11T02:37:23.324Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2026-12-25T06:08:26.664Z",
+        "lastSeenAt": "2026-12-25T06:08:26.664Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-www-textfixhub-com-intent-1798178898177.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-www-textfixhub-com-outcome-1798178898177.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2026-12-25T06:08:26.664Z",
     "lastTitle": "Free Text Tools: Alphabetize, Count & More | TextFixHub",
     "lastSignals": [
       "surface_lost"
