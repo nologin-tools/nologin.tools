@@ -66635,17 +66635,17 @@
   },
   "dataformatkit-com": {
     "en": {
-      "bestFor": "Data analysts, software engineers, spreadsheet power users, and database administrators who need to parse, clean, normalize, and convert unstructured text, pipe-delimited logs, XML, or JSON into standard CSV tables locally without exposing sensitive proprietary data to remote servers.",
+      "bestFor": "Analysts and developers converting pipe-, tab-, or semicolon-delimited text, JSON, and XML into formula-safe CSV files locally without signup.",
       "pros": [
-        "Zero registration required with instant drag-and-drop ingestion supporting TXT, CSV, TSV, JSON, and XML up to 10 MB",
-        "Sophisticated delimiter detection and output formatting with CRLF/LF controls, custom field delimiters, and optional UTF-8 BOM",
-        "Comprehensive CSV security features including automated formula injection escaping and structure validation reporting",
-        "Versatile export options delivering clean 106-byte CSV files, one-click clipboard table copies, and diagnostic audit reports without watermarks"
+        "Auto-detects delimiters and flags spreadsheet formula injection risks (=SUM(1,2)) with configurable escaping, CRLF/LF line endings, and UTF-8 BOM controls",
+        "Supports up to 10 MB drag-and-drop input alongside sidebar converters for CSV, JSON, and XML",
+        "Opt-in cookie banner allows declining Google Analytics and Microsoft Clarity; exports both CSV and a structured JSON diagnostic report (944 bytes) without login"
       ],
       "cons": [
-        "Transmits 1 background Cloudflare RUM performance beacon upon initial page delivery"
+        "Emits 1 Cloudflare Web Analytics beacon (POST /cdn-cgi/rum) on load even after clicking Reject analytics",
+        "Bottom analytics consent banner partially overlaps the preview section until dismissed"
       ],
-      "privacyVerdict": "Observed 1 background Cloudflare RUM performance beacon (/cdn-cgi/rum?). Explicitly declining analytics successfully blocked third-party tracking; text parsing, delimiter detection, formula escaping, and CSV generation execute entirely in-browser without data egress.",
+      "privacyVerdict": "After clicking Reject analytics, no Google Analytics, Microsoft Clarity, or user-entered table data payloads were observed; 1 Cloudflare RUM beacon (POST /cdn-cgi/rum) was captured during the session.",
       "alternativeTo": [
         "ConvertCSV.com",
         "CSVJSON.com",
@@ -66653,29 +66653,30 @@
         "JSON to CSV Converter"
       ],
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. Navigated to dataformatkit.com and clicked button 'Reject analytics' to suppress third-party trackers. Uploaded an authentic 101 bytes test_delimited.txt fixture into the DOM input element. Populated textarea with pipe-separated records and configured parser with formula escaping. Clicked button 'Validate and preview' to generate a 3-row by 4-column structured table with zero warnings. Recorded 0ms peak task latency. Tested export trigger button 'Download CSV', verifying a clean 106 bytes CSV artifact with zero watermarks. Network audit observed 1 Cloudflare RUM request and strictly zero user data egress.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Pasted a 3-line pipe-delimited dataset containing '=SUM(1,2)' into the Text to CSV converter, clicked Validate and preview, verified 2 rows x 4 columns parsed with 1 spreadsheet formula warning, and exported a 944-byte JSON audit report with zero watermark. Measured 0ms max task freeze, 0.00 CLS, and 1 observed payload (POST /cdn-cgi/rum).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:38:59.465Z"
     },
     "zh": {
-      "bestFor": "需要将非结构化文本、管道符分隔日志、XML 或 JSON 数据快速清洗、解析并转为标准 CSV 表格，同时严格保护商业数据不被云端上传的数据分析师、后端工程师与表格深度用户。",
+      "bestFor": "免登录在浏览器中将竖线、制表符或分号分隔文本以及 JSON/XML 转换为防公式注入的安全 CSV 表格。",
       "pros": [
-        "完全免注册免登录，支持拖拽即时导入最大 10 MB 的 TXT、CSV、TSV、JSON 与 XML 文件",
-        "提供智能分隔符自适应探测、CRLF/LF 行尾控制、自定义导出分隔符及 UTF-8 BOM 兼容开关",
-        "具备生产级 CSV 安全防护机制，内置 Excel/Calc 公式注入转义与表格坏块警告诊断",
-        "导出能力优秀，直接生成 106 字节纯净 CSV 文件，支持一键复制到剪贴板与下载验证报告，无水印"
+        "自动识别分隔符并检测电子表格公式注入风险（如 =SUM(1,2)），支持转义、CRLF/LF 换行与 UTF-8 BOM 控制",
+        "支持最大 10 MB 文件拖放输入，侧边栏集成 CSV、JSON 与 XML 格式转换工具",
+        "弹窗支持拒绝 Google Analytics 与 Microsoft Clarity 统计，可免登录导出 CSV 与 944 字节结构化 JSON 诊断报告"
       ],
       "cons": [
-        "页面初次加载时包含 1 次 Cloudflare RUM 基础网络测速请求"
+        "即使点击 Reject analytics，页面加载时仍观察到 1 条 Cloudflare RUM 性能信标（POST /cdn-cgi/rum）",
+        "底部隐私同意弹窗在关闭前会轻微遮挡结果预览区域"
       ],
-      "privacyVerdict": "实测捕获 1 次 Cloudflare RUM 性能测速请求（/cdn-cgi/rum?）。主动拒绝追踪后 Google Analytics 与 Microsoft Clarity 均被彻底阻断；文本分词、表头规范化、公式防注入转义及 CSV 生成完全在本地浏览器完成，数据外发严格为 0。",
+      "privacyVerdict": "点击 Reject analytics 后未观察到 Google Analytics、Microsoft Clarity 或用户表格数据外发；测试期间仅捕获到 1 条 Cloudflare RUM 信标（POST /cdn-cgi/rum）。",
       "alternativeTo": [
         "ConvertCSV 在线转换",
         "CSVJSON 格式转换",
@@ -66683,16 +66684,17 @@
         "JSON to CSV 在线工具"
       ],
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "在 ego-browser Chromium 环境完成 CADES 2.0 Route A 实机评测。访问 dataformatkit.com 点击'Reject analytics'按钮阻断分析信标。上传 101 字节 test_delimited.txt 真实测试固件至 DOM input 控件。配置自动探测分隔符与首行表头，启用公式注入转义。点击'Validate and preview'按钮生成 3 行 4 列结构化表格且 0 项错误。主线程耗时 0ms。触发'Download CSV'成功下载 106 字节纯净 CSV 文件，经物理检验无水印。网络审计捕获 1 次 Cloudflare RUM 请求，业务数据外发为 0。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "在 Text to CSV 中粘贴含 '=SUM(1,2)' 的 3 行竖线分隔数据并点击 Validate and preview，准确解析出 2 行 4 列并触发 1 条公式安全警告；导出 944 字节无水印 JSON 诊断报告。主线程最大阻塞 0ms，CLS 0.00，观察到 1 条 POST /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:38:59.465Z"
     },
     "ja": {
       "bestFor": "機密の専有データをリモート サーバーに公開することなく、非構造化テキスト、パイプ区切りのログ、XML、または JSON をローカルで解析、クリーンアップ、正規化し、標準の CSV テーブルに変換する必要があるデータ アナリスト、ソフトウェア エンジニア、スプレッドシートのパワー ユーザー、およびデータベース管理者。",
@@ -66708,12 +66710,12 @@
       "privacyVerdict": "1 つのバックグラウンド Cloudflare RUM パフォーマンス ビーコン (/cdn-cgi/rum?) を観測しました。分析を明示的に拒否することで、サードパーティの追跡をブロックすることに成功しました。テキスト解析、区切り文字検出、数式エスケープ、CSV 生成は、データを出力せずに完全にブラウザ内で実行されます。",
       "benchmarkNotes": "CADES 2.0 ルート A ドッグフーディングは ego ブラウザ Chromium で検証されました。 dataformatkit.com に移動し、「分析を拒否」ボタンをクリックしてサードパーティのトラッカーを抑制します。本物の 101 バイトの test_delimited.txt フィクスチャを DOM 入力要素にアップロードしました。パイプで区切られたレコードをテキストエリアに入力し、式エスケープを使用してパーサーを構成しました。 [検証とプレビュー] ボタンをクリックして、警告なしの 3 行 x 4 列の構造化テーブルを生成します。 0 ミリ秒のピーク タスク レイテンシーを記録しました。エクスポート トリガー ボタン「CSV のダウンロード」をテストし、ウォーターマークのないクリーンな 106 バイトの CSV アーティファクトを検証しました。ネットワーク監査では、Cloudflare RUM リクエストが 1 つ確認され、ユーザー データの送信は厳密にゼロでした。",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66722,7 +66724,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "민감한 독점 데이터를 원격 서버에 노출시키지 않고 로컬에서 구조화되지 않은 텍스트, 파이프로 구분된 로그, XML 또는 JSON을 구문 분석, 정리, 정규화하고 표준 CSV 테이블로 변환해야 하는 데이터 분석가, 소프트웨어 엔지니어, 스프레드시트 고급 사용자 및 데이터베이스 관리자.",
@@ -66738,12 +66740,12 @@
       "privacyVerdict": "1개의 배경 Cloudflare RUM 성능 비콘(/cdn-cgi/rum?)을 관찰했습니다. 명시적으로 거부된 분석으로 인해 제3자 추적이 성공적으로 차단되었습니다. 텍스트 구문 분석, 구분 기호 감지, 수식 이스케이프 및 CSV 생성은 데이터 유출 없이 브라우저 내에서 완전히 실행됩니다.",
       "benchmarkNotes": "CADES 2.0 Route A는 자아 브라우저 Chromium에서 검증되었습니다. dataformatkit.com으로 이동하여 '분석 거부' 버튼을 클릭하여 타사 추적기를 억제했습니다. 실제 101바이트 test_delimited.txt 고정 장치를 DOM 입력 요소에 업로드했습니다. 파이프로 구분된 레코드로 채워진 텍스트 영역과 수식 이스케이프가 포함된 파서가 구성되어 있습니다. 경고가 없는 3행 x 4열 구조의 테이블을 생성하려면 '검증 및 미리보기' 버튼을 클릭했습니다. 0ms의 최대 작업 대기 시간을 기록했습니다. 내보내기 트리거 버튼 'CSV 다운로드'를 테스트하여 워터마크가 없는 깨끗한 106바이트 CSV 아티팩트를 확인했습니다. 네트워크 감사에서는 1개의 Cloudflare RUM 요청이 관찰되었으며 사용자 데이터 송신은 엄격하게 0이었습니다.",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66752,7 +66754,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Analistas de datos, ingenieros de software, usuarios avanzados de hojas de cálculo y administradores de bases de datos que necesitan analizar, limpiar, normalizar y convertir texto no estructurado, registros delimitados por tuberías, XML o JSON en tablas CSV estándar localmente sin exponer datos confidenciales de propiedad a servidores remotos.",
@@ -66768,12 +66770,12 @@
       "privacyVerdict": "Se observó 1 baliza de rendimiento de Cloudflare RUM en segundo plano (/cdn-cgi/rum?). Los análisis en declive explícito bloquearon con éxito el seguimiento de terceros; El análisis de texto, la detección de delimitadores, el escape de fórmulas y la generación de CSV se ejecutan completamente en el navegador sin salida de datos.",
       "benchmarkNotes": "CADES 2.0 Ruta A dogfooding verificado en el navegador ego Chromium. Navegó a dataformatkit.com y hizo clic en el botón 'Rechazar análisis' para suprimir los rastreadores de terceros. Se cargó un dispositivo test_delimited.txt auténtico de 101 bytes en el elemento de entrada DOM. Área de texto completa con registros separados por tuberías y analizador configurado con escape de fórmula. Se hizo clic en el botón 'Validar y obtener vista previa' para generar una tabla estructurada de 3 filas por 4 columnas sin advertencias. Latencia máxima de tarea registrada de 0 ms. Botón de activación de exportación probado 'Descargar CSV', que verifica un artefacto CSV limpio de 106 bytes sin marcas de agua. La auditoría de red observó 1 solicitud de RUM de Cloudflare y una salida de datos de usuario estrictamente nula.",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66782,7 +66784,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Analystes de données, ingénieurs logiciels, utilisateurs expérimentés de feuilles de calcul et administrateurs de bases de données qui ont besoin d'analyser, de nettoyer, de normaliser et de convertir localement du texte non structuré, des journaux délimités par des barres, du XML ou du JSON en tables CSV standard sans exposer de données propriétaires sensibles à des serveurs distants.",
@@ -66798,12 +66800,12 @@
       "privacyVerdict": "Observé 1 balise de performance Cloudflare RUM en arrière-plan (/cdn-cgi/rum?). Le refus explicite des analyses a réussi à bloquer le suivi par des tiers ; l'analyse de texte, la détection de délimiteurs, l'échappement de formules et la génération CSV s'exécutent entièrement dans le navigateur sans sortie de données.",
       "benchmarkNotes": "Route CADES 2.0 Un dogfooding vérifié dans l'ego-navigateur Chromium. Accédez à dataformatkit.com et cliquez sur le bouton « Rejeter les analyses » pour supprimer les trackers tiers. Téléchargement d'un authentique appareil test_delimited.txt de 101 octets dans l'élément d'entrée DOM. Zone de texte remplie avec des enregistrements séparés par des barres et un analyseur configuré avec échappement de formule. Cliquez sur le bouton « Valider et prévisualiser » pour générer un tableau structuré de 3 lignes sur 4 colonnes sans aucun avertissement. Latence de tâche maximale enregistrée de 0 ms. Test du bouton de déclenchement d'exportation « Télécharger CSV », vérifiant un artefact CSV propre de 106 octets sans filigrane. L’audit du réseau a observé 1 requête Cloudflare RUM et strictement aucune sortie de données utilisateur.",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66812,7 +66814,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Datenanalysten, Softwareentwickler, Tabellenkalkulations-Power-User und Datenbankadministratoren, die unstrukturierten Text, durch Pipes getrennte Protokolle, XML oder JSON lokal analysieren, bereinigen, normalisieren und in Standard-CSV-Tabellen konvertieren müssen, ohne sensible proprietäre Daten Remote-Servern zugänglich zu machen.",
@@ -66828,12 +66830,12 @@
       "privacyVerdict": "1 Cloudflare RUM-Leistungsbeacon im Hintergrund beobachtet (/cdn-cgi/rum?). Explizit rückläufige Analysen haben das Tracking durch Dritte erfolgreich blockiert. Textanalyse, Trennzeichenerkennung, Formel-Escape und CSV-Generierung werden vollständig im Browser ausgeführt, ohne dass Daten ausgegeben werden.",
       "benchmarkNotes": "CADES 2.0 Route Ein im Ego-Browser Chromium verifiziertes Dogfooding. Navigiert zu dataformatkit.com und klickt auf die Schaltfläche „Analysen ablehnen“, um Drittanbieter-Tracker zu unterdrücken. Ein authentisches test_delimited.txt-Fixture mit 101 Bytes wurde in das DOM-Eingabeelement hochgeladen. Gefüllter Textbereich mit durch Pipes getrennten Datensätzen und konfiguriertem Parser mit Formel-Escape. Klicken Sie auf die Schaltfläche „Validieren und Vorschau“, um eine strukturierte Tabelle mit 3 Zeilen und 4 Spalten ohne Warnungen zu erstellen. Aufgezeichnete maximale Aufgabenlatenz von 0 ms. Export-Trigger-Schaltfläche „CSV herunterladen“ getestet, um ein sauberes 106-Byte-CSV-Artefakt ohne Wasserzeichen zu überprüfen. Bei der Netzwerkprüfung wurde eine Cloudflare-RUM-Anfrage und absolut kein Benutzerdatenausgang festgestellt.",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66842,7 +66844,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Analistas de dados, engenheiros de software, usuários avançados de planilhas e administradores de banco de dados que precisam analisar, limpar, normalizar e converter texto não estruturado, logs delimitados por barras verticais, XML ou JSON em tabelas CSV padrão localmente, sem expor dados proprietários confidenciais a servidores remotos.",
@@ -66858,12 +66860,12 @@
       "privacyVerdict": "Observado 1 farol de desempenho Cloudflare RUM de fundo (/cdn-cgi/rum?). A recusa explícita de análises bloqueou com êxito o rastreamento de terceiros; análise de texto, detecção de delimitador, escape de fórmula e geração de CSV são executados inteiramente no navegador, sem saída de dados.",
       "benchmarkNotes": "Rota CADES 2.0 Um dogfooding verificado no navegador ego Chromium. Naveguei até dataformatkit.com e cliquei no botão 'Rejeitar análises' para suprimir rastreadores de terceiros. Carregou um acessório test_delimited.txt autêntico de 101 bytes no elemento de entrada DOM. Área de texto preenchida com registros separados por pipe e analisador configurado com escape de fórmula. Clique no botão 'Validar e visualizar' para gerar uma tabela estruturada de 3 linhas por 4 colunas sem nenhum aviso. Latência de tarefa de pico registrada de 0 ms. Botão de gatilho de exportação testado 'Baixar CSV', verificando um artefato CSV limpo de 106 bytes sem marcas d'água. A auditoria de rede observou 1 solicitação RUM da Cloudflare e nenhuma saída de dados do usuário.",
       "productScore": {
-        "overall": 74,
+        "overall": 78,
         "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 17,
-        "polish": 12
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 13
       },
       "verdictTier": "capable-utility",
       "alternativeTo": [
@@ -66872,7 +66874,7 @@
         "TableConvert",
         "JSON to CSV Converter"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "crochet-chart-maker-com": {
@@ -71438,52 +71440,58 @@
   },
   "fileontap-com": {
     "en": {
-      "bestFor": "Converting images (PNG, JPG, WebP, HEIC) and PDF files in batch locally inside the browser without file uploads.",
+      "bestFor": "Converting digital text-based PDF bank statements to Excel (.xlsx) or CSV locally in the browser alongside batch image and PDF utilities.",
       "pros": [
-        "Strict client-side processing keeps all uploaded images and documents on the local device",
-        "Supports batch multi-format conversion, page reordering, and direct un-watermarked exports"
+        "Local Mode parses digital PDFs in-browser without an account and provides an editable transaction table with balance reconciliation checks",
+        "Direct un-watermarked Excel (.xlsx) export passed OOXML ZIP magic-byte verification (3,558 bytes) without sign-in",
+        "Retains companion browser utilities for image conversion, HEIC/WebP/PNG/JPG transforms, and PDF merging, splitting, and compression"
       ],
       "cons": [
-        "Batch conversions capped at 10 to 30 files per task depending on the format",
-        "Heavy multi-page PDF generation depends on available client RAM"
+        "Homepage defaults to credit-based AI Mode (1 credit/page, sign-in required), requiring users to switch manually to Local Mode — Free",
+        "Emits Google Analytics 4 (/g/collect) and Cloudflare Web Analytics (/cdn-cgi/rum) telemetry beacons during normal use",
+        "Observed 0.16 cumulative layout shift (CLS) when parsing results expand the reconciliation workbench"
       ],
-      "privacyVerdict": "File conversion algorithms execute locally in-browser; no document or image payload data egress was observed.",
+      "privacyVerdict": "In Local Mode, sample.pdf parsing and Excel workbook generation ran in-browser with zero document payloads transmitted; 2 analytics beacons (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum) were observed during the session. Optional AI Mode requires sign-in and remote processing.",
       "alternativeTo": [],
       "productScore": {
-        "overall": 87,
-        "frictionless": 19,
+        "overall": 75,
+        "frictionless": 15,
         "depth": 18,
-        "exportFreedom": 18,
-        "privacy": 18,
-        "polish": 14
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 11
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Uploaded an 800x600 PNG fixture to the in-browser PDF converter and generated a clean document without remote payload requests.",
-      "testedAt": "2026-10"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Switched from default AI Mode to Local Mode — Free, uploaded 610-byte sample.pdf (1 page parsed locally), added a manual transaction row, confirmed the unreconciled checkbox, and exported a valid 3,558-byte .xlsx (ZIP magic bytes, no watermark). Observed 74ms max main-thread freeze, 0.16 CLS, and 2 analytics beacons (GA4 and /cdn-cgi/rum).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:35:08.776Z"
     },
     "zh": {
-      "bestFor": "在浏览器本地批量转换图片（PNG、JPG、WebP、HEIC）与 PDF 文档，无需上传服务器。",
+      "bestFor": "免登录在浏览器本地将文字版银行对账单 PDF 转为 Excel（.xlsx）或 CSV，并配套批量图片与 PDF 转换工具。",
       "pros": [
-        "严格的纯客户端本地处理，所有文档与图片均保留在本地设备",
-        "支持批量多格式转换、页面顺序调整与无水印直接导出"
+        "本地免费模式无需账号即可在浏览器解析文字版 PDF，并提供可编辑交易明细表与余额核对校验",
+        "可直接导出无水印 Excel（.xlsx）文件，实测 3,558 字节通过 OOXML ZIP 文件头魔数校验且无登录拦截",
+        "顶部导航仍保留图片格式转换（HEIC/WebP/PNG/JPG）与 PDF 合并、拆分、压缩等实用工具套件"
       ],
       "cons": [
-        "按格式不同单次批量处理限制在 10 至 30 张文件",
-        "超大多页 PDF 生成依赖客户端本地内存性能"
+        "首页默认选中按页扣点且需登录的 AI Mode（1 积分/页），免登录用户需手动切换至 Local Mode — Free",
+        "使用过程中观察到 Google Analytics 4（/g/collect）与 Cloudflare RUM（/cdn-cgi/rum）统计信标",
+        "解析结果展开核对面板时产生 0.16 累计布局偏移（CLS）"
       ],
-      "privacyVerdict": "文件转换逻辑在本地浏览器中运行，测试期间未观察到任何文件与图像负载外传。",
+      "privacyVerdict": "在 Local Mode 下解析 sample.pdf 并生成 Excel 工作簿未观察到文档内容外发；测试期间捕获到 2 条分析统计请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）。可选 AI Mode 需要登录并进行远程处理。",
       "alternativeTo": [],
       "productScore": {
-        "overall": 87,
-        "frictionless": 19,
+        "overall": 75,
+        "frictionless": 15,
         "depth": 18,
-        "exportFreedom": 18,
-        "privacy": 18,
-        "polish": 14
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 11
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "向本地 PDF 转换器载入 800x600 PNG 样本并完成文档组装，全程未产生远程数据负载请求。",
-      "testedAt": "2026-10"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "手动切换至 Local Mode — Free 后上传 610 字节单页 sample.pdf 本地解析，手动新增交易记录并勾选未核对确认框，成功导出 3,558 字节无水印 .xlsx 文件（ZIP 魔数有效）。主线程最大阻塞 74ms，CLS 0.16，捕获 2 条统计信标（GA4 与 /cdn-cgi/rum）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:35:08.777Z"
     }
   },
   "monkeetools-surge-sh": {
@@ -94551,6 +94559,282 @@
       "benchmarkNotes": "在 #age-years 输入 7 点击 See their age，随后切换 Birthday 标签填入 2021-04-10 并提交，准确计算 Young adult、5 年 8 个月 15 天（约 39 岁人类年龄）及下次生日 2027-04-10（倒计时 106 天）；实测 0ms 最大冻结、结果展开时 CLS 0.16、10 次分析/广告追踪载荷。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-25T03:06:52.199Z"
+    }
+  },
+  "productwithrohan-online-projects-studio": {
+    "en": {
+      "bestFor": "Designers and everyday users needing a browser-based creative and office suite covering layered photo editing, vector drawing, video, PDF, and Office documents without signup.",
+      "pros": [
+        "Bundles 13 browser-based tools (Photo, Vector, Video, Develop, Motion, Design, PDF, Docs, Sheets, Slides, Viewer, Scan, Zip) behind a single navigation bar with zero login walls or ads",
+        "Photo app loaded an 800x600 PNG locally with live Noir filter adjustment, brush/eraser/text/crop tools, undo/redo history, and clean un-watermarked PNG export (173,809 bytes)",
+        "Vector workspace provides shape, pen, pencil, and boolean path tools alongside SVG/PNG export at 0ms max main-thread freeze and 0.01 CLS"
+      ],
+      "cons": [
+        "Emits first-party pageview tracking payloads (POST /f891e0b408c6c68f/view) during route navigation",
+        "Landing page acts as a suite launcher requiring one click to open an individual workspace"
+      ],
+      "privacyVerdict": "Uploaded image editing and 800x600 PNG export ran in-browser with no image data transmitted; 2 first-party analytics beacons (POST /f891e0b408c6c68f/view) were observed during navigation across the studio routes.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Navigated from Open Studio index to /studio/photo, uploaded 800x600 sample.png, applied the Noir adjustment preset (grayscale + contrast update verified visually), exported a clean 173,809-byte 800x600 PNG passing magic-byte checks with zero watermark, and switched to /studio/vector. Recorded 0ms max freeze, 0.01 CLS, and 2 POST /f891e0b408c6c68f/view beacons.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:40:51.956Z"
+    },
+    "zh": {
+      "bestFor": "适合需要免登录在浏览器中使用图片编辑、矢量绘图、视频、PDF 及 Office 文档处理等 13 合一创作与办公套件的用户。",
+      "pros": [
+        "集成 Photo、Vector、Video、Develop、Motion、Design、PDF、Docs、Sheets、Slides、Viewer、Scan、Zip 共 13 款浏览器工具，全程无登录墙与广告",
+        "Photo 模块本地载入 800x600 PNG 并实时应用 Noir 滤镜，配备画笔、橡皮、文字、裁剪与撤销重做，可直接导出 173,809 字节无水印 PNG",
+        "Vector 工作台提供钢笔、形状与路径工具，整套界面响应流畅（主线程最大阻塞 0ms，CLS 0.01）"
+      ],
+      "cons": [
+        "页面路由切换时会发送第一方浏览计数请求（POST /f891e0b408c6c68f/view）",
+        "首页为套件导航页，进入具体编辑器需额外点击一次"
+      ],
+      "privacyVerdict": "图片导入、滤镜渲染与 800x600 PNG 导出均在本地浏览器完成，未观察到图像数据上传；路由切换期间捕获到 2 条第一方浏览统计请求（POST /f891e0b408c6c68f/view）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 20,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "从 Open Studio 首页进入 /studio/photo，上传 800x600 sample.png 并应用 Noir 预设（画面即时转为黑白高对比度），导出 173,809 字节 800x600 无水印 PNG（魔数校验通过），随后切换至 /studio/vector 核验矢量工作台。主线程最大阻塞 0ms，CLS 0.01，捕获 2 条 POST /f891e0b408c6c68f/view 信标。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:40:51.956Z"
+    }
+  },
+  "studioverdict-app-tools-png-transparency-checker": {
+    "en": {
+      "bestFor": "Designers and QA reviewers checking whether a PNG file has genuine alpha transparency or a baked-in fake checkerboard before delivery.",
+      "pros": [
+        "Counts fully transparent (0), partially transparent (1-254), and opaque (255) pixels locally via browser Canvas decoding up to 12 MiB and 24 megapixels",
+        "Includes Checkerboard, Light, and Dark edge-preview backgrounds alongside three synthetic teaching samples (Painted checkerboard, True transparency, Mixed background)",
+        "Analytics consent prompt defaults off until accepted; clicking No thanks blocked Google Analytics and PVUV"
+      ],
+      "cons": [
+        "Observed 0.45 cumulative layout shift (CLS) when switching between uploaded and synthetic preview images",
+        "Read-only diagnostic inspector with no exportable report or background removal capability",
+        "Emits 1 Cloudflare RUM telemetry beacon (POST /cdn-cgi/rum) on page load"
+      ],
+      "privacyVerdict": "Uploaded PNG decoding and 480,000-pixel alpha counting executed in-browser with zero image data transmitted; clicking No thanks prevented GA/PVUV requests, leaving 1 observed Cloudflare RUM beacon (POST /cdn-cgi/rum).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Dismissed analytics banner via No thanks, uploaded 800x600 sample.png (480,000 pixels decoded locally, reporting 0 fully transparent, 0 partially transparent, and 480,000 opaque pixels), and toggled the True transparency synthetic fixture. Recorded 99ms max main-thread task, 0.45 CLS during preview expansion, and 1 observed POST /cdn-cgi/rum payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:42:12.784Z"
+    },
+    "zh": {
+      "bestFor": "适合设计师与素材审核人员免登录检测 PNG 图片是否具备真实 Alpha 透明通道，或是否存在伪造棋盘格背景。",
+      "pros": [
+        "基于浏览器 Canvas 本地解码统计完全透明（0）、半透明（1–254）与不透明（255）像素数，支持最大 12 MiB、2400 万像素 PNG",
+        "提供棋盘格、浅色与深色边缘预览背景，并内置 3 个合成对比示例（Painted checkerboard、True transparency、Mixed background）",
+        "统计弹窗支持拒绝，点击 No thanks 后未触发 Google Analytics 与 PVUV 请求"
+      ],
+      "cons": [
+        "加载与切换示例图片时触发了 0.45 累计布局偏移（CLS）",
+        "仅提供页面内只读诊断统计，不支持导出检测报告或去背处理",
+        "页面加载仍发送 1 条 Cloudflare RUM 性能信标（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "800x600 PNG 的像素解码与 Alpha 通道统计均在浏览器本地完成，未观察到图像数据外发；点击 No thanks 后阻断了 GA/PVUV，仅捕获到 1 条 Cloudflare RUM 信标（POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 71,
+        "frictionless": 16,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 No thanks 拒绝统计后上传 800x600 sample.png，本地完成 480,000 像素扫描（完全透明 0、半透明 0、不透明 480,000），随后切换 True transparency 示例核验边缘预览。主线程最大阻塞 99ms，CLS 0.45，观察到 1 条 POST /cdn-cgi/rum 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:42:12.784Z"
+    }
+  },
+  "aifoodphoto-net": {
+    "en": {
+      "bestFor": "Restaurant owners and food bloggers upgrading phone dish photos into studio-lit menu visuals with 1 free daily no-login generation and aspect-ratio crops.",
+      "pros": [
+        "Completes full AI photo lighting enhancement without an account (1 free generation per day) across 6 studio presets (Clean Menu, Window Light, Dark Bistro, Bright Delivery, Cafe Warm, Overhead)",
+        "Provides interactive before/after split viewfinder, 4 delivery-ready aspect ratio crops (Original, 1:1, 4:3, 4:5), and phone QR upload",
+        "Direct 1376x768 JPEG download (197,685 bytes) succeeded without login interception or visible promotional watermark"
+      ],
+      "cons": [
+        "Free tier is capped at 1 photo per day in a slower queue lane with a $9.99 pack upsell prompt during generation",
+        "Uploads user photos to remote backend endpoints (POST /z2r/upload and POST /z2r/run) and embeds Google C2PA provenance metadata in output JPEGs",
+        "Fires multiple analytics beacons (Google Analytics 4, Cloudflare RUM, and in.pvuv.ai) during page usage"
+      ],
+      "privacyVerdict": "Server-side AI processing observed: uploaded image payloads were sent to POST /z2r/upload and POST /z2r/run (site states 24h auto-deletion), alongside analytics beacons to POST www.google-analytics.com/g/collect, POST /cdn-cgi/rum, and POST in.pvuv.ai/in (9 total payloads).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 800x600 sample.png, ran Clean Menu preset via Generate Photo without login (completed in ~30s in free lane), inspected split Compare viewfinder, and downloaded a 197,685-byte 1376x768 JPEG with no visible watermark (binary metadata contains standard Google C2PA provenance tags). Observed 117ms max task freeze, 0.01 CLS, and 9 outgoing payloads (/z2r/upload, /z2r/run, GA4, /cdn-cgi/rum, in.pvuv.ai).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:46:06.343Z"
+    },
+    "zh": {
+      "bestFor": "适合餐饮商家与美食创作者免登录将手机菜品实拍图优化为棚拍级菜单配图（每日 1 次免费生成并支持多比例裁剪）。",
+      "pros": [
+        "无需注册即可完成每日 1 次免费 AI 美食布光优化，提供 Clean Menu、Window Light、Dark Bistro 等 6 种风格预设",
+        "内置前后对比滑块视图、Original/1:1/4:3/4:5 外卖菜单比例裁剪以及手机扫码传图功能",
+        "生成后可直接免登录下载 1376x768 JPEG（197,685 字节），画面无可见商业推广水印"
+      ],
+      "cons": [
+        "免费免登录通道限制每日 1 张且排队耗时约 30 秒，生成过程中展示 $9.99 付费包加速提示",
+        "图片需上传至远程接口处理（POST /z2r/upload 与 POST /z2r/run），导出 JPEG 含标准 Google C2PA 来源元数据",
+        "使用期间触发多条分析统计请求（Google Analytics 4、Cloudflare RUM 与 in.pvuv.ai）"
+      ],
+      "privacyVerdict": "实测为服务端 AI 处理：上传图片通过 POST /z2r/upload 与 POST /z2r/run 发送至后端（页面标注 24 小时自动删除），并伴随 Google Analytics 4（/g/collect）、Cloudflare RUM（/cdn-cgi/rum）及 in.pvuv.ai 统计信标（共 9 条外发请求）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 16,
+        "depth": 14,
+        "exportFreedom": 17,
+        "privacy": 11,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "免登录上传 800x600 sample.png，选择 Clean Menu 点击 Generate Photo（免费通道约 30 秒完成），经对比滑块核验后直接下载 197,685 字节 1376x768 JPEG，目测无可见水印（仅含标准 Google C2PA 元数据）。主线程最大阻塞 117ms，CLS 0.01，共捕获 9 条外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T02:46:06.346Z"
+    }
+  },
+  "rising-charm-6ka6-here-now": {
+    "en": {
+      "bestFor": "Football match organizers, kit managers, and referees checking pre-match jersey color clashes and grayscale luminance contrast without signing in.",
+      "pros": [
+        "Compares five match kits side by side (Team A, Team B, Keeper A, Keeper B, Referees) and ranks the three closest luminance-ratio pairs live",
+        "Includes a one-click grayscale view toggle (Vue en niveaux de gris) to spot low-contrast jersey combinations on the pitch",
+        "Zero ads, zero login prompts, 0ms main-thread jank, 0.00 CLS, and zero outgoing network payloads observed during testing"
+      ],
+      "cons": [
+        "French-only interface with no built-in language switcher",
+        "Read-only preview with no image export, shareable URL state, or striped/patterned jersey support",
+        "Hosted on a random here.now subdomain rather than the brand's primary domain"
+      ],
+      "privacyVerdict": "No outgoing payload requests or third-party tracking beacons were observed during the tested color-picking and grayscale-comparison flow.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 12,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated Team A (#cc2222) and Team B (#d43030) color inputs to verify real-time luminance ranking (Team A / Team B dropped to 1.12 ratio), toggled the #gray grayscale filter, and reset defaults via Retablir l'exemple. Recorded 0ms max task latency, 0.00 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T03:04:07.059Z"
+    },
+    "zh": {
+      "bestFor": "适合足球赛事组织者、装备管理员与裁判在赛前免登录检查五套球衣配色冲突及灰度亮度对比度。",
+      "pros": [
+        "同时对比五套赛场球衣颜色（A 队、B 队、A 队门将、B 队门将、裁判），实时列出亮度比最接近的三组潜在冲突配色",
+        "内置一键灰度预览开关（Vue en niveaux de gris），便于快速识别色相不同但明度相近的球衣组合",
+        "无广告与登录墙，主线程零卡顿（0ms）、CLS 0.00，测试全流程未观察到任何外发网络载荷"
+      ],
+      "cons": [
+        "界面仅提供法语，缺少多语言切换选项",
+        "仅支持页面实时预览，不支持导出对比图、生成分享链接或模拟条纹球衣",
+        "部署在随机 here.now 子域名而非品牌主域名"
+      ],
+      "privacyVerdict": "本次球衣选色、亮度比计算与灰度切换测试中未观察到任何外发请求或第三方追踪信标。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 18,
+        "depth": 11,
+        "exportFreedom": 12,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "将 Équipe A 与 Équipe B 颜色修改为 #cc2222 与 #d43030，实时对比列表即时更新为 1.12 亮度比；切换 #gray 灰度视图并点击 Rétablir l'exemple 复位成功。主线程最大阻塞 0ms，CLS 0.00，外发请求数为 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T03:04:07.060Z"
+    }
+  },
+  "weatherbutton-com-en": {
+    "en": {
+      "bestFor": "Parents and caregivers checking real-time city weather to see exact baby clothing layers, stroller packing items, and best walk hours without creating an account.",
+      "pros": [
+        "City search disambiguates global locations and loads live feels-like temperature, wind, and rain probability with °C/°F unit switching",
+        "Translates weather data into an illustrated layer-by-layer baby outfit list, dry/mild walk-hour windows, and a practical packing checklist",
+        "Zero login prompts, zero display ads, and rock-solid layout stability (0.00 CLS)"
+      ],
+      "cons": [
+        "No printable checklist or shareable image card export (only bookmarkable city URLs)",
+        "Requires server-side weather queries and emits Cloudflare Web Analytics beacons (POST /cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "City search and live weather lookup query weatherbutton.com servers (GET weatherbutton.com/en) alongside Cloudflare Web Analytics beacons (POST /cdn-cgi/rum); no account login, geolocation prompt, or third-party ad trackers were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Searched 'Berlin' in #home-search, clicked See outfit, selected Berlin (State of Berlin, Germany) to open /en/baby-weather/berlin showing live 8°C (feels like 8°C, wind 6 km/h, 16% rain), 8 recommended layers, and 10:00-15:00 walk window; toggled °F (46°F). Observed 104ms max task, 0.00 CLS, and 4 outgoing payloads (POST /cdn-cgi/rum and GET weatherbutton.com/en).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T03:08:59.009Z"
+    },
+    "zh": {
+      "bestFor": "适合新手父母与照护者免登录根据所在城市实时天气获取宝宝分层穿衣建议、推车外出携带清单与最佳散步时段。",
+      "pros": [
+        "支持全球城市搜索消歧并实时呈现体感温度、风速、降水概率及 °C/°F 单位切换",
+        "将实时天气直观转化为可视化分层穿衣清单、适宜外出散步时间段及随身打包建议",
+        "全程免登录、无展示广告，页面布局零偏移（CLS 0.00）"
+      ],
+      "cons": [
+        "暂不支持导出打印清单或穿衣卡片图（仅支持通过城市链接复用）",
+        "依赖服务端实时天气查询，并发送 Cloudflare RUM 统计信标（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "城市检索与实时天气查询访问 weatherbutton.com 服务端（GET weatherbutton.com/en），并观察到 Cloudflare RUM 信标（POST /cdn-cgi/rum）；全程无账号登录、定位弹窗或第三方广告追踪。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 72,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 13,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在 #home-search 输入 Berlin 并点击 See outfit，选择德国柏林后跳转至 /en/baby-weather/berlin，实时展示 8°C（风速 6 km/h、降水概率 16%）、8 项推荐穿衣分层及 10:00-15:00 散步窗口，点击 °F 成功切换至华氏度（46°F）。最大任务耗时 104ms，CLS 0.00，捕获 4 条外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-26T03:08:59.010Z"
     }
   }
 }
