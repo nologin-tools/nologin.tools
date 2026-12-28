@@ -30353,62 +30353,64 @@
   },
   "playground-tensorflow-org": {
     "en": {
-      "bestFor": "Students, machine learning researchers, and software engineers seeking to visually experiment with neural network architectures, hyperparameter tuning, and decision boundaries without setup",
+      "bestFor": "Students and ML practitioners visualizing neural network decision boundaries, hidden-layer architectures, and hyperparameter effects directly in the browser without setup.",
       "pros": [
-        "Executes full forward and backpropagation training entirely inside the browser using client-side JavaScript and HTML5 Canvas",
-        "Encodes complete hyperparameter configurations, network layers, and training states directly into reproducible URL hash fragments",
-        "Provides interactive controls for activation functions, regularization rates, feature cross-products, and dataset noise"
+        "Instant zero-popup entry into a live multi-canvas (20 canvases) neural network trainer with adjustable hidden layers, neurons, features, noise, batch size, learning rate, activation, and regularization.",
+        "Real-time backpropagation converged a 3-hidden-layer ReLU network (4,2,2) on noisy circle data (noise=15) over 227 epochs, dropping test loss from 0.512 to 0.063 and training loss to 0.033.",
+        "Encodes the full experiment configuration into the URL hash for reproducible sharing without creating an account."
       ],
       "cons": [
-        "Designed primarily for educational exploration and cannot load large-scale production deep learning architectures",
-        "Records a single Google Analytics tracking beacon upon initial page load"
+        "No direct export of trained weights, loss logs, or decision-boundary PNG/SVG figures; sharing is limited to the URL hash state.",
+        "Fires a third-party Google Analytics beacon (POST www.google-analytics.com/j/collect) on load, and the rightmost Problem type selector slightly clips on narrower desktop viewports."
       ],
-      "privacyVerdict": "Local client-side execution verified; synthetic dataset generation, weight updates, and loss curve plotting execute within the browser thread with observed external network activity limited to 1 Google Analytics beacon.",
+      "privacyVerdict": "One third-party analytics request (POST www.google-analytics.com/j/collect) was observed during the session; no model training payload or dataset upload was observed during the 227-epoch browser run, though offline behavior was not separately verified.",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Recorded 1 Google Analytics payload, 121ms main thread baseline with 0.00 CLS, and rapid convergence over 365 training epochs in 3 seconds.",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated noise slider to 15 and activation to ReLU, added a 3rd hidden layer via #add-layers (shape 4,2,2), and ran #play-pause-button for 227 epochs (test loss 0.512 -> 0.063, training loss 0.033 across 20 canvases), then triggered REGENERATE (max long task 66 ms, CLS 0.01, 1 outgoing payload to POST www.google-analytics.com/j/collect).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:40:28.562Z"
     },
     "zh": {
-      "bestFor": "希望免配开发环境直观理解神经网络结构、超参数调优与决策边界演变过程的学生、研究人员与算法工程师",
+      "bestFor": "希望免配置在浏览器中直观演示神经网络决策边界、隐藏层结构与超参数收敛过程的学习者与算法工程师。",
       "pros": [
-        "基于纯前端 JavaScript 与 HTML5 Canvas 在浏览器本地执行完整的前向传播与反向传播训练",
-        "将所有超参数配置、网络层拓扑与训练状态实时序列化至 URL 哈希片段中，便于一键分享与复现",
-        "支持动态调节激活函数、正则化系数、特征交叉项以及数据集噪声"
+        "打开即用、无弹窗与登录墙，提供 20 个实时 Canvas 视图，可自由调节隐藏层、神经元、输入特征、噪声、批量大小、学习率、激活函数与正则化。",
+        "实测在噪声 15、ReLU、3 层隐藏层（4,2,2）配置下运行 227 个 Epoch，测试损失从 0.512 收敛至 0.063，训练损失降至 0.033。",
+        "完整实验超参数实时同步至 URL Hash，便于免账号分享和复现实验。"
       ],
       "cons": [
-        "主要用于教学演示与直观概念验证，无法加载大规模商业级深度学习模型权重",
-        "初次加载页面时会发送 1 次 Google Analytics 访问统计请求"
+        "不支持直接导出模型权重、训练曲线 CSV 或决策边界 PNG/SVG 图片，仅支持通过 URL Hash 分享状态。",
+        "加载时发出第三方 Google Analytics 追踪请求（POST www.google-analytics.com/j/collect），且较窄桌面视口下最右侧 Problem type 选项略有裁切。"
       ],
-      "privacyVerdict": "经测试确认运算完全在本地客户端运行：数据样本生成、权重更新与损失曲线绘制均在浏览器主线程即时计算，外部网络活动仅限于 1 次 Google Analytics 访问统计。",
+      "privacyVerdict": "本次测试观测到 1 条第三方统计请求（POST www.google-analytics.com/j/collect）；227 轮训练与参数切换期间未观测到训练数据上传至远程接口，但未单独验证断网离线运行。",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
-      "benchmarkNotes": "记录到 1 次 Google Analytics 载荷，主线程基线延迟 121ms，CLS 0.00，在 3 秒内稳定完成 365 轮训练并收敛决策边界。",
-      "testedAt": "2026-09"
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "将噪声调至 15、激活函数切换为 ReLU，通过 #add-layers 增至 3 个隐藏层（4,2,2），运行 #play-pause-button 227 个 Epoch 后测试损失由 0.512 降至 0.063（训练损失 0.033，20 个 Canvas 实时渲染），随后点击 REGENERATE 重置数据集（最大长任务 66 ms，CLS 0.01，外发载荷 1 次 POST www.google-analytics.com/j/collect）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:40:28.563Z"
     },
     "ja": {
       "bestFor": "セットアップなしでニューラル ネットワーク アーキテクチャ、ハイパーパラメータ調整、決定境界を視覚的に実験したい学生、機械学習研究者、ソフトウェア エンジニア",
@@ -30424,20 +30426,20 @@
       "privacyVerdict": "ローカルのクライアント側の実行が検証されました。合成データセットの生成、重みの更新、損失曲線のプロットはブラウザ スレッド内で実行され、観測される外部ネットワーク アクティビティは 1 つの Google Analytics ビーコンに制限されます。",
       "benchmarkNotes": "1 つの Google Analytics ペイロード、0.00 CLS での 121 ミリ秒のメイン スレッド ベースライン、および 365 トレーニング エポックにわたる 3 秒間の高速コンバージェンスを記録しました。",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "설정 없이 신경망 아키텍처, 초매개변수 조정 및 결정 경계를 시각적으로 실험하려는 학생, 기계 학습 연구원 및 소프트웨어 엔지니어",
@@ -30453,20 +30455,20 @@
       "privacyVerdict": "로컬 클라이언트 측 실행이 확인되었습니다. 합성 데이터 세트 생성, 가중치 업데이트 및 손실 곡선 플로팅은 관찰된 외부 네트워크 활동이 Google Analytics 비콘 1개로 제한되어 있는 브라우저 스레드 내에서 실행됩니다.",
       "benchmarkNotes": "1개의 Google Analytics 페이로드, 0.00 CLS의 121ms 기본 스레드 기준, 3초 만에 365회의 학습 에포크 이상의 빠른 수렴을 기록했습니다.",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Estudiantes, investigadores de aprendizaje automático e ingenieros de software que buscan experimentar visualmente con arquitecturas de redes neuronales, ajuste de hiperparámetros y límites de decisión sin configuración.",
@@ -30482,20 +30484,20 @@
       "privacyVerdict": "Ejecución local del lado del cliente verificada; La generación de conjuntos de datos sintéticos, las actualizaciones de peso y el trazado de la curva de pérdida se ejecutan dentro del hilo del navegador con actividad de red externa observada limitada a 1 baliza de Google Analytics.",
       "benchmarkNotes": "Se registró 1 carga útil de Google Analytics, una línea de base del subproceso principal de 121 ms con 0,00 CLS y una convergencia rápida en 365 épocas de entrenamiento en 3 segundos.",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Étudiants, chercheurs en apprentissage automatique et ingénieurs logiciels cherchant à expérimenter visuellement les architectures de réseaux neuronaux, le réglage des hyperparamètres et les limites de décision sans configuration",
@@ -30511,20 +30513,20 @@
       "privacyVerdict": "Exécution locale côté client vérifiée ; La génération d'ensembles de données synthétiques, les mises à jour de poids et le tracé de courbes de perte s'exécutent dans le thread du navigateur avec une activité de réseau externe observée limitée à 1 balise Google Analytics.",
       "benchmarkNotes": "Enregistré 1 charge utile Google Analytics, une ligne de base du thread principal de 121 ms avec 0,00 CLS et une convergence rapide sur 365 époques d'entraînement en 3 secondes.",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Studenten, Forscher im Bereich maschinelles Lernen und Softwareentwickler, die ohne Setup visuell mit neuronalen Netzwerkarchitekturen, Hyperparameter-Tuning und Entscheidungsgrenzen experimentieren möchten",
@@ -30540,20 +30542,20 @@
       "privacyVerdict": "Lokale clientseitige Ausführung überprüft; Die Generierung synthetischer Datensätze, Gewichtsaktualisierungen und die Darstellung der Verlustkurve werden im Browser-Thread ausgeführt, wobei die beobachtete externe Netzwerkaktivität auf 1 Google Analytics-Beacon beschränkt ist.",
       "benchmarkNotes": "Es wurden 1 Google Analytics-Nutzlast, 121 ms Haupt-Thread-Basislinie mit 0,00 CLS und schnelle Konvergenz über 365 Trainingsepochen in 3 Sekunden aufgezeichnet.",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Estudantes, pesquisadores de aprendizado de máquina e engenheiros de software que buscam experimentar visualmente arquiteturas de redes neurais, ajuste de hiperparâmetros e limites de decisão sem configuração",
@@ -30569,20 +30571,20 @@
       "privacyVerdict": "Execução local do lado do cliente verificada; geração de conjunto de dados sintético, atualizações de peso e plotagem de curva de perda são executadas no thread do navegador com atividade de rede externa observada limitada a 1 beacon do Google Analytics.",
       "benchmarkNotes": "Registrou 1 carga útil do Google Analytics, linha de base do thread principal de 121 ms com 0,00 CLS e convergência rápida em 365 épocas de treinamento em 3 segundos.",
       "productScore": {
-        "overall": 83,
-        "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 17,
+        "overall": 79,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 13,
         "polish": 13
       },
-      "verdictTier": "highly-recommended",
+      "verdictTier": "capable-utility",
       "alternativeTo": [
         "teachablemachine-withgoogle-com",
         "keras-io",
         "pytorch-tutorials"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "goblin-tools": {
@@ -60667,18 +60669,17 @@
   },
   "earchord-com": {
     "en": {
-      "bestFor": "Musicians, transcribers, and guitarists needing instant, unlimited chord progression and key detection from audio files with 100% on-device privacy.",
+      "bestFor": "Musicians and transcribers extracting chord progressions, key, and tempo from local MP3, WAV, M4A, or AIFF audio files without signup or daily upload limits.",
       "pros": [
-        "Zero registration and unlimited audio processing with 100% local on-device DSP analysis",
-        "Ultra-fast Web Audio chord extraction completing 88 KB WAV analysis in just 26 ms",
-        "Direct unwatermarked .txt chord chart download with precise start/end timestamps",
-        "Interactive integrated playback timeline with single-click TSV clipboard copying"
+        "Analyzed the 1-second sample.wav fixture in 20 ms via the Choose an audio file dropzone, displaying key (A minor), tempo state, timeline scrubber, and interactive chord block (F#m).",
+        "Clean export controls including one-click Copy chords feedback and a verified 58-byte Download .txt artifact alongside .csv and .json export options with zero login wall or watermarks.",
+        "Zero main-thread freeze (0 ms) and low layout shift (CLS 0.03) with a distraction-free dark layout and companion tuner/key-finder routes."
       ],
       "cons": [
-        "Complex polyphonic arrangements with heavy distortion or dense reverb may require manual chord verification",
-        "Currently focuses on chord progressions rather than full multitrack stem separation"
+        "Short 1-second audio clips report tempo as unclear and provide no manual beat-grid or sensitivity override.",
+        "Promotes a companion iPhone ear-training QR code inside the results panel, and offline capability was not separately verified."
       ],
-      "privacyVerdict": "Zero network payloads observed during session; all audio decoding, chromagram analysis, key recognition, and chord chart exports execute strictly within the browser's local Web Audio memory with complete data sovereignty.",
+      "privacyVerdict": "Zero outgoing payload requests were observed during the tested audio-upload, timeline-playback, and TXT-export flow; this bounded observation aligns with client-side processing claims, though offline execution and retention policies were not independently verified.",
       "alternativeTo": [
         "Chordify",
         "Yamaha Chord Tracker",
@@ -60686,30 +60687,30 @@
         "Moises"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. Uploaded 88,244-byte sample.wav into the local audio input zone. Local DSP analyzer extracted key (A minor) and chord progression in exactly 26 ms with 0ms long tasks and 0.01 CLS. Triggered 'Download .txt', successfully capturing an unwatermarked 58-byte timestamped TSV chord log with zero bait traps. Triggered 'Copy chords' writing 58-character formatted text via navigator.clipboard.writeText. Runtime network audit confirmed strictly 0 outgoing payloads.",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "Uploaded scripts/lab/fixtures/sample.wav (WAV PCM) into EarChord; analysis completed in 20 ms (Key: A minor, 1 chord F#m). Clicked F#m timeline block, verified Copy chords state change to Copied, and exported a 58-byte tab-delimited .txt artifact (0 ms max long task, CLS 0.03, 0 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:37:18.028Z"
     },
     "zh": {
-      "bestFor": "需要免注册、无曲目限制直接从音频文件中识别和弦进行与调性，并享受 100% 端侧隐私保护的音乐人、扒带者与吉他手。",
+      "bestFor": "需要免登录、无每日次数限制地从本地 MP3/WAV/M4A/AIFF 音频中提取和弦走向、调性与速度的音乐人与扒谱用户。",
       "pros": [
-        "零注册、无使用额度限制，采用 100% 本地端侧数字信号处理（DSP）算法",
-        "超高速 Web Audio 和弦解析，实测 88 KB WAV 音频仅用时 26 毫秒即可完成推算",
-        "直接导出文本级的无水印 .txt 和弦对照表，精确标注起止时间戳",
-        "集成交互式试听时间轴播放器，支持一键将制表符分隔格式（TSV）复制至剪贴板"
+        "通过音频上传区域导入 1 秒 sample.wav 后仅用 20 ms 即完成分析，展示调性（A minor）、节奏状态、播放时间轴与可点击的 F#m 和弦块。",
+        "导出自由度高：支持 Copy chords 一键复制反馈与实测 58 字节干净 .txt 文件下载，同时提供 .csv 与 .json 导出按钮，无登录墙或水印。",
+        "主线程零卡顿（0 ms）、布局偏移低（CLS 0.03），深色界面无广告干扰，并附带调音器与乐理辅助工具入口。"
       ],
       "cons": [
-        "对于失真严重或混响极深的多声部复杂编曲，可能需要人工二次校对特定转位和弦",
-        "功能专精于和弦进行与调性识别，暂不提供完整的多轨分轨伴奏提取"
+        "极短（1 秒）音频无法判定 BPM（显示 unclear），且界面未提供手动节拍网格或检测灵敏度调节。",
+        "结果卡片下方带有配套 iPhone 练耳应用二维码推广，且本次未单独进行断网离线验证。"
       ],
-      "privacyVerdict": "评测全周期未监测到任何网络出站载荷；音频解码、色度图特征分析、调性推断及和弦谱导出均在浏览器本地 Web Audio 内存中完成，音频资产绝不离端。",
+      "privacyVerdict": "在本次音频导入、时间轴交互与 TXT 导出测试流程中，未观测到任何外发数据载荷（0 payloads）；该有界观测与站点本地分析声明一致，但仅凭空外发记录无法独立证明完全离线架构。",
       "alternativeTo": [
         "Chordify",
         "Yamaha Chord Tracker",
@@ -60717,16 +60718,17 @@
         "Moises"
       ],
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "在 ego-browser Chromium 环境完成 CADES 2.0 Route A 实机评测。向音频拖放区注入 88,244 字节的 sample.wav。本地 DSP 分析器在 26 毫秒内完成调性（A minor）与和弦进行解析，主线程卡顿 0ms，CLS 仅 0.01。触发 'Download .txt'，成功获取 58 字节无诱导陷阱的时间戳和弦日志文件。触发 'Copy chords' 通过 navigator.clipboard.writeText 写入 58 字符格式化文本。网络审计确认出站请求严格为 0。",
-      "testedAt": "2026-09"
+      "benchmarkNotes": "导入 sample.wav 测试文件后 20 ms 输出分析结果（A minor，1 个和弦 F#m）；依次点击 F#m 和弦块与 Copy chords（按钮切换为 Copied），并触发 Download .txt 下载得到 58 字节制表符文本文件（最大长任务 0 ms，CLS 0.03，外发载荷 0）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:37:18.028Z"
     },
     "ja": {
       "bestFor": "ミュージシャン、採譜者、ギタリストは、デバイス上で 100% のプライバシーを保ちながら、瞬時かつ無制限のコード進行とオーディオ ファイルからのキー検出を必要としています。",
@@ -60743,12 +60745,12 @@
       "privacyVerdict": "セッション中にネットワーク ペイロードが観察されませんでした。すべてのオーディオ デコード、クロマグラム分析、キー認識、およびコード チャートのエクスポートは、完全なデータ主権を備えたブラウザのローカル Web オーディオ メモリ内で厳密に実行されます。",
       "benchmarkNotes": "CADES 2.0 ルート A のドッグフーディングは ego ブラウザ Chromium で検証されました。 88,244バイトのsample.wavをローカルオーディオ入力ゾーンにアップロードしました。ローカル DSP アナライザーは、0 ミリ秒の長さのタスクと 0.01 CLS を使用して、キー (A マイナー) とコード進行を正確に 26 ミリ秒で抽出しました。 「Download .txt」をトリガーし、おとりトラップなしで透かしなしの 58 バイトのタイムスタンプ付き TSV コード ログをキャプチャすることに成功しました。 navigator.clipboard.writeText を介して 58 文字の書式設定されたテキストを書き込む「コードのコピー」をトリガーしました。実行時のネットワーク監査により、送信ペイロードが厳密に 0 であることが確認されました。",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60757,7 +60759,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "즉시 무제한 코드 진행과 100% 기기 내 개인정보 보호를 통해 오디오 파일의 키 감지가 필요한 음악가, 필사자, 기타리스트.",
@@ -60774,12 +60776,12 @@
       "privacyVerdict": "세션 중에 네트워크 페이로드가 0으로 관찰되었습니다. 모든 오디오 디코딩, 크로마그램 분석, 키 인식 및 코드 차트 내보내기는 완전한 데이터 주권을 바탕으로 브라우저의 로컬 웹 오디오 메모리 내에서 엄격하게 실행됩니다.",
       "benchmarkNotes": "CADES 2.0 Route A는 자아 브라우저 Chromium에서 검증되었습니다. 로컬 오디오 입력 영역에 88,244바이트의 Sample.wav를 업로드했습니다. 로컬 DSP 분석기는 0ms 긴 작업과 0.01 CLS로 정확히 26ms의 키(A 마이너)와 코드 진행을 추출했습니다. 'Download .txt'를 트리거하여 제로 미끼 트랩을 사용하여 워터마크가 없는 58바이트 타임스탬프 TSV 코드 로그를 성공적으로 캡처했습니다. navigator.clipboard.writeText를 통해 58자 형식의 텍스트를 쓰는 '코드 복사'가 트리거되었습니다. 런타임 네트워크 감사를 통해 나가는 페이로드가 0개로 엄격하게 확인되었습니다.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60788,7 +60790,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Músicos, transcriptores y guitarristas que necesitan progresión de acordes ilimitada e instantánea y detección de claves a partir de archivos de audio con 100 % de privacidad en el dispositivo.",
@@ -60805,12 +60807,12 @@
       "privacyVerdict": "Se observaron cargas útiles de red cero durante la sesión; toda la decodificación de audio, el análisis de cromagramas, el reconocimiento de claves y las exportaciones de gráficos de acordes se ejecutan estrictamente dentro de la memoria Web Audio local del navegador con total soberanía de datos.",
       "benchmarkNotes": "CADES 2.0 Ruta A dogfooding verificado en el navegador ego Chromium. Se cargó sample.wav de 88,244 bytes en la zona de entrada de audio local. El analizador DSP local extrajo la clave (la menor) y la progresión de acordes en exactamente 26 ms con tareas de 0 ms de duración y 0,01 CLS. Se activó 'Descargar .txt' y se capturó con éxito un registro de acordes TSV de 58 bytes sin marca de agua con marca de tiempo y sin trampas de cebo. Se activó 'Copiar acordes' escribiendo texto formateado de 58 caracteres a través de navigator.clipboard.writeText. La auditoría de red en tiempo de ejecución confirmó estrictamente 0 cargas útiles salientes.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60819,7 +60821,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Musiciens, transcripteurs et guitaristes ayant besoin d'une progression d'accords instantanée et illimitée et d'une détection de tonalité à partir de fichiers audio avec une confidentialité à 100 % sur l'appareil.",
@@ -60836,12 +60838,12 @@
       "privacyVerdict": "Aucune charge utile réseau observée pendant la session ; tous les décodages audio, analyses de chromagrammes, reconnaissances de touches et exportations de tableaux d'accords s'exécutent strictement dans la mémoire Web Audio locale du navigateur avec une souveraineté totale des données.",
       "benchmarkNotes": "Route CADES 2.0 Un dogfooding vérifié dans l'ego-navigateur Chromium. Téléchargement d'un fichier sample.wav de 88 244 octets dans la zone d'entrée audio locale. L'analyseur DSP local a extrait la tonalité (la mineur) et la progression des accords en exactement 26 ms avec des tâches longues de 0 ms et 0,01 CLS. Déclenchement du téléchargement .txt, capture réussie d'un journal d'accords TSV horodaté de 58 octets sans filigrane et sans piège à appâts. Déclenchement de « Copier les accords » en écrivant un texte formaté de 58 caractères via navigator.clipboard.writeText. L'audit du réseau d'exécution a confirmé strictement 0 charge utile sortante.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60850,7 +60852,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Musiker, Transkriptoren und Gitarristen benötigen eine sofortige, unbegrenzte Akkordfolge und Tonartenerkennung aus Audiodateien mit 100 % Privatsphäre auf dem Gerät.",
@@ -60867,12 +60869,12 @@
       "privacyVerdict": "Während der Sitzung wurden keine Netzwerknutzlasten beobachtet. Die gesamte Audio-Dekodierung, Chromagramm-Analyse, Tonartenerkennung und Exporte von Akkorddiagrammen werden ausschließlich im lokalen Web-Audio-Speicher des Browsers mit vollständiger Datensouveränität ausgeführt.",
       "benchmarkNotes": "CADES 2.0 Route Ein im Ego-Browser Chromium verifiziertes Dogfooding. 88.244-Byte-Sample.wav in die lokale Audio-Eingabezone hochgeladen. Der lokale DSP-Analysator extrahierte Tonart (a-Moll) und Akkordfolge in genau 26 ms mit 0 ms langen Aufgaben und 0,01 CLS. „Download .txt“ wurde ausgelöst und es wurde erfolgreich ein 58-Byte-TSV-Akkordprotokoll ohne Wasserzeichen mit Zeitstempel und ohne Köderfallen erfasst. „Akkorde kopieren“ wurde ausgelöst, indem ein mit 58 Zeichen formatierter Text über navigator.clipboard.writeText geschrieben wurde. Die Laufzeit-Netzwerkprüfung bestätigte strikt 0 ausgehende Nutzlasten.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60881,7 +60883,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Músicos, transcritores e guitarristas que precisam de progressão de acordes instantânea e ilimitada e detecção de tons de arquivos de áudio com 100% de privacidade no dispositivo.",
@@ -60898,12 +60900,12 @@
       "privacyVerdict": "Zero cargas de rede observadas durante a sessão; toda a decodificação de áudio, análise de cromagrama, reconhecimento de tonalidade e exportações de gráficos de acordes são executadas estritamente na memória local de áudio da Web do navegador, com total soberania de dados.",
       "benchmarkNotes": "Rota CADES 2.0 Um dogfooding verificado no navegador ego Chromium. Carregado sample.wav de 88.244 bytes na zona de entrada de áudio local. O analisador DSP local extraiu a tonalidade (Lá menor) e a progressão de acordes em exatamente 26 ms com tarefas longas de 0 ms e 0,01 CLS. Acionado 'Download .txt', capturando com sucesso um registro de acordes TSV com carimbo de data e hora de 58 bytes sem marca d'água e sem armadilhas de isca. Acionou 'Copiar acordes' escrevendo texto formatado de 58 caracteres via navigator.clipboard.writeText. A auditoria de rede em tempo de execução confirmou estritamente 0 cargas úteis de saída.",
       "productScore": {
-        "overall": 84,
+        "overall": 82,
         "frictionless": 18,
-        "depth": 18,
-        "exportFreedom": 17,
-        "privacy": 18,
-        "polish": 13
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
       },
       "verdictTier": "highly-recommended",
       "alternativeTo": [
@@ -60912,7 +60914,7 @@
         "RipX",
         "Moises"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "verifiedlimits-com": {
@@ -66879,17 +66881,17 @@
   },
   "crochet-chart-maker-com": {
     "en": {
-      "bestFor": "Crochet designers, fiber artists, cross-stitchers, and knitters who need to turn reference photos, pixel art, or custom graphics into numbered crochet color charts and pattern grids locally without uploading designs to remote servers.",
+      "bestFor": "Crochet and pixel-craft designers turning reference photos into editable numbered color grids with palette quantization and high-resolution PNG chart export.",
       "pros": [
-        "Zero registration required with instant image conversion supporting JPG, PNG, and WebP files up to 10 MB or starting from a blank grid",
-        "Sophisticated color reduction algorithm with an interactive 8-color quantized palette, custom hex codes, and individual color swatch controls",
-        "Full pixel editing suite featuring Pencil, Eraser, Fill bucket, and Color Picker tools alongside numbered row and column axes",
-        "High-resolution export generating a verified 98,443-byte 1546x1334 PNG chart with clear stitch numbers and color legend without watermarks"
+        "Converts an 800x600 PNG fixture into an interactive 60x45 8-color Canvas pixel grid with Move, Pencil, Eraser, Fill, and Picker tools plus Undo/Redo controls and custom palette editing.",
+        "Exports a verified 1546x1334 PNG chart (98,443 bytes) passing magic-byte inspection with zero watermarks and no signup gate.",
+        "Analytics consent banner offers an explicit Reject analytics opt-out for Google Analytics, Clarity, and PVUV, and smooth 0-jank frame pacing was observed during editing."
       ],
       "cons": [
-        "Transmits 1 background Cloudflare RUM performance beacon upon initial page delivery"
+        "Export is limited to PNG without PDF, SVG, or written row-by-row stitch instructions, and it produces pixel color grids rather than crochet stitch-symbol diagrams.",
+        "Left sidebar displayed a minor hex-label overflow (#DACCAF) and a stale 'This image could not be opened' notice even after sample.png rendered onto the canvas; a Cloudflare RUM beacon (POST /cdn-cgi/rum) fired on load."
       ],
-      "privacyVerdict": "Observed 1 background Cloudflare RUM performance beacon (/cdn-cgi/rum?). Explicitly declining analytics successfully blocked third-party tracking; image color quantization, pixel grid synthesis, and PNG rendering execute entirely on the local device.",
+      "privacyVerdict": "One telemetry beacon (POST /cdn-cgi/rum) was observed during the session; optional Google Analytics, Clarity, and PVUV trackers were declined via the Reject analytics banner, and no image-upload request was observed during PNG conversion or export (offline capability was not separately verified).",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
@@ -66897,29 +66899,30 @@
         "FlossCross"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
-      "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. Navigated to crochet-chart-maker.com and clicked button 'Reject analytics' to suppress third-party tracking. Uploaded an authentic 332,574 bytes sample.png fixture via DOM input element and clicked button 'Start with an image'. The canvas generated an interactive 8-color quantized pixel grid with row and column numbers. Tested export trigger button 'Download PNG', downloading a verified 98,443 bytes 1546x1334 PNG artifact with zero watermarks. Audited network requests confirming 1 Cloudflare RUM request and zero photo data egress.",
-      "testedAt": "2026-09"
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded scripts/lab/fixtures/sample.png (800x600 PNG) into the Pattern Workspace, clicked Reject analytics, Regenerate chart, Pencil, and Fill on the 655x510 Canvas grid (60x45, 8 colors), then clicked Download to export a 98,443-byte 1546x1334 PNG (0 jank, 0.00 CLS, 1 outgoing payload to POST /cdn-cgi/rum).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:39:13.543Z"
     },
     "zh": {
-      "bestFor": "需要将照片、像素插画或原创图案转换为带行列坐标与配色标号的像素钩针图解、十字绣网格或提花毛衣图纸，同时严防原创花样上传云端的编织爱好者与手作设计师。",
+      "bestFor": "需要将参考图片转换为可编辑数字网格与色卡，并导出高清 PNG 像素编织图的钩针与像素手工设计者。",
       "pros": [
-        "完全免注册免登录，支持导入最大 10 MB 的 JPG、PNG 与 WebP 图像或直接新建空白网格",
-        "内置精细的色彩量化算法，自动生成 8 色量化调色板，支持自定义 Hex 色值与单个色块增删替换",
-        "提供完整的像素编辑工具箱，包含铅笔、橡皮擦、油漆桶涂色、吸色管以及行列数字标尺",
-        "导出能力优秀，直接生成 98,443 字节 1546x1334 高分辨率 PNG 编织图纸，标尺与色板清晰无水印"
+        "可将 800×600 PNG 样例实时量化为 60×45 的 8 色 Canvas 像素网格，提供 Move、Pencil、Eraser、Fill、Picker 五种编辑工具、撤销/重做及自定义调色板。",
+        "点击 Download 导出 1546×1334 高清 PNG 图纸（98,443 字节），魔数校验通过且无水印、无登录墙。",
+        "底部隐私横幅提供一键 Reject analytics 拒绝 GA/Clarity/PVUV 追踪，交互过程零卡顿（0 jank）。"
       ],
       "cons": [
-        "页面初次加载时包含 1 次 Cloudflare RUM 基础网络测速请求"
+        "仅支持导出单一 PNG 格式，缺少 PDF/SVG 导出与逐行文字针法说明，且只做像素方格图而非传统钩针符号图。",
+        "左侧栏色值文本（#DACCAF）轻微溢出，且 sample.png 渲染后仍残留误报提示条；加载期间观测到 1 次 POST /cdn-cgi/rum 信标。"
       ],
-      "privacyVerdict": "实测捕获 1 次 Cloudflare RUM 性能测速请求（/cdn-cgi/rum?）。主动拒绝追踪后 Google Analytics 与 Microsoft Clarity 均被彻底阻断；图片色彩量化、像素网格生成、色板提取与高清 PNG 渲染完全在本地设备完成，图片 0 字节外传。",
+      "privacyVerdict": "本次测试期间观测到 1 条 Cloudflare RUM 遥测请求（POST /cdn-cgi/rum）；点击 Reject analytics 拒绝可选统计后未观测到第三方广告追踪或图片上传请求，但本次未单独进行断网离线验证。",
       "alternativeTo": [
         "Stitch Fiddle 编织图表",
         "Chart Minder 毛衣提花",
@@ -66927,16 +66930,17 @@
         "FlossCross 十字绣网格"
       ],
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
-      "benchmarkNotes": "在 ego-browser Chromium 环境完成 CADES 2.0 Route A 实机评测。访问 crochet-chart-maker.com 点击'Reject analytics'按钮阻断分析信标。通过 DOM input 上传 332,574 字节 sample.png 真实测试固件并点击'Start with an image'按钮。画布成功渲染 8 色量化网格与行列编号标尺。触发'Download PNG'按钮成功下载 98,443 字节 1546x1334 高清 PNG 编织图纸，经物理检验无水印。网络审计捕获 1 次 Cloudflare RUM 请求，业务数据外发为 0。",
-      "testedAt": "2026-09"
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 800×600 sample.png 生成 60×45（8 色）655×510 Canvas 网格，依次操作 Reject analytics、Regenerate chart、Pencil、Fill 并触发 Download 导出 98,443 字节的 1546×1334 PNG（0 jank，CLS 0.00，外发载荷 1 次 POST /cdn-cgi/rum）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:39:13.544Z"
     },
     "ja": {
       "bestFor": "デザインをリモート サーバーにアップロードせずに、参考写真、ピクセル アート、またはカスタム グラフィックを番号付きのかぎ針編みのカラー チャートやパターン グリッドにローカルで変換する必要があるかぎ針編みのデザイナー、ファイバー アーティスト、クロスステッチャー、およびニッター。",
@@ -66952,21 +66956,21 @@
       "privacyVerdict": "1 つのバックグラウンド Cloudflare RUM パフォーマンス ビーコン (/cdn-cgi/rum?) を観測しました。分析を明示的に拒否することで、サードパーティの追跡をブロックすることに成功しました。画像のカラー量子化、ピクセル グリッド合成、および PNG レンダリングはすべてローカル デバイス上で実行されます。",
       "benchmarkNotes": "CADES 2.0 ルート A ドッグフーディングは ego ブラウザ Chromium で検証されました。 crochet-chart-maker.com に移動し、「分析を拒否」ボタンをクリックしてサードパーティの追跡を抑制します。 DOM 入力要素を介して本物の 332,574 バイトのサンプル.png フィクスチャをアップロードし、「画像から開始」ボタンをクリックしました。キャンバスは、行番号と列番号を持つインタラクティブな 8 色の量子化ピクセル グリッドを生成しました。エクスポート トリガー ボタン「Download PNG」をテストし、ウォーターマークなしの検証済み 98,443 バイト 1546x1334 PNG アーティファクトをダウンロードします。監査されたネットワークリクエストにより、1つのCloudflare RUMリクエストとゼロの写真データ送信が確認されました。",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "ko": {
       "bestFor": "디자인을 원격 서버에 업로드하지 않고 로컬에서 참조 사진, 픽셀 아트 또는 사용자 정의 그래픽을 번호가 매겨진 크로셰 색상 차트 및 패턴 그리드로 변환해야 하는 크로셰 디자이너, 섬유 예술가, 십자수 및 뜨개질 제작자.",
@@ -66982,21 +66986,21 @@
       "privacyVerdict": "1개의 배경 Cloudflare RUM 성능 비콘(/cdn-cgi/rum?)을 관찰했습니다. 명시적으로 거부된 분석으로 인해 제3자 추적이 성공적으로 차단되었습니다. 이미지 색상 양자화, 픽셀 그리드 합성 및 PNG 렌더링은 모두 로컬 장치에서 실행됩니다.",
       "benchmarkNotes": "CADES 2.0 Route A는 자아 브라우저 Chromium에서 검증되었습니다. crochet-chart-maker.com으로 이동하여 '분석 거부' 버튼을 클릭하여 제3자 추적을 억제했습니다. DOM 입력 요소를 통해 실제 332,574바이트 샘플.png 고정 장치를 업로드하고 '이미지로 시작' 버튼을 클릭했습니다. 캔버스는 행 및 열 번호가 포함된 대화형 8색 양자화 픽셀 격자를 생성했습니다. 내보내기 트리거 버튼 'Download PNG'를 테스트하여 워터마크가 없는 확인된 98,443바이트 1546x1334 PNG 아티팩트를 다운로드했습니다. Cloudflare RUM 요청 1개와 사진 데이터 송신 0개를 확인하는 네트워크 요청을 감사했습니다.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "es": {
       "bestFor": "Diseñadores de crochet, artistas de fibras, puntos de cruz y tejedores que necesitan convertir fotos de referencia, pixel art o gráficos personalizados en tablas de colores de crochet numeradas y cuadrículas de patrones localmente sin cargar diseños en servidores remotos.",
@@ -67012,21 +67016,21 @@
       "privacyVerdict": "Se observó 1 baliza de rendimiento de Cloudflare RUM en segundo plano (/cdn-cgi/rum?). Los análisis en declive explícito bloquearon con éxito el seguimiento de terceros; La cuantificación del color de la imagen, la síntesis de cuadrícula de píxeles y la representación PNG se ejecutan completamente en el dispositivo local.",
       "benchmarkNotes": "CADES 2.0 Ruta A dogfooding verificado en el navegador ego Chromium. Navegó hasta crochet-chart-maker.com y hizo clic en el botón 'Rechazar análisis' para suprimir el seguimiento de terceros. Cargué un dispositivo sample.png auténtico de 332,574 bytes a través del elemento de entrada DOM y hice clic en el botón 'Comenzar con una imagen'. El lienzo generó una cuadrícula interactiva de píxeles cuantificados de 8 colores con números de filas y columnas. Botón de activación de exportación probado 'Descargar PNG', descargando un artefacto PNG verificado de 98,443 bytes 1546x1334 sin marcas de agua. Solicitudes de red auditadas que confirman 1 solicitud de RUM de Cloudflare y cero salida de datos fotográficos.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "fr": {
       "bestFor": "Les créateurs de crochet, les artistes de la fibre, les point de croix et les tricoteurs qui ont besoin de transformer des photos de référence, du pixel art ou des graphiques personnalisés en nuanciers de crochet numérotés et en grilles de motifs localement sans télécharger de dessins sur des serveurs distants.",
@@ -67042,21 +67046,21 @@
       "privacyVerdict": "Observé 1 balise de performance Cloudflare RUM en arrière-plan (/cdn-cgi/rum?). Le refus explicite des analyses a réussi à bloquer le suivi par des tiers ; la quantification des couleurs de l'image, la synthèse de la grille de pixels et le rendu PNG s'exécutent entièrement sur l'appareil local.",
       "benchmarkNotes": "Route CADES 2.0 Un dogfooding vérifié dans l'ego-navigateur Chromium. J'ai accédé à crochet-chart-maker.com et cliqué sur le bouton « Rejeter les analyses » pour supprimer le suivi tiers. J'ai téléchargé un authentique luminaire sample.png de 332 574 octets via l'élément d'entrée DOM et cliqué sur le bouton « Commencer avec une image ». Le canevas a généré une grille de pixels quantifiée interactive de 8 couleurs avec des numéros de lignes et de colonnes. Bouton de déclenchement d'exportation testé « Télécharger PNG », téléchargement d'un artefact PNG vérifié de 98 443 octets 1 546 x 1 334 sans filigrane. Requêtes réseau auditées confirmant 1 requête Cloudflare RUM et aucune sortie de données photo.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "de": {
       "bestFor": "Häkeldesigner, Faserkünstler, Kreuzsticher und Stricker, die Referenzfotos, Pixelkunst oder benutzerdefinierte Grafiken lokal in nummerierte Häkelfarbkarten und Musterraster umwandeln müssen, ohne Designs auf Remote-Server hochzuladen.",
@@ -67072,21 +67076,21 @@
       "privacyVerdict": "1 Cloudflare RUM-Leistungsbeacon im Hintergrund beobachtet (/cdn-cgi/rum?). Explizit rückläufige Analysen haben das Tracking durch Dritte erfolgreich blockiert. Bildfarbquantisierung, Pixelrastersynthese und PNG-Rendering werden vollständig auf dem lokalen Gerät ausgeführt.",
       "benchmarkNotes": "CADES 2.0 Route Ein im Ego-Browser Chromium verifiziertes Dogfooding. Navigierte zu Crochet-Chart-Maker.com und klickte auf die Schaltfläche „Analysen ablehnen“, um die Nachverfolgung durch Dritte zu unterdrücken. Habe ein authentisches 332.574 Byte großes Sample.png-Gerät über das DOM-Eingabeelement hochgeladen und auf die Schaltfläche „Mit einem Bild beginnen“ geklickt. Die Leinwand erzeugte ein interaktives 8-farbiges quantisiertes Pixelraster mit Zeilen- und Spaltennummern. Die Export-Trigger-Schaltfläche „PNG herunterladen“ wurde getestet und ein verifiziertes 98.443 Byte großes PNG-Artefakt im Format 1546 x 1334 ohne Wasserzeichen heruntergeladen. Geprüfte Netzwerkanfragen, die eine Cloudflare-RUM-Anfrage und keinen Fotodatenausgang bestätigen.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     },
     "pt": {
       "bestFor": "Designers de crochê, artistas de fibra, ponto-cruz e tricoteiros que precisam transformar fotos de referência, pixel art ou gráficos personalizados em tabelas de cores de crochê numeradas e grades de padrões localmente, sem enviar designs para servidores remotos.",
@@ -67102,21 +67106,21 @@
       "privacyVerdict": "Observado 1 farol de desempenho Cloudflare RUM de fundo (/cdn-cgi/rum?). A recusa explícita de análises bloqueou com êxito o rastreamento de terceiros; a quantização de cores da imagem, a síntese de grade de pixels e a renderização de PNG são executadas inteiramente no dispositivo local.",
       "benchmarkNotes": "Rota CADES 2.0 Um dogfooding verificado no navegador ego Chromium. Naveguei até crochet-chart-maker.com e cliquei no botão 'Rejeitar análises' para suprimir o rastreamento de terceiros. Carregou um acessório sample.png autêntico de 332.574 bytes por meio do elemento de entrada DOM e clicou no botão 'Iniciar com uma imagem'. A tela gerou uma grade interativa de pixels quantizados de 8 cores com números de linhas e colunas. Botão de gatilho de exportação testado 'Baixar PNG', baixando um artefato PNG verificado de 98.443 bytes de 1546x1334 sem marcas d'água. Solicitações de rede auditadas confirmando 1 solicitação RUM da Cloudflare e nenhuma saída de dados de fotos.",
       "productScore": {
-        "overall": 95,
-        "frictionless": 19,
-        "depth": 24,
-        "exportFreedom": 19,
-        "privacy": 19,
-        "polish": 14
+        "overall": 81,
+        "frictionless": 17,
+        "depth": 20,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "editors-choice",
+      "verdictTier": "highly-recommended",
       "alternativeTo": [
         "Stitch Fiddle",
         "Chart Minder",
         "Wooltasia",
         "FlossCross"
       ],
-      "testedAt": "2026-09"
+      "testedAt": "2026-12"
     }
   },
   "pst-aivismonitor-com": {
@@ -94835,6 +94839,384 @@
       "benchmarkNotes": "在 #home-search 输入 Berlin 并点击 See outfit，选择德国柏林后跳转至 /en/baby-weather/berlin，实时展示 8°C（风速 6 km/h、降水概率 16%）、8 项推荐穿衣分层及 10:00-15:00 散步窗口，点击 °F 成功切换至华氏度（46°F）。最大任务耗时 104ms，CLS 0.00，捕获 4 条外发请求。",
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-26T03:08:59.010Z"
+    }
+  },
+  "t2c-reconcile-deed-page-excel-html": {
+    "en": {
+      "bestFor": "Small-business finance and operations teams reconciling order and payment Excel or CSV sheets (up to 50 rows per sheet) directly in the browser without signup.",
+      "pros": [
+        "Reconciles two uploaded CSV/XLSX tables in-browser with automatic column mapping, flagging matched orders, amount discrepancies (-50.00), missing payments, and duplicate/split payments.",
+        "Supports filtering to review-only items, searching by order ID, merging split payments/refunds by transaction ID, and exporting a verified 13,963-byte multi-sheet XLSX workbook with zero login wall or watermarks.",
+        "Zero outgoing network payloads were observed during file loading, reconciliation, filtering, and XLSX export, with 0 ms main-thread freeze."
+      ],
+      "cons": [
+        "Free web tier caps each table at 50 rows and 2 MB (larger 50,000-row sheets require a paid offline package), and the UI is Chinese-only.",
+        "Expanding column selectors and reconciliation result tables caused cumulative layout shift (CLS 0.29)."
+      ],
+      "privacyVerdict": "Zero outgoing network payloads were observed during CSV ingestion, reconciliation, filtering, and XLSX export; this bounded observation matches the site's in-browser processing notice, though offline operation was not independently verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Loaded two 4-row UTF-8 CSV tables (orders-test.csv and payments-test.csv), ran reconciliation (4 order IDs: 1 matched, 1 -50.00 short payment, 1 missing payment, 1 duplicate payment), filtered to review-only rows, and exported a 13,963-byte OOXML XLSX artifact (ZIP magic verified, 0 ms max long task, CLS 0.29, 0 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:42:23.151Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录在浏览器内核对 50 行以内订单表与回款表（Excel/CSV）、快速排查漏单、少到账与多笔重复流水的小微财务与运营人员。",
+      "pros": [
+        "导入两份 CSV/XLSX 表格后自动识别订单号与金额列，精准标出一致、少到账（-50.00）、缺回款与多笔回款记录。",
+        "支持只看待复核筛选、按订单号搜索、按流水号合并分笔回款与退款，并导出 13,963 字节的完整多工作表 XLSX 清单，无登录墙或水印。",
+        "两表解析、核对筛选与导出全流程未观测到外发载荷（0 payloads），主线程最大卡顿 0 ms。"
+      ],
+      "cons": [
+        "免费在线版限制每表最多 50 行、2 MB（更大流水需付费离线版），且界面仅提供中文。",
+        "加载表头选择区与展开核对结果表格时产生了较明显布局偏移（CLS 0.29）。"
+      ],
+      "privacyVerdict": "本次两份 CSV 表格导入、对账筛选与 Excel 导出全流程未观测到任何外发数据载荷（0 payloads），与页面声明的浏览器本地处理一致，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "分别导入 4 行订单表 orders-test.csv 与 4 行回款表 payments-test.csv，点击核对两张表准确识别 4 个订单号中的 3 项待复核（1 笔 -50.00 差额、1 笔缺回款、1 笔多笔回款），切换只看待复核后导出 13,963 字节 XLSX 文件（ZIP 魔数校验通过，最大长任务 0 ms，CLS 0.29，外发载荷 0）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:42:23.152Z"
+    }
+  },
+  "tvarvi-com-food-calorie-calculator": {
+    "en": {
+      "bestFor": "Users estimating calories and protein for plain-text Indian and everyday meals using INDB 2024 and IFCT 2017 nutrition tables without creating an account.",
+      "pros": [
+        "Parses free-form meal entries (e.g. '2 roti, 1 bowl dal tadka, 100g paneer bhurji, 1 boiled egg, 10 almonds') into itemized gram estimates, calories (746 kcal), and protein (36 g) instantly without signup.",
+        "Draws from an 872-food dataset anchored in INDB 2024, IFCT 2017 (ICMR-NIN), and USDA values with a one-click Try an example prompt.",
+        "Zero main-thread freeze (0 ms) and clean typography with an explicit Reject option on the analytics cookie banner."
+      ],
+      "cons": [
+        "Displays only calories and protein (omitting carbs, fat, and fiber on the web tool) and provides no CSV, JSON, or one-click copy-to-clipboard export button.",
+        "Result card insertion and switching caused high cumulative layout shift (CLS 0.55), and a tracking request (POST tvarvi-production.up.railway.app/api/track) was observed during the session."
+      ],
+      "privacyVerdict": "Observed outgoing traffic included GET tvarvi.com/food-calorie-calculator and a telemetry beacon to POST tvarvi-production.up.railway.app/api/track; no meal-calculation API upload was observed, though offline execution was not independently verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Filled textarea with 5 items ('2 roti, 1 bowl dal tadka, 100g paneer bhurji, 1 boiled egg, 10 almonds') and clicked Count calories, returning 746 kcal and 36 g protein across 5 matched foods; clicked Reject on the cookie banner and Try an example (0 ms max long task, CLS 0.55, 2 outgoing payloads including POST tvarvi-production.up.railway.app/api/track).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:44:11.986Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录通过自然语言快速估算印度及日常餐食热量与蛋白质（参考 INDB 2024 与 IFCT 2017 数据库）的用户。",
+      "pros": [
+        "输入自然语言餐食清单（如 2 roti、1 bowl dal tadka、100g paneer bhurji 等）点击 Count calories 即刻拆解 5 项克重估计，汇总 746 kcal 与 36 g 蛋白质，无需注册。",
+        "内置 872 种基于 INDB 2024、IFCT 2017（ICMR-NIN）与 USDA 的食物表，并提供一键 Try an example 示例。",
+        "主线程零卡顿（0 ms），卡片视觉简洁，Cookie 横幅提供明确的 Reject 拒绝选项。"
+      ],
+      "cons": [
+        "网页端仅展示热量与蛋白质（未展示碳水、脂肪与膳食纤维），且没有 CSV/JSON 下载或一键复制按钮。",
+        "结果卡片插入与切换引起较高布局偏移（CLS 0.55），且测试期间观测到 POST tvarvi-production.up.railway.app/api/track 遥测请求。"
+      ],
+      "privacyVerdict": "本次测试观测到 2 条外发记录（GET tvarvi.com/food-calorie-calculator 与 POST tvarvi-production.up.railway.app/api/track 遥测接口）；未观测到餐食计算文本上传至远程计算接口，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 13,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "在文本框输入 5 项餐食并点击 Count calories，即时匹配输出 746 kcal 与 36 g 蛋白质明细；随后点击 Reject 关闭 Cookie 横幅并触发 Try an example（最大长任务 0 ms，CLS 0.55，外发载荷 2 次，含 POST tvarvi-production.up.railway.app/api/track）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:44:11.987Z"
+    }
+  },
+  "tohd-video": {
+    "en": {
+      "bestFor": "Creators and everyday users upscaling MP4/MOV/WebM videos locally in the browser to 480p, 1080p, or Basic 4K without uploading footage, signing up, or adding watermarks.",
+      "pros": [
+        "Upscaled a 320x240 1-second H.264 MP4 fixture (7,820 bytes) locally in ~1 second to a verified 640x480 H.264 MP4 (23,851 bytes, 15 frames) with zero login wall and visually confirmed zero watermarks.",
+        "Provides interactive Play result and Before & After split-screen Canvas inspection alongside companion free browser utilities (compress, noise removal, 60 fps, frame extraction, HDR to SDR).",
+        "Immediate frictionless entry with clear separation between free local processing (480p/1080p/Basic 4K) and optional pay-as-you-go cloud AI models."
+      ],
+      "cons": [
+        "Fires 7 outgoing telemetry/analytics payloads on load and interaction (POST www.google-analytics.com/g/collect, POST in.plugxai.com/in, and POST /cdn-cgi/rum).",
+        "Dynamic player and Before & After view transitions caused significant cumulative layout shift (CLS 1.24, max long task 88 ms), and advanced AI 4K / face restoration requires paid cloud credits."
+      ],
+      "privacyVerdict": "Seven analytics/telemetry payloads were observed during testing (POST www.google-analytics.com/g/collect, POST in.plugxai.com/in, POST /cdn-cgi/rum); no video upload request was observed during local 240p->480p upscaling or MP4 export, though offline operation was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Injected a 7,820-byte 320x240 15fps H.264 MP4 (sample-test.mp4), selected 480p, ran Start free (~1 s local upscale), inspected Before & After split view, and clicked Download MP4 to export a 23,851-byte H.264 MP4 verified via ffprobe as 640x480 (15 frames, 1.0 s) with clean extracted frame (max task 88 ms, CLS 1.24, 7 telemetry payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:52:09.166Z"
+    },
+    "zh": {
+      "bestFor": "希望免登录、免上传、无水印地在浏览器本地将 MP4/MOV/WebM 视频快速超分至 480p、1080p 或 Basic 4K 的视频创作者与日常用户。",
+      "pros": [
+        "实测导入 320×240 1 秒 H.264 MP4（7,820 字节）并选择 480p，约 1 秒即在浏览器内完成超分并导出 640×480 H.264 MP4（23,851 字节，15 帧），抽帧确认无水印且无登录墙。",
+        "提供交互式 Play result 与 Before & After 分屏 Canvas 对比，并配套视频压缩、音频降噪、补帧、抽帧与 HDR 转 SDR 等免费子工具。",
+        "首屏即用无阻拦，清晰区分免费本地超分与可选付费云端 AI 4K/人脸修复模型。"
+      ],
+      "cons": [
+        "加载与交互期间观测到 7 条第三方统计与遥测请求（POST www.google-analytics.com/g/collect、POST in.plugxai.com/in、POST /cdn-cgi/rum）。",
+        "播放器展开与分屏对比切换带来了明显布局偏移（CLS 1.24，最大长任务 88 ms），且高级 AI 4K 与画质修复需付费云端积分。"
+      ],
+      "privacyVerdict": "本次测试观测到 7 条分析与遥测请求（POST www.google-analytics.com/g/collect、POST in.plugxai.com/in、POST /cdn-cgi/rum）；240p 转 480p 本地超分与 MP4 导出过程未观测到视频文件上传请求，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 11
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "导入 7,820 字节 320×240 15fps H.264 MP4（sample-test.mp4），选择 480p 并运行 Start free（约 1 秒完成），切换 Before & After 对比后点击 Download MP4 导出 23,851 字节视频，ffprobe 校验为 640×480 H.264（15 帧，1.0 秒）且抽帧无水印（最大任务 88 ms，CLS 1.24，外发遥测 7 次）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T02:52:09.167Z"
+    }
+  },
+  "htmlcodeviewer-org": {
+    "en": {
+      "bestFor": "Web developers and learners inspecting, formatting, minifying, and live-previewing HTML snippets or uploaded files with responsive viewports and console/markup diagnostics without login.",
+      "pros": [
+        "Loads uploaded HTML files into a syntax-highlighted, foldable editor with instant live preview, Console output capture (logged CADES_CONSOLE_OK 4), and inline markup/accessibility Problems diagnostics (flagged missing viewport meta and img issues).",
+        "Includes configurable indentation Format with Undo toast, Minify, responsive Phone (390 px), Tablet, and Laptop preview modes, live URL source loading, Copy, Share link, and clean UTF-8 HTML Download (verified 562-byte formatted output).",
+        "Zero login prompts or ad banners with immediate above-the-fold split-pane access and fast responsiveness (max long task 71 ms)."
+      ],
+      "cons": [
+        "Observed 5 analytics beacon payloads to POST in.pvuv.ai/in during the session, and offline support was not separately verified.",
+        "Layout shifts accumulated to CLS 0.49 during formatting and viewport toggles, and the Clear console link overlaps the Page info tab label in the lower-right panel."
+      ],
+      "privacyVerdict": "Five analytics beacons to POST in.pvuv.ai/in were observed during the session; no uploaded HTML source payload was transmitted during formatting, previewing, or download, though offline execution was not independently verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded /tmp/sample-test.html (424 B, 6 lines), verified live preview and Console capture ('CADES_CONSOLE_OK 4'), ran Format (expanded to 26 lines, 562 B with Undo toast), opened Problems (2 issues detected), switched to Phone (390 px wide), and downloaded the 562-byte formatted UTF-8 .html file (max task 71 ms, CLS 0.49, 5 payloads to POST in.pvuv.ai/in).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:00:26.688Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录在线粘贴或导入 HTML 文件、实时响应式预览、代码格式化/压缩以及排查 Console 日志与标签问题的开发者与前端学习者。",
+      "pros": [
+        "导入 HTML 文件后在带语法高亮与折叠的编辑器中即时渲染，同步捕获 Console 输出（CADES_CONSOLE_OK 4）并在 Problems 面板标出 2 项标签/可访问性诊断（如缺少 viewport meta）。",
+        "内置 2 spaces 缩进 Format（带 Undo 快捷键提示）、Minify、Phone（390 px）/Tablet/Laptop 响应式视口、抓取网页源码、Copy、Share link 及干净 UTF-8 HTML 下载（实测导出 562 字节）。",
+        "首屏即用双栏工作台，无登录弹窗或广告遮挡，交互响应快（最大长任务 71 ms）。"
+      ],
+      "cons": [
+        "测试期间观测到 5 次第三方访问统计信标（POST in.pvuv.ai/in），且未单独验证断网离线运行。",
+        "格式化与切换视口期间累计布局偏移达 CLS 0.49，右下角 Console 面板的 Clear console 链接与 Page info 标签存在轻微文字重叠。"
+      ],
+      "privacyVerdict": "本次测试观测到 5 条统计请求（POST in.pvuv.ai/in）；本地导入的 HTML 源码在格式化、预览、诊断与下载过程中未观测到上传至远程接口，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 11
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "上传 424 字节 sample-test.html 后实时渲染并捕获 Console 日志（CADES_CONSOLE_OK 4）；点击 Format 格式化为 26 行 562 字节，查看 Problems（检出 2 项问题），切换 Phone（390 px 宽）视口并点击 Download 导出 562 字节 UTF-8 HTML 文件（最大长任务 71 ms，CLS 0.49，外发载荷 5 次 POST in.pvuv.ai/in）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:00:26.689Z"
+    }
+  },
+  "glintmake-com-image-to-stl": {
+    "en": {
+      "bestFor": "3D printing hobbyists and makers converting PNG, JPG, or WebP images into millimeter-scaled Relief, Extrude, or Lithophane binary STL meshes directly in the browser without signup.",
+      "pros": [
+        "Converts an uploaded 800x600 PNG into a valid 1,975,584-byte binary STL (39,510 triangles; exact 84 + 50*N byte geometry check passed) with header 'Glintmake image to STL, millimetres' and zero login gate.",
+        "Offers three distinct 3D printing modes—Relief, Extrude (with threshold slider and base plate control), and Lithophane (thinnest part / extra thickness)—plus width, detail, and invert controls.",
+        "Zero main-thread freeze (0 ms) and low layout shift (CLS 0.10) with immediate single-card controls and no ad popups."
+      ],
+      "cons": [
+        "The right-hand 3D preview pane remained on the 'Choose an image to see the 3D preview' placeholder even after image upload and mode switches, and the empty image slot showed a broken img icon initially.",
+        "Export is limited to binary STL (no OBJ or 3MF), and 4 analytics payloads (POST /api/e and POST cloudflareinsights.com/cdn-cgi/rum) fired during the session."
+      ],
+      "privacyVerdict": "Four telemetry payloads were observed during testing (POST /api/e and POST cloudflareinsights.com/cdn-cgi/rum); no uploaded PNG or generated STL data was transmitted remotely, though offline capability was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 10
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded scripts/lab/fixtures/sample.png (800x600 PNG), switched across Lithophane (100.0x74.8x3.0 mm), Extrude, and Relief (100.0x74.8x5.0 mm, 39,510 triangles), and clicked Download STL to export a verified 1,975,584-byte binary STL (0 ms max long task, CLS 0.10, 4 telemetry payloads to /api/e and cloudflareinsights.com/cdn-cgi/rum).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:02:22.164Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录将 PNG/JPG/WebP 图片按毫米尺寸转换为浮雕（Relief）、拉伸（Extrude）或透光浮雕（Lithophane）二进制 STL 模型的 3D 打印爱好者。",
+      "pros": [
+        "上传 800×600 PNG 后本地生成 1,975,584 字节的标准二进制 STL（39,510 个三角面，84+50×N 字节长度严格校验通过，头信息为 Glintmake image to STL, millimetres），无登录墙。",
+        "提供 Relief、Extrude（含阈值滑块与底板厚度）与 Lithophane（最薄厚度/额外厚度）三种 3D 打印模式，支持宽度、细节度与凹凸反转调节。",
+        "单卡界面无弹窗干扰，主线程最大冻结 0 ms，布局偏移低（CLS 0.10）。"
+      ],
+      "cons": [
+        "测试期间右侧 3D 预览区在上传图片并切换模式后仍停留在占位文字，且未选图时左侧预览区出现破损图片图标。",
+        "仅支持导出二进制 STL 单一格式（不支持 OBJ/3MF），且测试期间捕获到 4 次统计请求（POST /api/e 与 POST cloudflareinsights.com/cdn-cgi/rum）。"
+      ],
+      "privacyVerdict": "本次测试观测到 4 次遥测统计请求（POST /api/e 与 POST cloudflareinsights.com/cdn-cgi/rum）；上传图片与生成的 STL 网格均未观测到外发至远程服务器，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 10
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "上传 800×600 sample.png，依次切换 Lithophane（100.0×74.8×3.0 mm）、Extrude 与 Relief（100.0×74.8×5.0 mm，39,510 三角面）并点击 Download STL 导出 1,975,584 字节合规二进制 STL 文件（最大任务 0 ms，CLS 0.10，外发遥测 4 次）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:02:22.165Z"
+    }
+  },
+  "instagridmaker-com": {
+    "en": {
+      "bestFor": "Social media creators splitting photos into numbered 3:4 Instagram profile grids (3-18 tiles) as a watermark-free ZIP archive without signing up.",
+      "pros": [
+        "Splits an uploaded 800x600 PNG into 9 numbered 1080x1440 (3:4) JPEG tiles plus README.txt inside a 558,685-byte ZIP archive with zero signup wall and visually verified zero watermarks.",
+        "Supports Crop to fill and Keep whole photo modes, zoom slider, low-resolution warning ('Soft for 3 rows'), single-tile click export, reverse posting order numbering (bottom-right #1), and a local posting checklist.",
+        "Zero main-thread freeze (0 ms) during upload, fit toggling, and ZIP generation, plus a free 3-photo batch tab and templates."
+      ],
+      "cons": [
+        "Fires Google Analytics (POST www.google-analytics.com/g/collect) and Cloudflare RUM (POST /cdn-cgi/rum) beacons, and the bottom cookie banner provides only a 'Got it' button without an opt-out.",
+        "Photo loading caused CLS 0.27, and a post-download card prompts optional Google sign-in for syncing batch plans."
+      ],
+      "privacyVerdict": "Three analytics/telemetry payloads were observed during testing (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum); no photo upload request was observed during local grid slicing or ZIP generation, though offline support was not separately verified.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Injected scripts/lab/fixtures/sample.png (800x600 PNG), toggled Keep whole photo (56% zoom) and Crop to fill (100% zoom), then clicked Download 9 tiles to export a 558,685-byte ZIP containing grid-1.jpg..grid-9.jpg (each verified as 1080x1440 JPEG via file/visual inspection, zero watermark) and README.txt (0 ms max task, CLS 0.27, 3 telemetry payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:04:08.409Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录将图片按 Instagram 3:4 比例切分为 3–18 张编号九宫格并打包导出无水印 ZIP 的社交媒体创作者。",
+      "pros": [
+        "导入 800×600 PNG 后一键导出 558,685 字节 ZIP，解压校验含 9 张 1080×1440（3:4）JPEG 切片与 README.txt，肉眼核查无水印、无登录拦截。",
+        "支持 Crop to fill / Keep whole photo 适配切换、缩放滑块、低分辨率提醒（Soft for 3 rows）、单格点击导出、按发布顺序倒序编号与本地发布清单追踪。",
+        "切图与打包全过程主线程最大冻结 0 ms，另提供模板与 3 次免费批量切图。"
+      ],
+      "cons": [
+        "观测到 Google Analytics（POST www.google-analytics.com/g/collect）与 Cloudflare RUM（POST /cdn-cgi/rum）信标，且底部 Cookie 提示条仅提供 Got it 按钮无拒绝项。",
+        "图片加载导致布局偏移达 CLS 0.27，下载完成后卡片会引导可选 Google 登录同步批量计划。"
+      ],
+      "privacyVerdict": "本次测试观测到 3 条分析与遥测请求（POST www.google-analytics.com/g/collect 与 POST /cdn-cgi/rum）；切图与 ZIP 生成期间未观测到图片上传至远程服务器，但未单独进行断网离线验证。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 17,
+        "depth": 16,
+        "exportFreedom": 18,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "导入 800×600 sample.png，依次切换 Keep whole photo（56% 缩放）与 Crop to fill（100% 缩放），点击 Download 9 tiles 导出 558,685 字节 ZIP，解压确认含 grid-1.jpg 至 grid-9.jpg（均为 1080×1440 无水印 JPEG）与 README.txt（最大任务 0 ms，CLS 0.27，外发遥测 3 次）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:04:08.409Z"
+    }
+  },
+  "www-boostgeo-com-geo-score": {
+    "en": {
+      "bestFor": "Site owners and SEO practitioners running up to three quick no-signup on-page SEO and AI website readiness checks on public URLs with evidence-backed findings.",
+      "pros": [
+        "Audited https://nologin.tools without signup, returning a 91/100 Website Readiness score, 11 on-page SEO checks with expandable evidence, and actionable recommendations within seconds.",
+        "Report tools drawer exposes Copy summary, Share, Copy instructions for my team, and Download score card—verified as a clean 1200x630 PNG (198,083 bytes) with no login interception.",
+        "Zero main-thread freeze (0 ms) during form submission and report inspection, with transparent disclaimers about single-page HTML scope."
+      ],
+      "cons": [
+        "Heavy telemetry footprint: observed 22 outgoing payloads including Google Analytics (analytics.google.com/g/collect), Google Ads conversion/DoubleClick beacons (www.google.com/measurement/conversion), and anonymous funnel tracking (score.boostgeo.com/anonymous-funnel/events).",
+        "Anonymous usage is capped at 3 free checks, saving report history requires creating an account, no full JSON/PDF report export is offered, CLS reached 0.14, and the 'Check another page from this website' button text overflows its border."
+      ],
+      "privacyVerdict": "Server-side URL auditing with heavy analytics/ad tracking: observed 22 outgoing payloads to POST score.boostgeo.com/score, POST score.boostgeo.com/seo/site, POST score.boostgeo.com/anonymous-funnel/events, POST analytics.google.com/g/collect, and POST www.google.com/measurement/conversion.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 10,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Submitted https://nologin.tools via Check my website; server-side audit returned 91/100 across 11 on-page SEO checks. Expanded Report tools summary, clicked See the evidence, and clicked Download score card to export a 198,083-byte 1200x630 PNG (0 ms max long task, CLS 0.14, 22 outgoing payloads across BoostGeo APIs and Google analytics/conversion endpoints).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:07:24.466Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录快速对公开网页进行最多 3 次 On-Page SEO 与 AI 可读性（GEO）体检并获取证据化改进建议的站长与运营人员。",
+      "pros": [
+        "无需注册即可分析 https://nologin.tools，数秒内返回 91/100 就绪度评分、11 项 On-Page SEO 检查结果、可展开 HTML 证据与具体优化建议。",
+        "展开 Report tools 提供 Copy summary、Share、Copy instructions for my team 与 Download score card，实测免费下载 1200×630 PNG 评分卡（198,083 字节）无登录拦截。",
+        "提交与报告展开期间主线程最大冻结 0 ms，页面对单页抓取范围与评分局限标注透明。"
+      ],
+      "cons": [
+        "遥测与广告追踪较多：本次共观测到 22 条外发请求，包含 Google Analytics（analytics.google.com/g/collect）、Google 广告转化追踪（www.google.com/measurement/conversion）与漏斗埋点（score.boostgeo.com/anonymous-funnel/events）。",
+        "匿名会话限制 3 次免费检测，保存历史报告需注册账号，不提供完整 JSON/PDF 导出；CLS 为 0.14，且“Check another page from this website”按钮文字轻微溢出边框。"
+      ],
+      "privacyVerdict": "属于服务端网页抓取分析且含较多分析与广告追踪：实测观测到 22 条外发载荷，涵盖 POST score.boostgeo.com/score、POST score.boostgeo.com/seo/site、POST score.boostgeo.com/anonymous-funnel/events、POST analytics.google.com/g/collect 及 POST www.google.com/measurement/conversion。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 70,
+        "frictionless": 17,
+        "depth": 15,
+        "exportFreedom": 16,
+        "privacy": 10,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "输入 https://nologin.tools 点击 Check my website，服务端分析输出 91/100 评分与 11 项 SEO 检查；展开 Report tools、点击 See the evidence 并触发 Download score card 导出 198,083 字节 1200×630 PNG（最大长任务 0 ms，CLS 0.14，外发载荷 22 次）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-28T03:07:24.467Z"
     }
   }
 }
