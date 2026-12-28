@@ -5,6 +5,7 @@ import { getDb } from '../../../db';
 import { tools, tags } from '../../../db/schema';
 import { eq, and, ne } from 'drizzle-orm';
 import { urlToSlug } from '../../../lib/utils';
+import { siteKey } from '../../../lib/submission-gates';
 import { api } from '../../../lib/api';
 import { TAG_DEFINITIONS } from '../../../lib/tags';
 import { validateTwitterUrl, validateGitHubProfileUrl, validateDiscordUrl, validateRepoUrl, parseGitHubRepoUrl, fetchGitHubRepoData } from '../../../lib/github';
@@ -65,6 +66,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     }
     if (!errors.url) {
       updateData.url = url;
+      updateData.siteKey = siteKey(url);
       if (body.preserveSlug === true) {
         const [urlConflict] = await db
           .select({ id: tools.id })
@@ -74,7 +76,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
         if (urlConflict) errors.url = 'Another tool already uses this URL.';
       } else {
         const newSlug = urlToSlug(url);
-        const conflict = await db
+        const [conflict] = await db
           .select({ id: tools.id })
           .from(tools)
           .where(and(eq(tools.slug, newSlug), ne(tools.id, toolId)))

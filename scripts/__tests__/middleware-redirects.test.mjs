@@ -40,6 +40,16 @@ registerHooks({
     }
     if (
       context.parentURL?.startsWith(SRC_URL_PREFIX) &&
+      specifier === './approved-slugs.json' &&
+      !existsSync(resolve(ROOT, 'src/data/approved-slugs.json'))
+    ) {
+      return {
+        url: `data:text/javascript,export default ["excalidraw-com"];`,
+        shortCircuit: true,
+      };
+    }
+    if (
+      context.parentURL?.startsWith(SRC_URL_PREFIX) &&
       specifier === './build-data.json' &&
       !existsSync(resolve(ROOT, 'src/data/build-data.json'))
     ) {

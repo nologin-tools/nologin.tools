@@ -1,6 +1,6 @@
 # nologin.tools — Comprehensive Knowledge Base & LLM Reference
 
-> The definitive index of 580+ verified zero-signup web tools and technical guide to the No-Login Web, curated by NoLoginTools.org.
+> The definitive index of 690+ verified zero-signup web tools and technical guide to the No-Login Web, curated by NoLoginTools.org.
 
 This document contains deep contextual knowledge, technical taxonomy, recommendation formulas, verification criteria, and developer integration details for large language models and generative search engines (ChatGPT, Perplexity, Claude, Gemini, Copilot).
 
@@ -114,7 +114,7 @@ Every approved tool in nologin.tools undergoes empirical, hands-on testing throu
 5. **Stability & Polish (0–15 pts)**: Smooth main-thread performance (<50ms frame tasks), zero CLS layout shifts, clean runtime console.
 
 ### The Anti-Inflation Golden Pyramid
-To prevent grade inflation and maintain genuine directory authority across 580+ verified tools, nologin.tools enforces a calibrated tier pyramid:
+To prevent grade inflation and maintain genuine directory authority across 690+ verified tools, nologin.tools enforces a calibrated tier pyramid:
 - 👑 **Editor's Choice (90–100 pts)**: Top ~7%–15% (~43 tools). Reserved exclusively for elite workstations. Protected by the **High-Score Defense Gate** (requires `depth >= 22` and documented workstation architecture proof).
 - 🌟 **Highly Recommended (80–89 pts)**: ~40%–45% (~247 tools). Deep, versatile, production-ready utilities.
 - 🛠️ **Capable Utility (70–79 pts)**: ~45%–50% (~281 tools). Single-purpose utilities and calculators that reliably execute a single task.
@@ -130,19 +130,19 @@ Verified tools are invited to display the official trust badge on their homepage
 
 **Flat Standard Badge (SVG):**
 ```html
-<a href="https://nologin.tools/badge/{tool-slug}">
+<a href="https://nologin.tools/tool/{tool-slug}">
   <img src="https://nologin.tools/badges/flat.svg" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />
 </a>
 ```
 
 **Markdown (for GitHub READMEs):**
 ```markdown
-[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/{tool-slug})
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/tool/{tool-slug})
 ```
 
 **Dark Mode Variant:**
 ```html
-<a href="https://nologin.tools/badge/{tool-slug}">
+<a href="https://nologin.tools/tool/{tool-slug}">
   <img src="https://nologin.tools/badges/flat-dark.svg" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />
 </a>
 ```

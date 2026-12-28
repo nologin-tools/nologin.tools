@@ -39,14 +39,14 @@ export function getVibeBadgePrompt(slug, siteUrl, style = 'flat') {
     ? ORIGINAL_BADGE
     : BADGE_STYLES.find((s) => s.id === style) || BADGE_STYLES[0];
   const badgeImgUrl = `${siteUrl}${badge.path}`;
-  const certUrl = `${siteUrl}/badge/${slug}`;
+  const listingUrl = `${siteUrl}/tool/${slug}`;
 
   return [
     `Add the official "NoLogin Verified" badge to this project so it passes NoLoginTools.org fast-track verification:`,
     ``,
-    `1. Website Footer UI: Add a clean, visible badge in our global footer (matching existing layout, theme, and spacing) linking to "${certUrl}" wrapping the SVG image "${badgeImgUrl}" (alt="NoLogin Verified", title="Verified by NoLoginTools.org").`,
-    `2. Static Crawler Compatibility (for CSR/SPA): The verification bot inspects raw HTTP HTML without executing JS. If this app is a client-side SPA (e.g. Vite/React/Vue with an index.html shell), also add <noscript><a href="${certUrl}"><img src="${badgeImgUrl}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" /></a></noscript> inside index.html.`,
-    `3. GitHub README (if applicable): Also add [![NoLogin Verified](${badgeImgUrl})](${certUrl} "Verified by NoLoginTools.org") near the top of README.md.`,
+    `1. Website Footer UI: Add a clean, visible badge in our global footer (matching existing layout, theme, and spacing) linking to "${listingUrl}" wrapping the SVG image "${badgeImgUrl}" (alt="NoLogin Verified", title="Verified by NoLoginTools.org").`,
+    `2. Static Crawler Compatibility (for CSR/SPA): The verification bot inspects raw HTTP HTML without executing JS. If this app is a client-side SPA (e.g. Vite/React/Vue with an index.html shell), also add <noscript><a href="${listingUrl}"><img src="${badgeImgUrl}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" /></a></noscript> inside index.html.`,
+    `3. GitHub README (if applicable): Also add [![NoLogin Verified](${badgeImgUrl})](${listingUrl} "Verified by NoLoginTools.org") near the top of README.md.`,
   ].join('\n');
 }
 
@@ -54,12 +54,13 @@ export function getBadgeEmbedCode(slug, siteUrl, style = 'flat') {
   const badge = style === 'original'
     ? ORIGINAL_BADGE
     : BADGE_STYLES.find((s) => s.id === style) || BADGE_STYLES[0];
+  const listingUrl = `${siteUrl}/tool/${slug}`;
 
   return {
-    svg: `<a href="${siteUrl}/badge/${slug}">\n  <img src="${siteUrl}${badge.path}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />\n</a>`,
-    markdown: `[![NoLogin Verified](${siteUrl}${badge.path})](${siteUrl}/badge/${slug} "Verified by NoLoginTools.org")`,
+    svg: `<a href="${listingUrl}">\n  <img src="${siteUrl}${badge.path}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />\n</a>`,
+    markdown: `[![NoLogin Verified](${siteUrl}${badge.path})](${listingUrl} "Verified by NoLoginTools.org")`,
     meta: `<meta name="nologin-verified" content="${slug}" />`,
-    link: `<a href="${siteUrl}/badge/${slug}">NoLogin Verified</a>`,
+    link: `<a href="${listingUrl}">NoLogin Verified</a>`,
     vibePrompt: getVibeBadgePrompt(slug, siteUrl, style),
   };
 }
@@ -255,9 +256,10 @@ export function generateDynamicBadgeSvg(options) {
 
 export function getDynamicBadgeEmbedCode(slug, siteUrl, style = 'flat') {
   const badgeUrl = `${siteUrl}/api/badge/${slug}.svg`;
+  const listingUrl = `${siteUrl}/tool/${slug}`;
   return {
-    svg: `<a href="${siteUrl}/badge/${slug}">\n  <img src="${badgeUrl}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />\n</a>`,
-    markdown: `[![NoLogin Verified](${badgeUrl})](${siteUrl}/badge/${slug} "Verified by NoLoginTools.org")`,
+    svg: `<a href="${listingUrl}">\n  <img src="${badgeUrl}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />\n</a>`,
+    markdown: `[![NoLogin Verified](${badgeUrl})](${listingUrl} "Verified by NoLoginTools.org")`,
   };
 }
 
@@ -269,9 +271,10 @@ export function getPrivacyGradeEmbedCode(
 ) {
   const styleParam = style !== 'flat' ? `&style=${style}` : '';
   const badgeUrl = `${siteUrl}/api/badge/${slug}.svg?type=grade${styleParam}`;
+  const listingUrl = `${siteUrl}/tool/${slug}`;
   return {
-    svg: `<a href="${siteUrl}/badge/${slug}">\n  <img src="${badgeUrl}" alt="Privacy Grade ${grade}" title="Verified by NoLoginTools.org" />\n</a>`,
-    markdown: `[![Privacy Grade ${grade}](${badgeUrl})](${siteUrl}/badge/${slug} "Verified by NoLoginTools.org")`,
+    svg: `<a href="${listingUrl}">\n  <img src="${badgeUrl}" alt="Privacy Grade ${grade}" title="Verified by NoLoginTools.org" />\n</a>`,
+    markdown: `[![Privacy Grade ${grade}](${badgeUrl})](${listingUrl} "Verified by NoLoginTools.org")`,
   };
 }
 
@@ -283,8 +286,9 @@ export function getSandboxEmbedCode(
 ) {
   const styleParam = style !== 'flat' ? `&style=${style}` : '';
   const badgeUrl = `${siteUrl}/api/badge/${slug}.svg?type=sandbox${styleParam}`;
+  const listingUrl = `${siteUrl}/tool/${slug}`;
   return {
-    svg: `<a href="${siteUrl}/badge/${slug}">\n  <img src="${badgeUrl}" alt="Sandbox ${sandboxStatus}" title="Verified by NoLoginTools.org" />\n</a>`,
-    markdown: `[![Sandbox ${sandboxStatus}](${badgeUrl})](${siteUrl}/badge/${slug} "Verified by NoLoginTools.org")`,
+    svg: `<a href="${listingUrl}">\n  <img src="${badgeUrl}" alt="Sandbox ${sandboxStatus}" title="Verified by NoLoginTools.org" />\n</a>`,
+    markdown: `[![Sandbox ${sandboxStatus}](${badgeUrl})](${listingUrl} "Verified by NoLoginTools.org")`,
   };
 }

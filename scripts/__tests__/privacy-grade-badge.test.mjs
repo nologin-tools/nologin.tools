@@ -59,14 +59,15 @@ describe('Privacy Grade & Sandbox Dynamic Shields', () => {
     assert.ok(svgDark.includes('fill="#2d2d2d"'), 'Dark badge left rect must be #2d2d2d');
   });
 
-  it('provides helper embed codes for GitHub READMEs', () => {
+  it('provides helper embed codes for GitHub READMEs linking to indexable /tool/{slug}', () => {
     const gradeEmbed = getPrivacyGradeEmbedCode('excalidraw-com', 'https://nologin.tools', 'A+');
     assert.ok(gradeEmbed.markdown.includes('https://nologin.tools/api/badge/excalidraw-com.svg?type=grade'));
-    assert.ok(gradeEmbed.markdown.includes('https://nologin.tools/badge/excalidraw-com'));
-    assert.ok(gradeEmbed.svg.includes('<a href="https://nologin.tools/badge/excalidraw-com">'));
+    assert.ok(gradeEmbed.markdown.includes('https://nologin.tools/tool/excalidraw-com'));
+    assert.ok(gradeEmbed.svg.includes('<a href="https://nologin.tools/tool/excalidraw-com">'));
 
     const sandboxEmbed = getSandboxEmbedCode('excalidraw-com', 'https://nologin.tools', '100% in-browser');
     assert.ok(sandboxEmbed.markdown.includes('https://nologin.tools/api/badge/excalidraw-com.svg?type=sandbox'));
+    assert.ok(sandboxEmbed.svg.includes('<a href="https://nologin.tools/tool/excalidraw-com">'));
     assert.ok(sandboxEmbed.svg.includes('<img src="https://nologin.tools/api/badge/excalidraw-com.svg?type=sandbox"'));
   });
 });

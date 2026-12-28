@@ -1,6 +1,7 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
-import { getApprovedTools, getAvailableToolLocales, getToolContentDate } from '../data/loader';
+import { getApprovedTools, getAvailableToolLocales, getToolContentDate, getToolEditorial } from '../data/loader';
+import { isSitemapTier1Tool } from '../lib/sitemap-tier.mjs';
 import { latestContentDate } from '../lib/content-dates.mjs';
 import { INDEXABLE_LOCALES } from '../i18n/config';
 import { TAG_DEFINITIONS, categoryToSlug, TAG_PAGES_ALLOWLIST, tagValueToSlug } from '../lib/tags';
@@ -118,9 +119,13 @@ export async function loadSitemapSegments(): Promise<Record<SitemapPart, Sitemap
   ];
   const hubEntries = expandToAllLocales(hubPages);
 
-  // Tool pages: intentionally omit synthetic /api/og/{slug} <image:image> entries so Googlebot
-  // spends crawl budget indexing HTML pages rather than fetching 820+ SSR OpenGraph banners.
-  const toolPages: SitemapPage[] = approvedTools.map((t) => ({
+  // Tool pages (Tier-1 Holdback): emit high-signal tools (CADES >= 80, Featured, or Explicit Badge,
+  // never emergency-only <70) so Googlebot prioritizes authoritative listings over thin long-tail entries.
+  // Intentionally omit synthetic /api/og/{slug} <image:image> entries to conserve crawl budget.
+  const tier1Tools = approvedTools.filter((t) =>
+    isSitemapTier1Tool(t, getToolEditorial(t.slug, 'en'))
+  );
+  const toolPages: SitemapPage[] = tier1Tools.map((t) => ({
     url: `/tool/${t.slug}`,
     priority: '0.8',
     changefreq: 'weekly',

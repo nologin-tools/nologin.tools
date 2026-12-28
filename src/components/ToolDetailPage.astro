@@ -11,6 +11,7 @@ import { buildToolSeoMeta, getToolCanonicalPath, resolveToolCanonicalLocale } fr
 import { DEFAULT_LOCALE, type Locale } from '../i18n/config';
 import { t, loadTranslations, getLocalizedPath } from '../i18n/utils';
 import { getToolEditorial, getTopEditorChoiceAlternative } from '../data/loader';
+import { isEmergencyOnlyTool } from '../lib/sitemap-tier.mjs';
 import { getRelatedArticlesForTool } from '../lib/tool-blogs';
 import { findAlternativeByAlias, resolveAlternativeTarget } from '../lib/alternatives';
 import { findComparisonsForTool, resolveComparisonPair } from '../lib/comparisons';
@@ -173,6 +174,7 @@ function buildOffers() {
 }
 
 const editorial = getToolEditorial(slug, locale);
+const isEmergencyOnly = isEmergencyOnlyTool(editorial);
 const contentDate = getToolContentDate({ ...tool, slug, approvedAt: tool.approvedAt ? new Date(tool.approvedAt).toISOString() : null, contentUpdatedAt: tool.contentUpdatedAt ? new Date(tool.contentUpdatedAt).toISOString() : null }, locale);
 const dueDiligence = editorial ? resolveDueDiligence({ ...tool, tags: toolTags }, editorial) : null;
 const scorecard = computePrivacyScorecard({ ...tool, tags: toolTags }, recentChecks, editorial ? { ...editorial, dueDiligence } : null);
@@ -407,7 +409,7 @@ const orgLd = {
   ogImagePath={`/api/og/${slug}`}
   locale={locale}
   availableLocales={availableLocales}
-  noindex={!isVerified || (availableLocales ? !availableLocales.has(locale) : false)}
+  noindex={!isVerified || isEmergencyOnly || (availableLocales ? !availableLocales.has(locale) : false)}
 >
   <script type="application/ld+json" set:html={JSON.stringify(websiteLd)} />
   <script type="application/ld+json" set:html={JSON.stringify(orgLd)} />

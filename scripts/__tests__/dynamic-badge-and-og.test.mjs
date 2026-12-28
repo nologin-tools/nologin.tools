@@ -83,14 +83,14 @@ describe('Dynamic Badge & Certificate OG Subsystem', () => {
   });
 
   describe('Dynamic Badge Embed Code', () => {
-    it('produces embed code pointing to /api/badge/[slug].svg', () => {
+    it('produces embed code pointing to /api/badge/[slug].svg and indexable /tool/[slug]', () => {
       const embed = getDynamicBadgeEmbedCode('excalidraw-com', 'https://nologin.tools');
       assert.equal(
         embed.markdown,
-        '[![NoLogin Verified](https://nologin.tools/api/badge/excalidraw-com.svg)](https://nologin.tools/badge/excalidraw-com "Verified by NoLoginTools.org")'
+        '[![NoLogin Verified](https://nologin.tools/api/badge/excalidraw-com.svg)](https://nologin.tools/tool/excalidraw-com "Verified by NoLoginTools.org")'
       );
       assert.ok(embed.svg.includes('src="https://nologin.tools/api/badge/excalidraw-com.svg"'));
-      assert.ok(embed.svg.includes('href="https://nologin.tools/badge/excalidraw-com"'));
+      assert.ok(embed.svg.includes('href="https://nologin.tools/tool/excalidraw-com"'));
     });
   });
 

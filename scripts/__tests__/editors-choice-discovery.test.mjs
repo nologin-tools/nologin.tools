@@ -9,7 +9,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '../..');
 const BUILD_DATA_PATH = resolve(ROOT, 'src/data/build-data.json');
 const EDITORIAL_PATH = resolve(ROOT, 'src/data/tool-editorial.json');
-const LOCALES = ['en', 'zh', 'ja', 'ko', 'es', 'fr', 'de', 'pt'];
+const LOCALES = ['en', 'zh'];
 
 describe('Editor\'s Choice Discovery & Alternative Recommendations', () => {
   const buildData = JSON.parse(readFileSync(BUILD_DATA_PATH, 'utf-8'));
@@ -72,7 +72,7 @@ describe('Editor\'s Choice Discovery & Alternative Recommendations', () => {
     assert.notEqual(topAlt.slug, sample.slug);
   });
 
-  it('ensures all 8 locales contain required Discovery i18n keys', () => {
+  it('ensures active bilingual locales contain required Discovery i18n keys', () => {
     const requiredKeys = [
       'home.editorsChoiceSpotlight',
       'home.editorsChoiceHeading',

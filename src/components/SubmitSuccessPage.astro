@@ -45,6 +45,7 @@ if ( Astro.locals.runtime?.env?.DB ) {
     const snapshot = await fetchReviewQueueSnapshot(d1, {
       limit: 5,
       lookupQuery: slug || null,
+      skipHeads: true,
     });
     queueItem = snapshot.lookup;
     queueSummary = snapshot.summary;

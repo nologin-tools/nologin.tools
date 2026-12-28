@@ -23,10 +23,21 @@ export const GET: APIRoute = async ({ params, url, locals }) => {
 
   let tool: { name: string; status: string; id?: number; tags?: any[]; repoUrl?: string | null; githubLicense?: string | null; githubStars?: number | null } | null = null;
   let badgeDisplayType: string | null = null;
-  let staticTool = getToolBySlug(slug);
+  const staticTool = getToolBySlug(slug);
 
-  // 1. Attempt lookup in Cloudflare D1
-  if (locals.runtime?.env?.DB) {
+  // 1. Prefer static build snapshot for already-approved tools (0 D1 row reads on badge embeds).
+  if (staticTool && staticTool.status === 'approved') {
+    tool = {
+      name: staticTool.name,
+      status: staticTool.status,
+      repoUrl: staticTool.repoUrl,
+      githubLicense: staticTool.githubLicense,
+      githubStars: staticTool.githubStars,
+      tags: staticTool.tags,
+    };
+    badgeDisplayType = staticTool.badgeDisplayType;
+  } else if (locals.runtime?.env?.DB) {
+    // 2. Query Cloudflare D1 only for newly submitted / pending / post-build tools.
     try {
       const db = getDb(locals.runtime.env.DB);
       const [dbTool] = await db
@@ -47,21 +58,8 @@ export const GET: APIRoute = async ({ params, url, locals }) => {
         }
       }
     } catch {
-      // Fallback to static data snapshot if D1 fails
+      // Fall through cleanly if D1 is unavailable
     }
-  }
-
-  // 2. Fallback to build data snapshot if not found in D1
-  if (!tool && staticTool) {
-    tool = {
-      name: staticTool.name,
-      status: staticTool.status,
-      repoUrl: staticTool.repoUrl,
-      githubLicense: staticTool.githubLicense,
-      githubStars: staticTool.githubStars,
-      tags: staticTool.tags,
-    };
-    badgeDisplayType = staticTool.badgeDisplayType;
   }
 
   let badgeStatus: 'active' | 'verified' | 'pending' | 'not_found' = 'not_found';

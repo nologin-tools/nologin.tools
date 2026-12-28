@@ -41,12 +41,12 @@ Use this skill only as the coordinator. Read and follow each delegated skill bef
 4. Rolling regression scan:
 
    ```bash
-   node scripts/inspect-tool-dogfood.mjs --rolling 40
+   node scripts/inspect-tool-dogfood.mjs --rolling 70
    ```
 
-   Rotation comes from `src/data/regression-ledger.json` and always advances. The scan never syncs scores; it records only hard signals into the anomaly queue, which `daily-evaluation` consumes.
+   Rotation comes from `src/data/regression-ledger.json` and always advances (70/day keeps ~700 tools inside a ~10-day cycle). The scan never syncs scores; it records only hard signals into the anomaly queue, which `daily-evaluation` consumes. Any anomaly open >7 days (`surface_lost` / `probe_failed`) should be flagged prominently in the briefing for immediate delisting/retest.
 5. Badges and GitHub metadata (health-patrol).
-6. Daily SEO audit; submit IndexNow only if the audit passes.
+6. Daily SEO audit; submit IndexNow only if the audit passes. When running GSC browser patrols via `ego-browser`, always target the authorized `i@idik.net` Google account (`/u/2/search-console?...`) and verify the loaded property matches `https://nologin.tools/` or `sc-domain:nologintools.org` (never leave an empty `reports/gsc-<date>/` directory silently).
 7. Post-flight cleanup; commit `src/data/regression-ledger.json` (and any updated editorial/translation/redirect files) and push to `origin main` (`git push origin main`) if it changed.
 8. Produce one briefing.
 

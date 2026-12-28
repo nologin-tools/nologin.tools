@@ -7,6 +7,7 @@ import { COMPARISON_PAIRS } from '../src/lib/comparisons-data.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
+const otaOnly = process.argv.includes('--ota-only');
 
 const buildDataPath = resolve(ROOT, 'src/data/build-data.json');
 const editorialPath = resolve(ROOT, 'src/data/tool-editorial.json');
@@ -404,6 +405,11 @@ writeFileSync(resolve(publicZhApiDir, 'extension-index.json'), JSON.stringify(in
 console.log(
   `Generated extension v2.0 index (EN & ZH): ${indexEn.total_tools} verified tools, ${indexEn.total_paywall_targets} paywall target domains, ${indexEn.total_comparisons} head-to-head comparisons.`
 );
+
+if (otaOnly) {
+  console.log('[build-extension] --ota-only complete (skipped store artwork & zip packaging).');
+  process.exit(0);
+}
 
 // Trigger store promotional artwork generation
 try {

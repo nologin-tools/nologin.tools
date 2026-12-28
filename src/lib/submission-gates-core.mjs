@@ -41,7 +41,14 @@ export const EPHEMERAL_HOST_SUFFIXES = [
   'stackblitz.io',
   'csb.app',
   'repl.co',
+  'sslip.io',
+  'nip.io',
+  'xip.io',
 ];
+
+/** Free hosting suffixes where numbered prototype deployments (mvp-01.*, test-1.*) indicate throwaway batches. */
+const BATCH_PROTOTYPE_HOST_SUFFIXES = ['workers.dev', 'pages.dev', 'vercel.app', 'netlify.app'];
+const BATCH_PROTOTYPE_PREFIX_RE = /^(?:mvp|test|demo|tmp|sandbox)-\d+[.-]/i;
 
 /** Source-code hosts: a repository page is not a deployed tool. */
 export const REPO_HOSTS = ['github.com', 'gitlab.com', 'bitbucket.org', 'codeberg.org', 'gitee.com', 'sourceforge.net'];
@@ -61,10 +68,19 @@ const STORE_RULES = [
 ];
 
 /** Shared static hosts where each first path segment is an independent project. */
-const PATH_SCOPED_HOST_SUFFIXES = ['github.io', 'gitlab.io', 'codeberg.page', 'sourceforge.io'];
+const PATH_SCOPED_HOST_SUFFIXES = ['github.io', 'gitlab.io', 'codeberg.page', 'sourceforge.io', 'brewpage.app'];
 
 /** Submitter email domains / addresses with confirmed automated bulk submissions. */
-export const BLOCKED_EMAIL_DOMAINS = ['agent.qq.com', 'foundagent.net', 'agentmail.to', '546899.xyz'];
+export const BLOCKED_EMAIL_DOMAINS = [
+  'agent.qq.com',
+  'foundagent.net',
+  'agentmail.to',
+  '546899.xyz',
+  'mail.grokbot.com',
+  'grokbot.com',
+  'thereisnomoat.fyi',
+  'notify.any1tan.com',
+];
 export const BLOCKED_EMAILS = [
   'leeswal123@gmail.com',
   'dyjae93@gmail.com',
@@ -193,7 +209,10 @@ export function checkHardGates({ url, submitterEmail }) {
     };
   }
 
-  if (EPHEMERAL_HOST_SUFFIXES.some((s) => hostMatches(host, s))) {
+  if (
+    EPHEMERAL_HOST_SUFFIXES.some((s) => hostMatches(host, s)) ||
+    (BATCH_PROTOTYPE_HOST_SUFFIXES.some((s) => hostMatches(host, s)) && BATCH_PROTOTYPE_PREFIX_RE.test(host))
+  ) {
     return {
       code: 'ephemeral_host',
       reason: `Temporary tunnel, file drop, or preview host (${host})`,

@@ -169,7 +169,9 @@ async function main() {
     console.log('[health] Dry run: nothing written');
   }
 
-  // Derive effective status from the latest HEALTH_TOLERANCE checks for every tool checked.
+  // Derive effective status from the latest HEALTH_TOLERANCE checks within the last 14 days
+  // (bounded by idx_health_checks_checked_at instead of full-table scanning all historical checks).
+  const fourteenDaysAgoSec = Math.floor((Date.now() - 14 * 86400000) / 1000);
   const history = DRY_RUN
     ? []
     : await queryD1(
@@ -177,10 +179,21 @@ async function main() {
            SELECT h.tool_id, h.is_online, h.checked_at,
                   ROW_NUMBER() OVER (PARTITION BY h.tool_id ORDER BY h.checked_at DESC) AS rn
            FROM health_checks h JOIN tools t ON t.id = h.tool_id
-           WHERE t.status = ?
+           WHERE t.status = ? AND h.checked_at > ?
          ) WHERE rn <= ${HEALTH_TOLERANCE}`,
-        [STATUS]
+        [STATUS, fourteenDaysAgoSec]
       );
+
+  // Prune health_checks older than 30 days to keep table size and D1 read volume bounded.
+  if (!DRY_RUN) {
+    const thirtyDaysAgoSec = Math.floor((Date.now() - 30 * 86400000) / 1000);
+    try {
+      await queryD1(`DELETE FROM health_checks WHERE checked_at < ?`, [thirtyDaysAgoSec]);
+      console.log('[health] Pruned health_checks older than 30 days');
+    } catch (err) {
+      console.warn('[health] Retention prune skipped:', err instanceof Error ? err.message : String(err));
+    }
+  }
   /** @type {Map<number, {isOnline: boolean, checkedAt: Date}[]>} */
   const byTool = new Map();
   for (const h of history) {

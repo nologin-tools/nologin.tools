@@ -119,11 +119,11 @@ describe('SEO & GEO: Structured Data & Semantic Markup', () => {
       'privacytests-org', 'crontab-guru', 'bundlephobia-com', 'caniuse-com',
       'audiotrimmer-com', 'convertio-co', 'hemingwayapp-com', 'languagetool-org',
       'coolors-co', 'favicon-io', 'meet-jit-si', 'typescriptlang-org-play', 'explainshell-com',
-      'phind-com', 'svgedit-netlify-app-editor-index-html', 'dillinger-io', 'jsonformatter-org',
+      'it-tools-tech', 'svgviewer-app', 'dillinger-io', 'jsonformatter-org',
       'tinywow-com', 'omnicalculator-com', 'csvjson-com', 'tableconvert-com',
       'desmos-com-calculator', 'wolframalpha-com', 'geogebra-org-calculator',
-      'xe-com-currencyconverter', 'wise-com-gb-currency-converter', 'quickstart-to',
-      'jakearchibald-github-io-svgomg', 'hat-sh', 'audiomass-co', 'cfiresim-com',
+      'xe-com-currencyconverter', 'wise-com-gb-currency-converter', 'pairdrop-net',
+      'jakearchibald-github-io-svgomg', 'browserleaks-com', 'audiomass-co', 'cfiresim-com',
       'fffuel-co', 'jwt-io'
     ];
 
@@ -405,8 +405,8 @@ describe('SEO & GEO: Structured Data & Semantic Markup', () => {
     assert.ok(notFoundContent.includes('getApprovedTools'), 'NotFoundPage must import getApprovedTools');
   });
 
-  it('All 8 i18n locales have Milestone 5 keys', () => {
-    const locales = ['en', 'zh', 'de', 'es', 'fr', 'ja', 'ko', 'pt'];
+  it('Active EN/ZH i18n locales have Milestone 5 keys', () => {
+    const locales = ['en', 'zh'];
     const requiredKeys = [
       'home.featuredGuides',
       'home.viewAllArticles',

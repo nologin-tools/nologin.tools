@@ -17,8 +17,10 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUTPUT_PATH = resolve(__dirname, '../src/data/build-data.json');
+const APPROVED_SLUGS_PATH = resolve(__dirname, '../src/data/approved-slugs.json');
 
 const isMock = process.argv.includes('--mock');
+const includePending = process.argv.includes('--include-pending');
 
 if (isMock) {
   console.log('[build-data] Generating mock data...');
@@ -28,6 +30,7 @@ if (isMock) {
   };
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, JSON.stringify(mockData, null, 2));
+  writeFileSync(APPROVED_SLUGS_PATH, '[]\n');
   console.log(`[build-data] Mock data written to ${OUTPUT_PATH}`);
   process.exit(0);
 }
@@ -141,19 +144,22 @@ async function queryD1(sql, params = []) {
 }
 
 
-console.log('[build-data] Fetching data from D1...');
+const statusClause = includePending ? `status != 'rejected'` : `status = 'approved'`;
+const joinedStatusClause = includePending ? `tools.status != 'rejected'` : `tools.status = 'approved'`;
 
-// Query 1: All non-rejected tools
+console.log(`[build-data] Fetching data from D1 (${includePending ? 'approved + pending' : 'approved only'})...`);
+
+// Query 1: Approved tools only by default (keeps build-data.json small, avoids PII, cuts D1 reads ~85%)
 const toolRows = await queryD1(`
   SELECT id, slug, name, url, description, core_task, seo_title, seo_description,
          seo_focus_keyword, seo_intent, seo_task_phrase, status,
-         submitted_at, approved_at, content_updated_at, rejection_reason, submitter_email,
-         archive_url, is_featured, featured_at, submitter_ip_hash,
+         submitted_at, approved_at, content_updated_at, rejection_reason,
+         archive_url, is_featured, featured_at,
          twitter_url, github_url, discord_url, repo_url,
          github_stars, github_forks, github_license, github_language,
          github_updated_at, github_fetched_at
   FROM tools
-  WHERE status != 'rejected'
+  WHERE ${statusClause}
   ORDER BY id
 `);
 
@@ -183,24 +189,24 @@ const validTools = toolRows.filter((t) => {
 });
 console.log(`[build-data] Kept ${validTools.length} valid tools after slug validation`);
 
-// Query 2: All tags for non-rejected tools
+// Query 2: All tags for selected tools
 const tagRows = await queryD1(`
   SELECT t.tool_id, t.tag_key, t.tag_value
   FROM tags t
   INNER JOIN tools ON tools.id = t.tool_id
-  WHERE tools.status != 'rejected'
+  WHERE ${joinedStatusClause}
 `);
 
 console.log(`[build-data] Fetched ${tagRows.length} tags`);
 
 // Query 3: Health checks — last 5 per tool + 14-day history for timeline
-// We fetch all checks from the last 14 days (covers both needs)
+// Uses idx_health_checks_checked_at (migration 0009) to avoid full-table scans.
 const fourteenDaysAgoSec = Math.floor((Date.now() - 14 * 86400000) / 1000);
 const healthRows = await queryD1(`
   SELECT hc.tool_id, hc.is_online, hc.checked_at, hc.http_status, hc.response_time_ms
   FROM health_checks hc
   INNER JOIN tools ON tools.id = hc.tool_id
-  WHERE tools.status != 'rejected'
+  WHERE ${joinedStatusClause}
     AND hc.checked_at > ?
   ORDER BY hc.checked_at DESC
 `, [fourteenDaysAgoSec]);
@@ -212,7 +218,7 @@ const badgeRows = await queryD1(`
   SELECT bd.tool_id, bd.display_type
   FROM badge_displays bd
   INNER JOIN tools ON tools.id = bd.tool_id
-  WHERE tools.status != 'rejected'
+  WHERE ${joinedStatusClause}
 `);
 
 console.log(`[build-data] Fetched ${badgeRows.length} badge displays`);
@@ -297,7 +303,7 @@ const tools = validTools.map((t) => {
     approvedAt: toISO(t.approved_at),
     contentUpdatedAt: toISO(t.content_updated_at),
     rejectionReason: t.rejection_reason,
-    submitterEmail: t.submitter_email,
+    submitterEmail: null,
     archiveUrl: t.archive_url,
     isFeatured: t.is_featured === 1,
     featuredAt: toISO(t.featured_at),
@@ -325,4 +331,9 @@ const buildData = {
 
 mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
 writeFileSync(OUTPUT_PATH, JSON.stringify(buildData, null, 2));
-console.log(`[build-data] Written ${tools.length} tools to ${OUTPUT_PATH}`);
+const approvedSlugs = tools
+  .filter((t) => t.status === 'approved')
+  .map((t) => t.slug)
+  .sort();
+writeFileSync(APPROVED_SLUGS_PATH, JSON.stringify(approvedSlugs) + '\n');
+console.log(`[build-data] Written ${tools.length} tools to ${OUTPUT_PATH} (${approvedSlugs.length} approved slugs -> ${APPROVED_SLUGS_PATH})`);

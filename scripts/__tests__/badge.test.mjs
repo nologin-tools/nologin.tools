@@ -1,69 +1,28 @@
 // @ts-check
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-
-// Logic mirroring src/lib/badge.ts
-const BADGE_STYLES = [
-  { id: 'flat', label: 'Flat', path: '/badges/flat.svg', width: 118, height: 20, group: 'standard' },
-  { id: 'flat-square', label: 'Flat Square', path: '/badges/flat-square.svg', width: 118, height: 20, group: 'standard' },
-  { id: 'plastic', label: 'Plastic', path: '/badges/plastic.svg', width: 116, height: 18, group: 'standard' },
-  { id: 'for-the-badge', label: 'For The Badge', path: '/badges/for-the-badge.svg', width: 191, height: 28, group: 'standard' },
-  { id: 'social', label: 'Social', path: '/badges/social.svg', width: 142, height: 20, group: 'social' },
-  { id: 'flat-dark', label: 'Flat', path: '/badges/flat-dark.svg', width: 118, height: 20, group: 'dark' },
-  { id: 'flat-square-dark', label: 'Flat Square', path: '/badges/flat-square-dark.svg', width: 118, height: 20, group: 'dark' },
-  { id: 'plastic-dark', label: 'Plastic', path: '/badges/plastic-dark.svg', width: 116, height: 18, group: 'dark' },
-  { id: 'for-the-badge-dark', label: 'For The Badge', path: '/badges/for-the-badge-dark.svg', width: 191, height: 28, group: 'dark' },
-  { id: 'flat-blue', label: 'Blue', path: '/badges/flat-blue.svg', width: 118, height: 20, group: 'color' },
-  { id: 'flat-purple', label: 'Purple', path: '/badges/flat-purple.svg', width: 118, height: 20, group: 'color' },
-  { id: 'flat-orange', label: 'Orange', path: '/badges/flat-orange.svg', width: 118, height: 20, group: 'color' },
-];
-
-const ORIGINAL_BADGE = {
-  id: 'original',
-  label: 'Original',
-  path: '/badge.svg',
-  width: 160,
-  height: 28,
-};
-
-function getBadgeEmbedCode(slug, siteUrl, style = 'flat') {
-  const badge = style === 'original'
-    ? ORIGINAL_BADGE
-    : BADGE_STYLES.find((s) => s.id === style) || BADGE_STYLES[0];
-
-  return {
-    svg: `<a href="${siteUrl}/badge/${slug}">\n  <img src="${siteUrl}${badge.path}" alt="NoLogin Verified" title="Verified by NoLoginTools.org" />\n</a>`,
-    markdown: `[![NoLogin Verified](${siteUrl}${badge.path})](${siteUrl}/badge/${slug} "Verified by NoLoginTools.org")`,
-    meta: `<meta name="nologin-verified" content="${slug}" />`,
-    link: `<a href="${siteUrl}/badge/${slug}">NoLogin Verified</a>`,
-  };
-}
-
-function getBadgeWeight(displayType) {
-  switch (displayType) {
-    case 'explicit':
-      return 4;
-    case 'implicit':
-      return 2;
-    default:
-      return 0;
-  }
-}
+import {
+  getBadgeEmbedCode,
+  getBadgeWeight,
+  detectBadgeDisplayType,
+} from '../../src/lib/badge-core.mjs';
 
 describe('getBadgeEmbedCode', () => {
-  it('generates markdown snippet formatted for GitHub READMEs', () => {
+  it('generates markdown snippet formatted for GitHub READMEs linking to indexable /tool/{slug}', () => {
     const code = getBadgeEmbedCode('excalidraw-com', 'https://nologin.tools', 'flat');
     assert.equal(
       code.markdown,
-      '[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/excalidraw-com "Verified by NoLoginTools.org")'
+      '[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/tool/excalidraw-com "Verified by NoLoginTools.org")'
     );
   });
 
-  it('generates svg embed snippet with official title attribute', () => {
+  it('generates svg embed snippet with official title attribute linking to /tool/{slug}', () => {
     const code = getBadgeEmbedCode('excalidraw-com', 'https://nologin.tools', 'flat');
     assert.ok(code.svg.includes('title="Verified by NoLoginTools.org"'));
     assert.ok(code.svg.includes('alt="NoLogin Verified"'));
-    assert.ok(code.svg.includes('href="https://nologin.tools/badge/excalidraw-com"'));
+    assert.ok(code.svg.includes('href="https://nologin.tools/tool/excalidraw-com"'));
+    assert.equal(detectBadgeDisplayType(code.svg), 'explicit');
+    assert.equal(detectBadgeDisplayType('<a href="https://nologin.tools/badge/excalidraw-com"><img src="https://nologin.tools/badges/flat.svg"></a>'), 'explicit');
   });
 
   it('generates correct style paths for different variants', () => {

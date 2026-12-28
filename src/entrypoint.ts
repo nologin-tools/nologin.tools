@@ -2,7 +2,7 @@ import { App } from 'astro/app';
 import type { SSRManifest } from 'astro/app';
 import { handle } from '@astrojs/cloudflare/handler';
 import { resolveCanonicalRedirect, resolveFinalTarget } from './lib/canonical-redirects';
-import { getToolBySlug } from './data/loader';
+import { isApprovedStaticSlug } from './data/approved-slugs';
 import {
   EDGE_HTML_CACHE_TTL,
   buildEdgeCacheKey,
@@ -66,8 +66,7 @@ export function createExports(manifest: SSRManifest, options?: EntrypointRuntime
       const isrMatch = pathname.match(/^(?:\/(zh))?\/(tool|badge)\/([^/]+)$/);
       if (isrMatch) {
         const [, localePrefix, routeType, slug] = isrMatch;
-        const existingTool = getToolBySlug(slug);
-        const isApprovedStatic = Boolean(existingTool && existingTool.status === 'approved');
+        const isApprovedStatic = isApprovedStaticSlug(slug);
         if (!isApprovedStatic && hasRuntimeDb) {
           const ssrUrl = new URL(request.url);
           ssrUrl.pathname = localePrefix

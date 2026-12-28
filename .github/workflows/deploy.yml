@@ -3,11 +3,17 @@ name: Deploy
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'src/data/regression-ledger.json'
+      - 'reports/**'
+      - 'docs/**'
+      - '*.md'
   pull_request:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '0 */6 * * *'
+    # Twice daily, staggered away from health-check (01/13 UTC) and data-export/seo-audit (03 UTC)
+    - cron: '0 4,16 * * *'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -30,17 +36,39 @@ jobs:
       - run: pnpm build
 
   migrate:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.event_name != 'schedule'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check if migrations changed
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            BEFORE="${{ github.event.before }}"
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              # Fail-safe: run idempotent migration check when push range cannot be determined (e.g. force-push/initial push)
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+            elif git diff --name-only "$BEFORE" "${{ github.sha }}" -- migrations/ | grep -q .; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - uses: pnpm/action-setup@v4
+        if: steps.check.outputs.changed == 'true'
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.changed == 'true'
         with:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+        if: steps.check.outputs.changed == 'true'
       - name: Run migrations
+        if: steps.check.outputs.changed == 'true'
         run: pnpm db:migrate:remote
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -48,7 +76,7 @@ jobs:
 
   deploy-app:
     needs: migrate
-    if: github.event_name != 'pull_request'
+    if: always() && github.event_name != 'pull_request' && needs.migrate.result != 'failure' && needs.migrate.result != 'cancelled'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -63,9 +91,10 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Refresh OTA extension index & dynamic discovery assets
+        run: node scripts/build-extension.mjs --ota-only
       - name: Build and deploy
         run: pnpm run deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-

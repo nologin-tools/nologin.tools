@@ -25,7 +25,7 @@ Read and follow:
 
 The quota counts **distinct slugs with a finished, depth-qualified `dogfood-session`** today, as recorded in `reports/evaluations/<date>.jsonl`. Starting and aborting does not count, and neither does a session that fails the depth gate (see [tool-evaluation](../tool-evaluation/SKILL.md): a real input, the core task actually run, exports tried, and depth scores backed by interactions). `node scripts/lab/evaluation-queue.mjs report` splits the count into `pendingEvaluated` and `retested`.
 
-The 3 re-evaluations are chosen by `regression-ledger.mjs retest`: open `high` anomalies first, then open `medium` anomalies, then the approved tools whose last deep evaluation is oldest. Anomalies therefore always jump the line, and when there are none the catalog is still re-verified on a rotation instead of being left untouched.
+The 3 re-evaluations are chosen by `regression-ledger.mjs retest`: open `high` anomalies first, then open `medium` anomalies (any `surface_lost` / `probe_failed` anomaly open for >7 days must be prioritized and cleared/delisted immediately rather than left lingering), then the approved tools whose last deep evaluation is oldest. Anomalies therefore always jump the line, and when there are none the catalog is still re-verified on a rotation instead of being left untouched.
 
 ## Workflow
 
@@ -56,7 +56,8 @@ The 3 re-evaluations are chosen by `regression-ledger.mjs retest`: open `high` a
    Items with a verified visible SVG badge (`hasExplicitBadge: true`) automatically sort to the front of `evaluation-queue.mjs` so Fast-Track submissions are evaluated first. For each item, in order:
    - `dogfood-session start` → give a real input → run the core task → `export` when the tool has export → **view every screenshot (`view_image` / `read_file`) before calling `finish`**. A login/credit/paywall verdict requires hitting the gate (run the task, try the download), not reading "sign in to download" on the page.
    - For `hasExplicitBadge: true` Fast-Track candidates (or any multi-page utility), check top-level navigation links (`/compare`, `/benchmark`, `/inspector`, `/extension`, `/playground`) before concluding a site is a "static directory". Interactive benchmark/comparison workbenches, client-side file inspectors, and browser extension platforms qualify as utility tools.
-   - Decide:
+   - Decide (Quality-First Admission Policy):
+     - **Quality bar**: Standard (non-badge) pending submissions must score **CADES overall ≥ 78** with clear functional differentiation and clean UX to be approved; reject undifferentiated single-page SEO calculators, thin vibe-coded micro-utilities scoring 70–77, and template clones. Priority explicit-badge or genuinely unique open-source/local-first tools may still be approved at **≥ 74** if verified ad-free and privacy-clean. Never approve `< 70` (`emergency-only`).
      - **approve**: `verify <slug> --decision approve` → eval JSON (ensure `verdictTier` matches `productScore.overall` and `privacyVerdict` + `privacy`/`data` tags match observed `Sample Endpoints`) → `finish --eval ... --sync` (the depth gate runs here too) → translations → `admin-api.mjs approve-evaluated` → `evaluation-queue.mjs done <id> --slug <slug> --outcome approved --note "score N, tier"`
      - **reject**: inspect all action screenshots first → `finish` (no sync) → `verify <slug> --decision reject` → `admin-api.mjs reject <id> "<observed evidence>"` → `done <id> --slug <slug> --outcome rejected --note "..."`
      - **defer** (operational blocker only): `abort` → `done <id> --slug <slug> --outcome deferred --note "<blocker>"`

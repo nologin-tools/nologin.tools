@@ -5,6 +5,7 @@ export const tools = sqliteTable('tools', {
   slug: text('slug').notNull().unique(),
   name: text('name').notNull(),
   url: text('url').notNull(),
+  siteKey: text('site_key'),
   description: text('description'),
   coreTask: text('core_task').notNull(),
   seoTitle: text('seo_title'),
@@ -42,6 +43,10 @@ export const tools = sqliteTable('tools', {
   githubFetchedAt: integer('github_fetched_at', { mode: 'timestamp' }),
 }, (table) => [
   index('idx_tools_status').on(table.status),
+  index('idx_tools_site_key').on(table.siteKey, table.status, table.submittedAt, table.id),
+  index('idx_tools_ip_submitted').on(table.submitterIpHash, table.submittedAt),
+  index('idx_tools_email_submitted').on(table.submitterEmail, table.submittedAt),
+  index('idx_tools_status_submitted').on(table.status, table.submittedAt, table.id),
 ]);
 
 export const tags = sqliteTable('tags', {
@@ -53,6 +58,7 @@ export const tags = sqliteTable('tags', {
   tagValue: text('tag_value').notNull(),
 }, (table) => [
   index('idx_tags_tool_id').on(table.toolId),
+  index('idx_tags_key_value_tool').on(table.tagKey, table.tagValue, table.toolId),
 ]);
 
 export const healthChecks = sqliteTable('health_checks', {
@@ -66,6 +72,7 @@ export const healthChecks = sqliteTable('health_checks', {
   responseTimeMs: integer('response_time_ms'),
 }, (table) => [
   index('idx_health_checks_tool_id_checked_at').on(table.toolId, table.checkedAt),
+  index('idx_health_checks_checked_at').on(table.checkedAt),
 ]);
 
 export const badgeDisplays = sqliteTable('badge_displays', {
@@ -80,7 +87,9 @@ export const badgeDisplays = sqliteTable('badge_displays', {
     .notNull()
     .default('none'),
   lastCheckedAt: integer('last_checked_at', { mode: 'timestamp' }),
-});
+}, (table) => [
+  index('idx_badge_displays_type_tool').on(table.displayType, table.toolId),
+]);
 
 export const editSuggestions = sqliteTable('edit_suggestions', {
   id: integer('id').primaryKey({ autoIncrement: true }),

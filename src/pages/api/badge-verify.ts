@@ -281,6 +281,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
       const snapshot = await fetchReviewQueueSnapshot(d1, {
         limit: 5,
         lookupQuery: tool.slug,
+        skipHeads: true,
       });
       queuePosition = snapshot.lookup;
     } catch {

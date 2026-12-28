@@ -1,5 +1,5 @@
 import { defineMiddleware } from 'astro:middleware';
-import { getToolBySlug } from './data/loader';
+import { isApprovedStaticSlug } from './data/approved-slugs';
 import { resolveCanonicalRedirect } from './lib/canonical-redirects';
 import {
   EDGE_HTML_CACHE_TTL,
@@ -105,8 +105,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
 
   // For ISR paths, determine if a pre-rendered static asset exists
   const isrInfo = extractSlugFromISRPath(pathname);
-  const existingTool = isrInfo ? getToolBySlug(isrInfo.slug) : undefined;
-  const isApprovedStatic = existingTool && existingTool.status === 'approved';
+  const isApprovedStatic = Boolean(isrInfo && isApprovedStaticSlug(isrInfo.slug));
 
   // If tool is NOT approved or not in build data (e.g. pending, rejected, newly submitted, or unknown),
   // rewrite directly to the SSR route in Worker runtime so dynamic review status is never edge-cached.

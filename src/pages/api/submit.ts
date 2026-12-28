@@ -8,7 +8,13 @@ import { urlToSlug, hashIp, getClientIp, isValidSlug } from '../../lib/utils';
 import { api } from '../../lib/api';
 import { archiveUrl } from '../../lib/archive';
 import { checkHealth } from '../../lib/health';
-import { checkHardGates, findSiteDuplicate, normalizeSubmissionUrl } from '../../lib/submission-gates';
+import {
+  checkHardGates,
+  countRecentEmailSubmissions,
+  findSiteDuplicate,
+  normalizeSubmissionUrl,
+  siteKey,
+} from '../../lib/submission-gates';
 
 function deriveDefaultName(urlStr: string): string {
   try {
@@ -140,7 +146,8 @@ export const POST: APIRoute = async ({ request, locals }) => {
         eq(tools.submitterIpHash, ipHash),
         sql`${tools.submittedAt} > ${Math.floor(windowStart.getTime() / 1000)}`
       )
-    );
+    )
+    .limit(maxSubmissions);
 
   if (recentSubmissions.length >= maxSubmissions) {
     const windowLabel = windowHours === 24 ? 'daily' : `${windowHours}-hour`;
@@ -150,9 +157,33 @@ export const POST: APIRoute = async ({ request, locals }) => {
     );
   }
 
+  // Secondary rate limiting by canonical submitter email including +tag aliases (uses idx_tools_email_submitted)
+  const normalizedEmail =
+    submitterEmail && typeof submitterEmail === 'string' && submitterEmail.trim()
+      ? submitterEmail.trim().toLowerCase()
+      : null;
+
+  if (normalizedEmail) {
+    const recentEmailCount = await countRecentEmailSubmissions(
+      locals.runtime.env.DB,
+      normalizedEmail,
+      Math.floor(windowStart.getTime() / 1000),
+      maxSubmissions
+    );
+
+    if (recentEmailCount >= maxSubmissions) {
+      const windowLabel = windowHours === 24 ? 'daily' : `${windowHours}-hour`;
+      return api.error(
+        `You have reached the ${windowLabel} submission limit (${maxSubmissions} per ${windowHours}h) for this email address. Please try again later.`,
+        429
+      );
+    }
+  }
+
   // Insert tool with auto-derived name and pending defaults
   const now = new Date();
   const derivedName = deriveDefaultName(cleanUrl);
+  const computedSiteKey = siteKey(cleanUrl);
 
   const [inserted] = await db
     .insert(tools)
@@ -160,16 +191,14 @@ export const POST: APIRoute = async ({ request, locals }) => {
       slug,
       name: derivedName,
       url: cleanUrl,
+      siteKey: computedSiteKey,
       description: null,
       coreTask: 'Pending review',
       noLoginPledge: true,
       status: 'pending',
       submittedAt: now,
       submitterIpHash: ipHash,
-      submitterEmail:
-        submitterEmail && typeof submitterEmail === 'string' && submitterEmail.trim()
-          ? submitterEmail.trim()
-          : null,
+      submitterEmail: normalizedEmail,
     })
     .returning({ id: tools.id, slug: tools.slug });
 

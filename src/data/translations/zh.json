@@ -129,11 +129,6 @@
     "seoTitle": "Archive.today — 网页永久快照存档工具",
     "seoDescription": "永久存档任意网页快照，适合学术引用、文章留存与研究。完全免费，无需登录即可存档。"
   },
-  "archive-today": {
-    "_hash": "a256745cd797564c",
-    "description": "保存网页的永久快照。归档任意网址以保存其内容——适合引用、研究和绕过付费墙。",
-    "coreTask": "归档网页快照"
-  },
   "artboardlab-com": {
     "coreTask": "在浏览器本地压缩与转换图像，查看并转换 Illustrator .ai 文件，制作 GIF，无需上传",
     "description": "免费的浏览器端图像与设计工具箱。所有工具均通过 WebAssembly 在浏览器本地运行，文件零上传至服务器。无需注册账号。包含图像压缩器（JPEG/PNG/WebP/AVIF）、格式转换器、无需安装 Illustrator 即可使用的 .ai 查看与转换器（转 SVG/PNG/PDF）、GIF 制作工具、图片切割、半色调与噪点纹理生成器、无缝平铺图案检查器、拾色器、DPI 调整器及单位转换等。"
@@ -550,11 +545,6 @@
     "description": "一个用于实时追踪 Anthropic Claude Code 使用限额重置间隔、历史冷却周期及官方重置动态的监控面板。",
     "coreTask": "免登录查看自上次 Claude Code 速率限额重置以来经过的时间，并查阅历史间隔统计数据。"
   },
-  "clideo-com": {
-    "_hash": "80ee725a5ade828f",
-    "description": "Clideo 是一款基于浏览器的媒体工具包，提供 20 多种视频和音频编辑工具：剪辑、压缩、格式转换、合并片段、静音、添加字幕、提取音频、循环视频、调整速度以及创建 GIF。核心工具无需账号即可使用——上传文件，在其服务器上处理，然后下载结果。免费版会添加水印，付费版可去除。",
-    "coreTask": "无需安装软件或注册账号，直接在浏览器中编辑、转换、剪切和压缩视频及音频文件"
-  },
   "cliplyn-com": {
     "_hash": "77052462390b76b4",
     "description": "无需注册的在线视频与音频下载工具，支持解析并保存YouTube与TikTok的MP4视频、音频、封面与字幕。",
@@ -591,11 +581,6 @@
   "comparediff-io": {
     "coreTask": "比较文本、代码、JSON 和文档的差异，支持按行、按词和按字符多维度查看改动",
     "description": "一款免费的浏览器端文本、代码、JSON 与文档差异比对工具。支持以行、词、字符等多视图高亮显示变动，所有内容严格保留在用户本地设备上，绝不上载。"
-  },
-  "comparetexts-net": {
-    "_hash": "aa2e861948851c64",
-    "description": "在浏览器中并排比对两段文本或代码片段，提供字符级差异高亮、空白忽略控制，并可直接下载标准 GNU unified patch 补丁文件。",
-    "coreTask": "比对文本与代码差异"
   },
   "compressto100kb-com": {
     "coreTask": "将图片压缩至自定义或预设的 KB 大小，可选择调整分辨率，并支持单独或打包为 ZIP 下载。",
@@ -639,11 +624,6 @@
     "seoDescription": "转换文档、图片、音频、视频等——支持 300+ 格式。拖放文件，云端即时输出结果。无需登录。",
     "seoFocusKeyword": "在线文件转换器 300 种格式",
     "seoTaskPhrase": "无需登录在线转换文件格式"
-  },
-  "convertio-com": {
-    "_hash": "e64475b66a6b23d0",
-    "description": "支持 200 多种格式的精准转换。音频、视频、图片、文档，一站搞定——底层由专业级工具驱动。",
-    "coreTask": "拖入文件，完成格式转换"
   },
   "convertirpngajpg-com": {
     "_hash": "d70357c8aecb987c",
@@ -981,10 +961,6 @@
     "coreTask": "上传 Enshrouded 的 .ksd 角色存档文件以调整角色等级、技能点与背包装备。",
     "contentUpdatedAt": "2026-10-28T02:53:06.803Z"
   },
-  "entityminder-smoke-web-app-em-lookup": {
-    "description": "一键查询美国各州 LLC 或股份有限公司的年度/两年期报告截止日期：包含官方报告名称、申报周期、特许经营税要求以及直达该州申报页面的链接。覆盖全美 50 州及华盛顿特区，无需账号，无需邮箱，无付费墙。",
-    "coreTask": "选择任意美国州，立即查看该州 LLC/公司的年报截止日期、官方报告名称、特许经营税说明及官方申报链接"
-  },
   "estimateyourpour-com": {
     "_hash": "401d30005f877d5b",
     "description": "支持现浇板、基础、桩柱与台阶的混凝土用量计算器，提供实时轴测示意图、预拌袋数估算及车辆分趟运力规划。",
@@ -1021,10 +997,6 @@
     "_hash": "a771295a72ecba3d",
     "description": "解析并解释 shell 命令。粘贴任意命令行，获取每个参数和标志的详细说明。",
     "coreTask": "解释 shell 命令语法"
-  },
-  "extract-express": {
-    "description": "基于浏览器的音视频下载工具，支持从主流网站和直接媒体链接提取音视频。可自由选择兼容性极佳的 MP4 格式或源文件最高画质（最高可达 4K）。免登录、无需注册账号。",
-    "coreTask": "粘贴受支持的媒体链接即可直接下载完整音视频，免登录且最高支持 4K"
   },
   "ezgif-com": {
     "_hash": "008de212e0de04ef",
@@ -1131,12 +1103,6 @@
     "coreTask": "结合多项通胀率与年化收益参数测算提前退休FIRE目标资产与储蓄年限。",
     "contentUpdatedAt": "2026-11-14T03:21:01.533Z"
   },
-  "fitsduo-com": {
-    "_hash": "f87721cd322b6aaa",
-    "description": "免登录 iPhone Duo 折叠屏应用兼容性查询数据库，收录 3,048 款 iOS 应用的适配状态、实拍截图验证与分类排序。",
-    "coreTask": "免登录搜索 iOS 应用或按适配状态与截图筛选，查看其在 iPhone Duo 上的屏幕兼容表现。",
-    "contentUpdatedAt": "2026-11-17T03:08:28.320Z"
-  },
   "fixailabel-com": {
     "_hash": "edf8863641b5cd3a",
     "description": "基于浏览器的无损元数据清理工具，可检测并移除照片与视频中的 C2PA、IPTC、XMP、EXIF 及 PNG 文本块 AI 标签，无需上传文件。",
@@ -1242,16 +1208,6 @@
     "coreTask": "输入行程距离、油耗、油价与分摊人数，实时计算总油费与人均费用并下载纯文本摘要。",
     "contentUpdatedAt": "2026-12-22T02:43:55.990Z"
   },
-  "fwd2-app": {
-    "coreTask": "免登录创建带有撤回密钥的短链接、配置 Webhook 触发告警的金丝雀链接，随时一键作废与删除短链",
-    "description": "一款无需登录且提供完整 API 的隐私短链接工具。其独特之处在于每个生成的短网址都配有一枚独立的撤销密钥（Revocation Key），用户无需注册账号即可凭借密钥随时撤销或停用链接，全面掌控短链生命周期。"
-  },
-  "gamedevtool-com-roblox-tax-calculator": {
-    "_hash": "bae0428f31e54fa8",
-    "description": "Roblox 市场税费计算器，即时计算扣除 30% 平台抽成后的净收益、含税标价、DevEx 美元估值并支持剪贴板复制。",
-    "coreTask": "输入 Robux 数量并选择交易类型，查看税后实收与含税定价，并复制结算明细至剪贴板。",
-    "contentUpdatedAt": "2026-11-25T02:49:58.905Z"
-  },
   "gantt-chart-io": {
     "coreTask": "粘贴任务列表即刻生成甘特图并分享链接，无需注册即可试用",
     "description": "只需粘贴待办清单或文字段落，即可实时生成甘特图。AI 可提出排期建议，但在你确认之前不会直接修改日程。无需账号即可试用；如需永久保存，付费方案为每月 12 美元起。"
@@ -1328,12 +1284,6 @@
     "_hash": "ad150660df2ad640",
     "description": "GizmoBench 拥有超过 700 款免费浏览器工具：涵盖计算器与单位转换器、文本与开发者实用工具、图像、PDF 与音频处理、3D 文件查看器、测验与设备检测。每款工具的核心功能均完全免费且无需账户。文件工具直接在您的本地设备上处理文档和图片，无需上传；IP 和 DNS 等网络查询则使用 GizmoBench 服务器。每款工具都会明确说明其准确范围及无法获知的信息。",
     "coreTask": "完整使用各项工具：转换单位与进制、格式化 JSON、从图像中取色以及查看 STL 文件"
-  },
-  "glintmake-com-image-to-stl": {
-    "_hash": "bb4fd721a47d765d",
-    "description": "免登录浏览器内图片转 3D 打印 STL 转换器，支持将 PNG/JPG/WebP 图片转换为 Relief 浮雕、Extrude 拉伸或 Lithophane 透光浮雕二进制 STL 模型，提供毫米级尺寸、厚度与细节参数控制。",
-    "coreTask": "将图片转换为毫米级浮雕、拉伸或透光浮雕二进制 STL 模型",
-    "contentUpdatedAt": "2026-12-28T03:02:22.341Z"
   },
   "glyahh-top-flatnest": {
     "_hash": "0899feff63552879",
@@ -1458,11 +1408,6 @@
     "coreTask": "选择本地代码仓库文件夹，即可获得一份私密的 AI 编程助手适配性与安全评估报告",
     "description": "无需上传源代码，直接在浏览器中审计本地代码仓库是否已做好迎接 AI 编程代理（AI coding agent）的准备。这款纯静态、开源的浏览器端工具会分析项目配置与文档规范，涵盖指令文件、Git hooks、CI、测试覆盖、代码归属权、依赖锁定以及敏感信息防护，最后生成综合评分和具体优化建议。无需登录，无 Cookie，无数据追踪，无广告，零网络数据交互。"
   },
-  "hat-sh": {
-    "_hash": "d362cd6e5ef865ce",
-    "description": "完全在客户端运行的浏览器文件加密工具。hat.sh 支持密码和公私钥两种加密方式，使用 AES-256-GCM 算法。文件永不离开浏览器——无需上传，无需服务器，无需账号。",
-    "coreTask": "在浏览器中使用 AES-256-GCM 安全地加密和解密文件，无需上传，无需服务器"
-  },
   "haveibeenpwned-com": {
     "_hash": "9fae9ffc0bbc71bb",
     "description": "检查你的邮箱或手机号是否在数据泄露事件中被暴露。覆盖来自已知泄露事件和粘贴站的数十亿条记录。",
@@ -1550,21 +1495,10 @@
     "coreTask": "上传人像照片进行AI人脸识别并输出年龄预测与检测框。",
     "contentUpdatedAt": "2026-11-14T03:11:24.799Z"
   },
-  "htmlcodeviewer-org": {
-    "_hash": "2cdf0f21d5de59ae",
-    "description": "免登录在线 HTML 代码查看、格式化、压缩与实时预览工具，提供可折叠代码编辑器、Phone/Tablet/Laptop 响应式视口、Console 日志捕获、标签问题诊断与 UTF-8 HTML 下载。",
-    "coreTask": "实时预览、格式化、诊断控制台与标签问题并导出 HTML 代码",
-    "contentUpdatedAt": "2026-12-28T03:00:26.858Z"
-  },
   "httpbin-org": {
     "_hash": "63c036ec23ebc188",
     "description": "用于测试的简单 HTTP 请求和响应服务。检查请求头、Cookie、认证、重定向和响应格式。",
     "coreTask": "测试 HTTP 请求和响应"
-  },
-  "huggingface-co-chat": {
-    "_hash": "7d9089cdfdb2693e",
-    "description": "Hugging Face 推出的开源 AI 聊天界面，可直接在浏览器中与 100+ 主流语言模型对话，涵盖 Llama、DeepSeek、Qwen 和 Mistral，基础功能无需账号。模型可随时切换，仅需要保存对话记录时才登录。",
-    "coreTask": "无需注册，与 Llama、DeepSeek、Qwen、Mistral 等开源 AI 模型直接对话"
   },
   "humanizeink-com": {
     "_source": {
@@ -1666,12 +1600,6 @@
     "description": "免费中英双语浏览器印章设计工作室，内置 150 款模板、毫米级尺寸预设、墨渍纹理、图层调节与本地工程草稿，无水印导出 2400×2400 透明 PNG、SVG 及 1:1 打印 PDF。",
     "coreTask": "基于 150 款模板定制印章文字、墨色纹理与图层布局，免登录导出无水印 2400×2400 透明 PNG、SVG 或实际尺寸 PDF。",
     "contentUpdatedAt": "2026-12-16T03:04:56.479Z"
-  },
-  "instagridmaker-com": {
-    "_hash": "09700f3e108b7c00",
-    "description": "免登录浏览器内 Instagram 九宫格切图工具，支持将照片切分为 3 至 18 张 3:4（1080×1440）倒序编号切片，提供裁切填充与全图保留模式、本地发帖清单与无水印 ZIP 打包导出。",
-    "coreTask": "将照片切分为编号 3:4 Instagram 网格并导出无水印 ZIP 包",
-    "contentUpdatedAt": "2026-12-28T03:04:08.561Z"
   },
   "investor-gov-financial-tools-calculators-calculators-compound-interest-calculator": {
     "_hash": "4e5e5672fe99e96a",
@@ -1835,10 +1763,6 @@
     "coreTask": "上传 WhatsApp 导出的 TXT 或 ZIP 文件，在实时预览中筛选或匿名化消息，无需登录直接保存为可检索 PDF。",
     "contentUpdatedAt": "2026-12-18T02:44:35.832Z"
   },
-  "kivtools-com": {
-    "coreTask": "直接在浏览器中处理 JSON/API、验证 JWT/JWK、格式化代码及进行 DevOps 数据检测",
-    "description": "免费且本地优先的纯前端开发者工具箱，涵盖 JSON 处理、API 与 OpenAPI 调试、JWT/JWK 验证、代码格式化、数据检查及各类 DevOps 工作流小工具。"
-  },
   "kmag-ro-en": {
     "coreTask": "输入罗马尼亚语或英语采购清单句子，自动解析多件商品与具体数量，按超市货架分类，并在公开免登录演示中直接勾选打卡",
     "description": "Kmag 是一款面向家庭的双语共享购物清单 PWA 应用。其无需注册账号的公开网页演示版可将自然语言购物句子智能拆解为带有数量与超市货架分区的结构化清单，并允许用户直接在浏览器中勾选完成项目。"
@@ -1854,11 +1778,6 @@
     "description": "免登录浏览器编织图解编辑器，支持真实针目比例网格、多种针法符号、密度尺寸换算，以及无水印 PNG、PDF 和逐行文字说明导出；SVG 设计师包与云同步需 Pro。",
     "coreTask": "在画布网格上绘制或填充配色/针法编织图，并免登录导出无水印 PNG、PDF 或逐行文字编织说明。",
     "contentUpdatedAt": "2026-11-17T02:49:50.216Z"
-  },
-  "kuakua-app": {
-    "_hash": "92294a736326ef5b",
-    "description": "Kuakua.app 是您的 AI 驱动心理健康资源、正念冥想和积极心理学游戏中心。参加科学测验，玩益脑任务，解锁每日肯定语，随时随地感受更幸福、更平静、更有韧性。",
-    "coreTask": "提供全球心理学资源综合集合、体验式心理学内容和各种积极心理学工具"
   },
   "lab-awaara-cn-llms-txt-checker": {
     "_hash": "6e58e466f244017a",
@@ -1955,11 +1874,6 @@
     "description": "无需注册的浏览器端钩针图解生成工具，可将照片转换为带有行号、网格和毛线配色的针法图解。",
     "coreTask": "将上传的照片转换为适用于 C2C、tapestry 或 filet 针法的钩针编织图解。",
     "contentUpdatedAt": "2026-11-10T02:54:02.537Z"
-  },
-  "lowrisktradesmart-org": {
-    "_hash": "c5d2032cbde99c56",
-    "description": "提供低风险投资策略、ETF、分红股票及智能投资组合管理的专家指南。内容支持三种语言，面向稳健型投资者，助力财富稳步增长。",
-    "coreTask": "阅读投资指南、浏览 ETF 对比分析、使用金融计算器"
   },
   "lrcworkbench-com": {
     "_hash": "299c5890d7ac9af2",
@@ -2147,10 +2061,6 @@
     "coreTask": "免登录即可使用完整功能：创建和编辑发票、下载 PDF、企业信息自动填充、客户自动补全、自动编号复制发票、支付状态追踪。数据始终保存在浏览器本地。",
     "description": "专为自由职业者打造的免费发票生成器。无需注册、无需账号、零文件上传。发票直接在浏览器标签页中生成，PDF 直接下载至本地设备。支持本地记住常用信息：企业资料自动填充、客户信息补全、一键按递增编号复制发票以及已付/未付状态追踪。附带 AI 智能代理工具包：支持任何 AI 助手生成预填发票链接。"
   },
-  "monkeetools-surge-sh": {
-    "coreTask": "免登录即可使用完整功能：创建和编辑发票、下载 PDF、企业信息自动填充、客户自动补全、自动编号复制发票、支付状态追踪。数据始终保存在浏览器本地。",
-    "description": "专为自由职业者打造的免费发票生成器。无需注册、无需账号、零文件上传。发票直接在浏览器标签页中生成，PDF 直接下载至本地设备。支持本地记住常用信息：企业资料自动填充、客户信息补全、一键按递增编号复制发票以及已付/未付状态追踪。附带 AI 智能代理工具包：支持任何 AI 助手生成预填发票链接。"
-  },
   "monkeytype-com": {
     "_hash": "107f6d063ced7b0b",
     "description": "极简、可自定义的打字速度测试。通过多种测试模式和主题追踪每分钟字数、准确率和稳定性。",
@@ -2230,10 +2140,6 @@
   "nawtch-app": {
     "description": "Nawtch 是一款完全在浏览器中运行的免费健身与营养追踪工具。记录食物摄入、卡路里、三大营养素、单餐开销、体重变化及训练计划——所有数据均通过 IndexedDB 存储在本地，绝不上报服务器。无需账号、无需邮箱、无注册门槛。内置有据可查的健康计算器（TDEE、BMR、BMI、体脂率），并附带科学研究出处。",
     "coreTask": "在浏览器本地记录饮食、热量营养素、体重变化与健身计划，支持条码扫描与数据导出，零上传无需账号"
-  },
-  "needgohome-netlify-app": {
-    "coreTask": "按语言、事由和语气一键生成并复制得体的早退请假消息",
-    "description": "一款免费且无需注册的请假消息起草工具，帮助你向主管清晰、得体地表达提前下班的需求。选择请假理由、语气以及 12 种支持的语言（包含阿拉伯语与希伯来语的从右到左排版），即可获得可直接发送的文字，并提供适合短信、邮件或即时聊天的多种备选文本。基于规则生成而非 AI，全部在浏览器本地完成。"
   },
   "neumorphism-io": {
     "_hash": "ad2cd23af9a4ea45",
@@ -2490,11 +2396,6 @@
     "coreTask": "计算多肽稀释容量、浓度配比及注射器抽取刻度单位。",
     "contentUpdatedAt": "2026-10-27T02:55:33.625Z"
   },
-  "perplexity-ai": {
-    "_hash": "17b9ed99cdcad38c",
-    "description": "AI 驱动的搜索引擎，提供带有引用来源的准确答案。基础搜索查询无需注册。",
-    "coreTask": "通过 AI 获得带来源引用的搜索答案"
-  },
   "perq-sh": {
     "_hash": "a6c381bb3bd326cb",
     "description": "每日核验的免费 AI 额度与云算力补贴检索对比平台，收录 450+ 附原始出处的实时优惠，并免账号开放 JSON API、Markdown 路由与远程 MCP 服务。",
@@ -2505,11 +2406,6 @@
     "_hash": "cf876754fdb5e746",
     "description": "来自科罗拉多大学博尔德分校的免费浏览器科学与数学模拟工具。超过 150 个交互式 HTML5 模拟，涵盖物理、化学、生物、地球科学和数学——无需账号，直接在浏览器中使用。",
     "coreTask": "在浏览器中运行 STEM 互动模拟，直观探索科学和数学概念"
-  },
-  "phind-com": {
-    "_hash": "46378e72d8a727cc",
-    "description": "专为开发者打造的 AI 搜索引擎。Phind 实时搜索网络，整合代码示例、文档引用和相关来源，提供技术性解答——基础功能无需账号。",
-    "coreTask": "通过实时网络搜索和可运行代码示例，获取编程和技术问题的 AI 解答"
   },
   "photocraft-sailtoworld-com-psd-inspector": {
     "_hash": "64324400b52e5d81",
@@ -2650,10 +2546,6 @@
     "description": "一款加拿大魁北克省的双语法务支持网页应用，帮助当事人自诉整理带时间标记的事实、证据、往来记录、关键期限与时间线，生成规范清晰的案件档案报告。免登录使用期间所有数据安全保留在本地设备上。仅提供信息组织与通识参考，不构成法律咨询建议。",
     "coreTask": "创建并管理最多三个案件卷宗，使用时间日志与证据保险箱，自动构建案件事件链，参考自诉准备清单并在浏览器中直接生成格式化报告预览。"
   },
-  "preuveenmain-ca-app-index-html": {
-    "description": "加拿大魁北克的一款双语法务整理网页应用，帮助自行应诉或自辩当事人将带日期的事实、证据材料、沟通记录、截止日期及时间线整理成规范的法务档案报告。免登录使用期间，所有数据均保存在本地设备上。仅用于信息整理与常规指引，不构成法律咨询建议。",
-    "coreTask": "在浏览器中管理法务档案、记录时间线与证据材料并生成结构化报告，数据保留在本地且无需登录"
-  },
   "printable-tools-lab-pages-dev": {
     "coreTask": "免登录使用 PDF、图片、二维码和常用文档小工具并直接下载生成的文件",
     "description": "面向 PDF、图像、二维码和日常办公纸质文档任务的免费免登录浏览器工具。无需注册账号，即可按目标 KB 压缩图片、调整照片尺寸、图片转 PDF、生成二维码以及排版简易 PDF。"
@@ -2681,12 +2573,6 @@
     "description": "在线打印机测试页工具，提供涵盖彩色色块、灰阶渐变、精细线条与边距校准测试样的即时下载与打印。",
     "coreTask": "生成并下载打印机校准测试页。",
     "contentUpdatedAt": "2026-10-27T03:16:33.570Z"
-  },
-  "printstencil-com-pumpkin-painting-stencils-name-stencil": {
-    "_hash": "be46e5e9913f8734",
-    "description": "用于南瓜彩绘与雕刻的在线姓名模板制作工具，支持实时尺寸预览与 PDF 打印文件下载。",
-    "coreTask": "实时生成定制文本字形模板，支持按尺寸换算并免登录下载 PDF 打印文件。",
-    "contentUpdatedAt": "2026-10-29T02:54:27.367Z"
   },
   "privacy-sexy": {
     "_hash": "966b15f83aace66e",
@@ -2778,28 +2664,10 @@
     "coreTask": "免登录在线抠图去除图片背景并下载透明通道 PNG",
     "description": "QuickBGCut 是一款免费的在线图片去背景抠图工具。支持导入 JPG、PNG 或 WebP 图片并快速导出透明底 PNG；所有算法在浏览器本地运行，无需注册、无水印、零服务器上传。"
   },
-  "quickstart-to": {
-    "_hash": "45e252ec0e8c71f9",
-    "description": "社区驱动的开源快速入门指南合集（「万物的 TL;DR」）。提供 124 个以上适用于 Docker 等工具和技术的免费指南，无需任何账号或登录。",
-    "coreTask": "无需账号即可浏览和阅读工具与技术的快速入门指南",
-    "seoTitle": "quickstart.to — 开发者速查指南",
-    "seoDescription": "跳过繁琐文档，用 124 个以上的快速入门指南直达重点，覆盖 Docker、Git 等主流工具。社区驱动，开源，无需注册。",
-    "seoFocusKeyword": "开发者快速入门指南免费",
-    "seoTaskPhrase": "无需注册阅读开发者快速入门指南"
-  },
   "quicktinyv2-vercel-app": {
     "_hash": "08e8b2379833a086",
     "description": "包含 13 款浏览器端小工具（12 款免费，1 款可选 Pro）——图片压缩、JSON 格式化、字数统计、密码生成器、Base64/URL 编解码等。全部在客户端本地运行，零文件上传到服务器。另提供可选的批量图片压缩 Pro 功能（单次支付 4.99 美元通过 PayPal 解锁），无需注册账号或订阅。",
     "coreTask": "在浏览器中完整使用全部 12 款免费与 1 款可选 Pro 工具——压缩单张图片、格式化 JSON、字数统计、生成密码、Base64 与 URL 编解码等，纯前端运行。"
-  },
-  "quillbot-com": {
-    "_hash": "38b4eb38c82294cc",
-    "description": "AI 改写工具，可重写文字以提升清晰度和文风。免费版提供标准和流畅两种模式，支持无限次改写，无需注册。",
-    "coreTask": "使用 AI 改写和重述文字"
-  },
-  "quixcalc-com": {
-    "description": "QuixCalc 是一个包含 60 多款在线计算器与实用工具的免费合集，涵盖金融理财到家居项目等场景，全部在浏览器本地快速运行，免登录即用。",
-    "coreTask": "在线免费使用站内所有快捷实用的计算器与工具，无需注册"
   },
   "radiostation-live-en": {
     "_hash": "26bfe2ed1d90f4f1",
@@ -2924,10 +2792,6 @@
     "_hash": "cb6d2dd9b2c79cb4",
     "description": "Markdown 支持的内容发布服务。即时编写、发布和分享格式化文字——支持编辑码供后续更新。",
     "coreTask": "快速发布和分享 Markdown 内容"
-  },
-  "retireclarity-com-calculator": {
-    "coreTask": "免登录构建完整的家庭退休规划、运行逐年财务测算、Roth 转换优化及蒙特卡洛模拟",
-    "description": "无需登录的全功能退休财务规划器：逐年财务收支预测、Roth 转换优化计算以及蒙特卡洛模拟——全部在您的浏览器本地实时运算。无需注册任何账号，所有规划数据均保存在您的本地设备上。"
   },
   "revpado-com": {
     "_hash": "3c6dc940ade8d77c",
@@ -3233,15 +3097,6 @@
     "coreTask": "拖入或粘贴 SVG、PNG、JPG 或 WebP 文件，按需调整矢量化色数、光栅倍率或 SVG 净化参数，单个保存或打包导出 ZIP。",
     "contentUpdatedAt": "2026-12-04T03:04:53.702Z"
   },
-  "svgedit-netlify-app-editor-index-html": {
-    "_hash": "a74fa84c2c0fde6a",
-    "description": "快速、基于网页的 JavaScript SVG 绘图编辑器。直接在浏览器中以熟悉的绘图界面创建和编辑 SVG 图像。",
-    "coreTask": "在浏览器中创建和编辑 SVG 矢量图形",
-    "seoTitle": "SVG Edit — 免费在线 SVG 编辑器",
-    "seoDescription": "在浏览器中使用熟悉的绘图应用界面创建和编辑可缩放 SVG 矢量图形。导出干净的 SVG 文件——无需登录。",
-    "seoFocusKeyword": "在线 SVG 编辑器免费",
-    "seoTaskPhrase": "无需登录编辑 SVG 矢量图形"
-  },
   "svgrepo-com": {
     "_hash": "ceee662933e3185c",
     "description": "浏览和下载 500,000 多个免费 SVG 图标和矢量图。按关键词搜索，自定义颜色，直接复制 SVG 代码。",
@@ -3264,12 +3119,6 @@
     "description": "面向对账与表格整理的浏览器端日期校对台，可将粘贴的多行混合日期统一为 YYYY-MM-DD，并自动标出月日歧义行与无效日期。",
     "coreTask": "批量统一粘贴日期列为 YYYY-MM-DD 并校验月日歧义与无效日期",
     "contentUpdatedAt": "2026-12-13T02:43:24.778Z"
-  },
-  "t2c-reconcile-deed-page-excel-html": {
-    "_hash": "02d0c58a43142612",
-    "description": "免登录浏览器内 Excel（.xlsx）与 UTF-8 CSV 两表对账工具，支持订单表与回款表逐笔核对，自动查出缺回款、金额差额与重复或分笔流水，并导出核对清单（免费版每表支持 50 行）。",
-    "coreTask": "核对订单表与回款表并导出差异 Excel 清单",
-    "contentUpdatedAt": "2026-12-28T02:42:23.294Z"
   },
   "tableconvert-com": {
     "_hash": "db350e16bf4d34c8",
@@ -3490,12 +3339,6 @@
     "seoFocusKeyword": "加密剪贴板同步无需注册",
     "seoTaskPhrase": "无需注册跨设备同步文字"
   },
-  "tohd-video": {
-    "_hash": "39999a2c3fb9af04",
-    "description": "免登录浏览器本地视频超分与音视频工具箱，支持在端侧将 MP4/MOV/WebM 视频免费超分至 480p、1080p 或 Basic 4K，提供前后分屏对比与无水印 MP4 导出（另提供可选付费云端 AI 4K）。",
-    "coreTask": "在浏览器本地超分视频并导出无水印 MP4",
-    "contentUpdatedAt": "2026-12-28T02:52:09.328Z"
-  },
   "toolmight-com": {
     "_hash": "4060b3d486ca30a8",
     "description": "聚合 49+ 浏览器端开发者工具、生成器与算法可视化工具集，支持 JSON 格式化、键名排序与 TypeScript 类型生成。",
@@ -3596,12 +3439,6 @@
     "coreTask": "在浏览器中将 MySQL 查询语句转换为 PostgreSQL 语法并查看改动说明",
     "contentUpdatedAt": "2026-11-27T02:55:36.517Z"
   },
-  "tvarvi-com-food-calorie-calculator": {
-    "_hash": "eff67a4b80549ef2",
-    "description": "免登录自然语言食物热量与蛋白质计算器，侧重印度及日常餐食，内置 872 种基于 INDB 2024、IFCT 2017 与 USDA 的食物营养数据，输入餐食即可拆解克重、热量与蛋白质。",
-    "coreTask": "解析自然语言餐食描述并计算逐项热量与蛋白质",
-    "contentUpdatedAt": "2026-12-28T02:44:12.148Z"
-  },
   "txtloom-net": {
     "_hash": "6fdcc51964ed642c",
     "description": "浏览器端本地音视频转写、时间轴字幕编辑器、多格式字幕互转（SRT/VTT/ASS/LRC/SBV/TTML）与时间偏移校准套件，内置字幕阅读速度与行长检测。",
@@ -3652,11 +3489,6 @@
     "description": "免登录浏览器图片扩图与画幅扩展工具，支持模糊、镜像、拉伸、纯色、纹理及透明边缘填充并高清导出。",
     "coreTask": "上传图片并设置目标画幅与边缘填充模式，免登录导出扩展后的图片",
     "contentUpdatedAt": "2026-11-28T03:11:10.444Z"
-  },
-  "unscreen-com": {
-    "_hash": "caa06fea0aaec5b5",
-    "description": "使用 AI 自动去除视频背景。上传视频片段，获得透明背景版本。",
-    "coreTask": "使用 AI 去除视频背景"
   },
   "untrackedtools-com-en": {
     "description": "100 多款纯前端运行的免费在线工具箱。涵盖 PDF 合并、拆分、压缩、格式转换；图片压缩、转码、缩放；JSON/YAML 格式化、Markdown 编辑器、Token 计数器、取色器、单位换算等。零文件上传，数据全程保留在本地设备上。无需注册、零追踪、不使用 Cookie。基于 JS 与 WebAssembly 本地处理，首次加载后支持离线使用。",
@@ -3871,12 +3703,6 @@
     "coreTask": "免登录将任意图片映射为 64×64 或 128×128 Minecraft 皮肤，实时 3D 预览并导出本地 PNG。",
     "contentUpdatedAt": "2026-12-24T03:02:31.579Z"
   },
-  "www-boostgeo-com-geo-score": {
-    "_hash": "c7f32de5da2a2dc6",
-    "description": "免登录服务端网页 SEO 与 AI 可读性（GEO）检测工具，对公开页面执行 11 项 On-Page SEO 与内容清晰度检查并给出 HTML 证据与优化建议，匿名会话提供 3 次免费检测与 PNG 评分卡导出。",
-    "coreTask": "检测公开网页的 SEO 与 AI 就绪度并导出评分卡",
-    "contentUpdatedAt": "2026-12-28T03:07:24.642Z"
-  },
   "www-brisqnex-com": {
     "_hash": "4b54f225996330b4",
     "description": "多合一在线工具箱，提供 83 款涵盖 PDF 编辑、图像转换与文本处理的免注册浏览器本地实用工具。",
@@ -3964,12 +3790,6 @@
     "coreTask": "对照流媒体阅读速度规范校验 SRT 字幕文件，并免登录导出修正时轴后的字幕文件。",
     "contentUpdatedAt": "2026-11-15T02:49:46.927Z"
   },
-  "www-nameideabox-com": {
-    "_hash": "66031826f53343af",
-    "description": "基于自然语言描述生成商业、产品、项目等主题名称与读音释义的 AI 命名工具。",
-    "coreTask": "根据提示词生成带有音标读音与一键复制功能的主题命名候选。",
-    "contentUpdatedAt": "2026-10-29T02:49:10.779Z"
-  },
   "www-nolyn-ai-tools-roas-calculator": {
     "_hash": "c1c6b23f1095a64a",
     "description": "无广告的在线 ROAS 广告回报计算器，免登录即可实时计算广告投入产出比（ROAS）、ACOS、单笔订单成本（CPA）、盈亏平衡 ROAS 与广告后净利润。",
@@ -4007,10 +3827,6 @@
     "description": "支持多语言的批量随机密码生成器，可在浏览器本地一次生成 5 至 20 个可定制密码（6–64 位），支持单条、多选与一键全量复制。",
     "coreTask": "设置密码长度、生成数量与字符过滤规则，点击 Regenerate 并通过 Copy all 复制生成的密码列表。",
     "contentUpdatedAt": "2026-11-20T03:13:10.690Z"
-  },
-  "www-quackbuilds-com-apps-oee-pulse-html": {
-    "coreTask": "追踪单机及全厂综合设备效率（OEE），记录班次数据，查看趋势分析，并导出班次报告 PDF——无需任何账号",
-    "description": "专为小型机械加工车间打造的免费车间 OEE（设备综合效率）仪表板：追踪每台设备的“可用率 × 表现指数 × 质量率”，通过彩色仪表盘一览全厂 OEE，记录每个班次以形成历史趋势，并能导出班次报告 PDF 供早会汇报使用。无单机 SaaS 订阅费，无需注册，在车间平板电脑和办公室电脑上均可流畅使用。"
   },
   "www-sailtoworld-com-cliploom-video-to-thumbnail": {
     "_hash": "a6a9a5bbddac122b",
@@ -4067,10 +3883,6 @@
     "description": "免登录在线墙面油漆计算器，支持门窗面积扣减、英制/公制单位切换、最优桶装采购拆分、成本估算与清单打印。",
     "coreTask": "计算墙面与顶面可涂刷面积及所需油漆用量，生成最优桶装采购清单并支持打印或链接分享。",
     "contentUpdatedAt": "2026-11-26T02:51:20.487Z"
-  },
-  "www-whatsmyiplive-com": {
-    "coreTask": "免登录即时查询公网 IP 地址、地理位置、运营商及使用网络隐私排查工具",
-    "description": "What's My IP Live 是一款免费无需登录的 IP 地址查询工具，可即刻查看公网 IPv4/IPv6、所在地区、ISP 和详细网络信息。同时集成 IP 反查、VPN 检测、DNS 查询、WHOIS 查询、SSL 检查、浏览器环境指纹及网速测试等多款实用隐私与网络诊断小工具。"
   },
   "www-when2meet-com": {
     "_hash": "c7e3c206ca425169",

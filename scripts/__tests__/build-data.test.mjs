@@ -15,7 +15,8 @@ test('production build query preserves substantive modification dates in the gen
     for (const file of readdirSync(new URL('../../migrations/', import.meta.url)).filter(f => f.endsWith('.sql')).sort()) {
       db.exec(readFileSync(new URL(`../../migrations/${file}`, import.meta.url), 'utf8'));
     }
-    db.exec("INSERT INTO tools (slug,name,url,core_task,status,submitted_at,approved_at,content_updated_at) VALUES ('fixture-com','Fixture','https://fixture.com','Test task','approved',1,2,1793013822)");
+    db.exec("INSERT INTO tools (slug,name,url,core_task,status,submitted_at,approved_at,content_updated_at,submitter_email) VALUES ('fixture-com','Fixture','https://fixture.com','Test task','approved',1,2,1793013822,'private@example.com')");
+    db.exec("INSERT INTO tools (slug,name,url,core_task,status,submitted_at,submitter_email) VALUES ('pending-com','Pending','https://pending.com','Pending review','pending',3,'pending@example.com')");
     mkdirSync(join(root, 'scripts'));
     copyFileSync(new URL('../fetch-build-data.mjs', import.meta.url), join(root, 'scripts/fetch-build-data.mjs'));
     writeFileSync(join(root, 'wrangler.jsonc'), JSON.stringify({ d1_databases: [{ database_id: 'fixture' }] }));
@@ -33,9 +34,13 @@ test('production build query preserves substantive modification dates in the gen
       db.close();
     `], { env: { ...process.env, CLOUDFLARE_API_TOKEN: 'fixture', CLOUDFLARE_ACCOUNT_ID: 'fixture' }, stdio: 'pipe' });
     const snapshot = JSON.parse(readFileSync(join(root, 'src/data/build-data.json'), 'utf8'));
-    assert.equal(snapshot.tools.length, 1);
+    assert.equal(snapshot.tools.length, 1, 'default build snapshot must exclude pending tools');
+    assert.equal(snapshot.tools[0].slug, 'fixture-com');
+    assert.equal(snapshot.tools[0].submitterEmail, null, 'build snapshot must strip submitterEmail PII');
     assert.equal(snapshot.tools[0].contentUpdatedAt, '2026-10-26T11:23:42.000Z');
     assert.equal(snapshot.tools[0].approvedAt, '1970-01-01T00:00:02.000Z');
+    const approvedSlugs = JSON.parse(readFileSync(join(root, 'src/data/approved-slugs.json'), 'utf8'));
+    assert.deepEqual(approvedSlugs, ['fixture-com']);
   } finally {
     db.close();
     rmSync(root, { recursive: true, force: true });

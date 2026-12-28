@@ -35,9 +35,11 @@ describe('siteKey', () => {
     assert.equal(siteKey('https://tools.hatchloop.dev/a'), 'tools.hatchloop.dev');
   });
 
-  it('scopes GitHub Pages by first path segment', () => {
+  it('scopes GitHub Pages and hosted static platforms like BrewPage by first path segment', () => {
     assert.equal(siteKey('https://alice.github.io/json-viewer/'), 'alice.github.io/json-viewer');
     assert.equal(siteKey('https://alice.github.io/'), 'alice.github.io');
+    assert.equal(siteKey('https://brewpage.app/public/abc123'), 'brewpage.app/public');
+    assert.equal(siteKey('https://brewpage.app/'), 'brewpage.app');
   });
 
   it('returns null for invalid URLs', () => {
@@ -71,11 +73,14 @@ describe('checkHardGates', () => {
     assert.equal(code('https://my-tool.vercel.app/'), null);
   });
 
-  it('rejects ephemeral tunnels and file drops', () => {
+  it('rejects ephemeral tunnels, wildcard IP hosts, numbered batch prototypes, and file drops', () => {
     assert.equal(code('https://abc-def.trycloudflare.com/'), 'ephemeral_host');
     assert.equal(code('https://1234.ngrok-free.app/'), 'ephemeral_host');
     assert.equal(code('https://foo.chatgpt.site/'), 'ephemeral_host');
     assert.equal(code('https://drive.google.com/file/d/xyz'), 'ephemeral_host');
+    assert.equal(code('https://app.104-248-122-142.sslip.io/'), 'ephemeral_host');
+    assert.equal(code('https://mvp-01.fitbatch-hq.workers.dev/'), 'ephemeral_host');
+    assert.equal(code('https://test-3.demo.pages.dev/'), 'ephemeral_host');
   });
 
   it('rejects local and bare-IP addresses', () => {
@@ -105,6 +110,9 @@ describe('checkHardGates', () => {
     assert.equal(code('https://ok.com/', 'bgnwd15+test@gmail.com'), 'blocked_submitter');
     assert.equal(code('https://ok.com/', 'bot@agentmail.to'), 'blocked_submitter');
     assert.equal(code('https://ok.com/', 'openclaw@546899.xyz'), 'blocked_submitter');
+    assert.equal(code('https://ok.com/', 'viyobot@mail.grokbot.com'), 'blocked_submitter');
+    assert.equal(code('https://ok.com/', 'submit@thereisnomoat.fyi'), 'blocked_submitter');
+    assert.equal(code('https://ok.com/', 'test@notify.any1tan.com'), 'blocked_submitter');
     assert.equal(code('https://ok.com/', 'person@qq.com'), null);
   });
 

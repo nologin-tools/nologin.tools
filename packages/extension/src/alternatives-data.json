@@ -55,47 +55,6 @@
         ]
       },
       {
-        "slug": "remove-bg",
-        "name": "remove.bg",
-        "url": "https://remove.bg",
-        "hostname": "remove.bg",
-        "category": "Design",
-        "categoryLabel": "Design",
-        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
-        "coreTask": "Remove image backgrounds automatically using AI",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/remove-bg",
-        "badgeUrl": "https://nologin.tools/badge/remove-bg",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 81,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 15,
-            "polish": 13
-          },
-          "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
-          "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
-          "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
-          "alternativeTo": [
-            "Adobe Photoshop Select Subject",
-            "Canva Pro Background Remover",
-            "PhotoRoom"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
         "slug": "favicon-io",
         "name": "Favicon.io",
         "url": "https://favicon.io",
@@ -175,6 +134,47 @@
             "Canva"
           ],
           "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "remove-bg",
+        "name": "remove.bg",
+        "url": "https://remove.bg",
+        "hostname": "remove.bg",
+        "category": "Design",
+        "categoryLabel": "Design",
+        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
+        "coreTask": "Remove image backgrounds automatically using AI",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/remove-bg",
+        "badgeUrl": "https://nologin.tools/badge/remove-bg",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": false
+        },
+        "cades": {
+          "score": 72,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 15,
+            "exportFreedom": 17,
+            "privacy": 10,
+            "polish": 13
+          },
+          "bestFor": "Quickly removing backgrounds from photos with clear foreground subjects and downloading transparent PNG cutouts without creating a Canva account.",
+          "privacyVerdict": "Server-side processing on Canva with 26 outgoing payloads observed during testing, including Google Ads/remarketing (googleads.g.doubleclick.net, www.google.com/rmkt/collect), Cloudflare RUM (/cdn-cgi/rum), Google GSI status, and Canva analytics (/_ajax/ae/v2/createBatch).",
+          "benchmarkNotes": "Followed the remove.bg redirect to canva.com/features/background-remover; abstract sample.png was rejected for lacking a clear subject, while a 280x340 portrait/plant crop processed in ~5s and exported cleanly via Download as a 97,743-byte watermark-free PNG (CLS 0.02, max freeze 155ms).",
+          "alternativeTo": [
+            "Adobe Photoshop Select Subject",
+            "Canva Pro Background Remover",
+            "PhotoRoom"
+          ],
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -236,47 +236,6 @@
         ]
       },
       {
-        "slug": "remove-bg",
-        "name": "remove.bg",
-        "url": "https://remove.bg",
-        "hostname": "remove.bg",
-        "category": "Design",
-        "categoryLabel": "Design",
-        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
-        "coreTask": "Remove image backgrounds automatically using AI",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/remove-bg",
-        "badgeUrl": "https://nologin.tools/badge/remove-bg",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 81,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 15,
-            "polish": 13
-          },
-          "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
-          "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
-          "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
-          "alternativeTo": [
-            "Adobe Photoshop Select Subject",
-            "Canva Pro Background Remover",
-            "PhotoRoom"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
         "slug": "favicon-io",
         "name": "Favicon.io",
         "url": "https://favicon.io",
@@ -356,6 +315,47 @@
             "Canva"
           ],
           "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "remove-bg",
+        "name": "remove.bg",
+        "url": "https://remove.bg",
+        "hostname": "remove.bg",
+        "category": "Design",
+        "categoryLabel": "Design",
+        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
+        "coreTask": "Remove image backgrounds automatically using AI",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/remove-bg",
+        "badgeUrl": "https://nologin.tools/badge/remove-bg",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": false
+        },
+        "cades": {
+          "score": 72,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 15,
+            "exportFreedom": 17,
+            "privacy": 10,
+            "polish": 13
+          },
+          "bestFor": "Quickly removing backgrounds from photos with clear foreground subjects and downloading transparent PNG cutouts without creating a Canva account.",
+          "privacyVerdict": "Server-side processing on Canva with 26 outgoing payloads observed during testing, including Google Ads/remarketing (googleads.g.doubleclick.net, www.google.com/rmkt/collect), Cloudflare RUM (/cdn-cgi/rum), Google GSI status, and Canva analytics (/_ajax/ae/v2/createBatch).",
+          "benchmarkNotes": "Followed the remove.bg redirect to canva.com/features/background-remover; abstract sample.png was rejected for lacking a clear subject, while a 280x340 portrait/plant crop processed in ~5s and exported cleanly via Download as a 97,743-byte watermark-free PNG (CLS 0.02, max freeze 155ms).",
+          "alternativeTo": [
+            "Adobe Photoshop Select Subject",
+            "Canva Pro Background Remover",
+            "PhotoRoom"
+          ],
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -417,47 +417,6 @@
         ]
       },
       {
-        "slug": "remove-bg",
-        "name": "remove.bg",
-        "url": "https://remove.bg",
-        "hostname": "remove.bg",
-        "category": "Design",
-        "categoryLabel": "Design",
-        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
-        "coreTask": "Remove image backgrounds automatically using AI",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/remove-bg",
-        "badgeUrl": "https://nologin.tools/badge/remove-bg",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 81,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 15,
-            "polish": 13
-          },
-          "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
-          "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
-          "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
-          "alternativeTo": [
-            "Adobe Photoshop Select Subject",
-            "Canva Pro Background Remover",
-            "PhotoRoom"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
         "slug": "favicon-io",
         "name": "Favicon.io",
         "url": "https://favicon.io",
@@ -537,6 +496,47 @@
             "Canva"
           ],
           "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "remove-bg",
+        "name": "remove.bg",
+        "url": "https://remove.bg",
+        "hostname": "remove.bg",
+        "category": "Design",
+        "categoryLabel": "Design",
+        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
+        "coreTask": "Remove image backgrounds automatically using AI",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/remove-bg",
+        "badgeUrl": "https://nologin.tools/badge/remove-bg",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": false
+        },
+        "cades": {
+          "score": 72,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 15,
+            "exportFreedom": 17,
+            "privacy": 10,
+            "polish": 13
+          },
+          "bestFor": "Quickly removing backgrounds from photos with clear foreground subjects and downloading transparent PNG cutouts without creating a Canva account.",
+          "privacyVerdict": "Server-side processing on Canva with 26 outgoing payloads observed during testing, including Google Ads/remarketing (googleads.g.doubleclick.net, www.google.com/rmkt/collect), Cloudflare RUM (/cdn-cgi/rum), Google GSI status, and Canva analytics (/_ajax/ae/v2/createBatch).",
+          "benchmarkNotes": "Followed the remove.bg redirect to canva.com/features/background-remover; abstract sample.png was rejected for lacking a clear subject, while a 280x340 portrait/plant crop processed in ~5s and exported cleanly via Download as a 97,743-byte watermark-free PNG (CLS 0.02, max freeze 155ms).",
+          "alternativeTo": [
+            "Adobe Photoshop Select Subject",
+            "Canva Pro Background Remover",
+            "PhotoRoom"
+          ],
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -598,47 +598,6 @@
         ]
       },
       {
-        "slug": "remove-bg",
-        "name": "remove.bg",
-        "url": "https://remove.bg",
-        "hostname": "remove.bg",
-        "category": "Design",
-        "categoryLabel": "Design",
-        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
-        "coreTask": "Remove image backgrounds automatically using AI",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/remove-bg",
-        "badgeUrl": "https://nologin.tools/badge/remove-bg",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 81,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 15,
-            "polish": 13
-          },
-          "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
-          "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
-          "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
-          "alternativeTo": [
-            "Adobe Photoshop Select Subject",
-            "Canva Pro Background Remover",
-            "PhotoRoom"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
         "slug": "favicon-io",
         "name": "Favicon.io",
         "url": "https://favicon.io",
@@ -718,6 +677,47 @@
             "Canva"
           ],
           "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "remove-bg",
+        "name": "remove.bg",
+        "url": "https://remove.bg",
+        "hostname": "remove.bg",
+        "category": "Design",
+        "categoryLabel": "Design",
+        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
+        "coreTask": "Remove image backgrounds automatically using AI",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/remove-bg",
+        "badgeUrl": "https://nologin.tools/badge/remove-bg",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": false
+        },
+        "cades": {
+          "score": 72,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 15,
+            "exportFreedom": 17,
+            "privacy": 10,
+            "polish": 13
+          },
+          "bestFor": "Quickly removing backgrounds from photos with clear foreground subjects and downloading transparent PNG cutouts without creating a Canva account.",
+          "privacyVerdict": "Server-side processing on Canva with 26 outgoing payloads observed during testing, including Google Ads/remarketing (googleads.g.doubleclick.net, www.google.com/rmkt/collect), Cloudflare RUM (/cdn-cgi/rum), Google GSI status, and Canva analytics (/_ajax/ae/v2/createBatch).",
+          "benchmarkNotes": "Followed the remove.bg redirect to canva.com/features/background-remover; abstract sample.png was rejected for lacking a clear subject, while a 280x340 portrait/plant crop processed in ~5s and exported cleanly via Download as a 97,743-byte watermark-free PNG (CLS 0.02, max freeze 155ms).",
+          "alternativeTo": [
+            "Adobe Photoshop Select Subject",
+            "Canva Pro Background Remover",
+            "PhotoRoom"
+          ],
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -797,25 +797,25 @@
           "free": true
         },
         "cades": {
-          "score": 84,
+          "score": 82,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 18,
-            "polish": 13
+            "depth": 19,
+            "exportFreedom": 18,
+            "privacy": 15,
+            "polish": 12
           },
-          "bestFor": "Generating trendy SVG design assets, colorful organic shapes, fluid blobs, gradients, and subtle vector textures.",
-          "privacyVerdict": "100% client-side vector math. Procedural generation algorithms run entirely in your browser. No design choices or generated vectors are stored on servers.",
-          "benchmarkNotes": "Generated fluid SVG geometric shapes, organic blobs, and SVG gradient noise: parametric sliders responsive, one-click inline SVG and CSS export.",
+          "bestFor": "Generating customizable SVG stickers, blobs, patterns, and color palettes for web design and branding without signing in.",
+          "privacyVerdict": "No generated artwork or text input was transmitted to a remote rendering server during the tested ssshape and eeecho sessions; however, 5 outgoing telemetry POST requests were observed to plausible.io/api/event and /cdn-cgi/rum.",
+          "benchmarkNotes": "Navigated from fffuel.co to /ssshape/ and /eeecho/, typed 'NoLogin' into #eeecho-text, switched to sticker mode, ran shuffle, and clicked download to capture a valid 3,121-byte (1154x481) SVG with no watermark or auth trap; max main-thread task 102 ms, CLS 0.23.",
           "alternativeTo": [
             "Figma vector generator plugins",
             "Canva asset library",
             "Shutterstock vector graphics"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -845,40 +845,40 @@
           "free": true
         },
         "cades": {
-          "score": 82,
+          "score": 80,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
-            "depth": 18,
+            "depth": 19,
             "exportFreedom": 17,
-            "privacy": 16,
-            "polish": 13
+            "privacy": 14,
+            "polish": 12
           },
-          "bestFor": "Photographers, social media creators, and designers needing to compose multi-image collages, photo walls, and long stitched graphics without registration or watermarks",
-          "privacyVerdict": "Local client-side image processing verified; collage composition and canvas rendering execute in browser memory without image uploads, with observed network activity limited to Google Analytics (www.google-analytics.com) and Cloudflare RUM (/cdn-cgi/rum) beacons.",
-          "benchmarkNotes": "Recorded 3 analytics and RUM payloads (Google Analytics, Cloudflare RUM). Tested canvas design studio across multiple actions, configured custom 2K QHD resolution, and triggered export with zero auth traps.",
+          "bestFor": "Users composing multi-photo grid collages, photo walls, posters, and stitched long images up to 4K UHD in the browser without an account.",
+          "privacyVerdict": "During the tested collage configuration, text-overlay, and export flow, no user canvas or image uploads were observed; 4 outgoing telemetry payloads were captured to Google Analytics (www.google-analytics.com/g/collect) and Cloudflare RUM (/cdn-cgi/rum).",
+          "benchmarkNotes": "Re-evaluated / and /zh/design/ in ego-browser: selected 1920x1080 preset, edited custom width input to 1600px, opened Text tab, placed a Normal canvas text layer (1152x320px box), and triggered .download-box with zero auth interception. Recorded 4 telemetry payloads (GA4, /cdn-cgi/rum), max main-thread task 146ms, CLS 0.15.",
           "alternativeTo": [
             "canva",
             "photopea",
             "befunky"
           ],
-          "testedAt": "2026-11"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
       {
-        "slug": "remove-bg",
-        "name": "remove.bg",
-        "url": "https://remove.bg",
-        "hostname": "remove.bg",
+        "slug": "textlogo-app",
+        "name": "Text Logo",
+        "url": "https://textlogo.app/",
+        "hostname": "textlogo.app",
         "category": "Design",
         "categoryLabel": "Design",
-        "description": "AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.",
-        "coreTask": "Remove image backgrounds automatically using AI",
+        "description": "Create custom text logos, wordmarks, and typography logos in your browser with editable fonts, colors, icons, shapes, backgrounds, and SVG, PNG, WebP, or ICO export.",
+        "coreTask": "Create a custom text logo and export it as SVG or PNG without creating an account or logging in.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/remove-bg",
-        "badgeUrl": "https://nologin.tools/badge/remove-bg",
+        "detailUrl": "https://nologin.tools/tool/textlogo-app",
+        "badgeUrl": "https://nologin.tools/badge/textlogo-app",
         "capabilities": {
           "clientSideOnly": false,
           "worksOffline": false,
@@ -886,23 +886,24 @@
           "free": false
         },
         "cades": {
-          "score": 81,
+          "score": 79,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
             "depth": 18,
             "exportFreedom": 17,
-            "privacy": 15,
+            "privacy": 13,
             "polish": 13
           },
-          "bestFor": "Quickly removing backgrounds from portrait and product photos without an account when standard preview resolution is sufficient",
-          "privacyVerdict": "Server-side processing verified with image payload transmission to remote endpoints alongside Canva and Google telemetry",
-          "benchmarkNotes": "Processed test image and downloaded 125885 bytes PNG artifact at 577x433 resolution with 17 network payload requests observed.",
+          "bestFor": "Designers, developers, and product creators needing instant, high-resolution vector and raster logos without sign-up or subscription barriers.",
+          "privacyVerdict": "Observed 1 Cloudflare RUM telemetry POST beacon (/cdn-cgi/rum?) for performance metrics; all logo graphics, vector paths, and raster renderings remain completely inside the browser's local DOM and Canvas memory with zero graphic asset egress.",
+          "benchmarkNotes": "CADES 2.0 Route A dogfooding verified in ego-browser Chromium. DOM surface analysis confirmed multi-layer canvas elements (canvas, svg.canvas), layer controllers (.text-input-large), and font selectors. Initiated download modal via button text 'Download', configured dual-format packaging, and triggered 'Download package'. Successfully intercepted and validated 560,938-byte ZIP artifact containing 1024x1024 PNG and SVG vector files with 0 watermarks and zero bait traps. Runtime telemetry captured 0ms long-task freeze, 0.00 CLS, and exactly 1 /cdn-cgi/rum? performance beacon.",
           "alternativeTo": [
-            "Adobe Photoshop Select Subject",
-            "Canva Pro Background Remover",
-            "PhotoRoom"
+            "Canva",
+            "Looka",
+            "Hatchful",
+            "Brandmark"
           ],
           "testedAt": "2026-09"
         },
@@ -1038,25 +1039,25 @@
           "free": true
         },
         "cades": {
-          "score": 84,
+          "score": 82,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 18,
-            "polish": 13
+            "depth": 19,
+            "exportFreedom": 18,
+            "privacy": 15,
+            "polish": 12
           },
-          "bestFor": "Generating trendy SVG design assets, colorful organic shapes, fluid blobs, gradients, and subtle vector textures.",
-          "privacyVerdict": "100% client-side vector math. Procedural generation algorithms run entirely in your browser. No design choices or generated vectors are stored on servers.",
-          "benchmarkNotes": "Generated fluid SVG geometric shapes, organic blobs, and SVG gradient noise: parametric sliders responsive, one-click inline SVG and CSS export.",
+          "bestFor": "Generating customizable SVG stickers, blobs, patterns, and color palettes for web design and branding without signing in.",
+          "privacyVerdict": "No generated artwork or text input was transmitted to a remote rendering server during the tested ssshape and eeecho sessions; however, 5 outgoing telemetry POST requests were observed to plausible.io/api/event and /cdn-cgi/rum.",
+          "benchmarkNotes": "Navigated from fffuel.co to /ssshape/ and /eeecho/, typed 'NoLogin' into #eeecho-text, switched to sticker mode, ran shuffle, and clicked download to capture a valid 3,121-byte (1154x481) SVG with no watermark or auth trap; max main-thread task 102 ms, CLS 0.23.",
           "alternativeTo": [
             "Figma vector generator plugins",
             "Canva asset library",
             "Shutterstock vector graphics"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1270,15 +1271,15 @@
             "privacy": 17,
             "polish": 14
           },
-          "bestFor": "Designing flowcharts, architecture diagrams, UML models, and network topologies purely locally with zero registration and zero cloud lock-in.",
-          "privacyVerdict": "No outbound network payloads observed during bounded testing session. Diagram rendering, mxGraph model updates, and file exports operate purely within the local browser runtime with zero server transmission.",
-          "benchmarkNotes": "Searched database shapes in the stencil library, opened the File menu, inspected Save as and export dialogs, and verified local mxGraph canvas rendering with zero outgoing network egress.",
+          "bestFor": "Engineers and architects building flowcharts, UML diagrams, ER schemas, and network topologies on an infinite canvas with zero login.",
+          "privacyVerdict": "Zero outgoing payload-bearing network requests were observed during stencil search, canvas editing, and Device PNG export in the tested session; while this bounded run alone does not prove offline behavior, draw.io is open-source client-side mxGraph software and required no cloud storage login.",
+          "benchmarkNotes": "Re-evaluated https://app.diagrams.net in ego-browser: cleared Starting... loader into infinite canvas, searched 'database' stencil library, placed a database cylinder onto the SVG/canvas grid, opened File > Export... (10 formats: PNG/PDF/JPEG/SVG/XML/HTML/WebP/JSON/Animation/URL), and exported Untitled Diagram.drawio.png to Device (2404 bytes, 62x82 PNG, zero watermark, 0 outgoing payloads, CLS 0.00, max task 287ms).",
           "alternativeTo": [
             "Microsoft Visio",
             "Lucidchart",
             "OmniGraffle"
           ],
-          "testedAt": "2026-11"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1381,15 +1382,15 @@
             "privacy": 17,
             "polish": 14
           },
-          "bestFor": "Designing flowcharts, architecture diagrams, UML models, and network topologies purely locally with zero registration and zero cloud lock-in.",
-          "privacyVerdict": "No outbound network payloads observed during bounded testing session. Diagram rendering, mxGraph model updates, and file exports operate purely within the local browser runtime with zero server transmission.",
-          "benchmarkNotes": "Searched database shapes in the stencil library, opened the File menu, inspected Save as and export dialogs, and verified local mxGraph canvas rendering with zero outgoing network egress.",
+          "bestFor": "Engineers and architects building flowcharts, UML diagrams, ER schemas, and network topologies on an infinite canvas with zero login.",
+          "privacyVerdict": "Zero outgoing payload-bearing network requests were observed during stencil search, canvas editing, and Device PNG export in the tested session; while this bounded run alone does not prove offline behavior, draw.io is open-source client-side mxGraph software and required no cloud storage login.",
+          "benchmarkNotes": "Re-evaluated https://app.diagrams.net in ego-browser: cleared Starting... loader into infinite canvas, searched 'database' stencil library, placed a database cylinder onto the SVG/canvas grid, opened File > Export... (10 formats: PNG/PDF/JPEG/SVG/XML/HTML/WebP/JSON/Animation/URL), and exported Untitled Diagram.drawio.png to Device (2404 bytes, 62x82 PNG, zero watermark, 0 outgoing payloads, CLS 0.00, max task 287ms).",
           "alternativeTo": [
             "Microsoft Visio",
             "Lucidchart",
             "OmniGraffle"
           ],
-          "testedAt": "2026-11"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1469,26 +1470,67 @@
           "free": true
         },
         "cades": {
-          "score": 72,
+          "score": 71,
           "tier": "capable-utility",
           "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 17,
+            "frictionless": 18,
             "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
+            "exportFreedom": 14,
+            "privacy": 13,
+            "polish": 13
           },
-          "bestFor": "Writers, documentation authors, and technical teams converting Markdown notes into editable Word-compatible documents without creating accounts or uploading text to external servers",
-          "privacyVerdict": "Document conversion and HTML-to-Word generation execute locally within browser memory. External network activity during testing was limited to 1 observed POST request to /cdn-cgi/rum? (Cloudflare performance monitoring); zero source text or document payloads were transmitted off-device.",
-          "benchmarkNotes": "Audited using an 87 lines Markdown benchmark fixture containing tables and blockquotes via file upload input. Synchronized Word preview rendered within 157 ms without interface freeze. Clicked 下载 .doc button to verify direct download of a 6766 bytes Word-compatible document blob, while observing 1 POST request to Cloudflare RUM.",
+          "bestFor": "Quickly converting pasted or uploaded Markdown files into HTML-backed .doc files with a live side-by-side preview.",
+          "privacyVerdict": "No Markdown document upload payload to a remote conversion API was observed during the tested upload, edit, and .doc download flow; however, 5 outgoing telemetry POST beacons were captured to /cdn-cgi/rum, www.google-analytics.com/g/collect, and n.clarity.ms/collect.",
+          "benchmarkNotes": "Uploaded sample.md, edited textarea input, toggled theme from dark to light, and clicked '下载 .doc' to download a 244-byte HTML-wrapped .doc artifact with zero auth interception, 0.00 CLS, and 148 ms max main-thread task.",
           "alternativeTo": [
             "Pandoc",
             "Typora",
             "CloudConvert Markdown to DOCX",
             "Dillinger"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "revpado-com",
+        "name": "Revision Garden",
+        "url": "https://revpado.com/",
+        "hostname": "revpado.com",
+        "category": "Education",
+        "categoryLabel": "Education",
+        "description": "Free exam revision planner and study timetable builder with daily minute limits, blocked dates, spaced review scheduling, practice timer, and CSV/.ics export.",
+        "coreTask": "Build a custom exam study timetable across topics and export it as CSV or .ics calendar",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/revpado-com",
+        "badgeUrl": "https://nologin.tools/badge/revpado-com",
+        "capabilities": {
+          "clientSideOnly": true,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 84,
+          "tier": "highly-recommended",
+          "tierLabel": "Highly Recommended",
+          "dimensions": {
+            "frictionless": 18,
+            "depth": 18,
+            "exportFreedom": 19,
+            "privacy": 16,
+            "polish": 13
+          },
+          "bestFor": "Students and certification candidates planning exam revision timetables with daily study limits, blocked dates, spaced reviews, and calendar or CSV exports without creating an account.",
+          "privacyVerdict": "Observed 1 Cloudflare RUM request (POST /cdn-cgi/rum) and initial document GET during navigation; study topics, daily budgets, and CSV timetable export ran locally in browser memory without transmitting plan data.",
+          "benchmarkNotes": "Evaluated https://revpado.com/: updated subject to 'System Design Final' and daily limit to 120 minutes, rebuilt the full study plan (0 ms max freeze, 0.10 CLS), and exported an unwatermarked 1,662-byte CSV timetable.",
+          "alternativeTo": [
+            "MyStudyLife",
+            "Adapt",
+            "Notion"
+          ],
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -1561,26 +1603,67 @@
           "free": true
         },
         "cades": {
-          "score": 72,
+          "score": 71,
           "tier": "capable-utility",
           "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 17,
+            "frictionless": 18,
             "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
+            "exportFreedom": 14,
+            "privacy": 13,
+            "polish": 13
           },
-          "bestFor": "Writers, documentation authors, and technical teams converting Markdown notes into editable Word-compatible documents without creating accounts or uploading text to external servers",
-          "privacyVerdict": "Document conversion and HTML-to-Word generation execute locally within browser memory. External network activity during testing was limited to 1 observed POST request to /cdn-cgi/rum? (Cloudflare performance monitoring); zero source text or document payloads were transmitted off-device.",
-          "benchmarkNotes": "Audited using an 87 lines Markdown benchmark fixture containing tables and blockquotes via file upload input. Synchronized Word preview rendered within 157 ms without interface freeze. Clicked 下载 .doc button to verify direct download of a 6766 bytes Word-compatible document blob, while observing 1 POST request to Cloudflare RUM.",
+          "bestFor": "Quickly converting pasted or uploaded Markdown files into HTML-backed .doc files with a live side-by-side preview.",
+          "privacyVerdict": "No Markdown document upload payload to a remote conversion API was observed during the tested upload, edit, and .doc download flow; however, 5 outgoing telemetry POST beacons were captured to /cdn-cgi/rum, www.google-analytics.com/g/collect, and n.clarity.ms/collect.",
+          "benchmarkNotes": "Uploaded sample.md, edited textarea input, toggled theme from dark to light, and clicked '下载 .doc' to download a 244-byte HTML-wrapped .doc artifact with zero auth interception, 0.00 CLS, and 148 ms max main-thread task.",
           "alternativeTo": [
             "Pandoc",
             "Typora",
             "CloudConvert Markdown to DOCX",
             "Dillinger"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "revpado-com",
+        "name": "Revision Garden",
+        "url": "https://revpado.com/",
+        "hostname": "revpado.com",
+        "category": "Education",
+        "categoryLabel": "Education",
+        "description": "Free exam revision planner and study timetable builder with daily minute limits, blocked dates, spaced review scheduling, practice timer, and CSV/.ics export.",
+        "coreTask": "Build a custom exam study timetable across topics and export it as CSV or .ics calendar",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/revpado-com",
+        "badgeUrl": "https://nologin.tools/badge/revpado-com",
+        "capabilities": {
+          "clientSideOnly": true,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 84,
+          "tier": "highly-recommended",
+          "tierLabel": "Highly Recommended",
+          "dimensions": {
+            "frictionless": 18,
+            "depth": 18,
+            "exportFreedom": 19,
+            "privacy": 16,
+            "polish": 13
+          },
+          "bestFor": "Students and certification candidates planning exam revision timetables with daily study limits, blocked dates, spaced reviews, and calendar or CSV exports without creating an account.",
+          "privacyVerdict": "Observed 1 Cloudflare RUM request (POST /cdn-cgi/rum) and initial document GET during navigation; study topics, daily budgets, and CSV timetable export ran locally in browser memory without transmitting plan data.",
+          "benchmarkNotes": "Evaluated https://revpado.com/: updated subject to 'System Design Final' and daily limit to 120 minutes, rebuilt the full study plan (0 ms max freeze, 0.10 CLS), and exported an unwatermarked 1,662-byte CSV timetable.",
+          "alternativeTo": [
+            "MyStudyLife",
+            "Adapt",
+            "Notion"
+          ],
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -1660,25 +1743,25 @@
           "free": false
         },
         "cades": {
-          "score": 79,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 73,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
+            "frictionless": 17,
             "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 13,
+            "exportFreedom": 15,
+            "privacy": 10,
             "polish": 13
           },
-          "bestFor": "Checking multilingual spelling, punctuation, and grammatical syntax in short texts without mandatory account creation",
-          "privacyVerdict": "Server-side processing verified with text payload transmission to api.languagetool.org/v2/check alongside analytics telemetry",
-          "benchmarkNotes": "Checked 28-character Chinese sample text in under 150ms latency with 1 grammar diagnostic flagged and clean clipboard export verified.",
+          "bestFor": "Writers and editors checking multilingual spelling, subject-verb agreement, and grammar in short passages up to 2,000 characters without creating an account.",
+          "privacyVerdict": "Server-side grammar checking transmits user text over HTTPS and fires substantial third-party tracking; 12+ outgoing payloads were captured to www.google.com/ccm/collect, ad.doubleclick.net/ccm/s/collect, www.google.com/rmkt/collect/1013216392/, analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and analytics.languagetoolplus.com/matomo/piwik.php.",
+          "benchmarkNotes": "Entered a 94-character English sentence with 4 planted errors into .welcome-editor__textarea; auto-detected English and surfaced 4 categorized error cards (have, mistake, mispelled, grammer) within the 2,000-character free quota, verified the /paraphrasing-tool workbench (0/3 quota), and tested the Copy export button with 0.00 CLS and 85ms max main-thread task.",
           "alternativeTo": [
             "Grammarly",
             "QuillBot",
             "Ginger Software"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1688,48 +1771,6 @@
             "url": "https://nologin.tools/compare/hemingway-vs-languagetool"
           }
         ]
-      },
-      {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
-        "category": "Writing",
-        "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 72,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
-          },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
-          "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
       }
     ]
   },
@@ -1807,25 +1848,25 @@
           "free": false
         },
         "cades": {
-          "score": 79,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 73,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
+            "frictionless": 17,
             "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 13,
+            "exportFreedom": 15,
+            "privacy": 10,
             "polish": 13
           },
-          "bestFor": "Checking multilingual spelling, punctuation, and grammatical syntax in short texts without mandatory account creation",
-          "privacyVerdict": "Server-side processing verified with text payload transmission to api.languagetool.org/v2/check alongside analytics telemetry",
-          "benchmarkNotes": "Checked 28-character Chinese sample text in under 150ms latency with 1 grammar diagnostic flagged and clean clipboard export verified.",
+          "bestFor": "Writers and editors checking multilingual spelling, subject-verb agreement, and grammar in short passages up to 2,000 characters without creating an account.",
+          "privacyVerdict": "Server-side grammar checking transmits user text over HTTPS and fires substantial third-party tracking; 12+ outgoing payloads were captured to www.google.com/ccm/collect, ad.doubleclick.net/ccm/s/collect, www.google.com/rmkt/collect/1013216392/, analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and analytics.languagetoolplus.com/matomo/piwik.php.",
+          "benchmarkNotes": "Entered a 94-character English sentence with 4 planted errors into .welcome-editor__textarea; auto-detected English and surfaced 4 categorized error cards (have, mistake, mispelled, grammer) within the 2,000-character free quota, verified the /paraphrasing-tool workbench (0/3 quota), and tested the Copy export button with 0.00 CLS and 85ms max main-thread task.",
           "alternativeTo": [
             "Grammarly",
             "QuillBot",
             "Ginger Software"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1835,48 +1876,6 @@
             "url": "https://nologin.tools/compare/hemingway-vs-languagetool"
           }
         ]
-      },
-      {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
-        "category": "Writing",
-        "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 72,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
-          },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
-          "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
       }
     ]
   },
@@ -1954,25 +1953,25 @@
           "free": false
         },
         "cades": {
-          "score": 79,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 73,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
+            "frictionless": 17,
             "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 13,
+            "exportFreedom": 15,
+            "privacy": 10,
             "polish": 13
           },
-          "bestFor": "Checking multilingual spelling, punctuation, and grammatical syntax in short texts without mandatory account creation",
-          "privacyVerdict": "Server-side processing verified with text payload transmission to api.languagetool.org/v2/check alongside analytics telemetry",
-          "benchmarkNotes": "Checked 28-character Chinese sample text in under 150ms latency with 1 grammar diagnostic flagged and clean clipboard export verified.",
+          "bestFor": "Writers and editors checking multilingual spelling, subject-verb agreement, and grammar in short passages up to 2,000 characters without creating an account.",
+          "privacyVerdict": "Server-side grammar checking transmits user text over HTTPS and fires substantial third-party tracking; 12+ outgoing payloads were captured to www.google.com/ccm/collect, ad.doubleclick.net/ccm/s/collect, www.google.com/rmkt/collect/1013216392/, analytics.google.com/g/collect, stats.g.doubleclick.net/g/collect, and analytics.languagetoolplus.com/matomo/piwik.php.",
+          "benchmarkNotes": "Entered a 94-character English sentence with 4 planted errors into .welcome-editor__textarea; auto-detected English and surfaced 4 categorized error cards (have, mistake, mispelled, grammer) within the 2,000-character free quota, verified the /paraphrasing-tool workbench (0/3 quota), and tested the Copy export button with 0.00 CLS and 85ms max main-thread task.",
           "alternativeTo": [
             "Grammarly",
             "QuillBot",
             "Ginger Software"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -1982,48 +1981,6 @@
             "url": "https://nologin.tools/compare/hemingway-vs-languagetool"
           }
         ]
-      },
-      {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
-        "category": "Writing",
-        "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 72,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
-          },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
-          "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
       }
     ]
   },
@@ -2185,48 +2142,6 @@
     "alternativePageUrl": "https://nologin.tools/alternative/smallpdf",
     "tools": [
       {
-        "slug": "bytepriva-com-merge-pdf",
-        "name": "Merge PDF — BytePriva",
-        "url": "https://bytepriva.com/merge-pdf/",
-        "hostname": "bytepriva.com",
-        "category": "Productivity",
-        "categoryLabel": "Productivity",
-        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
-        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
-        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 95,
-          "tier": "editors-choice",
-          "tierLabel": "Editor's Choice",
-          "dimensions": {
-            "frictionless": 19,
-            "depth": 24,
-            "exportFreedom": 19,
-            "privacy": 19,
-            "polish": 14
-          },
-          "bestFor": "Merging and reordering multiple PDF documents entirely in browser memory with zero server uploads",
-          "privacyVerdict": "All PDF merging and page assembly take place entirely within client-side browser memory via pdf-lib. Network telemetry confirmed zero outgoing requests during testing, with no files or metadata transmitted to external servers.",
-          "benchmarkNotes": "Dogfooded PDF merging with two standard PDF fixture files (609 bytes each). Reordered queue items and triggered assembly with 0 ms freeze. Successfully downloaded an 895 bytes valid %PDF-1.7 two-page merged document with clean magic bytes and zero watermarks. Telemetry audit confirmed 0 outgoing network payloads; completely zero-egress.",
-          "alternativeTo": [
-            "ILovePDF",
-            "Smallpdf",
-            "Adobe Acrobat Online",
-            "PDF24"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
         "slug": "tools-pdf24-org-en",
         "name": "PDF24 Tools",
         "url": "https://tools.pdf24.org/en/",
@@ -2275,17 +2190,17 @@
         ]
       },
       {
-        "slug": "pdfzus-de",
-        "name": "pdfzus",
-        "url": "https://pdfzus.de/",
-        "hostname": "pdfzus.de",
+        "slug": "bytepriva-com-merge-pdf",
+        "name": "Merge PDF — BytePriva",
+        "url": "https://bytepriva.com/merge-pdf/",
+        "hostname": "bytepriva.com",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Merge, reorder, and compress PDF files directly in your browser. The core workflow requires no account, adds no watermark, and processes files on your device.",
-        "coreTask": "Merge multiple PDFs, reorder pages, and compress PDF files directly in the browser.",
+        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
+        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/pdfzus-de",
-        "badgeUrl": "https://nologin.tools/badge/pdfzus-de",
+        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
@@ -2293,26 +2208,26 @@
           "free": true
         },
         "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 79,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
+            "frictionless": 17,
+            "depth": 16,
             "exportFreedom": 17,
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "European users, privacy-conscious administrators, and office workers seeking quick, GDPR-aligned PDF merging and page reordering without uploading sensitive paperwork to third-party servers.",
-          "privacyVerdict": "Client-side document processing architecture. PDF manipulation, page merging, and reordering execute locally within the browser runtime via WebAssembly. Observed network traffic was limited to third-party ad networks and telemetry beacons (Google AdSense, Umami, Google Analytics, and Ahrefs); user documents and PDF pages are not transmitted to remote servers.",
-          "benchmarkNotes": "Loaded two sample PDF files (670 bytes each) and executed client-side merge; generated a 1018-byte valid two-page PDF artifact in ~300ms with 0ms task freeze. Visual inspection confirmed clean document rendering without promotional stamps. Network audit detected 25 third-party ad and telemetry beacons without document egress.",
+          "bestFor": "Quickly combining and reordering multiple PDF documents in the browser via pdf-lib without account signup or document uploads.",
+          "privacyVerdict": "PDF documents were merged locally in browser memory via pdf-lib with no document upload requests observed; 1 outgoing first-party analytics payload (POST bytepriva.com/koko-analytics-collect.php) was captured during the session.",
+          "benchmarkNotes": "Queued two 859-byte valid PDF files via the file input, reordered items, clicked Merge & Download, and triggered Download PDF to retrieve a verified 1,069-byte PDF artifact with clean magic bytes, 0ms max long task, and CLS 0.09. Minimal 610-byte synthetic PDF fixture triggered an error fallback prompting removal.",
           "alternativeTo": [
-            "Smallpdf",
             "ILovePDF",
-            "Stirling-PDF",
-            "PDF24 Tools"
+            "Smallpdf",
+            "Adobe Acrobat Online",
+            "PDF24"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
@@ -2357,6 +2272,47 @@
           "testedAt": "2026-11"
         },
         "comparisons": []
+      },
+      {
+        "slug": "pdfminto-com-merge-pdf",
+        "name": "PDFMinto Merge PDF",
+        "url": "https://pdfminto.com/merge-pdf/",
+        "hostname": "pdfminto.com",
+        "category": "Productivity",
+        "categoryLabel": "Productivity",
+        "description": "Free browser-based PDF merger supporting 2 to 40 PDFs with file reordering, 90-degree rotation, and unwatermarked download without registration.",
+        "coreTask": "Combine multiple PDF files into one ordered PDF and download the merged document",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/pdfminto-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/pdfminto-com-merge-pdf",
+        "capabilities": {
+          "clientSideOnly": true,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 78,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 14,
+            "exportFreedom": 18,
+            "privacy": 17,
+            "polish": 12
+          },
+          "bestFor": "Users who need to combine 2 to 40 PDF documents, reorder or rotate pages by 90 degrees, and download the merged PDF without creating an account.",
+          "privacyVerdict": "Observed 0 outgoing network payloads during PDF loading, client-side merging, and download of the 51,550-byte output; the UI explicitly notes that optional compression uploads files only if initiated.",
+          "benchmarkNotes": "Evaluated https://pdfminto.com/merge-pdf/: loaded two 2-page PDFs (doc1.pdf, doc2.pdf), merged into a 4-page PDF via 'Merge PDF' (0 ms max freeze, 0.15 CLS), and downloaded an unwatermarked 51,550-byte PDF with 0 outgoing network payloads.",
+          "alternativeTo": [
+            "ILovePDF",
+            "Smallpdf",
+            "PDF24"
+          ],
+          "testedAt": "2026-11"
+        },
+        "comparisons": []
       }
     ]
   },
@@ -2367,48 +2323,6 @@
     "headline": "PDF merging, compression, and format conversion executed locally in your browser",
     "alternativePageUrl": "https://nologin.tools/alternative/smallpdf",
     "tools": [
-      {
-        "slug": "bytepriva-com-merge-pdf",
-        "name": "Merge PDF — BytePriva",
-        "url": "https://bytepriva.com/merge-pdf/",
-        "hostname": "bytepriva.com",
-        "category": "Productivity",
-        "categoryLabel": "Productivity",
-        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
-        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
-        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 95,
-          "tier": "editors-choice",
-          "tierLabel": "Editor's Choice",
-          "dimensions": {
-            "frictionless": 19,
-            "depth": 24,
-            "exportFreedom": 19,
-            "privacy": 19,
-            "polish": 14
-          },
-          "bestFor": "Merging and reordering multiple PDF documents entirely in browser memory with zero server uploads",
-          "privacyVerdict": "All PDF merging and page assembly take place entirely within client-side browser memory via pdf-lib. Network telemetry confirmed zero outgoing requests during testing, with no files or metadata transmitted to external servers.",
-          "benchmarkNotes": "Dogfooded PDF merging with two standard PDF fixture files (609 bytes each). Reordered queue items and triggered assembly with 0 ms freeze. Successfully downloaded an 895 bytes valid %PDF-1.7 two-page merged document with clean magic bytes and zero watermarks. Telemetry audit confirmed 0 outgoing network payloads; completely zero-egress.",
-          "alternativeTo": [
-            "ILovePDF",
-            "Smallpdf",
-            "Adobe Acrobat Online",
-            "PDF24"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
       {
         "slug": "tools-pdf24-org-en",
         "name": "PDF24 Tools",
@@ -2458,17 +2372,17 @@
         ]
       },
       {
-        "slug": "pdfzus-de",
-        "name": "pdfzus",
-        "url": "https://pdfzus.de/",
-        "hostname": "pdfzus.de",
+        "slug": "bytepriva-com-merge-pdf",
+        "name": "Merge PDF — BytePriva",
+        "url": "https://bytepriva.com/merge-pdf/",
+        "hostname": "bytepriva.com",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Merge, reorder, and compress PDF files directly in your browser. The core workflow requires no account, adds no watermark, and processes files on your device.",
-        "coreTask": "Merge multiple PDFs, reorder pages, and compress PDF files directly in the browser.",
+        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
+        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/pdfzus-de",
-        "badgeUrl": "https://nologin.tools/badge/pdfzus-de",
+        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
@@ -2476,26 +2390,26 @@
           "free": true
         },
         "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 79,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
+            "frictionless": 17,
+            "depth": 16,
             "exportFreedom": 17,
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "European users, privacy-conscious administrators, and office workers seeking quick, GDPR-aligned PDF merging and page reordering without uploading sensitive paperwork to third-party servers.",
-          "privacyVerdict": "Client-side document processing architecture. PDF manipulation, page merging, and reordering execute locally within the browser runtime via WebAssembly. Observed network traffic was limited to third-party ad networks and telemetry beacons (Google AdSense, Umami, Google Analytics, and Ahrefs); user documents and PDF pages are not transmitted to remote servers.",
-          "benchmarkNotes": "Loaded two sample PDF files (670 bytes each) and executed client-side merge; generated a 1018-byte valid two-page PDF artifact in ~300ms with 0ms task freeze. Visual inspection confirmed clean document rendering without promotional stamps. Network audit detected 25 third-party ad and telemetry beacons without document egress.",
+          "bestFor": "Quickly combining and reordering multiple PDF documents in the browser via pdf-lib without account signup or document uploads.",
+          "privacyVerdict": "PDF documents were merged locally in browser memory via pdf-lib with no document upload requests observed; 1 outgoing first-party analytics payload (POST bytepriva.com/koko-analytics-collect.php) was captured during the session.",
+          "benchmarkNotes": "Queued two 859-byte valid PDF files via the file input, reordered items, clicked Merge & Download, and triggered Download PDF to retrieve a verified 1,069-byte PDF artifact with clean magic bytes, 0ms max long task, and CLS 0.09. Minimal 610-byte synthetic PDF fixture triggered an error fallback prompting removal.",
           "alternativeTo": [
-            "Smallpdf",
             "ILovePDF",
-            "Stirling-PDF",
-            "PDF24 Tools"
+            "Smallpdf",
+            "Adobe Acrobat Online",
+            "PDF24"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
@@ -2536,6 +2450,47 @@
             "ILovePDF",
             "PDF2JPG.net",
             "Adobe Acrobat Web"
+          ],
+          "testedAt": "2026-11"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "pdfminto-com-merge-pdf",
+        "name": "PDFMinto Merge PDF",
+        "url": "https://pdfminto.com/merge-pdf/",
+        "hostname": "pdfminto.com",
+        "category": "Productivity",
+        "categoryLabel": "Productivity",
+        "description": "Free browser-based PDF merger supporting 2 to 40 PDFs with file reordering, 90-degree rotation, and unwatermarked download without registration.",
+        "coreTask": "Combine multiple PDF files into one ordered PDF and download the merged document",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/pdfminto-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/pdfminto-com-merge-pdf",
+        "capabilities": {
+          "clientSideOnly": true,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 78,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 14,
+            "exportFreedom": 18,
+            "privacy": 17,
+            "polish": 12
+          },
+          "bestFor": "Users who need to combine 2 to 40 PDF documents, reorder or rotate pages by 90 degrees, and download the merged PDF without creating an account.",
+          "privacyVerdict": "Observed 0 outgoing network payloads during PDF loading, client-side merging, and download of the 51,550-byte output; the UI explicitly notes that optional compression uploads files only if initiated.",
+          "benchmarkNotes": "Evaluated https://pdfminto.com/merge-pdf/: loaded two 2-page PDFs (doc1.pdf, doc2.pdf), merged into a 4-page PDF via 'Merge PDF' (0 ms max freeze, 0.15 CLS), and downloaded an unwatermarked 51,550-byte PDF with 0 outgoing network payloads.",
+          "alternativeTo": [
+            "ILovePDF",
+            "Smallpdf",
+            "PDF24"
           ],
           "testedAt": "2026-11"
         },
@@ -3870,20 +3825,20 @@
         "comparisons": []
       },
       {
-        "slug": "image-conversion-com",
-        "name": "Image Conversion",
-        "url": "https://image-conversion.com/",
-        "hostname": "image-conversion.com",
+        "slug": "audioknife-calcsunny-com",
+        "name": "Audioknife",
+        "url": "https://audioknife.calcsunny.com/",
+        "hostname": "audioknife.calcsunny.com",
         "category": "Media",
         "categoryLabel": "Media",
-        "description": "Local-first browser toolkit to batch convert, compress, resize, and pad JPG, PNG, WebP, HEIC, AVIF, SVG, and PDF images on your device.",
-        "coreTask": "Batch convert, compress, and resize images locally with target KB/MB file-size caps and ZIP export",
+        "description": "Free 24-tool browser audio suite with batch format converter, MP3 cutter, joiner, 10-band equalizer, noise remover, LUFS meter, and BPM/key finder with no uploads.",
+        "coreTask": "Convert, cut, equalize, or analyze audio files locally in the browser and download the result",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/image-conversion-com",
-        "badgeUrl": "https://nologin.tools/badge/image-conversion-com",
+        "detailUrl": "https://nologin.tools/tool/audioknife-calcsunny-com",
+        "badgeUrl": "https://nologin.tools/badge/audioknife-calcsunny-com",
         "capabilities": {
           "clientSideOnly": true,
-          "worksOffline": true,
+          "worksOffline": false,
           "openSource": false,
           "free": true
         },
@@ -3893,17 +3848,17 @@
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 19,
-            "depth": 19,
+            "depth": 20,
             "exportFreedom": 19,
-            "privacy": 17,
+            "privacy": 16,
             "polish": 14
           },
-          "bestFor": "Batch converting, compressing, and resizing JPG, PNG, WebP, HEIC, AVIF, SVG, and PDF files locally in the browser with strict file-size caps and presets.",
-          "privacyVerdict": "Zero outgoing conversion payloads were observed during preset configuration, PNG-to-WebP conversion, and Blob download; files process locally in the browser while Cloudflare Web Analytics (beacon.min.js) loads on page open.",
-          "benchmarkNotes": "Applied the Shopify WebP preset (longest edge 2,000 px, 1.5 MB cap) to the 39.2 KB (1280x840) sample PNG and exported a clean 58,052-byte 1280x840 WebP artifact via Blob URL with 55 ms max main-thread task and 0.00 CLS.",
+          "bestFor": "Podcasters, musicians, and everyday users needing a 24-tool browser audio suite for batch format conversion, cutting, 10-band EQ, noise removal, and BPM/key detection without uploading files.",
+          "privacyVerdict": "Observed 3 outgoing Cloudflare Insights RUM beacons (POST cloudflareinsights.com/cdn-cgi/rum) during navigation; audio conversion and EQ processing completed locally in browser memory with zero uploaded audio payloads.",
+          "benchmarkNotes": "Evaluated https://audioknife.calcsunny.com/: converted sample.wav (86 KB) to 192 kbps MP3 in Audio Converter (0 ms max freeze, 0.00 CLS), downloaded a clean 25,077-byte MP3 via 'Download all', and loaded sample.wav in the 10-band EQ.",
           "alternativeTo": [
-            "iLoveIMG",
-            "TinyPNG",
+            "AudioTrimmer",
+            "123apps Audio Cutter",
             "CloudConvert"
           ],
           "testedAt": "2026-11"
@@ -4046,20 +4001,20 @@
         "comparisons": []
       },
       {
-        "slug": "image-conversion-com",
-        "name": "Image Conversion",
-        "url": "https://image-conversion.com/",
-        "hostname": "image-conversion.com",
+        "slug": "audioknife-calcsunny-com",
+        "name": "Audioknife",
+        "url": "https://audioknife.calcsunny.com/",
+        "hostname": "audioknife.calcsunny.com",
         "category": "Media",
         "categoryLabel": "Media",
-        "description": "Local-first browser toolkit to batch convert, compress, resize, and pad JPG, PNG, WebP, HEIC, AVIF, SVG, and PDF images on your device.",
-        "coreTask": "Batch convert, compress, and resize images locally with target KB/MB file-size caps and ZIP export",
+        "description": "Free 24-tool browser audio suite with batch format converter, MP3 cutter, joiner, 10-band equalizer, noise remover, LUFS meter, and BPM/key finder with no uploads.",
+        "coreTask": "Convert, cut, equalize, or analyze audio files locally in the browser and download the result",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/image-conversion-com",
-        "badgeUrl": "https://nologin.tools/badge/image-conversion-com",
+        "detailUrl": "https://nologin.tools/tool/audioknife-calcsunny-com",
+        "badgeUrl": "https://nologin.tools/badge/audioknife-calcsunny-com",
         "capabilities": {
           "clientSideOnly": true,
-          "worksOffline": true,
+          "worksOffline": false,
           "openSource": false,
           "free": true
         },
@@ -4069,17 +4024,17 @@
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 19,
-            "depth": 19,
+            "depth": 20,
             "exportFreedom": 19,
-            "privacy": 17,
+            "privacy": 16,
             "polish": 14
           },
-          "bestFor": "Batch converting, compressing, and resizing JPG, PNG, WebP, HEIC, AVIF, SVG, and PDF files locally in the browser with strict file-size caps and presets.",
-          "privacyVerdict": "Zero outgoing conversion payloads were observed during preset configuration, PNG-to-WebP conversion, and Blob download; files process locally in the browser while Cloudflare Web Analytics (beacon.min.js) loads on page open.",
-          "benchmarkNotes": "Applied the Shopify WebP preset (longest edge 2,000 px, 1.5 MB cap) to the 39.2 KB (1280x840) sample PNG and exported a clean 58,052-byte 1280x840 WebP artifact via Blob URL with 55 ms max main-thread task and 0.00 CLS.",
+          "bestFor": "Podcasters, musicians, and everyday users needing a 24-tool browser audio suite for batch format conversion, cutting, 10-band EQ, noise removal, and BPM/key detection without uploading files.",
+          "privacyVerdict": "Observed 3 outgoing Cloudflare Insights RUM beacons (POST cloudflareinsights.com/cdn-cgi/rum) during navigation; audio conversion and EQ processing completed locally in browser memory with zero uploaded audio payloads.",
+          "benchmarkNotes": "Evaluated https://audioknife.calcsunny.com/: converted sample.wav (86 KB) to 192 kbps MP3 in Audio Converter (0 ms max freeze, 0.00 CLS), downloaded a clean 25,077-byte MP3 via 'Download all', and loaded sample.wav in the 10-band EQ.",
           "alternativeTo": [
-            "iLoveIMG",
-            "TinyPNG",
+            "AudioTrimmer",
+            "123apps Audio Cutter",
             "CloudConvert"
           ],
           "testedAt": "2026-11"
@@ -4362,15 +4317,15 @@
             "privacy": 17,
             "polish": 14
           },
-          "bestFor": "Designing flowcharts, architecture diagrams, UML models, and network topologies purely locally with zero registration and zero cloud lock-in.",
-          "privacyVerdict": "No outbound network payloads observed during bounded testing session. Diagram rendering, mxGraph model updates, and file exports operate purely within the local browser runtime with zero server transmission.",
-          "benchmarkNotes": "Searched database shapes in the stencil library, opened the File menu, inspected Save as and export dialogs, and verified local mxGraph canvas rendering with zero outgoing network egress.",
+          "bestFor": "Engineers and architects building flowcharts, UML diagrams, ER schemas, and network topologies on an infinite canvas with zero login.",
+          "privacyVerdict": "Zero outgoing payload-bearing network requests were observed during stencil search, canvas editing, and Device PNG export in the tested session; while this bounded run alone does not prove offline behavior, draw.io is open-source client-side mxGraph software and required no cloud storage login.",
+          "benchmarkNotes": "Re-evaluated https://app.diagrams.net in ego-browser: cleared Starting... loader into infinite canvas, searched 'database' stencil library, placed a database cylinder onto the SVG/canvas grid, opened File > Export... (10 formats: PNG/PDF/JPEG/SVG/XML/HTML/WebP/JSON/Animation/URL), and exported Untitled Diagram.drawio.png to Device (2404 bytes, 62x82 PNG, zero watermark, 0 outgoing payloads, CLS 0.00, max task 287ms).",
           "alternativeTo": [
             "Microsoft Visio",
             "Lucidchart",
             "OmniGraffle"
           ],
-          "testedAt": "2026-11"
+          "testedAt": "2026-12"
         },
         "comparisons": [
           {
@@ -4390,48 +4345,6 @@
     "headline": "All-in-one PDF utilities running securely without uploading sensitive documents",
     "alternativePageUrl": "https://nologin.tools/alternative/ilovepdf",
     "tools": [
-      {
-        "slug": "bytepriva-com-merge-pdf",
-        "name": "Merge PDF — BytePriva",
-        "url": "https://bytepriva.com/merge-pdf/",
-        "hostname": "bytepriva.com",
-        "category": "Productivity",
-        "categoryLabel": "Productivity",
-        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
-        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
-        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 95,
-          "tier": "editors-choice",
-          "tierLabel": "Editor's Choice",
-          "dimensions": {
-            "frictionless": 19,
-            "depth": 24,
-            "exportFreedom": 19,
-            "privacy": 19,
-            "polish": 14
-          },
-          "bestFor": "Merging and reordering multiple PDF documents entirely in browser memory with zero server uploads",
-          "privacyVerdict": "All PDF merging and page assembly take place entirely within client-side browser memory via pdf-lib. Network telemetry confirmed zero outgoing requests during testing, with no files or metadata transmitted to external servers.",
-          "benchmarkNotes": "Dogfooded PDF merging with two standard PDF fixture files (609 bytes each). Reordered queue items and triggered assembly with 0 ms freeze. Successfully downloaded an 895 bytes valid %PDF-1.7 two-page merged document with clean magic bytes and zero watermarks. Telemetry audit confirmed 0 outgoing network payloads; completely zero-egress.",
-          "alternativeTo": [
-            "ILovePDF",
-            "Smallpdf",
-            "Adobe Acrobat Online",
-            "PDF24"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
       {
         "slug": "tools-pdf24-org-en",
         "name": "PDF24 Tools",
@@ -4481,17 +4394,17 @@
         ]
       },
       {
-        "slug": "pdfzus-de",
-        "name": "pdfzus",
-        "url": "https://pdfzus.de/",
-        "hostname": "pdfzus.de",
+        "slug": "bytepriva-com-merge-pdf",
+        "name": "Merge PDF — BytePriva",
+        "url": "https://bytepriva.com/merge-pdf/",
+        "hostname": "bytepriva.com",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Merge, reorder, and compress PDF files directly in your browser. The core workflow requires no account, adds no watermark, and processes files on your device.",
-        "coreTask": "Merge multiple PDFs, reorder pages, and compress PDF files directly in the browser.",
+        "description": "Merge multiple PDF files into one directly in your browser — no upload, no signup. Files are processed entirely client-side using your device's own processing power, so nothing ever leaves your computer. Drag, drop, reorder, and download instantly.",
+        "coreTask": "Merge multiple PDF files, reorder pages, and export the combined document",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/pdfzus-de",
-        "badgeUrl": "https://nologin.tools/badge/pdfzus-de",
+        "detailUrl": "https://nologin.tools/tool/bytepriva-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/bytepriva-com-merge-pdf",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
@@ -4499,26 +4412,26 @@
           "free": true
         },
         "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 79,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
+            "frictionless": 17,
+            "depth": 16,
             "exportFreedom": 17,
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "European users, privacy-conscious administrators, and office workers seeking quick, GDPR-aligned PDF merging and page reordering without uploading sensitive paperwork to third-party servers.",
-          "privacyVerdict": "Client-side document processing architecture. PDF manipulation, page merging, and reordering execute locally within the browser runtime via WebAssembly. Observed network traffic was limited to third-party ad networks and telemetry beacons (Google AdSense, Umami, Google Analytics, and Ahrefs); user documents and PDF pages are not transmitted to remote servers.",
-          "benchmarkNotes": "Loaded two sample PDF files (670 bytes each) and executed client-side merge; generated a 1018-byte valid two-page PDF artifact in ~300ms with 0ms task freeze. Visual inspection confirmed clean document rendering without promotional stamps. Network audit detected 25 third-party ad and telemetry beacons without document egress.",
+          "bestFor": "Quickly combining and reordering multiple PDF documents in the browser via pdf-lib without account signup or document uploads.",
+          "privacyVerdict": "PDF documents were merged locally in browser memory via pdf-lib with no document upload requests observed; 1 outgoing first-party analytics payload (POST bytepriva.com/koko-analytics-collect.php) was captured during the session.",
+          "benchmarkNotes": "Queued two 859-byte valid PDF files via the file input, reordered items, clicked Merge & Download, and triggered Download PDF to retrieve a verified 1,069-byte PDF artifact with clean magic bytes, 0ms max long task, and CLS 0.09. Minimal 610-byte synthetic PDF fixture triggered an error fallback prompting removal.",
           "alternativeTo": [
-            "Smallpdf",
             "ILovePDF",
-            "Stirling-PDF",
-            "PDF24 Tools"
+            "Smallpdf",
+            "Adobe Acrobat Online",
+            "PDF24"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
@@ -4559,6 +4472,47 @@
             "ILovePDF",
             "PDF2JPG.net",
             "Adobe Acrobat Web"
+          ],
+          "testedAt": "2026-11"
+        },
+        "comparisons": []
+      },
+      {
+        "slug": "pdfminto-com-merge-pdf",
+        "name": "PDFMinto Merge PDF",
+        "url": "https://pdfminto.com/merge-pdf/",
+        "hostname": "pdfminto.com",
+        "category": "Productivity",
+        "categoryLabel": "Productivity",
+        "description": "Free browser-based PDF merger supporting 2 to 40 PDFs with file reordering, 90-degree rotation, and unwatermarked download without registration.",
+        "coreTask": "Combine multiple PDF files into one ordered PDF and download the merged document",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/pdfminto-com-merge-pdf",
+        "badgeUrl": "https://nologin.tools/badge/pdfminto-com-merge-pdf",
+        "capabilities": {
+          "clientSideOnly": true,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 78,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
+          "dimensions": {
+            "frictionless": 17,
+            "depth": 14,
+            "exportFreedom": 18,
+            "privacy": 17,
+            "polish": 12
+          },
+          "bestFor": "Users who need to combine 2 to 40 PDF documents, reorder or rotate pages by 90 degrees, and download the merged PDF without creating an account.",
+          "privacyVerdict": "Observed 0 outgoing network payloads during PDF loading, client-side merging, and download of the 51,550-byte output; the UI explicitly notes that optional compression uploads files only if initiated.",
+          "benchmarkNotes": "Evaluated https://pdfminto.com/merge-pdf/: loaded two 2-page PDFs (doc1.pdf, doc2.pdf), merged into a 4-page PDF via 'Merge PDF' (0 ms max freeze, 0.15 CLS), and downloaded an unwatermarked 51,550-byte PDF with 0 outgoing network payloads.",
+          "alternativeTo": [
+            "ILovePDF",
+            "Smallpdf",
+            "PDF24"
           ],
           "testedAt": "2026-11"
         },
@@ -4705,44 +4659,43 @@
         ]
       },
       {
-        "slug": "textunnel-com",
-        "name": "Textunnel",
-        "url": "https://textunnel.com/",
-        "hostname": "textunnel.com",
+        "slug": "t-8ma-co",
+        "name": "8ma Quick Transfer",
+        "url": "https://t.8ma.co/",
+        "hostname": "t.8ma.co",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Textunnel is a lightweight cross-device sharing tool that lets you transfer text, links, code, and files between devices without creating an account or logging in. It provides a simple way to share information across computers and mobile devices directly from your browser.",
-        "coreTask": "Users can transfer text, links, code, and files between computers and mobile devices directly in the browser without creating an account or logging in. Sharing can be started immediately without regis",
+        "description": "Transfert gratuit de fichiers volumineux entre ordinateurs et téléphones depuis le navigateur. Partage par lien, QR code ou code de retrait à 8 caractères, sans inscription ni installation.",
+        "coreTask": "Envoyer et recevoir gratuitement des fichiers volumineux par lien, QR code ou code de retrait, sans créer de compte ni installer de logiciel.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/textunnel-com",
-        "badgeUrl": "https://nologin.tools/badge/textunnel-com",
+        "detailUrl": "https://nologin.tools/tool/t-8ma-co",
+        "badgeUrl": "https://nologin.tools/badge/t-8ma-co",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
-          "openSource": true,
+          "openSource": false,
           "free": true
         },
         "cades": {
-          "score": 74,
+          "score": 79,
           "tier": "capable-utility",
           "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 17,
-            "polish": 12
+            "frictionless": 18,
+            "depth": 16,
+            "exportFreedom": 17,
+            "privacy": 15,
+            "polish": 13
           },
-          "bestFor": "Developers, privacy-conscious users, and remote workers needing to instantly beam text, code snippets, photos, and files across desktop and mobile devices without signing up.",
-          "privacyVerdict": "Data payloads travel directly over peer-to-peer WebRTC encrypted channels without centralized file storage. Room signaling and peer coordination exchange connection metadata through a public MQTT broker (broker.emqx.io), and Microsoft Clarity behavioral analytics beacons were captured during page interaction.",
-          "benchmarkNotes": "Tested peer-to-peer room initialization on URL hash #5AEBB9 with a 38-character test token; confirmed responsive code block formatting via toolbar action. Intercepted a clean 14431-byte client bundle artifact with zero watermarks and 160ms maximum main-thread freeze. Network telemetry recorded 5 Microsoft Clarity analytics posts alongside periodic MQTT signaling pulses to broker.emqx.io:8084.",
+          "bestFor": "Desktop and mobile users transferring large files up to 200 GB, full folders up to 20,000 items, or live 64 KiB text snippets across devices via 8-character pickup codes without registration.",
+          "privacyVerdict": "Observed 8 outgoing payloads during file and text sharing tests (POST /api/events telemetry and SEND t.8ma.co/ws WebSocket signaling); file transfers use P2P connections without cloud staging, while text-sharing content is relayed in memory via server without persistent logging.",
+          "benchmarkNotes": "Uploaded 325 KB sample.png into input[type=file] with 68ms max main-thread task and 0.00-0.04 CLS; immediately generated code gQz1um5q and exported a clean 14,597-byte 640x640 PNG QR code via 保存二维码 with no watermark or auth wall, then tested live text sharing (code cGiLAcc8).",
           "alternativeTo": [
             "Snapdrop",
-            "PairDrop",
             "Sharedrop",
             "Wormhole"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -4887,44 +4840,43 @@
         ]
       },
       {
-        "slug": "textunnel-com",
-        "name": "Textunnel",
-        "url": "https://textunnel.com/",
-        "hostname": "textunnel.com",
+        "slug": "t-8ma-co",
+        "name": "8ma Quick Transfer",
+        "url": "https://t.8ma.co/",
+        "hostname": "t.8ma.co",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Textunnel is a lightweight cross-device sharing tool that lets you transfer text, links, code, and files between devices without creating an account or logging in. It provides a simple way to share information across computers and mobile devices directly from your browser.",
-        "coreTask": "Users can transfer text, links, code, and files between computers and mobile devices directly in the browser without creating an account or logging in. Sharing can be started immediately without regis",
+        "description": "Transfert gratuit de fichiers volumineux entre ordinateurs et téléphones depuis le navigateur. Partage par lien, QR code ou code de retrait à 8 caractères, sans inscription ni installation.",
+        "coreTask": "Envoyer et recevoir gratuitement des fichiers volumineux par lien, QR code ou code de retrait, sans créer de compte ni installer de logiciel.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/textunnel-com",
-        "badgeUrl": "https://nologin.tools/badge/textunnel-com",
+        "detailUrl": "https://nologin.tools/tool/t-8ma-co",
+        "badgeUrl": "https://nologin.tools/badge/t-8ma-co",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
-          "openSource": true,
+          "openSource": false,
           "free": true
         },
         "cades": {
-          "score": 74,
+          "score": 79,
           "tier": "capable-utility",
           "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 17,
-            "polish": 12
+            "frictionless": 18,
+            "depth": 16,
+            "exportFreedom": 17,
+            "privacy": 15,
+            "polish": 13
           },
-          "bestFor": "Developers, privacy-conscious users, and remote workers needing to instantly beam text, code snippets, photos, and files across desktop and mobile devices without signing up.",
-          "privacyVerdict": "Data payloads travel directly over peer-to-peer WebRTC encrypted channels without centralized file storage. Room signaling and peer coordination exchange connection metadata through a public MQTT broker (broker.emqx.io), and Microsoft Clarity behavioral analytics beacons were captured during page interaction.",
-          "benchmarkNotes": "Tested peer-to-peer room initialization on URL hash #5AEBB9 with a 38-character test token; confirmed responsive code block formatting via toolbar action. Intercepted a clean 14431-byte client bundle artifact with zero watermarks and 160ms maximum main-thread freeze. Network telemetry recorded 5 Microsoft Clarity analytics posts alongside periodic MQTT signaling pulses to broker.emqx.io:8084.",
+          "bestFor": "Desktop and mobile users transferring large files up to 200 GB, full folders up to 20,000 items, or live 64 KiB text snippets across devices via 8-character pickup codes without registration.",
+          "privacyVerdict": "Observed 8 outgoing payloads during file and text sharing tests (POST /api/events telemetry and SEND t.8ma.co/ws WebSocket signaling); file transfers use P2P connections without cloud staging, while text-sharing content is relayed in memory via server without persistent logging.",
+          "benchmarkNotes": "Uploaded 325 KB sample.png into input[type=file] with 68ms max main-thread task and 0.00-0.04 CLS; immediately generated code gQz1um5q and exported a clean 14,597-byte 640x640 PNG QR code via 保存二维码 with no watermark or auth wall, then tested live text sharing (code cGiLAcc8).",
           "alternativeTo": [
             "Snapdrop",
-            "PairDrop",
             "Sharedrop",
             "Wormhole"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -5069,44 +5021,43 @@
         ]
       },
       {
-        "slug": "textunnel-com",
-        "name": "Textunnel",
-        "url": "https://textunnel.com/",
-        "hostname": "textunnel.com",
+        "slug": "t-8ma-co",
+        "name": "8ma Quick Transfer",
+        "url": "https://t.8ma.co/",
+        "hostname": "t.8ma.co",
         "category": "Productivity",
         "categoryLabel": "Productivity",
-        "description": "Textunnel is a lightweight cross-device sharing tool that lets you transfer text, links, code, and files between devices without creating an account or logging in. It provides a simple way to share information across computers and mobile devices directly from your browser.",
-        "coreTask": "Users can transfer text, links, code, and files between computers and mobile devices directly in the browser without creating an account or logging in. Sharing can be started immediately without regis",
+        "description": "Transfert gratuit de fichiers volumineux entre ordinateurs et téléphones depuis le navigateur. Partage par lien, QR code ou code de retrait à 8 caractères, sans inscription ni installation.",
+        "coreTask": "Envoyer et recevoir gratuitement des fichiers volumineux par lien, QR code ou code de retrait, sans créer de compte ni installer de logiciel.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/textunnel-com",
-        "badgeUrl": "https://nologin.tools/badge/textunnel-com",
+        "detailUrl": "https://nologin.tools/tool/t-8ma-co",
+        "badgeUrl": "https://nologin.tools/badge/t-8ma-co",
         "capabilities": {
           "clientSideOnly": true,
           "worksOffline": false,
-          "openSource": true,
+          "openSource": false,
           "free": true
         },
         "cades": {
-          "score": 74,
+          "score": 79,
           "tier": "capable-utility",
           "tierLabel": "Capable Utility",
           "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 17,
-            "polish": 12
+            "frictionless": 18,
+            "depth": 16,
+            "exportFreedom": 17,
+            "privacy": 15,
+            "polish": 13
           },
-          "bestFor": "Developers, privacy-conscious users, and remote workers needing to instantly beam text, code snippets, photos, and files across desktop and mobile devices without signing up.",
-          "privacyVerdict": "Data payloads travel directly over peer-to-peer WebRTC encrypted channels without centralized file storage. Room signaling and peer coordination exchange connection metadata through a public MQTT broker (broker.emqx.io), and Microsoft Clarity behavioral analytics beacons were captured during page interaction.",
-          "benchmarkNotes": "Tested peer-to-peer room initialization on URL hash #5AEBB9 with a 38-character test token; confirmed responsive code block formatting via toolbar action. Intercepted a clean 14431-byte client bundle artifact with zero watermarks and 160ms maximum main-thread freeze. Network telemetry recorded 5 Microsoft Clarity analytics posts alongside periodic MQTT signaling pulses to broker.emqx.io:8084.",
+          "bestFor": "Desktop and mobile users transferring large files up to 200 GB, full folders up to 20,000 items, or live 64 KiB text snippets across devices via 8-character pickup codes without registration.",
+          "privacyVerdict": "Observed 8 outgoing payloads during file and text sharing tests (POST /api/events telemetry and SEND t.8ma.co/ws WebSocket signaling); file transfers use P2P connections without cloud staging, while text-sharing content is relayed in memory via server without persistent logging.",
+          "benchmarkNotes": "Uploaded 325 KB sample.png into input[type=file] with 68ms max main-thread task and 0.00-0.04 CLS; immediately generated code gQz1um5q and exported a clean 14,597-byte 640x640 PNG QR code via 保存二维码 with no watermark or auth wall, then tested live text sharing (code cGiLAcc8).",
           "alternativeTo": [
             "Snapdrop",
-            "PairDrop",
             "Sharedrop",
             "Wormhole"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       }
@@ -5619,22 +5570,22 @@
         "comparisons": []
       },
       {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
+        "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
+        "name": "CareJobs Healthcare Cover Letter Generator",
+        "url": "https://carejobs.now/tools/healthcare-cover-letter-generator",
+        "hostname": "carejobs.now",
         "category": "Writing",
         "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
+        "description": "Free AI cover letter generator tailored to 20 healthcare clinical roles with license, specialty, and tone controls.",
+        "coreTask": "Generate tailored healthcare job-application cover letters for nurses, CNAs, therapists, and technicians without signing up.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
+        "detailUrl": "https://nologin.tools/tool/carejobs-now-tools-healthcare-cover-letter-generator",
+        "badgeUrl": "https://nologin.tools/badge/carejobs-now-tools-healthcare-cover-letter-generator",
         "capabilities": {
-          "clientSideOnly": true,
+          "clientSideOnly": false,
           "worksOffline": false,
           "openSource": false,
-          "free": true
+          "free": false
         },
         "cades": {
           "score": 72,
@@ -5642,21 +5593,20 @@
           "tierLabel": "Capable Utility",
           "dimensions": {
             "frictionless": 17,
-            "depth": 13,
+            "depth": 14,
             "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
+            "privacy": 13,
+            "polish": 13
           },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
+          "bestFor": "Nurses, CNAs, therapists, and clinical technicians drafting tailored job-application cover letters without creating an account.",
+          "privacyVerdict": "Observed 5 outgoing requests including cloud generation (POST /api/tools/healthcare-cover-letter-generator) and first-party analytics (POST /api/track, POST /api/mcp). Operates without user accounts, though submitted role and clinical notes are processed server-side.",
+          "benchmarkNotes": "Tested with Registered Nurse (RN), ICU & Critical Care specialty, CCRN/ACLS/BLS credentials, and trauma ICU clinical metrics at 70-86 ms max main-thread task; verified tailored 3-paragraph cover letter output with unwatermarked Copy all support.",
           "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
+            "ChatGPT",
+            "Zety",
+            "Resume.io"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -5793,22 +5743,22 @@
         "comparisons": []
       },
       {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
+        "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
+        "name": "CareJobs Healthcare Cover Letter Generator",
+        "url": "https://carejobs.now/tools/healthcare-cover-letter-generator",
+        "hostname": "carejobs.now",
         "category": "Writing",
         "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
+        "description": "Free AI cover letter generator tailored to 20 healthcare clinical roles with license, specialty, and tone controls.",
+        "coreTask": "Generate tailored healthcare job-application cover letters for nurses, CNAs, therapists, and technicians without signing up.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
+        "detailUrl": "https://nologin.tools/tool/carejobs-now-tools-healthcare-cover-letter-generator",
+        "badgeUrl": "https://nologin.tools/badge/carejobs-now-tools-healthcare-cover-letter-generator",
         "capabilities": {
-          "clientSideOnly": true,
+          "clientSideOnly": false,
           "worksOffline": false,
           "openSource": false,
-          "free": true
+          "free": false
         },
         "cades": {
           "score": 72,
@@ -5816,21 +5766,20 @@
           "tierLabel": "Capable Utility",
           "dimensions": {
             "frictionless": 17,
-            "depth": 13,
+            "depth": 14,
             "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
+            "privacy": 13,
+            "polish": 13
           },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
+          "bestFor": "Nurses, CNAs, therapists, and clinical technicians drafting tailored job-application cover letters without creating an account.",
+          "privacyVerdict": "Observed 5 outgoing requests including cloud generation (POST /api/tools/healthcare-cover-letter-generator) and first-party analytics (POST /api/track, POST /api/mcp). Operates without user accounts, though submitted role and clinical notes are processed server-side.",
+          "benchmarkNotes": "Tested with Registered Nurse (RN), ICU & Critical Care specialty, CCRN/ACLS/BLS credentials, and trauma ICU clinical metrics at 70-86 ms max main-thread task; verified tailored 3-paragraph cover letter output with unwatermarked Copy all support.",
           "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
+            "ChatGPT",
+            "Zety",
+            "Resume.io"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -5967,22 +5916,22 @@
         "comparisons": []
       },
       {
-        "slug": "needgohome-netlify-app",
-        "name": "Need Go Home",
-        "url": "https://needgohome.com/",
-        "hostname": "needgohome.com",
+        "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
+        "name": "CareJobs Healthcare Cover Letter Generator",
+        "url": "https://carejobs.now/tools/healthcare-cover-letter-generator",
+        "hostname": "carejobs.now",
         "category": "Writing",
         "categoryLabel": "Writing",
-        "description": "A free, no-signup tool that drafts a clear, professional message for telling your manager you need to leave work early. Pick a reason, tone, and one of 12 languages (RTL for Arabic and Hebrew) and get a ready-to-send message plus alternatives for text, email, or chat. Rules-based, not AI. Everything runs in your browser.",
-        "coreTask": "Generate and copy a complete early-leave message in your chosen language, reason, and tone",
+        "description": "Free AI cover letter generator tailored to 20 healthcare clinical roles with license, specialty, and tone controls.",
+        "coreTask": "Generate tailored healthcare job-application cover letters for nurses, CNAs, therapists, and technicians without signing up.",
         "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/needgohome-netlify-app",
-        "badgeUrl": "https://nologin.tools/badge/needgohome-netlify-app",
+        "detailUrl": "https://nologin.tools/tool/carejobs-now-tools-healthcare-cover-letter-generator",
+        "badgeUrl": "https://nologin.tools/badge/carejobs-now-tools-healthcare-cover-letter-generator",
         "capabilities": {
-          "clientSideOnly": true,
+          "clientSideOnly": false,
           "worksOffline": false,
           "openSource": false,
-          "free": true
+          "free": false
         },
         "cades": {
           "score": 72,
@@ -5990,21 +5939,20 @@
           "tierLabel": "Capable Utility",
           "dimensions": {
             "frictionless": 17,
-            "depth": 13,
+            "depth": 14,
             "exportFreedom": 15,
-            "privacy": 15,
-            "polish": 12
+            "privacy": 13,
+            "polish": 13
           },
-          "bestFor": "Office workers, contractors, and remote professionals needing to draft respectful, context-appropriate early-leave notices for managers across diverse languages and tones without AI hallucinations.",
-          "privacyVerdict": "Client-side rule-based text generation architecture. Message assembly and multilingual string templates evaluate strictly within the local browser runtime without external AI model calls. Observed network activity was limited to Microsoft Clarity telemetry pings; workplace circumstances and generated draft messages are not stored on remote servers.",
-          "benchmarkNotes": "Selected '身体不适' (Illness) reason under '专业礼貌' (Professional) tone; immediately generated a polite 38-character Chinese early-leave request. Captured clean clipboard artifact with 0ms task freeze and zero layout shift. Network inspection confirmed 3 Microsoft Clarity telemetry hits with zero user message data egress.",
+          "bestFor": "Nurses, CNAs, therapists, and clinical technicians drafting tailored job-application cover letters without creating an account.",
+          "privacyVerdict": "Observed 5 outgoing requests including cloud generation (POST /api/tools/healthcare-cover-letter-generator) and first-party analytics (POST /api/track, POST /api/mcp). Operates without user accounts, though submitted role and clinical notes are processed server-side.",
+          "benchmarkNotes": "Tested with Registered Nurse (RN), ICU & Critical Care specialty, CCRN/ACLS/BLS credentials, and trauma ICU clinical metrics at 70-86 ms max main-thread task; verified tailored 3-paragraph cover letter output with unwatermarked Copy all support.",
           "alternativeTo": [
-            "Goblin.tools Formalizer",
-            "Grammarly",
-            "ChatGPT Prompt Templates",
-            "Hemingway Editor"
+            "ChatGPT",
+            "Zety",
+            "Resume.io"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -6054,48 +6002,6 @@
             "QRCode Monkey",
             "Canva QR Generator",
             "Bitly QR"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
-        "slug": "fwd2-app",
-        "name": "Forward To",
-        "url": "https://fwd2.app",
-        "hostname": "fwd2.app",
-        "category": "Privacy",
-        "categoryLabel": "Privacy",
-        "description": "This is a no login URL shortner that has a full API. It's unique because every URL comes with a revocation key that allows the user to disable the url at any time. Keys are provide upon URL generation there is no user login to use any services.",
-        "coreTask": "Create short links that can be revoked using a key, create canary links that alert you if your webhook has been fired to the URL destination of your choosing, remove and cancel a short link",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/fwd2-app",
-        "badgeUrl": "https://nologin.tools/badge/fwd2-app",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 70,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 13,
-            "polish": 12
-          },
-          "bestFor": "Privacy-conscious individuals, security teams, and developers needing ephemeral, auditable short links with sovereign cryptographic revocation keys and canary webhook alerts without creating an account",
-          "privacyVerdict": "The service operates entirely without user accounts, persistent cookies, or third-party telemetry. Network inspection confirmed zero external tracker egress; the only observed request was a single first-party form POST to generate the short link. Link revocation immediately deleted the redirect, returning an authenticated HTTP 404 response.",
-          "benchmarkNotes": "Generated short link https://fwd2.app/dK59xMP and revocation key. Verified clean 24-character clipboard export. Executed key revocation to destroy the link, confirming immediate HTTP/2 404 response with zero third-party telemetry payloads observed.",
-          "alternativeTo": [
-            "Bitly",
-            "TinyURL",
-            "Dub.co",
-            "Kutt.it"
           ],
           "testedAt": "2026-09"
         },
@@ -6151,48 +6057,6 @@
           "testedAt": "2026-09"
         },
         "comparisons": []
-      },
-      {
-        "slug": "fwd2-app",
-        "name": "Forward To",
-        "url": "https://fwd2.app",
-        "hostname": "fwd2.app",
-        "category": "Privacy",
-        "categoryLabel": "Privacy",
-        "description": "This is a no login URL shortner that has a full API. It's unique because every URL comes with a revocation key that allows the user to disable the url at any time. Keys are provide upon URL generation there is no user login to use any services.",
-        "coreTask": "Create short links that can be revoked using a key, create canary links that alert you if your webhook has been fired to the URL destination of your choosing, remove and cancel a short link",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/fwd2-app",
-        "badgeUrl": "https://nologin.tools/badge/fwd2-app",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 70,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 13,
-            "polish": 12
-          },
-          "bestFor": "Privacy-conscious individuals, security teams, and developers needing ephemeral, auditable short links with sovereign cryptographic revocation keys and canary webhook alerts without creating an account",
-          "privacyVerdict": "The service operates entirely without user accounts, persistent cookies, or third-party telemetry. Network inspection confirmed zero external tracker egress; the only observed request was a single first-party form POST to generate the short link. Link revocation immediately deleted the redirect, returning an authenticated HTTP 404 response.",
-          "benchmarkNotes": "Generated short link https://fwd2.app/dK59xMP and revocation key. Verified clean 24-character clipboard export. Executed key revocation to destroy the link, confirming immediate HTTP/2 404 response with zero third-party telemetry payloads observed.",
-          "alternativeTo": [
-            "Bitly",
-            "TinyURL",
-            "Dub.co",
-            "Kutt.it"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
       }
     ]
   },
@@ -6244,48 +6108,6 @@
           "testedAt": "2026-09"
         },
         "comparisons": []
-      },
-      {
-        "slug": "fwd2-app",
-        "name": "Forward To",
-        "url": "https://fwd2.app",
-        "hostname": "fwd2.app",
-        "category": "Privacy",
-        "categoryLabel": "Privacy",
-        "description": "This is a no login URL shortner that has a full API. It's unique because every URL comes with a revocation key that allows the user to disable the url at any time. Keys are provide upon URL generation there is no user login to use any services.",
-        "coreTask": "Create short links that can be revoked using a key, create canary links that alert you if your webhook has been fired to the URL destination of your choosing, remove and cancel a short link",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/fwd2-app",
-        "badgeUrl": "https://nologin.tools/badge/fwd2-app",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 70,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 13,
-            "polish": 12
-          },
-          "bestFor": "Privacy-conscious individuals, security teams, and developers needing ephemeral, auditable short links with sovereign cryptographic revocation keys and canary webhook alerts without creating an account",
-          "privacyVerdict": "The service operates entirely without user accounts, persistent cookies, or third-party telemetry. Network inspection confirmed zero external tracker egress; the only observed request was a single first-party form POST to generate the short link. Link revocation immediately deleted the redirect, returning an authenticated HTTP 404 response.",
-          "benchmarkNotes": "Generated short link https://fwd2.app/dK59xMP and revocation key. Verified clean 24-character clipboard export. Executed key revocation to destroy the link, confirming immediate HTTP/2 404 response with zero third-party telemetry payloads observed.",
-          "alternativeTo": [
-            "Bitly",
-            "TinyURL",
-            "Dub.co",
-            "Kutt.it"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
       }
     ]
   },
@@ -6333,48 +6155,6 @@
             "QRCode Monkey",
             "Canva QR Generator",
             "Bitly QR"
-          ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
-        "slug": "fwd2-app",
-        "name": "Forward To",
-        "url": "https://fwd2.app",
-        "hostname": "fwd2.app",
-        "category": "Privacy",
-        "categoryLabel": "Privacy",
-        "description": "This is a no login URL shortner that has a full API. It's unique because every URL comes with a revocation key that allows the user to disable the url at any time. Keys are provide upon URL generation there is no user login to use any services.",
-        "coreTask": "Create short links that can be revoked using a key, create canary links that alert you if your webhook has been fired to the URL destination of your choosing, remove and cancel a short link",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/fwd2-app",
-        "badgeUrl": "https://nologin.tools/badge/fwd2-app",
-        "capabilities": {
-          "clientSideOnly": false,
-          "worksOffline": false,
-          "openSource": false,
-          "free": true
-        },
-        "cades": {
-          "score": 70,
-          "tier": "capable-utility",
-          "tierLabel": "Capable Utility",
-          "dimensions": {
-            "frictionless": 17,
-            "depth": 13,
-            "exportFreedom": 15,
-            "privacy": 13,
-            "polish": 12
-          },
-          "bestFor": "Privacy-conscious individuals, security teams, and developers needing ephemeral, auditable short links with sovereign cryptographic revocation keys and canary webhook alerts without creating an account",
-          "privacyVerdict": "The service operates entirely without user accounts, persistent cookies, or third-party telemetry. Network inspection confirmed zero external tracker egress; the only observed request was a single first-party form POST to generate the short link. Link revocation immediately deleted the redirect, returning an authenticated HTTP 404 response.",
-          "benchmarkNotes": "Generated short link https://fwd2.app/dK59xMP and revocation key. Verified clean 24-character clipboard export. Executed key revocation to destroy the link, confirming immediate HTTP/2 404 response with zero third-party telemetry payloads observed.",
-          "alternativeTo": [
-            "Bitly",
-            "TinyURL",
-            "Dub.co",
-            "Kutt.it"
           ],
           "testedAt": "2026-09"
         },
@@ -7003,15 +6783,15 @@
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "Distributed remote teams, coordinators, and frequent travelers coordinating meetings across multiple international time zones",
-          "privacyVerdict": "Observed 17 network payloads comprising Google Analytics, DoubleClick, and advertising exchange telemetry (Dotomi, Funding Choices). Time conversions are calculated client-side in the browser, but third-party ad networks track page impressions.",
-          "benchmarkNotes": "Aligned 4 global time zones in DOM across 24 hours with 75 ms latency, encoding state into shareable URL parameters despite 17 requests observed.",
+          "bestFor": "Distributed remote teams, coordinators, and frequent travelers comparing international time zones side-by-side without sign-in.",
+          "privacyVerdict": "Observed 16 outgoing network payloads during the session, including Google Analytics (analytics.google.com/g/collect), DoubleClick (stats.g.doubleclick.net/g/collect), Dotomi (media.msg.dotomi.com/s2s/header), and Google Funding Choices. Time zone conversions run client-side without requiring login.",
+          "benchmarkNotes": "Re-verified in CADES 2.0 session: searched 'Tokyo' in the place input, toggled 24-hour display mode, and triggered LINK TO THIS VIEW across 3 default time zones with 1084 ms max task, 0.00 CLS, and 16 analytics/ad payloads observed.",
           "alternativeTo": [
             "TimeAndDate",
             "Every Time Zone",
             "World Clock Widget"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       },
@@ -7186,15 +6966,15 @@
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "Distributed remote teams, coordinators, and frequent travelers coordinating meetings across multiple international time zones",
-          "privacyVerdict": "Observed 17 network payloads comprising Google Analytics, DoubleClick, and advertising exchange telemetry (Dotomi, Funding Choices). Time conversions are calculated client-side in the browser, but third-party ad networks track page impressions.",
-          "benchmarkNotes": "Aligned 4 global time zones in DOM across 24 hours with 75 ms latency, encoding state into shareable URL parameters despite 17 requests observed.",
+          "bestFor": "Distributed remote teams, coordinators, and frequent travelers comparing international time zones side-by-side without sign-in.",
+          "privacyVerdict": "Observed 16 outgoing network payloads during the session, including Google Analytics (analytics.google.com/g/collect), DoubleClick (stats.g.doubleclick.net/g/collect), Dotomi (media.msg.dotomi.com/s2s/header), and Google Funding Choices. Time zone conversions run client-side without requiring login.",
+          "benchmarkNotes": "Re-verified in CADES 2.0 session: searched 'Tokyo' in the place input, toggled 24-hour display mode, and triggered LINK TO THIS VIEW across 3 default time zones with 1084 ms max task, 0.00 CLS, and 16 analytics/ad payloads observed.",
           "alternativeTo": [
             "TimeAndDate",
             "Every Time Zone",
             "World Clock Widget"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       },
@@ -7369,15 +7149,15 @@
             "privacy": 16,
             "polish": 13
           },
-          "bestFor": "Distributed remote teams, coordinators, and frequent travelers coordinating meetings across multiple international time zones",
-          "privacyVerdict": "Observed 17 network payloads comprising Google Analytics, DoubleClick, and advertising exchange telemetry (Dotomi, Funding Choices). Time conversions are calculated client-side in the browser, but third-party ad networks track page impressions.",
-          "benchmarkNotes": "Aligned 4 global time zones in DOM across 24 hours with 75 ms latency, encoding state into shareable URL parameters despite 17 requests observed.",
+          "bestFor": "Distributed remote teams, coordinators, and frequent travelers comparing international time zones side-by-side without sign-in.",
+          "privacyVerdict": "Observed 16 outgoing network payloads during the session, including Google Analytics (analytics.google.com/g/collect), DoubleClick (stats.g.doubleclick.net/g/collect), Dotomi (media.msg.dotomi.com/s2s/header), and Google Funding Choices. Time zone conversions run client-side without requiring login.",
+          "benchmarkNotes": "Re-verified in CADES 2.0 session: searched 'Tokyo' in the place input, toggled 24-hour display mode, and triggered LINK TO THIS VIEW across 3 default time zones with 1084 ms max task, 0.00 CLS, and 16 analytics/ad payloads observed.",
           "alternativeTo": [
             "TimeAndDate",
             "Every Time Zone",
             "World Clock Widget"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       },
@@ -7563,6 +7343,48 @@
         "comparisons": []
       },
       {
+        "slug": "taimaa-net",
+        "name": "Taimaa.net",
+        "url": "https://taimaa.net/",
+        "hostname": "taimaa.net",
+        "category": "Productivity",
+        "categoryLabel": "Productivity",
+        "description": "Free, no-sign-up online timer for Japanese users.",
+        "coreTask": "Set and run a browser-based countdown timer without creating an account.",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/taimaa-net",
+        "badgeUrl": "https://nologin.tools/badge/taimaa-net",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 81,
+          "tier": "highly-recommended",
+          "tierLabel": "Highly Recommended",
+          "dimensions": {
+            "frictionless": 18,
+            "depth": 18,
+            "exportFreedom": 17,
+            "privacy": 15,
+            "polish": 13
+          },
+          "bestFor": "Japanese speakers, students, kitchen cooks, and Pomodoro focus workers seeking an ad-free, instant countdown timer with audio chime and browser notification support.",
+          "privacyVerdict": "Client-side timer and audio alert architecture. Countdown state machines, DOM intervals, and chime audio synthesis run strictly inside the local browser runtime. Observed network activity was limited to Cloudflare RUM performance monitoring; no timing logs or personal data are transmitted to remote servers.",
+          "benchmarkNotes": "Selected 1-minute preset and initiated countdown; executed smoothly from 00:01:00 to 00:00:00 with 0ms task freeze and zero layout shift, cleanly transitioning to '時間になりました' completion state. Network audit recorded only 1 Cloudflare RUM telemetry beacon.",
+          "alternativeTo": [
+            "TimerTab",
+            "Google Timer",
+            "Pomofocus",
+            "Toggl Track"
+          ],
+          "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
         "slug": "countlink-app",
         "name": "CountLink",
         "url": "https://countlink.app",
@@ -7581,66 +7403,25 @@
           "free": true
         },
         "cades": {
-          "score": 83,
+          "score": 80,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
             "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 17,
-            "polish": 13
+            "exportFreedom": 18,
+            "privacy": 12,
+            "polish": 14
           },
-          "bestFor": "Teachers, presenters, scrum masters, and live streamers who need a synchronized countdown timer that can be shared instantly across unlimited screens via a URL hash without a backend database or user account.",
-          "privacyVerdict": "Timer deadlines, durations, and display preferences are encoded directly into the URL hash fragment with no timer state stored on remote servers; observed 9 third-party telemetry payloads across GA4, Snowplow, Cloudflare RUM, and Mediavine.",
-          "benchmarkNotes": "Initiated a 10-minute countdown with 0ms freeze latency. Verified mechanical flip animation, copied sync link to clipboard, and downloaded a 1,476-byte standalone offline HTML timer file with 9 third-party analytics payloads recorded.",
+          "bestFor": "Teachers, workshop hosts, and streamers sharing a synchronized countdown or stopwatch across unlimited screens using a single URL hash or 5-character join code without accounts.",
+          "privacyVerdict": "Timer state is encoded client-side in the URL fragment without requiring an account, but 9 outgoing third-party telemetry and publisher tracking payloads were observed during testing (www.google-analytics.com/g/collect, /cdn-cgi/rum, some.growplow.events, and client-rapi-mediavine.recombee.com).",
+          "benchmarkNotes": "Filled event label Sprint Demo QA, started countdown (0ms max freeze, 0.06 CLS) producing hash URL #t=...&l=Sprint%20Demo%20QA and join code WRGGK, switched to Minimal view, copied 67-char sync URL to clipboard, and downloaded a clean 334-byte .ics calendar file.",
           "alternativeTo": [
             "Timer.net",
             "Toggl Track",
             "Online-Stopwatch"
           ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
-        "slug": "pomofocus-io",
-        "name": "Pomofocus",
-        "url": "https://pomofocus.io",
-        "hostname": "pomofocus.io",
-        "category": "Productivity",
-        "categoryLabel": "Productivity",
-        "description": "Customizable Pomodoro timer that works on desktop and mobile. Track your focus sessions, set custom durations, and manage tasks with a clean interface.",
-        "coreTask": "Time your work sessions using the Pomodoro technique",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/pomofocus-io",
-        "badgeUrl": "https://nologin.tools/badge/pomofocus-io",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 16,
-            "polish": 13
-          },
-          "bestFor": "Direct browser-based Pomodoro time-boxing, interval customization, and local task tracking without account creation.",
-          "privacyVerdict": "Timer countdowns and task items operate strictly within client-side memory and localStorage; however, 83 telemetry and programmatic ad-exchange payloads (Google Analytics, Criteo, Pubmatic) were recorded on page load.",
-          "benchmarkNotes": "Switched timer to 5-minute Short Break mode and ran countdown to 04:59 with pause toggle verified. Monitored 83 outgoing ad-tech network payloads. Observed 100ms max task latency and verified configuration persistence across browser localStorage keys (_iiq_fdata, _GUSM). Confirmed that detailed CSV reports require user authentication while core timers remain functional without login.",
-          "alternativeTo": [
-            "Forest App",
-            "Toggl Track",
-            "Be Focused"
-          ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
@@ -7663,26 +7444,26 @@
           "free": true
         },
         "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 78,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
             "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 16,
-            "polish": 13
+            "depth": 17,
+            "exportFreedom": 15,
+            "privacy": 14,
+            "polish": 14
           },
-          "bestFor": "Knowledge workers, students, and remote professionals seeking a distraction-free Pomodoro timer and task estimation suite with keyboard shortcuts and zero tracking of task contents.",
-          "privacyVerdict": "Client-side productivity suite operating entirely within the browser. Task names, complexity ratings, and tracking logs persist in local localStorage. Network egress is strictly limited to 4 telemetry beacons (GA4 and Cloudflare RUM); zero user-entered task data is transmitted to external servers.",
-          "benchmarkNotes": "Tested core Pomodoro countdown with keyboard shortcuts and sound selection. Navigated to the Task Estimator, added subtask Migrate CSS to Tailwind (3 Pomodoros, 75 min), verified localStorage serialization, and triggered the printable tracking sheet export with 0ms freeze and 0.01 CLS.",
+          "bestFor": "Keyboard-driven Pomodoro focus sessions with customizable intervals, audio alarms, and local session history without signup.",
+          "privacyVerdict": "Timer settings and session counts run locally in the browser without login; 2 telemetry beacons (www.google-analytics.com/g/collect and /cdn-cgi/rum) were observed during the tested session.",
+          "benchmarkNotes": "Opened Settings modal, updated #pomodoro-timer-minutes to 30 via Set Times, started countdown to 29:59, and toggled Stop with 58ms max task freeze, 0.02 CLS, and 2 analytics/RUM payloads.",
           "alternativeTo": [
             "Pomofocus",
             "Toggl Track",
             "Marinara Timer",
             "Forest"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }
@@ -7735,6 +7516,48 @@
         "comparisons": []
       },
       {
+        "slug": "taimaa-net",
+        "name": "Taimaa.net",
+        "url": "https://taimaa.net/",
+        "hostname": "taimaa.net",
+        "category": "Productivity",
+        "categoryLabel": "Productivity",
+        "description": "Free, no-sign-up online timer for Japanese users.",
+        "coreTask": "Set and run a browser-based countdown timer without creating an account.",
+        "isFeatured": false,
+        "detailUrl": "https://nologin.tools/tool/taimaa-net",
+        "badgeUrl": "https://nologin.tools/badge/taimaa-net",
+        "capabilities": {
+          "clientSideOnly": false,
+          "worksOffline": false,
+          "openSource": false,
+          "free": true
+        },
+        "cades": {
+          "score": 81,
+          "tier": "highly-recommended",
+          "tierLabel": "Highly Recommended",
+          "dimensions": {
+            "frictionless": 18,
+            "depth": 18,
+            "exportFreedom": 17,
+            "privacy": 15,
+            "polish": 13
+          },
+          "bestFor": "Japanese speakers, students, kitchen cooks, and Pomodoro focus workers seeking an ad-free, instant countdown timer with audio chime and browser notification support.",
+          "privacyVerdict": "Client-side timer and audio alert architecture. Countdown state machines, DOM intervals, and chime audio synthesis run strictly inside the local browser runtime. Observed network activity was limited to Cloudflare RUM performance monitoring; no timing logs or personal data are transmitted to remote servers.",
+          "benchmarkNotes": "Selected 1-minute preset and initiated countdown; executed smoothly from 00:01:00 to 00:00:00 with 0ms task freeze and zero layout shift, cleanly transitioning to '時間になりました' completion state. Network audit recorded only 1 Cloudflare RUM telemetry beacon.",
+          "alternativeTo": [
+            "TimerTab",
+            "Google Timer",
+            "Pomofocus",
+            "Toggl Track"
+          ],
+          "testedAt": "2026-09"
+        },
+        "comparisons": []
+      },
+      {
         "slug": "countlink-app",
         "name": "CountLink",
         "url": "https://countlink.app",
@@ -7753,66 +7576,25 @@
           "free": true
         },
         "cades": {
-          "score": 83,
+          "score": 80,
           "tier": "highly-recommended",
           "tierLabel": "Highly Recommended",
           "dimensions": {
             "frictionless": 18,
             "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 17,
-            "polish": 13
+            "exportFreedom": 18,
+            "privacy": 12,
+            "polish": 14
           },
-          "bestFor": "Teachers, presenters, scrum masters, and live streamers who need a synchronized countdown timer that can be shared instantly across unlimited screens via a URL hash without a backend database or user account.",
-          "privacyVerdict": "Timer deadlines, durations, and display preferences are encoded directly into the URL hash fragment with no timer state stored on remote servers; observed 9 third-party telemetry payloads across GA4, Snowplow, Cloudflare RUM, and Mediavine.",
-          "benchmarkNotes": "Initiated a 10-minute countdown with 0ms freeze latency. Verified mechanical flip animation, copied sync link to clipboard, and downloaded a 1,476-byte standalone offline HTML timer file with 9 third-party analytics payloads recorded.",
+          "bestFor": "Teachers, workshop hosts, and streamers sharing a synchronized countdown or stopwatch across unlimited screens using a single URL hash or 5-character join code without accounts.",
+          "privacyVerdict": "Timer state is encoded client-side in the URL fragment without requiring an account, but 9 outgoing third-party telemetry and publisher tracking payloads were observed during testing (www.google-analytics.com/g/collect, /cdn-cgi/rum, some.growplow.events, and client-rapi-mediavine.recombee.com).",
+          "benchmarkNotes": "Filled event label Sprint Demo QA, started countdown (0ms max freeze, 0.06 CLS) producing hash URL #t=...&l=Sprint%20Demo%20QA and join code WRGGK, switched to Minimal view, copied 67-char sync URL to clipboard, and downloaded a clean 334-byte .ics calendar file.",
           "alternativeTo": [
             "Timer.net",
             "Toggl Track",
             "Online-Stopwatch"
           ],
-          "testedAt": "2026-09"
-        },
-        "comparisons": []
-      },
-      {
-        "slug": "pomofocus-io",
-        "name": "Pomofocus",
-        "url": "https://pomofocus.io",
-        "hostname": "pomofocus.io",
-        "category": "Productivity",
-        "categoryLabel": "Productivity",
-        "description": "Customizable Pomodoro timer that works on desktop and mobile. Track your focus sessions, set custom durations, and manage tasks with a clean interface.",
-        "coreTask": "Time your work sessions using the Pomodoro technique",
-        "isFeatured": false,
-        "detailUrl": "https://nologin.tools/tool/pomofocus-io",
-        "badgeUrl": "https://nologin.tools/badge/pomofocus-io",
-        "capabilities": {
-          "clientSideOnly": true,
-          "worksOffline": false,
-          "openSource": false,
-          "free": false
-        },
-        "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
-          "dimensions": {
-            "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 16,
-            "polish": 13
-          },
-          "bestFor": "Direct browser-based Pomodoro time-boxing, interval customization, and local task tracking without account creation.",
-          "privacyVerdict": "Timer countdowns and task items operate strictly within client-side memory and localStorage; however, 83 telemetry and programmatic ad-exchange payloads (Google Analytics, Criteo, Pubmatic) were recorded on page load.",
-          "benchmarkNotes": "Switched timer to 5-minute Short Break mode and ran countdown to 04:59 with pause toggle verified. Monitored 83 outgoing ad-tech network payloads. Observed 100ms max task latency and verified configuration persistence across browser localStorage keys (_iiq_fdata, _GUSM). Confirmed that detailed CSV reports require user authentication while core timers remain functional without login.",
-          "alternativeTo": [
-            "Forest App",
-            "Toggl Track",
-            "Be Focused"
-          ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-12"
         },
         "comparisons": []
       },
@@ -7835,26 +7617,26 @@
           "free": true
         },
         "cades": {
-          "score": 82,
-          "tier": "highly-recommended",
-          "tierLabel": "Highly Recommended",
+          "score": 78,
+          "tier": "capable-utility",
+          "tierLabel": "Capable Utility",
           "dimensions": {
             "frictionless": 18,
-            "depth": 18,
-            "exportFreedom": 17,
-            "privacy": 16,
-            "polish": 13
+            "depth": 17,
+            "exportFreedom": 15,
+            "privacy": 14,
+            "polish": 14
           },
-          "bestFor": "Knowledge workers, students, and remote professionals seeking a distraction-free Pomodoro timer and task estimation suite with keyboard shortcuts and zero tracking of task contents.",
-          "privacyVerdict": "Client-side productivity suite operating entirely within the browser. Task names, complexity ratings, and tracking logs persist in local localStorage. Network egress is strictly limited to 4 telemetry beacons (GA4 and Cloudflare RUM); zero user-entered task data is transmitted to external servers.",
-          "benchmarkNotes": "Tested core Pomodoro countdown with keyboard shortcuts and sound selection. Navigated to the Task Estimator, added subtask Migrate CSS to Tailwind (3 Pomodoros, 75 min), verified localStorage serialization, and triggered the printable tracking sheet export with 0ms freeze and 0.01 CLS.",
+          "bestFor": "Keyboard-driven Pomodoro focus sessions with customizable intervals, audio alarms, and local session history without signup.",
+          "privacyVerdict": "Timer settings and session counts run locally in the browser without login; 2 telemetry beacons (www.google-analytics.com/g/collect and /cdn-cgi/rum) were observed during the tested session.",
+          "benchmarkNotes": "Opened Settings modal, updated #pomodoro-timer-minutes to 30 via Set Times, started countdown to 29:59, and toggled Stop with 58ms max task freeze, 0.02 CLS, and 2 analytics/RUM payloads.",
           "alternativeTo": [
             "Pomofocus",
             "Toggl Track",
             "Marinara Timer",
             "Forest"
           ],
-          "testedAt": "2026-09"
+          "testedAt": "2026-11"
         },
         "comparisons": []
       }

@@ -7,6 +7,7 @@ import { sameTags } from '../../lib/content-dates.mjs';
 import { eq, and, ne } from 'drizzle-orm';
 import { api } from '../../lib/api';
 import { urlToSlug } from '../../lib/utils';
+import { siteKey } from '../../lib/submission-gates';
 import { TAG_DEFINITIONS } from '../../lib/tags';
 import { validateDiscordUrl, validateGitHubProfileUrl, validateRepoUrl, validateTwitterUrl } from '../../lib/github';
 
@@ -232,9 +233,9 @@ export const POST: APIRoute = async ({ request, locals }) => {
       }
       const results = await env.DB.batch([
         env.DB.prepare(
-          `UPDATE tools SET url = ?, slug = ?
+          `UPDATE tools SET url = ?, slug = ?, site_key = ?
            WHERE id = ? AND EXISTS (SELECT 1 FROM edit_suggestions WHERE id = ? AND status = 'pending')`
-        ).bind(newUrl, newSlug, edit.toolId, editId),
+        ).bind(newUrl, newSlug, siteKey(newUrl), edit.toolId, editId),
         env.DB.prepare(`UPDATE edit_suggestions SET status = 'approved' WHERE id = ? AND status = 'pending'`).bind(editId),
       ]);
       if (results.some(result => !result.success) || Number(results.at(-1)?.meta?.changes || 0) !== 1) {

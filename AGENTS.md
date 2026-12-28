@@ -18,8 +18,8 @@ Dual-brand strategy: **nologin.tools** is the product/website brand, **NoLoginTo
 - **Styling**: Tailwind CSS v4 + `@tailwindcss/typography` (prose styles for blog)
 - **Package Manager**: pnpm
 - **Cron & Automation**: Antigravity modular agentic skills (`.agents/skills/`): patrol orchestrator (`.agents/skills/autonomous-patrol/`: hard gates, triage, health anomaly review, rolling regression scan, ecosystem, SEO), **daily deep-evaluation quota** (`.agents/skills/daily-evaluation/`: ≥10 pending evaluations + 3 re-evaluations of approved tools per day (anomalies first, then stalest), separate session), vetting & ingestion (`.agents/skills/submission-review/`), CADES 2.0 evaluation (`.agents/skills/tool-evaluation/`), health & ecosystem (`.agents/skills/health-patrol/`), technical SEO (`.agents/skills/daily-seo-audit/`) + GitHub Actions: daily export (`data-export.yml`), full-catalog health checks twice daily (`health-check.yml`)
-- **Operations state**: `src/data/regression-ledger.json` (committed: per-tool scan rotation (40 tools/day, ~8-day cycle) + open regression anomalies + lastDeepEvalAt); `reports/` (gitignored, local: triage reports, `evaluation-queue.json`, `evaluations/<date>.jsonl` quota evidence, regression reports)
-- **Build Data**: D1 REST API → `build-data.json` → static HTML (every 6h scheduled rebuild)
+- **Operations state**: `src/data/regression-ledger.json` (committed: per-tool scan rotation (70 tools/day, ~10-day cycle) + open regression anomalies + lastDeepEvalAt); `reports/` (gitignored, local: triage reports, `evaluation-queue.json`, `evaluations/<date>.jsonl` quota evidence, regression reports)
+- **Build Data**: D1 REST API → `src/data/build-data.json` (approved tools only, no `submitterEmail` PII) + `src/data/approved-slugs.json` (~15 KB lightweight index for Worker edge routing) → static HTML (twice-daily scheduled rebuild at UTC 04:00 & 16:00)
 
 ## Project Structure
 
@@ -260,8 +260,8 @@ sites/org/                # NologinTools.org — organization authority site (in
 
 ## i18n (Internationalization)
 
-- **Supported locales**: `en` (default, no URL prefix), `zh`, `ja`, `ko`, `es`, `fr`, `de`, `pt` (URL prefix `/{lang}/`)
-- **Types**: `Locale` type and `LOCALES` array from `src/i18n/config.ts`
+- **Supported locales**: `en` (default, no URL prefix) and `zh` (URL prefix `/zh/`). Legacy retired locales (`ja`, `ko`, `es`, `fr`, `de`, `pt`) 301-redirect cleanly at the edge (`src/entrypoint.ts` / `src/lib/canonical-redirects.ts`).
+- **Types**: `Locale` type and `LOCALES` array from `src/i18n/config.ts` (`['en', 'zh']`)
 - **Core functions** (from `src/i18n/utils.ts`):
   - `t(locale, key, params?)` — synchronous translation lookup with English fallback and `{placeholder}` interpolation
   - `loadTranslations(locale)` — async loader, must be `await`ed in page frontmatter before calling `t()`
@@ -371,8 +371,16 @@ Automated blog cross-posting triggered after Deploy workflow completes on main.
 ## CI/CD
 
 - **Workflow**: `.github/workflows/deploy.yml`
-- **Triggers**: push to `main` → deploy | PR to `main` → build check only | manual `workflow_dispatch` → deploy | **scheduled cron every 6h** (`0 */6 * * *`) → rebuild with fresh D1 data
-- **Jobs** (main branch / schedule / dispatch): `migrate` → `deploy-app` (fetch build data + build + `wrangler pages deploy`)
+- **Triggers**: push to `main` (ignoring `regression-ledger.json`, `reports/**`, `docs/**`, `*.md`) → deploy | PR to `main` → build check only | manual `workflow_dispatch` → deploy | **scheduled cron twice daily** (`0 4,16 * * *`) → rebuild with fresh D1 data
+- **Jobs** (main branch / schedule / dispatch): `migrate` (only on `migrations/**` changes or `workflow_dispatch`) → `deploy-app` (fetch approved-only build data + refresh OTA extension index + build + `wrangler pages deploy`)
+- **D1 Free-Tier Read Hygiene**:
+  - `tools.site_key` (indexed via migration `0009`) powers O(log N) site-duplicate checks (`findSiteDuplicate`) without `url LIKE` table scans; `tools(submitter_ip_hash, submitted_at)` and `tools(submitter_email, submitted_at)` index rate limits.
+  - `GET /api/queue` uses indexed `COUNT(*)` + `LIMIT` slices and 5-minute Cloudflare POP Cache API TTL (`s-maxage=300`).
+  - `scripts/run-health-checks.mjs` bounds effective-status queries to 14 days (`idx_health_checks_checked_at`) and prunes observations older than 30 days.
+  - Edge routing (`src/entrypoint.ts` & `src/middleware.ts`) imports only `src/data/approved-slugs.ts` (~15 KB), never full `build-data.json` or `tool-editorial.json`.
+- **SEO Tier-1 Sitemap & Badge Links**:
+  - `/sitemap-tools-{en,zh}.xml` apply Tier-1 Holdback (`src/lib/sitemap-tier.mjs`: `CADES ≥ 80`, `isFeatured`, or explicit badge; never `emergency-only` `<70`). Tools scoring `<70` emit `noindex`.
+  - New badge embed snippets (`src/lib/badge-core.mjs`) link to indexable `/tool/{slug}` pages (legacy `/badge/{slug}` links remain supported by `detectBadgeDisplayType`).
 - **Jobs** (PR): `build-check` only (mock build data + pnpm build)
 - **D1 database_id**: Real ID stored directly in `wrangler.jsonc` (not sensitive — access requires API token)
 - **GitHub Secrets required**: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`
@@ -424,9 +432,10 @@ To uphold the highest quality bar for **nologin.tools**, any AI assistant or age
 
 All ongoing operational tasks — including submission auditing, dogfooding, approval, database updates, and multi-language translation — are to be performed directly by the **Local AI Agent** rather than outsourced to mechanical scripts or third-party translation APIs:
 
-1. **Agent-Authored Contextual Translation**:
+1. **Agent-Authored Contextual Translation (EN + ZH)**:
    - Because the Local Agent performs live dogfooding with `ego-browser`, it possesses deep context on what each tool actually does, how it works, and its privacy characteristics.
-   - When a tool is approved, the Local Agent directly writes the localized translations for all 7 supported non-English locales (`zh`, `ja`, `ko`, `es`, `fr`, `de`, `pt`) into `src/data/translations/{locale}.json`.
+   - When a tool is approved, the Local Agent directly writes bilingual `en` + `zh` editorial entries into `src/data/tool-editorial.json` and Chinese listing copy into `src/data/translations/zh.json`.
+   - Standard (non-badge) pending submissions require **CADES overall ≥ 78** with clear functional differentiation to prevent directory dilution.
    - Each entry contains:
      - `description`: 1–2 natural, fluent sentences explaining the core value, highlighting its zero-login / local-first / privacy nature using idiomatic localized phrasing (e.g. 纯前端/免登录/无需注册, ブラウザ完結/ログイン不要, 로그인 없이/로컬 처리, sin registro/en el navegador, sans inscription/côté client, ohne Anmeldung/lokal, sem login/no navegador).
      - `coreTask`: A concise, action-oriented verb phrase summarizing what the user achieves.
