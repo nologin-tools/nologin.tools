@@ -4837,60 +4837,64 @@
   },
   "wave-webaim-org": {
     "en": {
-      "bestFor": "Auditing websites for WCAG accessibility compliance, color contrast violations, and screen-reader navigable hierarchy.",
+      "bestFor": "Auditing publicly reachable web pages for WCAG accessibility errors, ARIA landmarks, reading order, and color contrast via in-page visual overlays without signing up.",
       "pros": [
-        "Groundbreaking in-situ visual overlays highlighting accessibility errors directly on top of rendered web elements",
-        "Comprehensive coverage of WCAG 2.1 and 2.2 guidelines spanning contrast, alt text, ARIA roles, and heading order",
-        "Zero registration barrier for evaluating any publicly accessible webpage"
+        "Injects clickable WCAG error, alert, feature, structural, and ARIA badges directly onto the rendered target DOM with a Styles ON/OFF toggle and bottom HTML Code inspector",
+        "Includes five structured inspection panels (Details, Reference, Order, Structure, Contrast) plus an interactive foreground/background hex, alpha, and lightness contrast tester with WCAG AA/AAA verdicts and page desaturation",
+        "Runs immediately from a single URL input with zero login prompts, ads, or cookie popups, and produces a shareable hash permalink for the evaluated URL"
       ],
       "cons": [
-        "Online scanner can only audit publicly reachable URLs and cannot inspect password-protected intranets or local dev servers without installing the browser extension"
+        "No direct JSON, CSV, or PDF report download in the free web scanner; machine-readable export requires the paid WAVE API",
+        "The hosted web scanner fetches submitted URLs server-side, so password-protected pages or localhost builds require the separate browser extension"
       ],
-      "privacyVerdict": "The non-profit evaluation service fetches public web pages for accessibility inspection with zero tracking scripts, zero advertising beacons, and no behavioral profiling cookies.",
+      "privacyVerdict": "WAVE's hosted scanner fetches the submitted public URL server-side to generate the report. Zero third-party analytics, ad, or tracking payload requests were observed during the tested session (0 outgoing payloads recorded after navigation).",
       "alternativeTo": [
         "Google Lighthouse",
         "axe DevTools",
         "IBM Equal Access Accessibility Checker"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "capable-utility",
-      "benchmarkNotes": "Audited example.com returning 0 errors, 1 alert, and AIM score 10/10; visual icon badges rendered directly on the DOM; 0 tracking telemetry payloads observed.",
-      "testedAt": "2026-09"
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Audited https://example.com at /report#/https://example.com returning 0 errors, 0 contrast errors, 2 alerts, 7 language features, 1 ARIA hidden item, and AIM Score 10/10. Inspected Details, Contrast (8.59:1 WCAG AA/AAA pass readout), and the syntax-highlighted Code drawer with 0ms max main-thread freeze, 0.05 CLS, and 0 outgoing payload beacons.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-29T02:44:25.356Z"
     },
     "zh": {
-      "bestFor": "快速审查公开网页的 WCAG 无障碍合规性、色彩对比度缺陷与屏幕阅读器层级结构。",
+      "bestFor": "无需注册即可通过页面内可视化标注，审计公开网页的 WCAG 无障碍错误、ARIA 地标、阅读顺序与色彩对比度。",
       "pros": [
-        "首创原位视觉标注引擎，将无障碍警告图标直接贴合在渲染出的网页 DOM 节点上",
-        "全面覆盖 WCAG 2.1 与 2.2 标准，涵盖对比度、图片替代文本、ARIA 属性及标题层级",
-        "完全无需注册账号，输入任意公开网址即可即时生成审查报告"
+        "直接在目标页面渲染的 DOM 上叠加可点击的错误、警告、结构与 ARIA 图标，并提供样式开关与底部 HTML 源码抽屉",
+        "内置 Details、Reference、Order、Structure、Contrast 五大面板，支持前景/背景色十六进制、透明度与明度滑块实时测算 WCAG AA/AAA 对比度及页面去色",
+        "首页单输入框即刻生成报告，无登录弹窗、无广告且支持通过 URL 哈希直链分享检测结果"
       ],
       "cons": [
-        "在线网页版仅能抓取互联网公网页面，内部局域网或需登录的页面须搭配本地浏览器插件运行"
+        "免费网页版未提供 JSON、CSV 或 PDF 报告下载，机器可读导出需使用付费 WAVE API",
+        "在线扫描由服务端抓取公开 URL，需登录的内网或本地开发页面须改用其浏览器扩展"
       ],
-      "privacyVerdict": "该非营利学术机构服务在扫描无障碍属性时无第三方广告商接入，抓包监控记录到 0 个外部遥测请求，不记录用户行为指纹。",
+      "privacyVerdict": "WAVE 在线扫描会由服务端抓取所提交的公开网页以生成报告；本次实测会话中未观察到第三方统计、广告或追踪载荷请求（外发载荷记录为 0）。",
       "alternativeTo": [
         "Google Lighthouse",
         "axe DevTools",
         "IBM Equal Access Accessibility Checker"
       ],
       "productScore": {
-        "overall": 72,
-        "frictionless": 17,
-        "depth": 13,
-        "exportFreedom": 15,
-        "privacy": 15,
-        "polish": 12
+        "overall": 80,
+        "frictionless": 19,
+        "depth": 20,
+        "exportFreedom": 14,
+        "privacy": 14,
+        "polish": 13
       },
-      "verdictTier": "capable-utility",
-      "benchmarkNotes": "完成 example.com 可访问性审查，输出 0 项错误与 10/10 满分评价；DOM 实时挂载可视化审查徽章；测试会话捕获 0 次遥测出站。",
-      "testedAt": "2026-09"
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测扫描 https://example.com（/report#/https://example.com），返回 0 错误、0 对比度错误、2 警告、7 语言特性、1 处 ARIA hidden 及 AIM 10/10 分；逐一验证 Details、Contrast（8.59:1，WCAG AA/AAA 通过）与底部 Code 源码面板，主线程最大阻塞 0ms、CLS 0.05、外发追踪载荷 0。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-29T02:44:25.356Z"
     }
   },
   "metatags-io": {

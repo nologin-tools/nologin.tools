@@ -6988,27 +6988,16 @@
     "lastSignals": []
   },
   "urbexology-com": {
-    "lastDeepEvalAt": "2026-12-09T02:58:53.355Z",
+    "lastDeepEvalAt": "2026-12-29T02:38:50.868Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
-      "at": "2026-12-09T02:58:53.355Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified guest access via 'Access without login', searched 'Zollverein', opened 18 Categories, and inspected marker GPS links (51.52191,6.92646) to Google Maps/Street View/Google Earth/ArcGIS with zero auth wall; Pro copy applies only to optional Pro spots.",
+      "at": "2026-12-29T02:38:50.868Z",
+      "closed": [
+        "paywall_copy"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2026-12-28T06:08:51.904Z",
-        "lastSeenAt": "2026-12-28T06:08:51.904Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-urbexology-com-intent-1798438115619.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-urbexology-com-outcome-1798438115619.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-28T06:08:51.904Z",
     "lastTitle": "Abandoned Places Near Me - Urban Exploration - Lost Places - Urbex",
     "lastSignals": [
@@ -7213,9 +7202,16 @@
   },
   "wave-webaim-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-15T06:11:48.044Z",
+    "lastScanAt": "2026-12-29T02:44:25.373Z",
     "lastTitle": "WAVE Web Accessibility Evaluation Tools",
-    "lastSignals": []
+    "lastSignals": [],
+    "lastDeepEvalAt": "2026-12-29T02:44:25.373Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-12-29T02:44:25.373Z",
+      "closed": []
+    }
   },
   "weatherbutton-com-en": {
     "lastDeepEvalAt": "2026-12-26T03:08:59.044Z",
@@ -7271,24 +7267,16 @@
     "lastSignals": []
   },
   "whisperweb-site": {
-    "lastDeepEvalAt": "2026-12-12T02:59:55.383Z",
+    "lastDeepEvalAt": "2026-12-29T02:41:04.856Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 87, highly-recommended)",
-      "at": "2026-12-12T02:59:55.383Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified local WebGPU Whisper transcription of sample.wav (0.08 MB) in 1.0s with clean 52-byte SRT download, zero login wall, and only 1 /cdn-cgi/rum beacon after opting out of analytics.",
+      "at": "2026-12-29T02:41:04.856Z",
+      "closed": [
+        "probe_failed"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "probe_failed",
-        "severity": "medium",
-        "evidence": "Rolling probe produced no inspection result",
-        "firstSeenAt": "2026-12-28T06:12:43.726Z",
-        "lastSeenAt": "2026-12-28T06:12:43.726Z",
-        "seenCount": 1,
-        "evidencePaths": []
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-28T06:12:43.726Z",
     "lastSignals": [
       "probe_failed"
