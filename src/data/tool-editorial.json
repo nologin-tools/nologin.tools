@@ -39350,5 +39350,275 @@
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-26T03:08:59.010Z"
     }
+  },
+  "steelringforge-com-forged-steel-weight-calculator": {
+    "en": {
+      "bestFor": "Mechanical engineers and forging buyers estimating per-piece and batch weights for rolled steel rings, round bars, and gear blanks in kg and lb without signing up.",
+      "pros": [
+        "Covers four forging geometries (rolled ring, round bar, solid disc, bored gear blank) with labeled SVG dimension diagrams and carbon/alloy (7.85 g/cm3) or stainless (7.93 g/cm3) density presets.",
+        "Live mm/in unit conversion preserves exact physical dimensions and recalculates single-piece and batch weights immediately as inputs change.",
+        "One-click Copy estimate writes a clean 6-line plain-text summary (178 chars) to the clipboard with zero promotional watermark or auth gate."
+      ],
+      "cons": [
+        "Limited to two fixed steel density presets without a custom density field for titanium, aluminum, or nickel alloys.",
+        "Export is restricted to clipboard text copy with no CSV or printable specification sheet download."
+      ],
+      "privacyVerdict": "Weight calculations execute locally in the browser with no dimension inputs sent to any calculation endpoint; 2 outgoing analytics payloads (POST www.google-analytics.com/g/collect) were observed during the test session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Updated #calc-od from 1200 to 1500 mm on a rolled ring (ID 850 mm, H 220 mm, qty 4, 7.85 g/cm3), recomputing per-piece weight to 2,071.9 kg (4,567.7 lb) and batch total to 8,287.5 kg (18,270.8 lb); toggled button[data-units='in'] to convert OD to 59.0551181 in while keeping mass identical, and clicked Copy estimate to capture 178 clean clipboard chars (0ms max freeze, 0.00 CLS, 2 GA4 collect payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:39:10.380Z"
+    },
+    "zh": {
+      "bestFor": "适合机械工程师与锻件采购人员免登录快速估算轧制钢环、圆棒轴及齿轮毛坯的单件与批量重量（支持公制与英制切换）。",
+      "pros": [
+        "内置轧制钢环、圆棒/轴、实心圆盘、带孔齿轮毛坯 4 种锻件几何形态及 SVG 尺寸示意图，支持碳钢/合金钢（7.85 g/cm³）与不锈钢（7.93 g/cm³）密度切换。",
+        "支持 mm 与 in 实时无损换算，修改外径或单位后立即重算单件与批量公斤/磅重量。",
+        "点击 Copy estimate 可一键复制 6 行 178 字符的纯文本估算摘要，无水印且无登录拦截。"
+      ],
+      "cons": [
+        "仅提供两种固定钢材密度预设，不支持自定义钛合金、铝合金或其他材料密度。",
+        "仅支持剪贴板文本复制，缺少 CSV 导出或可打印规格单下载功能。"
+      ],
+      "privacyVerdict": "重量计算在浏览器本地即时完成，未观察到用户输入尺寸外发至计算接口；测试期间捕获到 2 条 Google Analytics 4 遥测请求（POST www.google-analytics.com/g/collect）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 74,
+        "frictionless": 18,
+        "depth": 13,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测将轧制钢环 #calc-od 由 1200 改为 1500 mm（内径 850 mm、高度 220 mm、数量 4、密度 7.85 g/cm³），单件重量实时重算为 2,071.9 kg（4,567.7 lb），批量总重 8,287.5 kg；点击 button[data-units='in'] 将外径换算为 59.0551181 in 且重量保持一致；点击 Copy estimate 捕获 178 字符无水印剪贴板摘要（最长阻塞 0ms，CLS 0.00，2 条 GA4 统计请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:39:10.381Z"
+    }
+  },
+  "glosx-app": {
+    "en": {
+      "bestFor": "Rail travelers planning multi-leg train itineraries across Europe, Japan, China, or the USA with carrier names, transfer durations, and station guides without creating an account.",
+      "pros": [
+        "Turns natural-language trip prompts into structured multi-leg rail itineraries listing operators (e.g., SBB InterCity, RhB Bernina Express, Trenord Regional), segment durations, and transfer stops.",
+        "Supports Europe, Japan, China, and USA presets, an 8-language UI switcher, dark mode, Destination Roulette, and optional PWA installation.",
+        "Zero login wall or credit gate for generating custom itineraries, with responsive layout stability (62ms max freeze, 0.02 CLS)."
+      ],
+      "cons": [
+        "Displays a cookie consent dialog on arrival followed by a bottom PWA install banner that briefly overlaps the generated itinerary card.",
+        "Relies on affiliate booking links (Omio, Klook, Booking.com) and only provides clipboard text copy rather than PDF or ICS calendar export."
+      ],
+      "privacyVerdict": "Server-side AI planning sends the trip prompt to POST glosx-backend-production.up.railway.app/api/route-planner; after clicking Decline on the cookie dialog, only 2 outgoing payloads were observed in total (that backend API call plus POST /cdn-cgi/rum for Cloudflare RUM).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked Decline on cookie prompt, entered 'Train from Zurich to Milan via Bernina Express, 3 days' into #aiInput, and clicked Generate Itinerary; within 6s received a 3-leg, 8h 20m plan (Zurich->Chur SBB InterCity 1h 15m, Chur->Tirano RhB Bernina Express 4h 05m, Tirano->Milan Trenord Regional 2h 30m) with a Copy itinerary button (max freeze 62ms, CLS 0.02, 2 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:41:30.896Z"
+    },
+    "zh": {
+      "bestFor": "适合计划欧洲、日本、中国或美国多段铁路自由行的旅客，免登录即可生成包含运营商、换乘耗时与车站指引的完整火车行程。",
+      "pros": [
+        "输入自然语言旅行需求即可生成结构化多段联程火车方案，列出具体承运商（如 SBB InterCity、RhB Bernina Express、Trenord Regional）、每段时长与中转站。",
+        "覆盖欧洲、日本、中国、美国铁路区域，内置 8 种界面语言、深色模式、目的地转盘及 PWA 安装支持。",
+        "无需注册或消耗额度即可直接规划行程，页面渲染流畅稳定（最长阻塞 62ms，CLS 0.02）。"
+      ],
+      "cons": [
+        "首次访问会弹出 Cookie 询问框，关闭后底部还会浮现 PWA 安装提示条，略微遮挡生成的行程卡片。",
+        "通过 Omio、Booking 等订票联盟链接变现，导出仅提供复制文本，缺少 PDF 或 ICS 日历文件导出。"
+      ],
+      "privacyVerdict": "核心行程规划由服务端处理，会将用户输入发送至 POST glosx-backend-production.up.railway.app/api/route-planner；点击拒绝可选 Cookie 后，全程仅捕获 2 条外发请求（上述后端规划接口与 1 条 Cloudflare RUM POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 16,
+        "depth": 16,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测点击 Decline 关闭 Cookie 弹窗，在 #aiInput 输入 'Train from Zurich to Milan via Bernina Express, 3 days' 并点击 Generate Itinerary，约 6 秒返回 3 段联程方案（苏黎世-库尔 SBB 1h15m、库尔-蒂拉诺 RhB 伯尔尼纳快车 4h05m、蒂拉诺-米兰 Trenord 2h30m，总计 8h20m）并提供 Copy itinerary 按钮（最长阻塞 62ms，CLS 0.02，共 2 条外发载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:41:30.897Z"
+    }
+  },
+  "dahdaw213-github-io-dailyfate-site": {
+    "en": {
+      "bestFor": "Individuals wanting a private, no-login daily mindfulness, habit check-in, and reflective coaching workspace with local storage, bilingual EN/ZH UI, and 9:16 poster export.",
+      "pros": [
+        "Opens directly into a multi-view app (Circle Chat, Growth Hub, About You, Settings) with instant EN/ZH switching and zero sign-up or ad clutter.",
+        "Supports a built-in local response engine plus optional BYOK API connections (OpenAI Compatible, OpenRouter, Google Gemini) stored on-device.",
+        "Export 9:16 Poster generates a clean 1080x1920 PNG (1,146,949 bytes) with valid magic bytes and zero watermark without gating behind login."
+      ],
+      "cons": [
+        "Default built-in local responses are brief template-style prompts; richer conversational coaching requires configuring a personal API key.",
+        "Days 2-7 of the 7-Day Guided Journeys and two collector poster themes require a paid Plus/Founding pass, and there is no chat log JSON/Markdown export."
+      ],
+      "privacyVerdict": "Zero outgoing network payloads (0 requests) were observed across landing, Circle Chat, Growth Hub check-in, Settings inspection, and 1080x1920 PNG poster export; messages, habits, and optional BYOK keys remain in browser storage unless the user explicitly connects an external LLM provider.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Clicked Open App to enter /app/, submitted '@Claire I have three competing deadlines...' in Circle Chat textarea and received an immediate local Mindfulness Reset reply, inspected Settings (confirming Built-in Local Free default and BYOK providers), logged a Bright check-in in Growth Hub, and clicked Export 9:16 Poster to download a valid 1080x1920 PNG (1,146,949 bytes, 0ms max freeze, 0.01 app CLS, 0 outgoing payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:44:19.747Z"
+    },
+    "zh": {
+      "bestFor": "适合希望免登录、零追踪进行每日精力打卡、微习惯推进与正念反思的用户，支持中英双语、本地引擎/BYOK 接口及高清 9:16 卡片海报导出。",
+      "pros": [
+        "点击 Open App 即可进入含 Circle Chat、Growth Hub、About You 与 Settings 的完整工作台，支持中英即时切换且无登录墙或广告。",
+        "默认内置本地回复引擎，同时支持用户自填 OpenAI Compatible、OpenRouter 或 Google Gemini 个人 API Key（仅存本机）。",
+        "免费点击 Export 9:16 Poster 可直接下载 1080×1920 高清无水印 PNG 海报（实测 1,146,949 字节，魔数校验正常）。"
+      ],
+      "cons": [
+        "默认内置本地引擎的对话回复偏短且模板化，需要深度开放对话时需自行配置第三方大模型 API Key。",
+        "7 天引导课程的第 2–7 天及部分海报主题属于 Plus/Founding 付费项，且暂不支持聊天记录 JSON/Markdown 导出。"
+      ],
+      "privacyVerdict": "从落地页、Circle Chat 对话、Settings 检查、Growth Hub 打卡到 1080×1920 海报导出的完整测试过程中共观察到 0 条外发网络载荷；除非用户主动配置外部大模型 API Key，否则对话、习惯和配置均保存在浏览器本地存储中。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 18,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测点击 Open App 进入 /app/，在 Circle Chat 文本框输入针对多任务截止日期的提问并点击 Send 即刻收到本地 Mindfulness Reset 引导；检查 Settings 确认本地默认引擎与 BYOK 选项；在 Growth Hub 完成 Bright 精力打卡并点击 Export 9:16 Poster，免登录导出 1080×1920 无水印 PNG（1,146,949 字节，最长阻塞 0ms，应用内 CLS 0.01，0 条外发请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:44:19.748Z"
+    }
+  },
+  "stylesvg-com-svg-editor": {
+    "en": {
+      "bestFor": "Developers and designers who need to quickly inspect SVG layer trees, edit fills, strokes, opacity, or raw XML code, and export clean SVG files without signing up.",
+      "pros": [
+        "Parses uploaded SVG files up to 10 MB into an interactive layer tree (16 layers detected on sample.svg) with canvas selection handles.",
+        "Supports per-element fill, stroke color, stroke width, opacity slider, rotation, z-order controls, deletion, undo/redo, and Design/Code switching.",
+        "Exports modified SVG directly with valid dimensions (800x600, 2,049 bytes) and zero watermark or login gate, plus one-click Copy code."
+      ],
+      "cons": [
+        "Loads Microsoft Clarity session analytics alongside Cloudflare RUM and first-party event beacons (22 outgoing telemetry payloads observed).",
+        "In-editor export outputs SVG or copied XML only; raster PNG export requires navigating to the companion SVG-to-PNG page."
+      ],
+      "privacyVerdict": "Uploaded SVG parsing, stroke modification, and SVG export executed client-side without uploading vector file contents; however, 22 outgoing analytics payloads were observed during testing (POST s.clarity.ms/collect, POST /cdn-cgi/rum, POST /api/gk/beacon, and POST /api/gk/event).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded sample.svg (2,088 bytes) into the browser editor, parsed 16 vector layers, selected the circle element, updated stroke width input from 6 to 12 with instant canvas redraw, and clicked Download SVG to export a verified 800x600 watermark-free SVG (2,049 bytes; 0ms max freeze on editor, 0.01 CLS, 22 telemetry payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:53:50.170Z"
+    },
+    "zh": {
+      "bestFor": "适合开发者与设计师免登录快速解析 SVG 图层树、调整填充色/描边/不透明度或源码，并直接导出无水印矢量文件。",
+      "pros": [
+        "支持上传最大 10 MB SVG 或粘贴源码，自动解析为可交互图层树（实测 sample.svg 解析出 16 个图层）并在画布框选定位。",
+        "支持单元素修改填充、描边颜色与线宽、不透明度滑块、旋转、层级调整、删除、撤销/重做以及 Design/Code 视图切换。",
+        "免登录直接导出编辑后的纯净 SVG（实测 800×600，2,049 字节，无水印）并支持一键复制源码。"
+      ],
+      "cons": [
+        "页面加载了 Microsoft Clarity、Cloudflare RUM 及站点自建埋点（全程捕获 22 条统计遥测请求）。",
+        "编辑器页内仅支持导出 SVG 和复制代码，转换为 PNG 需跳转至同站配套转换页。"
+      ],
+      "privacyVerdict": "SVG 解析、图层属性编辑与文件导出均在浏览器本地完成，未观察到矢量文件内容上传；但实测期间捕获到 22 条外发分析遥测请求（POST s.clarity.ms/collect、POST /cdn-cgi/rum、POST /api/gk/beacon 与 POST /api/gk/event）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 18,
+        "depth": 19,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测上传 sample.svg（2,088 字节）并解析出 16 个矢量图层，选中 circle 元素将描边宽度由 6 修改为 12 后画布即时重绘加粗，点击 Download SVG 无登录导出 800×600 无水印有效 SVG（2,049 字节；编辑器主线程阻塞 0ms，CLS 0.01，捕获 22 条统计遥测载荷）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T02:53:50.171Z"
+    }
+  },
+  "propfirmconsistency-com": {
+    "en": {
+      "bestFor": "Futures and forex prop firm traders verifying best-day consistency ratios across 22 firms (97 plan rules), simulating what-if trading days, and saving JSON snapshots locally without an account.",
+      "pros": [
+        "Preloaded with 97 plan rules across 22 prop firms (Topstep, Apex, FTMO, Tradeify, FundedNext, My Funded Futures, etc.) plus configurable profit denominators and strict (<) vs. inclusive (<=) boundaries.",
+        "Supports both Quick check and Daily P&L modes with bulk day paste, dynamic day rows, and an interactive What-if simulator showing how a hypothetical session narrows the consistency gap.",
+        "Exports a clean 920-byte JSON state file via Save (with matching Restore file import) alongside Copy result, with zero login wall or ads."
+      ],
+      "cons": [
+        "Export formats cover JSON state snapshots and clipboard text only, with no CSV trade-log export.",
+        "Includes lightweight analytics telemetry (stats.n8nhub.org and Cloudflare RUM) rather than zero network beacons."
+      ],
+      "privacyVerdict": "All consistency calculations, Daily P&L entries, and JSON state exports run locally in the browser with no financial inputs sent to any server; 4 lightweight analytics payloads (POST stats.n8nhub.org/api/event and POST /cdn-cgi/rum) were observed during testing.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Updated #total-profit to 5200 under a 30% limit (showing 34.62% and $800.00 additional profit needed), switched to Daily P&L mode, edited #day-3 to 2400 and added a trading day (44.44%, $2,600.00 gap), entered 900 in #scenario-amount What-if preview (recomputing to 38.10% / $1,700.00 gap), and clicked Save to export a verified 920-byte JSON file (0ms max freeze, 0.01 CLS, 4 analytics payloads).",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T03:03:32.676Z"
+    },
+    "zh": {
+      "bestFor": "适合期货与外汇自营交易（Prop Firm）考核交易员免登录核算最佳单日盈利占比、模拟新交易日盈亏缺口并本地保存 JSON 方案。",
+      "pros": [
+        "内置 22 家主流自营交易机构（Topstep、Apex、FTMO、Tradeify、FundedNext 等）的 97 套考核规则，并可自定义分母口径（全天净利/仅盈利日/仅盈利单）及边界条件（<= 或 <）。",
+        "支持 Quick check 快速核验与 Daily P&L 逐日录入/批量粘贴双模式，内置 What-if 假设模拟实时计算新交易日如何缩小达标缺口。",
+        "零广告、零登录，点击 Save 可直接导出 920 字节标准 JSON 存档并支持 Restore 导入恢复，同时提供一键复制结果。"
+      ],
+      "cons": [
+        "导出仅支持 JSON 状态备份与剪贴板文本，不支持 CSV 交易明细表导出。",
+        "页面存在少量基础统计请求（stats.n8nhub.org 与 Cloudflare RUM），非完全零信标。"
+      ],
+      "privacyVerdict": "所有盈亏核算、假设情景模拟与 JSON 存档导出均在浏览器本地完成，未观察到任何交易金额上传；测试期间捕获 4 条轻量统计请求（POST stats.n8nhub.org/api/event 与 POST /cdn-cgi/rum）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测在 30% 规则下将 #total-profit 改为 5200（实时算出 34.62%、需补盈利 $800.00），切至 Daily P&L 修改 #day-3 为 2400 并新增交易日（44.44%、缺口 $2,600.00），在 What-if #scenario-amount 输入 900 实时预演为 38.10%/缺口 $1,700.00，点击 Save 免登录导出 920 字节有效 JSON（最长阻塞 0ms，CLS 0.01，4 条统计请求）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-30T03:03:32.676Z"
+    }
   }
 }

@@ -1491,6 +1491,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-12-25T02:52:27.274Z"
   },
+  "dahdaw213-github-io-dailyfate-site": {
+    "lastDeepEvalAt": "2026-12-30T02:44:19.761Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-12-30T02:44:19.761Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-30T02:44:19.761Z"
+  },
   "dataformatkit-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-26T02:38:59.502Z",
@@ -2253,38 +2264,23 @@
     "lastSignals": []
   },
   "focus2grow-app-dealcove": {
-    "openAnomalies": [
-      {
-        "code": "cross_host_redirect",
-        "severity": "medium",
-        "evidence": "focus2grow.app → b2b.focus2grow.app",
-        "firstSeenAt": "2026-12-29T06:07:02.845Z",
-        "lastSeenAt": "2026-12-29T06:07:02.845Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-focus2grow-app-dealcove-intent-1798524411217.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-focus2grow-app-dealcove-outcome-1798524411217.png"
-        ]
-      },
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Einfaches CRM für kleine Unternehmen · Dealcove\" → \"Find suppliers, buyers and distribution partners | Focus2Grow\"",
-        "firstSeenAt": "2026-12-29T06:07:02.845Z",
-        "lastSeenAt": "2026-12-29T06:07:02.845Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-focus2grow-app-dealcove-intent-1798524411217.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-focus2grow-app-dealcove-outcome-1798524411217.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:07:02.845Z",
     "lastTitle": "Find suppliers, buyers and distribution partners | Focus2Grow",
     "lastSignals": [
       "cross_host_redirect",
       "title_changed"
-    ]
+    ],
+    "lastDeepEvalAt": "2026-12-30T02:33:18.322Z",
+    "lastResolution": {
+      "outcome": "rejected",
+      "note": "Cross-host redirect from focus2grow.app/dealcove/ to b2b.focus2grow.app (B2B matchmaking enquiry page); Dealcove CRM tool removed.",
+      "at": "2026-12-30T02:33:18.322Z",
+      "closed": [
+        "cross_host_redirect",
+        "title_changed"
+      ]
+    }
   },
   "fomrix-com-stl-viewer": {
     "openAnomalies": [],
@@ -2602,6 +2598,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-28T03:02:22.195Z"
+  },
+  "glosx-app": {
+    "lastDeepEvalAt": "2026-12-30T02:41:30.915Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 75, capable-utility)",
+      "at": "2026-12-30T02:41:30.915Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-30T02:41:30.915Z"
   },
   "glyahh-top-flatnest": {
     "lastDeepEvalAt": "2026-11-22T02:53:07.536Z",
@@ -3763,27 +3770,16 @@
     "lastSignals": []
   },
   "makegridfinity-cc-gridfinity-generator-online": {
-    "lastDeepEvalAt": "2026-12-14T02:46:38.148Z",
+    "lastDeepEvalAt": "2026-12-30T02:37:00.622Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
-      "at": "2026-12-14T02:46:38.148Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified core 3D WebGL Gridfinity bin customization (#c-gx=3, Wireframe/X-Ray modes, real-time volume/dimensions/print estimate) and Download Binary STL (.stl) — Free (184,884 bytes, 3,696 triangles) remain fully free without login. Upgrade to Pro only gates optional Full-Drawer ZIP bundle. Observed 4 outgoing payloads (POST /cdn-cgi/rum, POST www.google-analytics.com/g/collect).",
+      "at": "2026-12-30T02:37:00.622Z",
+      "closed": [
+        "paywall_copy"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2026-12-29T06:16:17.775Z",
-        "lastSeenAt": "2026-12-29T06:16:17.775Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-makegridfinity-cc-gridfinity-generator-online-intent-1798524966175.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-makegridfinity-cc-gridfinity-generator-online-outcome-1798524966175.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:16:17.775Z",
     "lastTitle": "Gridfinity Bin Generator Online | Free STL & 3MF Files",
     "lastSignals": [
@@ -5292,6 +5288,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-12-25T02:46:04.158Z"
   },
+  "propfirmconsistency-com": {
+    "lastDeepEvalAt": "2026-12-30T03:03:32.695Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-30T03:03:32.695Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-30T03:03:32.695Z"
+  },
   "ps-keepmot-com": {
     "openAnomalies": [
       {
@@ -5693,30 +5700,17 @@
     "lastSignals": []
   },
   "remove-bg": {
-    "openAnomalies": [
-      {
-        "code": "cross_host_redirect",
-        "severity": "medium",
-        "evidence": "remove.bg → canva.com",
-        "firstSeenAt": "2026-12-29T06:15:32.257Z",
-        "lastSeenAt": "2026-12-29T06:15:32.257Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-remove-bg-intent-1798524917088.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-remove-bg-outcome-1798524917088.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:15:32.257Z",
     "lastSignals": [
       "cross_host_redirect"
     ],
     "lastTitle": "Background Remover: Remove image background for free | Canva",
-    "lastDeepEvalAt": "2026-12-14T02:34:45.962Z",
+    "lastDeepEvalAt": "2026-12-30T02:35:12.405Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 72, capable-utility)",
-      "at": "2026-12-14T02:34:45.962Z",
+      "outcome": "cleared",
+      "note": "Verified remove.bg redirects to Canva Background Remover (Dec 2026 official migration) and still processes portrait cutouts and downloads clean 400x260 RGBA PNG (34,795 bytes, no watermark) without login. Existing score 72/capable-utility remains accurate.",
+      "at": "2026-12-30T02:35:12.405Z",
       "closed": [
         "cross_host_redirect"
       ]
@@ -6234,6 +6228,17 @@
     "lastTitle": "Stayput: Free File Tools That Never Upload Your Files",
     "lastSignals": []
   },
+  "steelringforge-com-forged-steel-weight-calculator": {
+    "lastDeepEvalAt": "2026-12-30T02:39:10.404Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 74, capable-utility)",
+      "at": "2026-12-30T02:39:10.404Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-30T02:39:10.404Z"
+  },
   "stencilmytattoo-com-try-on-tattoo": {
     "lastDeepEvalAt": "2026-11-18T02:40:29.932Z",
     "lastResolution": {
@@ -6356,6 +6361,17 @@
     "lastScanAt": "2026-12-25T06:07:00.726Z",
     "lastTitle": "StyleGPT – AI Ghost Mannequin Apparel Product Photo Studio",
     "lastSignals": []
+  },
+  "stylesvg-com-svg-editor": {
+    "lastDeepEvalAt": "2026-12-30T02:53:50.186Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-12-30T02:53:50.186Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-30T02:53:50.186Z"
   },
   "subsuperscript-com": {
     "openAnomalies": [],
