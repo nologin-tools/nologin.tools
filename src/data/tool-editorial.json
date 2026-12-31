@@ -39620,5 +39620,545 @@
       "testedAt": "2026-12",
       "contentUpdatedAt": "2026-12-30T03:03:32.676Z"
     }
+  },
+  "jianzhou-quote-deed-page": {
+    "en": {
+      "bestFor": "Export sellers and small manufacturers calculating CNY-to-USD unit quotes, buyer counter-offer margins, and formatted buyer quotation sheets without signing in.",
+      "pros": [
+        "Combines unit purchase/packaging costs, fixed setup and freight fees, payment fee percentage, target margin, and daily Frankfurter CNY/USD reference rates to compute suggested USD price, break-even price, and -2% FX downside impact",
+        "Includes an integrated quotation composer with live buyer preview, freight/tax term fields, standalone HTML draft download (5,051 bytes verified), Print/Save PDF, plain-text copy, and a Save offline copy control",
+        "Switches cleanly between Chinese and English interfaces with zero login gate or commercial branding watermark on exported quotes"
+      ],
+      "cons": [
+        "Hardwired to CNY-to-USD quoting rather than arbitrary multi-currency pairs",
+        "Switching interface language triggered a 0.22 CLS layout shift, and the page emits a Cloudflare RUM telemetry beacon (POST /cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "Cost inputs, buyer counter-offers, and seller letterhead fields stayed in browser state during calculation and standalone HTML quotation export with no quote-data POST observed; 1 outgoing telemetry payload was captured (POST /cdn-cgi/rum), alongside optional daily Frankfurter exchange-rate lookup.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Toggled Chinese to English UI, updated Purchase/pc (#cost) to 22.50 CNY (recalculating Suggested price to $5.02 USD/PC, total $602.40, profit 804.53 CNY, break-even $4.00, and flagging loss at $3.20 offer), entered Seller name 'Shenzhen Crafts Ltd' in the Prepare a quotation modal, and exported a clean 5,051-byte standalone HTML draft (Q-20261231-JKKMS) with 0ms max freeze, 0.22 CLS, and 1 observed /cdn-cgi/rum payload.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:40:47.784Z"
+    },
+    "zh": {
+      "bestFor": "适合外贸卖家与中小型工厂免登录测算人民币转美元报价、评估买家还价利润空间并直接生成规范英文报价单。",
+      "pros": [
+        "整合采购单价、包装、固定打样/运杂费、收款费率、目标利润率与 Frankfurter 每日参考汇率，实时算出建议报价、保本单价、最低达标订量与汇率下跌 2% 敏感度",
+        "内置报价单制作器，提供实时买家预览、运费/税费条款、5,051 字节独立 HTML 草稿下载、打印/另存 PDF、复制文本以及离线版下载",
+        "支持中英文界面切换，全程免登录且导出报价单无平台强制水印"
+      ],
+      "cons": [
+        "默认固定为 CNY 转 USD 计价，不支持任意多币种自由组合",
+        "切换中英文界面时出现 0.22 CLS 布局偏移，且页面存在 Cloudflare RUM 遥测上报（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "报价测算与报价单生成均在浏览器端完成，未观察到成本或客户抬头数据外发；本次测试共捕获 1 条外发性能遥测请求（POST /cdn-cgi/rum），并可选拉取 Frankfurter 每日参考汇率。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 80,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 17,
+        "privacy": 16,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测切换英文界面并将采购单价（#cost）修改为 22.50 元，建议报价实时更新为 $5.02/件、总额 $602.40、预计利润 ¥804.53、保本价 $4.00 并提示 $3.20 还价亏损；在报价单弹窗填写抬头“Shenzhen Crafts Ltd”后通过 Download draft 导出 5,051 字节独立 HTML 草稿（Q-20261231-JKKMS），最大主线程阻塞 0ms、CLS 0.22、外发遥测 1 条（/cdn-cgi/rum）。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:40:47.785Z"
+    }
+  },
+  "files-share-com": {
+    "en": {
+      "bestFor": "Users transferring large files (up to 10 GB) or snippets across devices using a 6-character code or share link without creating an account.",
+      "pros": [
+        "Completed full upload-to-download round-trip without registration: uploaded a 53-byte file, generated 6-character code CEXKRA and share link, and decrypted/downloaded the exact 53-byte payload",
+        "Offers delete-after-download (24h max) or 3-day retention, an optional link-only end-to-end encryption toggle where the key stays off-server, and a companion Share Text tab",
+        "Clean side-by-side Send/Receive layout with dark mode, localized UI, and zero main-thread jank (0ms max freeze)"
+      ],
+      "cons": [
+        "Loads Google Analytics and DoubleClick tracking beacons (analytics.google.com/g/collect and stats.g.doubleclick.net/g/collect)",
+        "Default 6-character code transfer stores the decryption key temporarily on the server until download/expiry unless the optional E2EE link toggle is manually enabled"
+      ],
+      "privacyVerdict": "Files are encrypted in the browser before streaming to the relay backend (POST files-share.com/api/upload/init, transfer.files-share.com/api/upload/stream/*, /api/upload/complete); default 6-code mode stores the key temporarily on the server until download unless link-only E2EE is toggled on. Third-party tracking beacons to analytics.google.com/g/collect and stats.g.doubleclick.net/g/collect were also observed (8+ payloads total).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Uploaded 53-byte test-upload.txt via file input and Upload button, generated code CEXKRA (https://files-share.com/download/CEXKRA), entered CEXKRA into Receive Files, and downloaded the byte-identical 53-byte decrypted file with zero auth trap and zero watermark; observed 8+ outgoing payloads (upload relay APIs + GA/DoubleClick), 0ms max freeze, 0.11 CLS.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:43:45.981Z"
+    },
+    "zh": {
+      "bestFor": "适合跨设备免登录传输大文件（最高 10 GB）或临时文本片段的用户，通过 6 位提取码或链接快速完成一次性分享。",
+      "pros": [
+        "免登录完成上传至下载完整闭环：上传 53 字节测试文件并生成 6 位提取码 CEXKRA 与分享链接，接收端输入提取码即解密下载字节完全一致的原文件",
+        "支持下载后即删（最长 24 小时）或保留 3 天、可选纯链接端到端加密开关（密钥不上传服务器），并附带跨设备分享文本标签页",
+        "左右分栏发送/接收界面清晰，支持深色模式与中文界面，测试期间最大主线程阻塞 0ms"
+      ],
+      "cons": [
+        "页面加载了 Google Analytics 与 DoubleClick 统计追踪请求（analytics.google.com/g/collect 与 stats.g.doubleclick.net/g/collect）",
+        "默认 6 位密钥模式会在下载前将密钥临时保存在服务端，需手动开启“端到端加密”开关才可避免密钥上云"
+      ],
+      "privacyVerdict": "文件在浏览器端加密后通过中转接口上传（POST files-share.com/api/upload/init、transfer.files-share.com/api/upload/stream/* 与 /api/upload/complete）；默认 6 位码模式会在下载前暂存密钥，开启端到端加密后密钥仅存于链接中。实测同时捕获发往 analytics.google.com/g/collect 与 stats.g.doubleclick.net/g/collect 的第三方统计请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 78,
+        "frictionless": 18,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 12,
+        "polish": 13
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测上传 53 字节 test-upload.txt 并生成提取码 CEXKRA，在接收端输入提取码后无登录拦截直接解密下载字节完全一致的 53 字节原文件，状态自动标记为已下载；共捕获 8 条以上外发请求（含上传接口及 GA/DoubleClick），最大阻塞 0ms，CLS 0.11。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:43:45.982Z"
+    }
+  },
+  "struda-app": {
+    "en": {
+      "bestFor": "Architects, industrial designers, and makers opening, editing, measuring, and converting SketchUp (.skp) and 3D mesh files in a WebGPU browser workspace without signing up.",
+      "pros": [
+        "Runs a multi-canvas WebGPU 3D CAD workstation in-browser with SketchUp-style modeling, inspection, and camera tools (Push/Pull, Line, Arc, Offset, Tape Measure, Section Plane, Tags, Materials, unit switcher mm/cm/m/in/ft)",
+        "Supports nine clean local export formats (SKP 2021+, STL, 3MF, OBJ+MTL zip, GLB, PLY, FBX, DAE/COLLADA, PNG); verified valid 2,036-byte glTF 2.0 binary GLB export (magic bytes 67 6c 54 46) with zero watermark or login wall",
+        "Parsed a 12-triangle STL cube in 0.60s with 0ms max editor freeze and 0.01 CLS across view, edge-weight, and unit switches"
+      ],
+      "cons": [
+        "Loads third-party ad/consent telemetry and first-party metrics (16 observed payloads to pagead2.googlesyndication.com/pagead/ping, fundingchoicesmessages.google.com, and POST /api/m)",
+        "Optional AI Render feature is credit-limited (2 free renders) and triggers a top-right popover prompt inside the editor"
+      ],
+      "privacyVerdict": "Uploaded 3D mesh parsing, WebGPU rendering, and GLB export executed locally in the browser with no model upload observed; however, 16 outgoing telemetry/ad-script payloads were captured to POST /api/m, fundingchoicesmessages.google.com/el/*, and pagead2.googlesyndication.com/pagead/ping.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 22,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded 1.3 KB 12-triangle test-cube.stl straight from landing into the /app WebGPU 3-canvas workstation (opened in 0.60s, 20.0 mm cube), toggled Top view, Thick edges, and cm units (updating Entity Info to 2.00 cm), and exported via File > Export GLB into a verified 2,036-byte glTF 2.0 binary artifact (magic header glTF v2) with zero auth trap, 0ms editor freeze (74ms landing load), 0.01 CLS, and 16 observed ad/metrics payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:46:04.661Z"
+    },
+    "zh": {
+      "bestFor": "适合建筑师、工业设计师与创客免登录在浏览器 WebGPU 工作台中打开、编辑、测量并多格式转换 SketchUp（.skp）与 3D 网格模型。",
+      "pros": [
+        "基于 WebGPU 多画布构建浏览器端 3D CAD 工作台，提供类似 SketchUp 的推拉、直线、圆弧、偏移、卷尺测量、剖切面、图层标签、材质库与 mm/cm/m/in/ft 单位切换",
+        "支持 9 种无水印导出格式（SKP 2021+、STL、3MF、OBJ+MTL、GLB、PLY、FBX、DAE/COLLADA、PNG）；实测导出 2,036 字节合法 glTF 2.0 二进制 GLB 文件，无登录拦截",
+        "0.60 秒解析 12 三角面 STL 立方体，编辑器内切换视角、边线粗细与单位时最大阻塞 0ms、CLS 0.01"
+      ],
+      "cons": [
+        "页面加载第三方广告/合规遥测与站内埋点（实测捕获 16 条外发请求，发往 pagead2.googlesyndication.com/pagead/ping、fundingchoicesmessages.google.com 与 POST /api/m）",
+        "附加的 AI 渲染功能限免 2 次，并在编辑器右上角弹出推广提示框"
+      ],
+      "privacyVerdict": "3D 网格解析、WebGPU 渲染与 GLB 导出均在本地浏览器完成，未观察到模型文件上传；但实测捕获 16 条发往 POST /api/m、fundingchoicesmessages.google.com 与 pagead2.googlesyndication.com/pagead/ping 的外发广告与统计遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 18,
+        "depth": 22,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测在首页直接上传 1.3 KB 12 三角面 test-cube.stl 进入 /app WebGPU 三画布编辑器（0.60 秒打开，尺寸 20.0 mm），切换 Top 视角、Thick 边线与 cm 单位（实体尺寸同步变为 2.00 cm），通过 File > Export GLB 导出经魔数校验的 2,036 字节 glTF 2.0 二进制文件，无登录陷阱；编辑器阻塞 0ms（首页 74ms），CLS 0.01，共捕获 16 条广告/统计外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:46:04.661Z"
+    }
+  },
+  "not1103-github-io-querylatch": {
+    "en": {
+      "bestFor": "Paid-search specialists and agencies auditing proposed Google Ads negative keyword lists against historical search terms reports in the browser without granting ad-account access.",
+      "pros": [
+        "Accurately evaluates Broad, Phrase, and Exact negative match rules against uploaded CSV/TSV reports (up to 12 MB) or pasted tables, computing matched conversions, exclusive conversion impact per rule, and zero-conversion spend",
+        "Supports interactive what-if simulation by toggling individual negative keywords, filtering to converting searches only, comparing exact-only drafts, and handling comma vs. point decimal formats across 5 UI languages",
+        "Exports clean UTF-8 CSV conflict reports (365 bytes verified, zero watermark or login gate) alongside Save enabled list and Print summary controls with 0 observed outgoing payloads"
+      ],
+      "cons": [
+        "Covers historical search-term report matching only rather than live Google Ads API campaign/ad-group negative hierarchy sync",
+        "CSV/TSV uploads are capped at 12 MB per report"
+      ],
+      "privacyVerdict": "Zero outgoing payload-bearing network requests were observed during CSV upload, conflict rule matching, filtering, and CSV export in the tested session; while this bounded run alone does not prove offline architecture, no report data or tracking beacons left the browser.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Uploaded 5-row search-terms.csv and tested 5 negative rules (free, \"shoe repair\", [used sneakers], [used sneakers wholesale], cheap); QueryLatch correctly identified 4/5 matched rows, 8 matched conversions ($665 value, $9.40 zero-conv. cost), skipped non-exact [used sneakers], toggled 'With conversions only', and exported a valid 365-byte UTF-8 CSV with 0ms freeze, 0.00 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:48:07.991Z"
+    },
+    "zh": {
+      "bestFor": "适合投放优化师与代理商免授权 Google Ads 账号，在浏览器本地比对搜索词报告与拟添加否定关键词清单，提前拦截误杀转化词的风险。",
+      "pros": [
+        "准确解析 Google Ads 广泛、词组与完全匹配否定规则，支持最大 12 MB CSV/TSV 上传或直接粘贴表格，并计算命中转化数、单条规则独占转化及零转化花费",
+        "支持勾选模拟移除否定词、仅看有转化搜索词筛选、完全匹配草案对比、小数点/逗号格式切换及 5 种界面语言",
+        "实测无登录、无水印导出 365 字节标准 UTF-8 CSV 冲突报告，另支持导出启用列表与打印摘要，全程 0 条外发载荷"
+      ],
+      "cons": [
+        "仅基于历史搜索词报告做离线规则比对，无法同步 Google Ads 账号内广告系列/广告组级多层级否定词结构",
+        "单次上传 CSV/TSV 文件上限为 12 MB"
+      ],
+      "privacyVerdict": "本次测试期间在上传 CSV 报告、执行否定词冲突匹配、筛选与导出 CSV 全流程中未观察到任何外发载荷或第三方统计请求；尽管单次抓包不足以证明离线运行架构，但搜索词数据未触发网络外发。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 83,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测上传 5 行 search-terms.csv 并输入 5 条不同匹配类型否定词（free、\"shoe repair\"、[used sneakers]、[used sneakers wholesale]、cheap），准确识别 4/5 命中行、8 次命中转化（转化价值 665、零转化花费 9.4）且未误判 [used sneakers]；测试仅看有转化筛选并导出 365 字节 UTF-8 CSV，主线程阻塞 0ms、CLS 0.00、外发载荷 0 条。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:48:07.991Z"
+    }
+  },
+  "stillwater-labels-brayton-colton-workers-dev": {
+    "en": {
+      "bestFor": "Small businesses, event organizers, and individuals turning CSV/Excel spreadsheets into formatted Avery-compatible address labels, QR/barcode stickers, or envelopes without creating an account.",
+      "pros": [
+        "Maps pasted rows or uploaded CSV/Excel files onto 20+ Avery, EU L-series, and envelope templates (plus custom sizes) with live sheet preview, template tokens, bold first line, and click-to-skip for partly used sheets",
+        "Generates inline SVG QR codes and Code 128 barcodes alongside optional logo placement and alignment/numbering controls",
+        "Triggers browser Print / Save PDF directly with zero login wall, zero watermark, 0ms freeze, 0.01 CLS, and 0 observed outgoing payloads"
+      ],
+      "cons": [
+        "Free tier is capped at one label sheet (or 10 envelopes) per print run, and Save project requires a $9.99 one-time license key",
+        "No direct downloadable PDF file generator independent of browser print margins/scaling settings"
+      ],
+      "privacyVerdict": "Zero outgoing payload-bearing network requests were observed while pasting address rows, rendering 3 SVG QR labels, and triggering Print in the tested session; while this bounded capture alone does not prove offline architecture, no spreadsheet data or third-party trackers left the browser.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Pasted 3 multi-column CSV address rows into #data (auto-parsed as 3 rows, 5 columns on Avery 5160 30-up sheet), enabled Bold first line (#bold) and QR code generation (rendered 3 crisp inline SVG QR codes alongside addresses), and triggered Print with zero auth trap, 0ms max freeze, 0.01 CLS, and 0 observed outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:50:06.758Z"
+    },
+    "zh": {
+      "bestFor": "适合小微商户、活动组织者与个人免登录将 CSV/Excel 地址清单排版为 Avery/欧标标签纸、含二维码或条形码贴纸及信封并直接打印。",
+      "pros": [
+        "支持粘贴表格或上传 Excel/CSV，内置 20+ 款 Avery、欧洲 L 系列与信封尺寸模板及自定义规格，提供占位符模板、首行加粗与点击跳过已用贴纸位",
+        "内置实时矢量 SVG 二维码与 Code 128 条形码生成，支持添加 Logo 图片、对齐微调与编号",
+        "直接调用浏览器打印/另存 PDF，全程无登录拦截与水印，实测主线程阻塞 0ms、CLS 0.01、外发载荷 0 条"
+      ],
+      "cons": [
+        "免费版单次限打印 1 张整版标签纸（或 10 枚信封），多页连打与保存项目文件需一次性支付 $9.99 解锁",
+        "依赖浏览器打印窗口输出 PDF，未提供独立直出的 PDF 文件下载"
+      ],
+      "privacyVerdict": "本次测试期间在粘贴地址数据、渲染 3 枚 SVG 二维码标签并触发打印全流程中未观察到任何外发载荷或第三方统计请求；尽管单次抓包不足以证明离线运行架构，但地址清单未触发网络上传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 81,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 16,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测在 #data 粘贴 3 行 5 列地址 CSV，自动识别字段并排入 5160（30 格/页）实时预览，开启首行加粗与二维码模式后成功渲染 3 枚 SVG 二维码，点击 Print 直接拉起打印/PDF 输出且无登录拦截；最大阻塞 0ms、CLS 0.01、外发载荷 0 条。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:50:06.758Z"
+    }
+  },
+  "stillwater-n400-brayton-colton-workers-dev-n-400-trips-outside-us-html": {
+    "en": {
+      "bestFor": "U.S. naturalization applicants organizing mixed passport and flight dates into USCIS Form N-400 Part 10 reverse-chronological order and checking statutory physical-presence totals without uploading travel history.",
+      "pros": [
+        "Parses mixed date formats (MM/DD/YYYY, Month Day Year, ISO YYYY-MM-DD) plus unpaired Departure/Arrival lines into reverse-chronological Part 10 order using USCIS full-days-away counting",
+        "Flags missing return dates and trips exceeding 6 months that risk continuous-residence review, with toggles for 5-year vs. 3-year filing rules, MDY/DMY date order, and Spanish UI",
+        "Verified clean clipboard export (163 chars, 5 lines, zero watermark) and browser Print output with 0ms freeze, 0.00 CLS, and 0 observed outgoing payloads"
+      ],
+      "cons": [
+        "Country names appended to free-form date lines were left blank in the rendered Countries column in our test input, requiring manual entry or separator formatting",
+        "Exports via clipboard copy and browser print only, without a dedicated CSV or PDF file download"
+      ],
+      "privacyVerdict": "Zero outgoing payload-bearing network requests were observed while parsing travel dates, toggling statutory windows, copying the formatted list, and triggering Print in the tested session; while this bounded run alone does not prove offline architecture, no travel records or analytics beacons left the browser.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Pasted 6 mixed-format lines (including unpaired Departure/Arrival rows, a 191-day trip, and an unclosed Aug 15 2025 departure) into #d; the tool sorted 4 completed trips (10, 191, 13, 18 days away = 232 away / 1,594 in U.S. vs 913 threshold), flagged both the missing return and >6-month absence, switched to 3-year rule (#r), and passed Copy list (163 chars) + Print list with 0ms freeze, 0.00 CLS, and 0 outgoing payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:52:18.157Z"
+    },
+    "zh": {
+      "bestFor": "适合美国入籍 Form N-400 申请人免登录整理杂乱的出入境日期，自动按 Part 10 倒序排版、核算离境整天数并核对 5 年/3 年居住天数门槛。",
+      "pros": [
+        "支持混合日期格式（MM/DD/YYYY、英文月份、YYYY-MM-DD）及成对的 Departure/Arrival 航段行，自动按 USCIS 规则剔除出入境当天计算离境整天数并倒序排列",
+        "自动标记缺失返程日期与超过 6 个月的连续居住风险行程，支持 5 年/3 年申请规则、月日/日月格式切换与西班牙语界面",
+        "实测 Copy list（163 字符 5 行无水印）与 Print list 均无登录拦截，主线程阻塞 0ms、CLS 0.00、外发载荷 0 条"
+      ],
+      "cons": [
+        "自由空格分隔行尾附带的国家名称在测试中未自动填入 Countries 列，需手工补录或按特定格式输入",
+        "仅提供剪贴板复制与浏览器打印，不支持直接下载 CSV 或 PDF 文件"
+      ],
+      "privacyVerdict": "本次测试期间在粘贴出入境记录、切换 3 年/5 年规则、复制列表与触发打印全流程中未观察到任何外发载荷或第三方统计请求；尽管单次抓包不足以证明离线运行架构，但行程隐私数据未触发网络上传。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 18,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 15,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测向 #d 粘贴 6 行混合格式出入境记录（含成对 Departure/Arrival、191 天超长行程及缺返程记录），工具准确排序 4 段行程（10/191/13/18 天，合计离境 232 天、在美 1,594 天对比 913 天门槛）并同时警示缺返程与超 6 个月行程；切换 3 年规则并验证 Copy list（163 字符）与 Print list，阻塞 0ms、CLS 0.00、外发载荷 0 条。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:52:18.158Z"
+    }
+  },
+  "quicktool-ua-online-en": {
+    "en": {
+      "bestFor": "Freelancers, developers, and Ukrainian small-business owners looking for an ad-free 37-tool browser suite covering PDF/image utilities, invoices, CSV/JSON/text tools, and finance/tax calculators without signing up.",
+      "pros": [
+        "Bundles 37 browser-based tools across files (Merge PDF, Compress photos, EXIF Metadata Remover), text/dev (CSV-JSON-Markdown, Text Diff, JWT Decoder), and finance (Invoice Generator, Stripe/PayPal/Etsy/Upwork fees, Ukraine FOP/VAT/IBAN)",
+        "Verified Invoice Generator (/en/invoice-generator) live recalculation (adding 10% tax to $850 updated Total Due to $935.00), dynamic line items, multi-currency selector, and clean Print / Save as PDF output with zero watermark or login gate",
+        "Ad-free interface with instant tool search, dark/light theme toggle, 0ms max freeze, and 0.00 CLS"
+      ],
+      "cons": [
+        "Loads Google Analytics immediately on page load alongside Cloudflare RUM (4 observed payloads to www.google-analytics.com/g/collect and /cdn-cgi/rum), with a bottom banner offering cookieless mode",
+        "Landing page is a tool hub requiring one click to open an interactive tool, and Invoice Generator relies on browser Print rather than direct PDF binary download"
+      ],
+      "privacyVerdict": "Tool inputs and invoice draft fields stayed in the browser during testing with no user-data upload observed; however, 4 outgoing analytics and performance beacons were captured (POST www.google-analytics.com/g/collect and POST /cdn-cgi/rum) even after choosing 'No cookies'.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 16,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Opened hub /en/ (37 tools indexed), dismissed analytics banner via 'No cookies', navigated to /en/invoice-generator, filled #invFrom ('Kyiv Design Studio, 14 Khreshchatyk St'), set #invTax to 10% (updating live preview to Subtotal $850.00, Tax $85.00, Total Due $935.00), clicked '+ Add Item', and triggered 'Print / Save as PDF' cleanly with zero auth wall, 0ms freeze, 0.00 CLS, and 4 GA/RUM payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:55:45.012Z"
+    },
+    "zh": {
+      "bestFor": "适合自由职业者、开发者与跨境/乌克兰个体经营者免登录使用覆盖 PDF/图片处理、发票生成、CSV/JSON/文本对比与财税费率计算的 37 合一无广告浏览器工具箱。",
+      "pros": [
+        "整合 37 款浏览器端工具，覆盖文件（PDF 合并、图片压缩、EXIF 清除）、文本开发（CSV/JSON/Markdown 转换、文本 Diff、JWT 解码）及财税（多币种发票、平台手续费、乌克兰 FOP/VAT/IBAN）",
+        "实测发票生成器（/en/invoice-generator）实时重算准确（$850 加 10% 税率即时更新总额为 $935.00），支持增删明细行、多币种切换及无水印无登录的打印/另存 PDF",
+        "全站无广告，提供顶部工具检索与深浅色主题切换，实测主线程阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "页面加载即触发 Google Analytics 与 Cloudflare RUM 上报（实测捕获 4 条外发请求，发往 www.google-analytics.com/g/collect 与 /cdn-cgi/rum），即使选择无 Cookie 模式仍发送有限遥测",
+        "首页为工具导航页需点击进入具体工具，且发票导出依赖浏览器打印对话框而非直接下载 PDF 文件"
+      ],
+      "privacyVerdict": "实测期间发票明细与表单内容均在浏览器本地处理并自动暂存，未见业务数据上传；但实测捕获 4 条发往 www.google-analytics.com/g/collect 与 /cdn-cgi/rum 的外发统计及性能遥测请求。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 77,
+        "frictionless": 16,
+        "depth": 18,
+        "exportFreedom": 16,
+        "privacy": 13,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测在 /en/ 首页点击 No cookies 后进入 /en/invoice-generator，填入发件方 #invFrom、将税率 #invTax 设为 10%（预览即时更新税额 $85.00、总额 $935.00）、点击 + Add Item 新增条目并触发 Print / Save as PDF，全程无登录拦截；阻塞 0ms、CLS 0.00、捕获 4 条 GA/RUM 外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:55:45.012Z"
+    }
+  },
+  "launchyay-com-check": {
+    "en": {
+      "bestFor": "Indie makers and web developers pre-checking how a landing page renders in social link previews, Google search snippets, and non-JavaScript AI crawlers without creating an account.",
+      "pros": [
+        "Audits three concrete launch signals in one request: Open Graph share-card image/copy, Google SERP title/description preview, and raw server-rendered no-JS word count for AI crawlers",
+        "Verified accurate pass/fail contrast between nologin.tools (0 issues, 4,123 no-JS words, rendered OG card) and example.com (3 missing items: og:image, meta description, 25 no-JS words) with copyable HTML fixes and a 527-char 'Copy all for my coding agent' clipboard export",
+        "Ad-free with zero third-party analytics beacons observed (only essential POST launchyay.com/check), 0ms max freeze, and 0.00 CLS"
+      ],
+      "cons": [
+        "Checks one URL at a time across three core launch signals rather than full technical SEO/Lighthouse or multi-page crawling",
+        "Exports via clipboard copy only (no JSON, Markdown, or PDF file download), and shows a promotional LaunchYay listing card below results"
+      ],
+      "privacyVerdict": "Target URLs are fetched server-side through POST launchyay.com/check (2 payloads observed across two checks) to inspect raw server HTML and Open Graph assets; zero third-party analytics, RUM, or advertising trackers were observed during the session.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Submitted https://nologin.tools (returned 'Yay, nothing to fix', rendered OG preview card, Google snippet, and 4,123 no-JS words) and https://example.com (flagged 3 fixes: missing og:image, missing meta description, 25 no-JS words), then copied the 527-char 8-line 'Copy all for my coding agent' fix prompt with zero auth trap, 0ms max freeze, 0.00 CLS, and 2 first-party POST launchyay.com/check payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:58:27.887Z"
+    },
+    "zh": {
+      "bestFor": "适合独立开发者与站长上线前免登录快速预览网页在社交分享卡片、Google 搜索摘要及无 JavaScript AI 爬虫视角下的呈现效果并获取修复代码。",
+      "pros": [
+        "一次检测覆盖三项关键上线指标：社交分享图与 OG 卡片预览、Google SERP 摘要预览，以及无 JS 原始 HTML 文本与字数（供 AI 抓取检查）",
+        "实测准确区分 nologin.tools（0 项待修、4,123 个无 JS 词与完整 OG 卡片）和 example.com（检出缺 og:image、缺 meta description、仅 25 词三项问题），并生成 527 字符可一键复制给 Coding Agent 的修复提示",
+        "全站无广告且未观察到第三方统计追踪（仅必要的 POST launchyay.com/check 请求），最大阻塞 0ms、CLS 0.00"
+      ],
+      "cons": [
+        "聚焦单页三项核心上线元数据与无 JS 可读性检查，不提供全站爬取或完整 Lighthouse 性能审计",
+        "仅支持剪贴板复制（无 JSON/PDF 文件下载），结果底部附带 LaunchYay 榜单发布推广卡片"
+      ],
+      "privacyVerdict": "被检 URL 经由服务端接口 POST launchyay.com/check 抓取原始 HTML 与分享图（两次检测共捕获 2 条同类请求），实测全程未发现第三方统计、RUM 或广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 19,
+        "depth": 14,
+        "exportFreedom": 15,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "实测依次检测 https://nologin.tools（通过检测，展示 OG 卡片、Google 预览与 4,123 无 JS 词）与 https://example.com（检出缺分享图、缺描述与仅 25 词三项问题），并点击 Copy all for my coding agent 成功复制 527 字符 8 行修复指令，无登录拦截、阻塞 0ms、CLS 0.00，仅 2 条本站 POST 请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T02:58:27.887Z"
+    }
+  },
+  "comparetwolists-net": {
+    "en": {
+      "bestFor": "Operations teams, analysts, and everyday users comparing pasted lists or Excel/CSV columns up to 100,000 rows to isolate matches, missing items, and duplicates without formulas or login.",
+      "pros": [
+        "Imports TXT, CSV, and Excel (.xlsx) columns up to 100,000 rows per list with source-line provenance, leading-zero text ID preservation, whitespace trimming, case-insensitive matching, and dedicated Excel/Instagram/Strava/Spotify modes",
+        "Generates clean multi-sheet Excel workbooks ('Excel · all 3 groups' verified as 10,453-byte OOXML ZIP header 50 4b 03 04) alongside CSV, TXT, and clipboard copy with zero watermark or login gate",
+        "Ad-free English/Spanish interface with 0ms max main-thread freeze and 0.04 CLS across comparison and export"
+      ],
+      "cons": [
+        "Sends dual analytics telemetry by default (13 observed payloads to www.google-analytics.com/g/collect and stats.dawang.dev/api/send), requiring manual click on the footer opt-out",
+        "Very large workbooks remain bounded by browser memory and the 100,000-row per-list cap"
+      ],
+      "privacyVerdict": "List entries and Excel workbook generation ran in the browser with no list-data upload observed; however, 13 outgoing analytics payloads were captured to www.google-analytics.com/g/collect and stats.dawang.dev/api/send (an opt-out toggle is shown in the footer).",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Entered 5-row email lists into #list-a and #list-b with duplicates, mixed case, and leading/trailing spaces, enabled Ignore case, clicked Compare lists -> (correctly reported Only in A: 2, Only in B: 2, In both: 2, Duplicates in A: 1, Duplicates in B: 1 with source-line counts), and exported 'Excel · all 3 groups' into a valid 10,453-byte .xlsx artifact (PK magic bytes 50 4b 03 04) with 0ms freeze, 0.04 CLS, and 13 GA/Umami analytics payloads.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T03:01:11.706Z"
+    },
+    "zh": {
+      "bestFor": "适合运营、数据分析与办公用户免公式、免登录比对粘贴清单或最高 10 万行的 Excel/CSV 列，快速找出差异项、交集与重复值并导出多工作表 Excel。",
+      "pros": [
+        "支持粘贴或导入 TXT、CSV 与 Excel（.xlsx）指定列（每列最高 10 万行），保留前导零文本编号与源行号追踪，支持去空格、忽略大小写，并内置 Excel/Instagram/Strava/Spotify 专项比对模式",
+        "支持一键导出包含全部分组的多工作表 Excel（实测 10,453 字节合法 OOXML ZIP 魔数 50 4b 03 04），以及 CSV、TXT 与剪贴板复制，无水印且无登录拦截",
+        "界面无广告且支持英/西双语，实测主线程阻塞 0ms、CLS 0.04"
+      ],
+      "cons": [
+        "默认加载双重统计遥测（实测捕获 13 条外发请求，发往 www.google-analytics.com/g/collect 与 stats.dawang.dev/api/send），需在页脚手动关闭",
+        "单列表上限为 10 万行，超大表格受浏览器本地内存限制"
+      ],
+      "privacyVerdict": "列表比对与 .xlsx 导出均在浏览器本地完成，未观察到用户输入列表数据上传；但实测捕获 13 条发往 www.google-analytics.com/g/collect 与 stats.dawang.dev/api/send 的外发统计请求（页脚提供关闭开关）。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 82,
+        "frictionless": 19,
+        "depth": 18,
+        "exportFreedom": 19,
+        "privacy": 12,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测在 #list-a 与 #list-b 输入各 5 行含大小写、空格与重复项的邮箱列表，勾选 Ignore case 并执行 Compare lists（准确输出 Only in A: 2、Only in B: 2、In both: 2 及各自重复项与源行计数），通过 Excel · all 3 groups 导出经魔数校验的 10,453 字节合法 .xlsx 文件，阻塞 0ms、CLS 0.04、捕获 13 条 GA/统计外发请求。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T03:01:11.706Z"
+    }
+  },
+  "upiqrtool-com": {
+    "en": {
+      "bestFor": "Indian merchants, freelancers, and community organizers generating scannable UPI payment QR codes, counter signs, sticker sheets, and tabletop standees in English or Hindi without creating an account.",
+      "pros": [
+        "Encodes valid upi://pay URIs with VPA, recipient name, optional INR amount, and transaction note directly in the browser, paired with dedicated print layouts for posters, donation signs, measured sticker sheets, and fold-line standees",
+        "Verified clean 16,220-byte 720x720 PNG QR export passing magic-byte checks with zero watermark or login gate, alongside Print payment sign, poster PNG/PDF, and payment URI copy",
+        "Ad-free English/Hindi interface with 0ms max freeze, 0.00 CLS, and zero third-party ad or Google Analytics trackers"
+      ],
+      "cons": [
+        "Cannot verify whether a typed UPI ID/VPA is active on NPCI rails (explicitly disclosed on-page)",
+        "CSV batch ZIP/PDF generation, reusable brand presets, and 6 extra commercial poster templates require Pro ($2.99/month or $19.99/year); emits a Cloudflare RUM beacon (POST /cdn-cgi/rum)"
+      ],
+      "privacyVerdict": "UPI VPA, payee name, amount, and QR canvas generation ran locally in the browser without uploading payment details or appending them to the page URL; 2 observed payloads consisted of Cloudflare RUM telemetry (POST /cdn-cgi/rum) and initial document fetch, with zero third-party ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Filled #vpa ('chai.shop@okaxis'), #name ('Mumbai Chai Corner'), #amount ('149.50'), and #note ('Order #42'), clicked Generate QR code (rendered valid URI upi://pay?pa=chai.shop%40okaxis&pn=Mumbai+Chai+Corner&am=149.50&tn=Order+%2342&cu=INR on dual canvas), and exported via Download PNG into a verified 16,220-byte 720x720 PNG with zero watermark, zero auth trap, <60ms frame pacing, 0.00 CLS, and only Cloudflare RUM telemetry.",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T03:04:46.660Z"
+    },
+    "zh": {
+      "bestFor": "适合印度商户、自由职业者与公益/活动组织者免登录生成标准 UPI 收款二维码、柜台收款海报、贴纸网格与折痕台卡，支持英语与印地语界面。",
+      "pros": [
+        "在浏览器本地编码标准 upi://pay 支付链接（含 VPA、收款方名称、可选金额与备注），并提供收款海报、捐赠牌、标准尺寸贴纸页与折叠台卡等专项打印布局",
+        "实测 Download PNG 导出经魔数校验的 16,220 字节 720×720 高清无水印 PNG，且无登录拦截，另支持打印收款牌、海报 PNG/PDF 与支付链接复制",
+        "全站无广告且支持英/印地双语，实测 0.00 CLS、帧间隔流畅（<60ms），无第三方广告或 Google Analytics 追踪"
+      ],
+      "cons": [
+        "无法在线核验输入的 UPI ID 是否已在银行端激活（页面已明确提示）",
+        "CSV 批量导出 ZIP/PDF、品牌预设与 6 款扩展商业模板需 Pro 订阅（$2.99/月或 $19.99/年）；页面发送 Cloudflare RUM 性能遥测（POST /cdn-cgi/rum）"
+      ],
+      "privacyVerdict": "UPI 账号、收款方、金额与二维码画布渲染均在本地完成，未将收款参数写入 URL 或上传至远端业务接口；实测仅捕获 Cloudflare RUM 遥测（POST /cdn-cgi/rum），无第三方广告追踪。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 17,
+        "exportFreedom": 18,
+        "privacy": 16,
+        "polish": 14
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "实测填入 #vpa（chai.shop@okaxis）、#name（Mumbai Chai Corner）、#amount（149.50）与 #note（Order #42）并点击 Generate QR code，生成合法 upi://pay 协议链接并通过 Download PNG 导出 16,220 字节 720×720 无水印 PNG，无登录陷阱、0.00 CLS、仅捕获 Cloudflare RUM 遥测。",
+      "testedAt": "2026-12",
+      "contentUpdatedAt": "2026-12-31T03:04:46.660Z"
+    }
   }
 }

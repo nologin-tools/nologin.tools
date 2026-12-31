@@ -212,32 +212,19 @@
     "lastSignals": []
   },
   "app-diagrams-net": {
-    "openAnomalies": [
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Flowchart Maker & Online Diagram Software\" → \"draw.io\"",
-        "firstSeenAt": "2026-12-29T06:08:41.904Z",
-        "lastSeenAt": "2026-12-29T06:08:41.904Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-intent-1798524511441.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-app-diagrams-net-outcome-1798524511441.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:08:41.904Z",
     "lastTitle": "draw.io",
     "lastSignals": [
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-12-13T02:38:39.207Z",
+    "lastDeepEvalAt": "2026-12-31T02:38:53.599Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 93, editors-choice)",
-      "at": "2026-12-13T02:38:39.207Z",
+      "outcome": "cleared",
+      "note": "Verified draw.io mxGraph infinite canvas, stencil search ('cloud'), and clean 2,404-byte 62x82 PNG export to Device with zero auth wall and zero outgoing payloads. title_changed is benign.",
+      "at": "2026-12-31T02:38:53.599Z",
       "closed": [
-        "surface_lost"
+        "title_changed"
       ]
     }
   },
@@ -1181,6 +1168,17 @@
       "probe_failed"
     ]
   },
+  "comparetwolists-net": {
+    "lastDeepEvalAt": "2026-12-31T03:01:11.728Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 82, highly-recommended)",
+      "at": "2026-12-31T03:01:11.728Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T03:01:11.728Z"
+  },
   "compressto100kb-com": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-23T06:12:54.321Z",
@@ -2123,6 +2121,17 @@
         "paywall_copy"
       ]
     }
+  },
+  "files-share-com": {
+    "lastDeepEvalAt": "2026-12-31T02:43:46.007Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 78, capable-utility)",
+      "at": "2026-12-31T02:43:46.007Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:43:46.007Z"
   },
   "financier-io": {
     "openAnomalies": [],
@@ -3346,6 +3355,17 @@
     "lastTitle": "Jev AI: Typed Decisions, System One API, Pricing & Tools | Independent Guide",
     "lastSignals": []
   },
+  "jianzhou-quote-deed-page": {
+    "lastDeepEvalAt": "2026-12-31T02:40:47.808Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2026-12-31T02:40:47.808Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:40:47.808Z"
+  },
   "jobinterviewat-com-pay-raise-calculator": {
     "lastDeepEvalAt": "2026-11-25T02:53:39.323Z",
     "lastResolution": {
@@ -3628,6 +3648,17 @@
       "at": "2026-12-21T02:36:04.473Z",
       "closed": []
     }
+  },
+  "launchyay-com-check": {
+    "lastDeepEvalAt": "2026-12-31T02:58:27.908Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-31T02:58:27.908Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:58:27.908Z"
   },
   "led-run": {
     "openAnomalies": [],
@@ -4426,6 +4457,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-23T02:47:57.639Z"
+  },
+  "not1103-github-io-querylatch": {
+    "lastDeepEvalAt": "2026-12-31T02:48:08.018Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 83, highly-recommended)",
+      "at": "2026-12-31T02:48:08.018Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:48:08.018Z"
   },
   "npmtrends-com": {
     "openAnomalies": [],
@@ -5316,43 +5358,18 @@
     "lastScanAt": "2026-12-30T03:03:32.695Z"
   },
   "ps-keepmot-com": {
-    "openAnomalies": [
-      {
-        "code": "surface_lost",
-        "severity": "medium",
-        "evidence": "No inputs, canvas, or buttons detected on the landing page",
-        "firstSeenAt": "2026-12-29T06:08:31.374Z",
-        "lastSeenAt": "2026-12-29T06:08:31.374Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-intent-1798524505171.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-outcome-1798524505171.png"
-        ]
-      },
-      {
-        "code": "title_changed",
-        "severity": "medium",
-        "evidence": "\"Free Online Collage Maker_No Login_No Watermark_HD Image Stitching Tool\" → \"免费在线拼图工具_免登录无水印_高清图片拼接网站\"",
-        "firstSeenAt": "2026-12-29T06:08:31.374Z",
-        "lastSeenAt": "2026-12-29T06:08:31.374Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-intent-1798524505171.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-ps-keepmot-com-outcome-1798524505171.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:08:31.374Z",
     "lastTitle": "免费在线拼图工具_免登录无水印_高清图片拼接网站",
     "lastSignals": [
       "surface_lost",
       "title_changed"
     ],
-    "lastDeepEvalAt": "2026-12-13T02:36:04.226Z",
+    "lastDeepEvalAt": "2026-12-31T02:36:23.161Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
-      "at": "2026-12-13T02:36:04.226Z",
+      "outcome": "cleared",
+      "note": "Verified landing page /zh/ links cleanly to full interactive collage studio /zh/design/; updated canvas width (1920px), opened Text tab, and triggered .download-box with zero login wall. surface_lost/title_changed were false positives from locale redirect to /zh/.",
+      "at": "2026-12-31T02:36:23.161Z",
       "closed": [
         "surface_lost",
         "title_changed"
@@ -5442,6 +5459,17 @@
     "lastScanAt": "2026-12-20T06:08:00.473Z",
     "lastTitle": "QuickTiny — Paste Anything. Find the Right Tool.",
     "lastSignals": []
+  },
+  "quicktool-ua-online-en": {
+    "lastDeepEvalAt": "2026-12-31T02:55:45.035Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 77, capable-utility)",
+      "at": "2026-12-31T02:55:45.035Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:55:45.035Z"
   },
   "quillbot-com": {
     "openAnomalies": [],
@@ -6283,6 +6311,28 @@
     "lastTitle": "TikTok Sticker Banner Maker – Free, No Watermark",
     "lastSignals": []
   },
+  "stillwater-labels-brayton-colton-workers-dev": {
+    "lastDeepEvalAt": "2026-12-31T02:50:06.777Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 81, highly-recommended)",
+      "at": "2026-12-31T02:50:06.777Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:50:06.777Z"
+  },
+  "stillwater-n400-brayton-colton-workers-dev-n-400-trips-outside-us-html": {
+    "lastDeepEvalAt": "2026-12-31T02:52:18.181Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2026-12-31T02:52:18.181Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:52:18.181Z"
+  },
   "stlpal-com": {
     "lastDeepEvalAt": "2026-12-09T02:55:00.871Z",
     "lastResolution": {
@@ -6297,27 +6347,16 @@
     "lastSignals": []
   },
   "stltostepconverter-org": {
-    "lastDeepEvalAt": "2026-12-14T02:48:34.484Z",
+    "lastDeepEvalAt": "2026-12-31T02:33:10.694Z",
     "lastResolution": {
-      "outcome": "editorial-updated",
-      "note": "CADES deep evaluation synced (overall 78, capable-utility)",
-      "at": "2026-12-14T02:48:34.484Z",
-      "closed": []
+      "outcome": "cleared",
+      "note": "Verified STL upload (12-triangle cube -> 6 STEP faces) and clean 6,126-byte ISO-10303-21 STEP AP214 export with zero auth wall; Upgrade to Pro button is an optional 50MB/unlimited tier alongside 2 free 5MB exports/day.",
+      "at": "2026-12-31T02:33:10.694Z",
+      "closed": [
+        "paywall_copy"
+      ]
     },
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2026-12-29T06:16:29.710Z",
-        "lastSeenAt": "2026-12-29T06:16:29.710Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stltostepconverter-org-intent-1798524977844.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stltostepconverter-org-outcome-1798524977844.png"
-        ]
-      }
-    ],
+    "openAnomalies": [],
     "lastScanAt": "2026-12-29T06:16:29.710Z",
     "lastTitle": "STL to STEP Converter | 2 Free Exports a Day, No Upload",
     "lastSignals": [
@@ -6349,6 +6388,17 @@
     "lastScanAt": "2026-12-23T06:07:38.572Z",
     "lastTitle": "Strikethrough Text Generator – Crossed Out Text, Copy & Paste",
     "lastSignals": []
+  },
+  "struda-app": {
+    "lastDeepEvalAt": "2026-12-31T02:46:04.683Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 85, highly-recommended)",
+      "at": "2026-12-31T02:46:04.683Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T02:46:04.683Z"
   },
   "studioverdict-app-tools-png-transparency-checker": {
     "lastDeepEvalAt": "2026-12-26T02:42:12.823Z",
@@ -7212,6 +7262,17 @@
     "lastScanAt": "2026-12-26T06:07:02.510Z",
     "lastTitle": "Free Online Tools - No Signup | UnTrackedTools",
     "lastSignals": []
+  },
+  "upiqrtool-com": {
+    "lastDeepEvalAt": "2026-12-31T03:04:46.687Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 84, highly-recommended)",
+      "at": "2026-12-31T03:04:46.687Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2026-12-31T03:04:46.687Z"
   },
   "urbexology-com": {
     "lastDeepEvalAt": "2026-12-29T02:38:50.868Z",

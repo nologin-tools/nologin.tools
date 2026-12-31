@@ -582,6 +582,12 @@
     "coreTask": "比较文本、代码、JSON 和文档的差异，支持按行、按词和按字符多维度查看改动",
     "description": "一款免费的浏览器端文本、代码、JSON 与文档差异比对工具。支持以行、词、字符等多视图高亮显示变动，所有内容严格保留在用户本地设备上，绝不上载。"
   },
+  "comparetwolists-net": {
+    "_hash": "1026803d7212b47e",
+    "description": "免登录浏览器列表与 Excel/CSV 列比对工具（单列最高 10 万行），支持识别仅在 A、仅在 B、交集与重复项，保留前导零文本编号并导出多工作表 .xlsx、CSV 或 TXT。",
+    "coreTask": "比对两份粘贴清单或 Excel/CSV 列，提取差异项、交集与重复值并导出结果",
+    "contentUpdatedAt": "2026-12-31T03:01:11.854Z"
+  },
   "compressto100kb-com": {
     "coreTask": "将图片压缩至自定义或预设的 KB 大小，可选择调整分辨率，并支持单独或打包为 ZIP 下载。",
     "description": "将 JPG、PNG、WebP 和 HEIC 图片压缩至指定的最大文件大小（KB）。所有文件在浏览器本地处理，支持按需调整像素分辨率，提供单张保存或批量打包 ZIP 下载。免费且无需注册。"
@@ -1087,6 +1093,12 @@
     "_hash": "bca43d73d1ddcd05",
     "description": "一款注重隐私的浏览器端文件转换与压缩套件，可在本地设备上直接处理 HEIC、WebP、PNG、JPG 和 PDF 文档，无需上传至服务器。",
     "coreTask": "免登录在浏览器本地批量转换与压缩图片，或将多张图片组装为 PDF 文档。"
+  },
+  "files-share-com": {
+    "_hash": "9ad7f87e80a94106",
+    "description": "免账号文件与文本传输工具，支持单次最高 10 GB 文件、6 位提取码或链接分享、浏览器端加密、下载后自动销毁或保留 3 天，以及可选纯链接端到端加密。",
+    "coreTask": "通过 6 位提取码或加密链接跨设备免登录传输最高 10 GB 文件与文本",
+    "contentUpdatedAt": "2026-12-31T02:43:46.130Z"
   },
   "financier-io": {
     "_hash": "c5f8e6215065b496",
@@ -1687,6 +1699,12 @@
     "coreTask": "对文本或上传文件运行免登录结构化 AI 分类（是非、多选或评分）并查看概率与响应延迟",
     "contentUpdatedAt": "2026-12-11T03:09:23.373Z"
   },
+  "jianzhou-quote-deed-page": {
+    "_hash": "a8b5dab5efa6185e",
+    "description": "中英双语外贸 CNY 转 USD 报价测算、客户还价利润分析与独立 HTML/PDF 买家报价单生成工具，并支持下载离线版本。",
+    "coreTask": "测算外贸单价与客户还价利润，并生成规范买家报价单",
+    "contentUpdatedAt": "2026-12-31T02:40:47.927Z"
+  },
   "jobinterviewat-com-pay-raise-calculator": {
     "_hash": "c2c7af31c9e1786c",
     "description": "调薪计算器，将时薪或年薪涨幅换算为各发薪周期的新旧对比表，并与 CPI 通胀率及行业加薪基准进行对比。",
@@ -1821,6 +1839,12 @@
   "lanternpathbooks-com-free-tools": {
     "coreTask": "生成并打印带答案的数学练习题、单词搜索、奖状证书、描名与拼写工作纸，以及作息、家务、宾果和闪卡图表",
     "description": "由澳大利亚独立少儿出版机构为家长和教师打造的免费在线工具集，完全在浏览器本地运行，无需注册或登录。包含带答案的数学练习题生成器、姓名描红与拼写练习生成器、寻词游戏制作器、奖状证书生成器、日常习惯与家务打卡表、宾果卡和抽认卡制作工具。几秒钟即可打印整套课堂材料，无需安装任何软件，也无需提供邮箱。"
+  },
+  "launchyay-com-check": {
+    "_hash": "fe1005cf7d619dd5",
+    "description": "免费免登录网站上线自检工具，一键预览社交分享卡片、Google 搜索摘要与无 JavaScript 原始 HTML 文本（AI 爬虫可读性），并生成可复制给编码助手的修复代码。",
+    "coreTask": "在上线前检查网页的社交分享卡片、Google 搜索摘要与无 JS 原始 HTML 可读性",
+    "contentUpdatedAt": "2026-12-31T02:58:28.041Z"
   },
   "led-run": {
     "_hash": "d3f58b6ec49dc42d",
@@ -2212,6 +2236,12 @@
     "description": "面向远程工作者的数字游民资金续航与城市成本计算器，涵盖 17 座城市，支持税费预留、联合办公、签证机票缓冲与汇损测算。",
     "coreTask": "测算 17 座数字游民城市的月支出、资金续航与收支平衡收入",
     "contentUpdatedAt": "2026-12-23T02:47:57.767Z"
+  },
+  "not1103-github-io-querylatch": {
+    "_hash": "419f37c339a458dd",
+    "description": "浏览器端 Google Ads 否定关键词冲突检测工具，支持将广泛、词组与完全匹配否定词与搜索词 CSV/TSV 报告比对、模拟启用/停用规则并导出冲突 CSV 报告。",
+    "coreTask": "比对拟添加的 Google Ads 否定关键词与历史搜索词报告，排查可能拦截高转化查询的冲突",
+    "contentUpdatedAt": "2026-12-31T02:48:08.156Z"
   },
   "npmtrends-com": {
     "_hash": "9c85077ee9f94f35",
@@ -2687,6 +2717,12 @@
     "description": "包含 13 款浏览器端小工具（12 款免费，1 款可选 Pro）——图片压缩、JSON 格式化、字数统计、密码生成器、Base64/URL 编解码等。全部在客户端本地运行，零文件上传到服务器。另提供可选的批量图片压缩 Pro 功能（单次支付 4.99 美元通过 PayPal 解锁），无需注册账号或订阅。",
     "coreTask": "在浏览器中完整使用全部 12 款免费与 1 款可选 Pro 工具——压缩单张图片、格式化 JSON、字数统计、生成密码、Base64 与 URL 编解码等，纯前端运行。"
   },
+  "quicktool-ua-online-en": {
+    "_hash": "a85ac7ff3ecf1aab",
+    "description": "无广告 37 合一浏览器工具箱，涵盖 PDF 合并、图片压缩、EXIF 清除、发票生成、CSV/JSON/Markdown 转换、文本对比、JWT 解码及自由职业费率与乌克兰财税计算器。",
+    "coreTask": "在浏览器本地使用发票生成、PDF/图片处理、数据格式转换与费率财税计算等 37 款工具",
+    "contentUpdatedAt": "2026-12-31T02:55:45.162Z"
+  },
   "radiostation-live-en": {
     "_hash": "26bfe2ed1d90f4f1",
     "description": "免登录的网页实时电台播放器，支持全球电台搜索、国家筛选、睡眠定时、悬浮播放与本地收藏。",
@@ -3059,6 +3095,18 @@
     "coreTask": "上传图片或视频片段，选择 3、6 或 9 宫格并调整构图后直接下载贴纸视频。",
     "contentUpdatedAt": "2026-11-18T02:56:13.071Z"
   },
+  "stillwater-labels-brayton-colton-workers-dev": {
+    "_hash": "2a9fa6a7bd02a045",
+    "description": "免登录浏览器地址标签与信封批量排版打印工具，支持导入 Excel/CSV、20+ 款 Avery 与欧标标签尺寸、半页续打、二维码/条形码生成与直接打印。",
+    "coreTask": "将 CSV 或 Excel 地址清单排版为可打印标签纸、信封与二维码/条形码贴纸",
+    "contentUpdatedAt": "2026-12-31T02:50:06.929Z"
+  },
+  "stillwater-n400-brayton-colton-workers-dev-n-400-trips-outside-us-html": {
+    "_hash": "2b7d53e368cf7afa",
+    "description": "免费浏览器端美国入籍 N-400 Part 10 离境行程整理工具，可解析混合出入境日期与单程航段、按 3 年或 5 年规则核算在美天数，并自动预警缺失返程或超 6 个月行程。",
+    "coreTask": "将杂乱出入境日期整理为 N-400 Part 10 表格并核对离境与在美居住天数",
+    "contentUpdatedAt": "2026-12-31T02:52:18.309Z"
+  },
   "stlpal-com": {
     "_hash": "cef1262a79c8c450",
     "description": "浏览器端 3D 打印模型工具箱，支持对 STL、3MF、OBJ、GLB 网格进行 WebGL 实时预览、缩放旋转镜像、水密性修复、压缩与格式转换并直接导出。",
@@ -3082,6 +3130,12 @@
     "description": "浏览器端 Unicode 删除线文本生成器，支持聊天气泡实时预览、一键复制及 .txt 文件下载。",
     "coreTask": "将普通文本转换为多种 Unicode 删除线样式并复制或下载输出",
     "contentUpdatedAt": "2026-11-24T02:48:55.112Z"
+  },
+  "struda-app": {
+    "_hash": "19f2b16b298c26d6",
+    "description": "基于 WebGPU 的免登录浏览器 3D 查看器、类 SketchUp 建模工作台与多格式转换器，支持导出 SKP、STL、3MF、OBJ+MTL、GLB、PLY、FBX、DAE 与 PNG。",
+    "coreTask": "在 WebGPU 浏览器工作台中免登录查看、编辑、测量并转换 SketchUp 与 3D 网格文件",
+    "contentUpdatedAt": "2026-12-31T02:46:04.829Z"
   },
   "studioverdict-app-tools-png-transparency-checker": {
     "_hash": "2072c1036b82fc46",
@@ -3523,6 +3577,12 @@
   "untrackedtools-com-en": {
     "description": "100 多款纯前端运行的免费在线工具箱。涵盖 PDF 合并、拆分、压缩、格式转换；图片压缩、转码、缩放；JSON/YAML 格式化、Markdown 编辑器、Token 计数器、取色器、单位换算等。零文件上传，数据全程保留在本地设备上。无需注册、零追踪、不使用 Cookie。基于 JS 与 WebAssembly 本地处理，首次加载后支持离线使用。",
     "coreTask": "纯前端合并 PDF 等 100 多款在线工具，数据绝不上报服务器，完全免登录"
+  },
+  "upiqrtool-com": {
+    "_hash": "e986a22db39e34f0",
+    "description": "支持英语与印地语的免登录浏览器 UPI 收款二维码生成工具，本地生成 720×720 高清 PNG、柜台收款海报、标准尺寸贴纸页与折叠台卡，不上传收款信息。",
+    "coreTask": "在浏览器本地生成 UPI 收款二维码、支付链接及可打印柜台海报与贴纸页",
+    "contentUpdatedAt": "2026-12-31T03:04:46.802Z"
   },
   "urbexology-com": {
     "_hash": "617aaa02f72e0485",
