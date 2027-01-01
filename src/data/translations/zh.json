@@ -9,6 +9,12 @@
     "coreTask": "上传 STL、OBJ 或 GLB 等 3D 网格文件，在 WebGL 查看器中检查模型，免账号在本地转换为目标格式并验证后直接下载。",
     "contentUpdatedAt": "2026-12-02T02:51:17.547Z"
   },
+  "accessledger-cojenapps-workers-dev": {
+    "_hash": "65b9a6951dbda950",
+    "description": "浏览器本地运行的 SOC 2 与 ISO 27001 季度访问权限审查引擎，可交叉核对 HR、AWS IAM、GitHub、Google Workspace、Entra ID 与 Slack CSV，提供 5 类风险规则检测、撤权关单校验与 Summary CSV 导出。",
+    "coreTask": "免登录在浏览器本地导入 HR 与多系统账号 CSV，自动识别离职幽灵账号、缺失 MFA 与闲置凭证，完成撤权复核并导出带签核记录的 Summary CSV。",
+    "contentUpdatedAt": "2027-01-01T02:50:29.409Z"
+  },
   "accovod-com-cookieconverter": {
     "_hash": "2c54d3d9a7146dc4",
     "description": "浏览器端双向 Cookie 格式转换器，支持将 Netscape（明文、Base64 或 URL 编码）与 Cookie-Editor JSON 格式互转，并提供文件导入、复制与下载。",
@@ -1105,6 +1111,12 @@
     "description": "受 YNAB 启发的离线优先个人预算管理器。信封预算法配合自动同步——所有数据保留在你的设备上。",
     "coreTask": "离线管理个人预算"
   },
+  "financify-com": {
+    "_hash": "6a72e0f9b09eb078",
+    "description": "个人与小微企业财务工具集，提供浏览器本地运行的银行对账单分析器（支持 PDF、CSV、OFX、QFX），可按商户汇总支出、校验起止余额、导出 Excel 表格并使用多款免费财务计算器。",
+    "coreTask": "免登录拖入 PDF、CSV、OFX 或 QFX 银行对账单，在本地统计收支总额、按商户归类并下载 Excel 可用的对账单汇总表。",
+    "contentUpdatedAt": "2027-01-01T02:55:11.618Z"
+  },
   "findkeybpm-com": {
     "_hash": "15a0957bbbd2f247",
     "description": "基于浏览器的 MP3 与 WAV 音频调性、BPM 速度及 Camelot 混音代码检测工具，附带节拍测速、和弦推调与 BPM 转毫秒实用工具。",
@@ -1923,6 +1935,12 @@
     "coreTask": "输入托盘尺寸、重量与数量，实时计算 PCF 密度、货运等级与车厢占用率并复制或打印提单摘要。",
     "contentUpdatedAt": "2026-11-30T02:45:39.148Z"
   },
+  "madeintwo-com-tools-twitter-gif-downloader": {
+    "_hash": "3b0556b70b485bce",
+    "description": "无广告的 X（Twitter）GIF 与短视频下载工具，支持在浏览器内自定义裁剪区间、尺寸、帧率、倍速、循环模式及 Slack/Discord 预设并编码为真 GIF，或直接保存原版 MP4。",
+    "coreTask": "免登录粘贴公开 X 帖子链接，按需调节裁剪、分辨率、帧率与倍速参数，导出无水印 .gif 或原版 .mp4 文件。",
+    "contentUpdatedAt": "2027-01-01T02:48:22.140Z"
+  },
   "magicremover-org": {
     "_hash": "52be035ff5dc1cde",
     "description": "支持画笔涂抹遮罩、前后对比与多种擦除模式的 AI 图片去杂物/去人物工具，免登录每日可免费处理 2 次并下载无水印图片。",
@@ -2046,6 +2064,12 @@
     "_hash": "808f8b0df1e954dd",
     "description": "使用简单文本语法创建流程图、时序图、甘特图等。实时预览，可导出为 SVG/PNG。",
     "coreTask": "使用文本语法创建图表"
+  },
+  "metadata-video": {
+    "_hash": "8dd2ec9516e48daa",
+    "description": "浏览器端视频、图片与音频元数据审查及无损编辑工具，提供隐私风险检测、无需重编码的 GPS/全部标签清除、编解码器/HDR/容器 Box 结构视图以及 JSON/CSV/文本报告导出。",
+    "coreTask": "免登录查看视频或图片内嵌的 GPS、设备、编码与容器 Box 元数据，并无损清除定位或全部隐私标签后导出新文件。",
+    "contentUpdatedAt": "2027-01-01T02:57:46.889Z"
   },
   "metadataremover-ai": {
     "description": "基于浏览器的免费图片元数据查看与清除工具。支持查看并彻底清除 JPG、PNG、WebP 图片中的 EXIF、GPS 定位、XMP、IPTC 以及 AI 生成元数据。文件全程保存在本地，零上传、无需注册账号。",
@@ -3067,6 +3091,12 @@
     "seoFocusKeyword": "浏览器图像压缩免费",
     "seoTaskPhrase": "无需登录在浏览器中压缩图像"
   },
+  "stabilize-video": {
+    "_hash": "9a47bbe63bda043b",
+    "description": "浏览器本地视频防抖工作台，提供四轴抖动轨迹图、12 种拍摄场景预设（步行、跑步、无人机、果冻修复）、实时分屏裁切预览以及无水印 MP4/WebM 导出。",
+    "coreTask": "免登录在浏览器本地对抖动视频进行平滑度与缩放裁切防抖处理，分屏预览效果并导出无水印 MP4 或 WebM 视频。",
+    "contentUpdatedAt": "2027-01-01T03:00:54.318Z"
+  },
   "stackedit-io": {
     "_hash": "e6cf0704134dc97c",
     "description": "功能完整的浏览器内 Markdown 编辑器。支持同步 Google Drive 和 GitHub、实时预览、滚动同步和离线使用。",
@@ -3095,6 +3125,12 @@
     "coreTask": "上传图片或视频片段，选择 3、6 或 9 宫格并调整构图后直接下载贴纸视频。",
     "contentUpdatedAt": "2026-11-18T02:56:13.071Z"
   },
+  "stillwater-ham-general-brayton-colton-workers-dev": {
+    "_hash": "36308420f24ef481",
+    "description": "免费可离线安装的美国 FCC 2027-2031 General 级业余无线电模拟考试 PWA，覆盖全部 415 道官方题库，提供即时解析、新旧题库差异对照、可打印试卷 PDF 与完整 Anki 牌组下载。",
+    "coreTask": "免登录参加随机 35 题 FCC General 级模拟考试并查看题目解析，免费下载完整 415 题 Anki 牌组或可打印模拟试卷 PDF。",
+    "contentUpdatedAt": "2027-01-01T02:44:39.167Z"
+  },
   "stillwater-labels-brayton-colton-workers-dev": {
     "_hash": "2a9fa6a7bd02a045",
     "description": "免登录浏览器地址标签与信封批量排版打印工具，支持导入 Excel/CSV、20+ 款 Avery 与欧标标签尺寸、半页续打、二维码/条形码生成与直接打印。",
@@ -3106,6 +3142,12 @@
     "description": "免费浏览器端美国入籍 N-400 Part 10 离境行程整理工具，可解析混合出入境日期与单程航段、按 3 年或 5 年规则核算在美天数，并自动预警缺失返程或超 6 个月行程。",
     "coreTask": "将杂乱出入境日期整理为 N-400 Part 10 表格并核对离境与在美居住天数",
     "contentUpdatedAt": "2026-12-31T02:52:18.309Z"
+  },
+  "stillwater-tax-logs-brayton-colton-workers-dev": {
+    "_hash": "64c2bb4e29a947af",
+    "description": "基于美国国税局 IRS 2026 Schedule 1-A 规则的免费小费与加班费税收抵扣计算器，提供单周加班费核对、小费职业查询及可打印周记录 PDF 模板。",
+    "coreTask": "免登录按 MAGI 递减规则估算 2026 年 Schedule 1-A 小费与加班费抵扣额，并获取可打印的每周小费/加班记录 PDF。",
+    "contentUpdatedAt": "2027-01-01T02:40:47.790Z"
   },
   "stlpal-com": {
     "_hash": "cef1262a79c8c450",
@@ -3189,6 +3231,12 @@
   "svgviewer-app": {
     "description": "SVG Viewer 是一款专为设计师与开发者打造的免费在线工具箱，支持在浏览器中直接查看、编辑、优化和转换 SVG 矢量文件。无需安装专业制图软件，上传文件或粘贴代码即可获得实时可视化预览，全程无需注册。",
     "coreTask": "在浏览器中查看并编辑 SVG 文件，支持实时渲染预览，免登录即用"
+  },
+  "sync-video": {
+    "_hash": "b1234c4df017d299",
+    "description": "浏览器本地音画同步工作台，支持按毫秒或单帧校正固定与漂移型音频延迟、依据声音自动对齐最多 8 路机位与麦克风素材，并导出无水印 MP4。",
+    "coreTask": "免登录在波形时间轴上按毫秒或单帧调整音画延迟并直接导出同步后的纯净 MP4 视频，无需上传媒体文件。",
+    "contentUpdatedAt": "2027-01-01T03:03:15.401Z"
   },
   "syncwhen-com": {
     "coreTask": "无需账号即可创建日程协调投票，分享链接收集成员对备选时段的“可以/或许/不行”投票并实时查看统计",
@@ -3789,6 +3837,12 @@
     "coreTask": "输入自定义队伍名称生成8队双败淘汰赛对阵图并支持打印。",
     "contentUpdatedAt": "2026-11-14T02:50:53.287Z"
   },
+  "www-bijiajian-aclclouds-online": {
+    "_hash": "8d856b592e47eca5",
+    "description": "面向最多 6 家供应商的采购报价对比计算器，自动核算含税含运费到货总价、交期差价权衡，支持导出 CSV 比价表并本地生成结构化 AI 汇报提纲。",
+    "coreTask": "免登录录入多家供应商的未税单价、税率、运费与交期，导出干净 CSV 比价表并生成三页采购汇报提纲。",
+    "contentUpdatedAt": "2027-01-01T02:43:00.618Z"
+  },
   "www-blockskinlab-com": {
     "_hash": "62ba2c3135369283",
     "description": "基于浏览器的图片转 Minecraft 皮肤工具套件，支持拖拽定位身体模板、实时 3D 角色预览、64×64/128×128 PNG 导出以及基岩版/Java 版与手臂模型转换。",
@@ -4052,6 +4106,12 @@
     "_hash": "2a48a0679487e369",
     "description": "极简无干扰写作环境。打开即写——没有工具栏杂乱，没有任何干扰。",
     "coreTask": "在无干扰编辑器中写作"
+  },
+  "zerorail-demo-cojenapps-workers-dev": {
+    "_hash": "1a92028d1adbfaff",
+    "description": "交互式 Cloudflare Workers + D1 许可证 API 沙盒，并内置基于 Web Crypto HMAC-SHA256 的浏览器本地转换器，可将 Lemon Squeezy 许可证 CSV 转为加盐哈希后的 Cloudflare D1 迁移 SQL。",
+    "coreTask": "免登录调试实时 Cloudflare D1 许可证席位激活流程，并在浏览器本地将 Lemon Squeezy 许可证 CSV 转为不含明文密钥的 migration.sql。",
+    "contentUpdatedAt": "2027-01-01T02:52:42.035Z"
   },
   "zerowidthcleaner-com-zero-width-space": {
     "_hash": "f620e01c3824091c",
