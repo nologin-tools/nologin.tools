@@ -108,7 +108,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:48.739Z",
+    "lastScanAt": "2027-01-01T06:09:54.637Z",
     "lastTitle": "LLM API Pricing — Compare Cost Across AI Models · AI//COST",
     "lastSignals": []
   },
@@ -201,7 +201,7 @@
   },
   "alphabeticallyordered-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:23:33.238Z",
+    "lastScanAt": "2027-01-01T06:06:42.639Z",
     "lastTitle": "Alphabetize Any List Online — Free Alphabetizer Tool",
     "lastSignals": []
   },
@@ -269,7 +269,7 @@
   },
   "archive-ph": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:36.150Z",
+    "lastScanAt": "2027-01-01T06:07:50.206Z",
     "lastTitle": "Webpage archive",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-29T02:36:16.229Z",
@@ -582,7 +582,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:28.162Z",
+    "lastScanAt": "2027-01-01T06:10:32.275Z",
     "lastTitle": "Free Invoice Generator: No Signup, No Watermark | Billpad",
     "lastSignals": []
   },
@@ -769,7 +769,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:16.525Z",
+    "lastScanAt": "2027-01-01T06:10:20.929Z",
     "lastTitle": "Supplier Scorecard & Vendor Comparison Matrix | Brisk Atlas",
     "lastSignals": []
   },
@@ -788,7 +788,7 @@
   },
   "bundlephobia-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:04.734Z",
+    "lastScanAt": "2027-01-01T06:07:13.185Z",
     "lastTitle": "Bundlephobia | Size of npm dependencies",
     "lastSignals": []
   },
@@ -910,7 +910,7 @@
   },
   "caniemail-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:39.286Z",
+    "lastScanAt": "2027-01-01T06:08:49.387Z",
     "lastTitle": "Can I email… Support tables for HTML and CSS in emails",
     "lastSignals": []
   },
@@ -1225,7 +1225,7 @@
   },
   "controllertester-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:28:44.676Z",
+    "lastScanAt": "2027-01-01T06:05:25.181Z",
     "lastTitle": "Controller Tester – Online Gamepad Test (Xbox, PS5, Switch)",
     "lastSignals": []
   },
@@ -1290,13 +1290,13 @@
   },
   "cookies-extractor-chekun-me": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:23.811Z",
+    "lastScanAt": "2027-01-01T06:08:36.207Z",
     "lastTitle": "Cookies Extractor - Extract and export cookies with ease",
     "lastSignals": []
   },
   "coolors-co": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:16.852Z",
+    "lastScanAt": "2027-01-01T06:07:25.504Z",
     "lastTitle": "Coolors - The super fast color palettes generator!",
     "lastSignals": []
   },
@@ -1394,7 +1394,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T02:48:02.888Z"
+    "lastScanAt": "2027-01-01T06:06:07.478Z",
+    "lastTitle": "Cross Stitch Pattern Maker - Free Photo to DMC Chart",
+    "lastSignals": []
   },
   "crossstitchchartgenerator-com": {
     "lastDeepEvalAt": "2026-12-14T03:13:17.259Z",
@@ -1418,7 +1420,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:26:52.183Z",
+    "lastScanAt": "2027-01-01T06:03:40.144Z",
     "lastTitle": "Cross Stitch Maker – Free Photo to Cross Stitch Pattern",
     "lastSignals": []
   },
@@ -1546,8 +1548,21 @@
     "lastSignals": []
   },
   "db-fiddle-com": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:29:11.182Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to PRO\"",
+        "firstSeenAt": "2027-01-01T06:05:47.058Z",
+        "lastSeenAt": "2027-01-01T06:05:47.058Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-intent-1798783536956.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-outcome-1798783536957.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2027-01-01T06:05:47.058Z",
     "lastTitle": "DB Fiddle - SQL Database Playground",
     "lastSignals": [
       "paywall_copy"
@@ -1628,7 +1643,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T03:02:04.726Z"
+    "lastScanAt": "2027-01-01T06:13:04.947Z",
+    "lastTitle": "DetectGPT: Free AI Checker - AI Detector for ChatGPT",
+    "lastSignals": []
   },
   "devdocs-io": {
     "openAnomalies": [],
@@ -1704,7 +1721,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:47:00.571Z"
+    "lastScanAt": "2027-01-01T06:12:33.878Z",
+    "lastTitle": "DitchPaid: free browser tools that never upload your file",
+    "lastSignals": []
   },
   "dnsleaktest-com": {
     "openAnomalies": [],
@@ -1713,8 +1732,21 @@
     "lastSignals": []
   },
   "dochost-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:34:09.056Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to Pro\"",
+        "firstSeenAt": "2027-01-01T06:11:56.324Z",
+        "lastSeenAt": "2027-01-01T06:11:56.324Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-intent-1798783903209.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-outcome-1798783903209.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2027-01-01T06:11:56.324Z",
     "lastTitle": "HTML to URL & Markdown to HTML — Free HTML Host | dochost",
     "lastSignals": [
       "paywall_copy"
@@ -2083,7 +2115,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:28:22.208Z",
+    "lastScanAt": "2027-01-01T06:11:25.932Z",
     "lastTitle": "Free Etsy Listing Checker – Title, Tags & Description · Felt & Wood",
     "lastSignals": []
   },
@@ -2165,8 +2197,21 @@
     "lastScanAt": "2026-12-31T02:43:46.007Z"
   },
   "financier-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:39:14.129Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2027-01-01T06:12:02.094Z",
+        "lastSeenAt": "2027-01-01T06:12:02.094Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-financier-io-intent-1798783916395.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-financier-io-outcome-1798783916395.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2027-01-01T06:12:02.094Z",
     "lastTitle": "Financier. Better Budgeting Software",
     "lastSignals": [
       "surface_lost"
@@ -2265,7 +2310,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:55.241Z",
+    "lastScanAt": "2027-01-01T06:10:00.804Z",
     "lastTitle": "Remove AI Label from Photos & Videos – Free | Fix AI Label",
     "lastSignals": []
   },
@@ -2316,7 +2361,7 @@
   },
   "fluxops-nanocorp-app-tools-reorder-calculator": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:06.903Z",
+    "lastScanAt": "2027-01-01T06:08:20.096Z",
     "lastTitle": "FluxOps — Auto-sync inventory. Kill spreadsheet hell.",
     "lastSignals": []
   },
@@ -2548,7 +2593,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:44:52.726Z"
+    "lastScanAt": "2027-01-01T06:12:25.592Z",
+    "lastTitle": "Gemini Watermark Cleaner — Remove Gemini Watermarks Free | GeminiClear",
+    "lastSignals": []
   },
   "gencomment-com": {
     "lastDeepEvalAt": "2026-12-12T03:13:47.610Z",
@@ -2766,7 +2813,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:01.311Z",
+    "lastScanAt": "2027-01-01T06:10:06.455Z",
     "lastTitle": "GPT Skin — Create Custom Skin for ChatGPT, Codex & Claude",
     "lastSignals": []
   },
@@ -2885,7 +2932,7 @@
   },
   "haikei-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:29:27.558Z",
+    "lastScanAt": "2027-01-01T06:05:50.112Z",
     "lastTitle": "Generate unique SVG design assets | Haikei",
     "lastSignals": []
   },
@@ -2957,7 +3004,7 @@
   },
   "herebytes-com-remove-image-gps": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:11.228Z",
+    "lastScanAt": "2027-01-01T06:09:19.707Z",
     "lastTitle": "Free Remove Photo Location Online — Share photos without embedded location data | HereBytes",
     "lastSignals": []
   },
@@ -3086,7 +3133,7 @@
   },
   "icyzip-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:23.264Z",
+    "lastScanAt": "2027-01-01T06:09:31.448Z",
     "lastTitle": "IcyZip - QR Code Text and File Transfer",
     "lastSignals": []
   },
@@ -3099,7 +3146,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T03:13:08.311Z"
+    "lastScanAt": "2027-01-01T06:06:31.970Z",
+    "lastTitle": "強平價（爆倉價）怎麼算？幣安、OKX、Bybit 永續合約計算器",
+    "lastSignals": []
   },
   "iformat-io": {
     "openAnomalies": [],
@@ -3131,7 +3180,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:27:32.571Z",
+    "lastScanAt": "2027-01-01T06:04:20.284Z",
     "lastTitle": "IPTV Web Player: M3U Playlists Online, No Signup | iiPTV",
     "lastSignals": []
   },
@@ -3464,7 +3513,7 @@
   },
   "jsoncrack-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:28:32.673Z",
+    "lastScanAt": "2027-01-01T06:05:15.707Z",
     "lastTitle": "JSON Crack | Online JSON Viewer - Transform your data into interactive graphs",
     "lastSignals": []
   },
@@ -3502,7 +3551,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T02:59:59.339Z"
+    "lastScanAt": "2027-01-01T06:06:28.518Z",
+    "lastTitle": "GST Calculator Australia: Add or Remove 10% GST",
+    "lastSignals": []
   },
   "keyboardtester-vip": {
     "lastDeepEvalAt": "2026-11-09T02:50:14.056Z",
@@ -3551,7 +3602,7 @@
   },
   "kitparlor-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:40.003Z",
+    "lastScanAt": "2027-01-01T06:07:53.660Z",
     "lastTitle": "KitParlor — Free Tools & Guides for Online Sellers",
     "lastSignals": []
   },
@@ -3564,7 +3615,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T02:44:35.709Z"
+    "lastScanAt": "2027-01-01T06:06:00.015Z",
+    "lastTitle": "WhatsApp Chat to PDF with Voice Note Transcripts | KitRobin",
+    "lastSignals": []
   },
   "kivtools-com": {
     "openAnomalies": [],
@@ -4106,13 +4159,13 @@
   },
   "meet-jit-si": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:57.854Z",
+    "lastScanAt": "2027-01-01T06:08:11.707Z",
     "lastTitle": "Jitsi Meet",
     "lastSignals": []
   },
   "meeting-to-go-io": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:23:56.686Z",
+    "lastScanAt": "2027-01-01T06:07:05.763Z",
     "lastTitle": "meeting.to-go — find a time that works for everyone",
     "lastSignals": []
   },
@@ -4182,7 +4235,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:11.923Z",
+    "lastScanAt": "2027-01-01T06:10:16.727Z",
     "lastTitle": "Free Weekly Meal Planner with Grocery List (No Sign-Up) | Mintquiet",
     "lastSignals": []
   },
@@ -4208,7 +4261,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T03:05:52.224Z"
+    "lastScanAt": "2027-01-01T06:13:10.448Z",
+    "lastTitle": "Mock Interview for Your Next Role",
+    "lastSignals": []
   },
   "mojisuu-app": {
     "openAnomalies": [],
@@ -4225,7 +4280,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:27:05.933Z",
+    "lastScanAt": "2027-01-01T06:03:54.629Z",
     "lastTitle": "Free Online Monitor Test – Dead Pixels & Screen Check | MonitorTester",
     "lastSignals": []
   },
@@ -4333,7 +4388,7 @@
   },
   "musictoolslab-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:41.397Z",
+    "lastScanAt": "2027-01-01T06:09:47.360Z",
     "lastTitle": "Free Music Tools for BPM, Key & Audio | Music Tools Lab",
     "lastSignals": []
   },
@@ -4391,7 +4446,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:52.239Z",
+    "lastScanAt": "2027-01-01T06:10:56.175Z",
     "lastTitle": "Name Tracing Generator – Free Printable Name Tracing Worksheets",
     "lastSignals": []
   },
@@ -4434,7 +4489,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:28:12.825Z",
+    "lastScanAt": "2027-01-01T06:11:16.649Z",
     "lastTitle": "Bank Statement Converter: PDF to Excel, CSV, QBO, OFX (Free)",
     "lastSignals": []
   },
@@ -4539,13 +4594,13 @@
   },
   "npmtrends-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:23:37.417Z",
+    "lastScanAt": "2027-01-01T06:06:46.811Z",
     "lastTitle": "npm trends: Compare NPM package downloads",
     "lastSignals": []
   },
   "numbeo-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:28.184Z",
+    "lastScanAt": "2027-01-01T06:07:40.990Z",
     "lastTitle": "Cost of Living",
     "lastSignals": []
   },
@@ -4619,7 +4674,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:58:10.899Z"
+    "lastScanAt": "2027-01-01T06:12:56.688Z",
+    "lastTitle": "Free Markdown to PDF Converter — Live Preview | Offloop",
+    "lastSignals": []
   },
   "oil-capacity-com": {
     "lastDeepEvalAt": "2026-11-19T03:11:51.591Z",
@@ -4642,7 +4699,7 @@
   },
   "omnicalculator-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:49.537Z",
+    "lastScanAt": "2027-01-01T06:08:58.376Z",
     "lastTitle": "Omni Calculator",
     "lastSignals": []
   },
@@ -4737,7 +4794,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:42:25.076Z"
+    "lastScanAt": "2027-01-01T06:12:16.994Z",
+    "lastTitle": "DTF Gang Sheet Calculator · Compare Film Costs | PaletteFold",
+    "lastSignals": []
   },
   "parosmediahub-com-tools": {
     "lastDeepEvalAt": "2026-12-06T02:45:24.885Z",
@@ -4912,7 +4971,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:44.023Z",
+    "lastScanAt": "2027-01-01T06:10:48.509Z",
     "lastTitle": "Free Peptide Calculator 2026: Online Dosage Tool",
     "lastSignals": []
   },
@@ -5306,7 +5365,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:27:50.549Z",
+    "lastScanAt": "2027-01-01T06:04:38.134Z",
     "lastTitle": "Print Test Page Online – Free Printer Test Pages",
     "lastSignals": []
   },
@@ -5514,7 +5573,7 @@
   },
   "questionsgenerator-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:33.787Z",
+    "lastScanAt": "2027-01-01T06:08:45.299Z",
     "lastTitle": "Questions Generator - 3,000+ Random Questions to Ask",
     "lastSignals": []
   },
@@ -5633,7 +5692,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:28:00.491Z",
+    "lastScanAt": "2027-01-01T06:04:47.143Z",
     "lastTitle": "Random Topic Generator — Free Ideas to Talk, Write & Speak",
     "lastSignals": []
   },
@@ -5706,7 +5765,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:28:16.783Z",
+    "lastScanAt": "2027-01-01T06:05:05.628Z",
     "lastTitle": "Browser Benchmark Companion & Tool Comparison Platform — RealTest",
     "lastSignals": []
   },
@@ -5953,7 +6012,7 @@
   },
   "salitronic-com-gerber-analyzer": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:53.853Z",
+    "lastScanAt": "2027-01-01T06:08:07.232Z",
     "lastTitle": "Salitronic Gerber Analyzer",
     "lastSignals": []
   },
@@ -5978,13 +6037,13 @@
   },
   "securityheaders-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:45.204Z",
+    "lastScanAt": "2027-01-01T06:09:51.010Z",
     "lastTitle": "Analyse your HTTP response headers",
     "lastSignals": []
   },
   "sellwhere-app": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:43.687Z",
+    "lastScanAt": "2027-01-01T06:08:52.928Z",
     "lastTitle": "Resale Fee Calculator 2026 — Compare 6 Platforms at Once | SellWhere",
     "lastSignals": []
   },
@@ -6179,7 +6238,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:49:41.241Z"
+    "lastScanAt": "2027-01-01T06:12:43.583Z",
+    "lastTitle": "Free Slang Translator | Translate Slang to English",
+    "lastSignals": []
   },
   "slpagecalc-com": {
     "lastDeepEvalAt": "2026-11-22T03:07:31.203Z",
@@ -6253,7 +6314,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T02:56:33.875Z"
+    "lastScanAt": "2027-01-01T06:06:20.212Z",
+    "lastTitle": "Space Simulator Online – 3D Solar System & Universe Simulator (NASA Data)",
+    "lastSignals": []
   },
   "spare-email": {
     "lastDeepEvalAt": "2026-11-30T02:53:51.250Z",
@@ -6333,8 +6396,21 @@
     "lastScanAt": "2027-01-01T03:00:54.201Z"
   },
   "stackedit-io": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:40:29.499Z",
+    "openAnomalies": [
+      {
+        "code": "surface_lost",
+        "severity": "medium",
+        "evidence": "No inputs, canvas, or buttons detected on the landing page",
+        "firstSeenAt": "2027-01-01T06:12:07.769Z",
+        "lastSeenAt": "2027-01-01T06:12:07.769Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stackedit-io-intent-1798783922168.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-stackedit-io-outcome-1798783922168.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2027-01-01T06:12:07.769Z",
     "lastTitle": "StackEdit – In-browser Markdown editor",
     "lastSignals": [
       "surface_lost"
@@ -6583,7 +6659,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:26:59.871Z",
+    "lastScanAt": "2027-01-01T06:03:49.143Z",
     "lastTitle": "SVG Format Converter – Batch PNG, JPG & SVG | SVG Buddy",
     "lastSignals": []
   },
@@ -7012,7 +7088,7 @@
   },
   "tinypng-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:20.058Z",
+    "lastScanAt": "2027-01-01T06:08:32.784Z",
     "lastTitle": "TinyPNG – Image Compressor: AVIF, JPEG XL, WebP, PNG, JPEG",
     "lastSignals": []
   },
@@ -7223,7 +7299,7 @@
   },
   "tryink-me": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:28:27.243Z",
+    "lastScanAt": "2027-01-01T06:11:29.437Z",
     "lastTitle": "TryInk Tattoo Simulator - Try On Tattoos on Your Body Photo | TryInk.me",
     "lastSignals": []
   },
@@ -7236,7 +7312,9 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-19T02:52:25.877Z"
+    "lastScanAt": "2027-01-01T06:12:48.987Z",
+    "lastTitle": "Tesla Wraps — Free 3D Preview & Paint Shop PNG | TSLWrap",
+    "lastSignals": []
   },
   "tuskshift-schema-check-surge-sh-translate": {
     "lastDeepEvalAt": "2026-11-27T02:55:36.393Z",
@@ -7507,7 +7585,7 @@
   },
   "visualpromptcompiler-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:01.271Z",
+    "lastScanAt": "2027-01-01T06:09:10.315Z",
     "lastTitle": "Visual Prompt Compiler for AI Image Models",
     "lastSignals": []
   },
@@ -7520,7 +7598,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:28:01.288Z",
+    "lastScanAt": "2027-01-01T06:11:04.987Z",
     "lastTitle": "Visual Timer – Free Online Countdown Timer for Kids & Classrooms",
     "lastSignals": []
   },
@@ -7539,7 +7617,7 @@
   },
   "vocalremover-org": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:12.172Z",
+    "lastScanAt": "2027-01-01T06:08:25.080Z",
     "lastTitle": "Vocal Remover and Isolation [AI]",
     "lastSignals": []
   },
@@ -7552,7 +7630,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:27:20.788Z",
+    "lastScanAt": "2027-01-01T06:04:08.893Z",
     "lastTitle": "Free Vocal Separator Online | Vocals & Instrumental WAV",
     "lastSignals": []
   },
@@ -7627,7 +7705,7 @@
   },
   "webgpustress-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:28:39.191Z",
+    "lastScanAt": "2027-01-01T06:11:43.140Z",
     "lastTitle": "GPU Stress Test Online – Free Browser Benchmark | WebGPUStress",
     "lastSignals": []
   },
@@ -7722,7 +7800,7 @@
   },
   "wordpad-online-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:24:21.404Z",
+    "lastScanAt": "2027-01-01T06:07:35.270Z",
     "lastTitle": "Wordpad Online | Free Notepad Editor - wordpad-online.com",
     "lastSignals": [],
     "lastDeepEvalAt": "2026-11-25T02:38:19.681Z",
@@ -7958,8 +8036,8 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:28:11.380Z",
-    "lastTitle": "Free Image Splitter Online — Grid & Custom Cuts | ImageSplit",
+    "lastScanAt": "2027-01-01T06:05:00.304Z",
+    "lastTitle": "Split Image Online — Free Image Splitter | ImageSplit",
     "lastSignals": []
   },
   "www-indietool-io-tools-logo-fast": {
@@ -8080,7 +8158,7 @@
       "closed": []
     },
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:27:34.188Z",
+    "lastScanAt": "2027-01-01T06:10:37.835Z",
     "lastTitle": "Paycheck Calculator 2026 – Free After-Tax Pay Estimator",
     "lastSignals": []
   },
@@ -8263,7 +8341,7 @@
   },
   "www-wheyindex-com": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:25:02.874Z",
+    "lastScanAt": "2027-01-01T06:08:16.758Z",
     "lastTitle": "Protein Powder Prices, Ingredients & Nutrition | WheyIndex",
     "lastSignals": []
   },
@@ -8345,8 +8423,21 @@
     "lastSignals": []
   },
   "xueboyang1985-github-io-kindle-exporter": {
-    "openAnomalies": [],
-    "lastScanAt": "2026-12-17T06:29:00.807Z",
+    "openAnomalies": [
+      {
+        "code": "paywall_copy",
+        "severity": "medium",
+        "evidence": "Visible copy: \"Upgrade to PRO\"",
+        "firstSeenAt": "2027-01-01T06:05:36.870Z",
+        "lastSeenAt": "2027-01-01T06:05:36.870Z",
+        "seenCount": 1,
+        "evidencePaths": [
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-intent-1798783525246.png",
+          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-outcome-1798783525246.png"
+        ]
+      }
+    ],
+    "lastScanAt": "2027-01-01T06:05:36.870Z",
     "lastTitle": "Kindle Highlights Exporter - Export Kindle Clippings to Markdown, CSV, JSON",
     "lastSignals": [
       "paywall_copy"
@@ -8363,7 +8454,7 @@
   },
   "yopass-se": {
     "openAnomalies": [],
-    "lastScanAt": "2026-12-18T06:26:26.989Z",
+    "lastScanAt": "2027-01-01T06:09:35.151Z",
     "lastTitle": "Yopass: encrypted secret sharing you host yourself",
     "lastSignals": []
   },
