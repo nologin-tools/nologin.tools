@@ -1548,30 +1548,17 @@
     "lastSignals": []
   },
   "db-fiddle-com": {
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to PRO\"",
-        "firstSeenAt": "2027-01-01T06:05:47.058Z",
-        "lastSeenAt": "2027-01-01T06:05:47.058Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-intent-1798783536956.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-db-fiddle-com-outcome-1798783536957.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2027-01-01T06:05:47.058Z",
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:34:26.230Z",
     "lastTitle": "DB Fiddle - SQL Database Playground",
     "lastSignals": [
       "paywall_copy"
     ],
-    "lastDeepEvalAt": "2026-12-18T02:40:51.089Z",
+    "lastDeepEvalAt": "2027-01-02T02:34:26.230Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified Upgrade to PRO only gates Private Fiddle, Star, and Embed; loaded MySQL v9 example, filled Fiddle Title, executed SQL query (0.28ms, returned rows id=1,2), and saved anonymous fiddle without login. Existing score 79 remains accurate.",
-      "at": "2026-12-18T02:40:51.089Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 79, capable-utility)",
+      "at": "2027-01-02T02:34:26.230Z",
       "closed": [
         "paywall_copy"
       ]
@@ -1732,30 +1719,17 @@
     "lastSignals": []
   },
   "dochost-io": {
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to Pro\"",
-        "firstSeenAt": "2027-01-01T06:11:56.324Z",
-        "lastSeenAt": "2027-01-01T06:11:56.324Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-intent-1798783903209.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-dochost-io-outcome-1798783903209.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2027-01-01T06:11:56.324Z",
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:35:27.888Z",
     "lastTitle": "HTML to URL & Markdown to HTML — Free HTML Host | dochost",
     "lastSignals": [
       "paywall_copy"
     ],
-    "lastDeepEvalAt": "2026-12-19T02:34:09.056Z",
+    "lastDeepEvalAt": "2027-01-02T02:35:27.888Z",
     "lastResolution": {
       "outcome": "editorial-updated",
       "note": "CADES deep evaluation synced (overall 70, capable-utility)",
-      "at": "2026-12-19T02:34:09.056Z",
+      "at": "2027-01-02T02:35:27.888Z",
       "closed": [
         "paywall_copy"
       ]
@@ -4474,6 +4448,17 @@
       "probe_failed"
     ]
   },
+  "nelpavo-cc": {
+    "lastDeepEvalAt": "2027-01-02T02:59:05.158Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 85, highly-recommended)",
+      "at": "2027-01-02T02:59:05.158Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:59:05.158Z"
+  },
   "neumorphism-io": {
     "openAnomalies": [],
     "lastScanAt": "2026-12-24T06:12:00.909Z",
@@ -6637,6 +6622,17 @@
     "openAnomalies": [],
     "lastScanAt": "2026-12-23T02:50:43.816Z"
   },
+  "subtle-lichen-mg2m-here-now": {
+    "lastDeepEvalAt": "2027-01-02T02:44:48.694Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 84, highly-recommended)",
+      "at": "2027-01-02T02:44:48.694Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:44:48.694Z"
+  },
   "sunsettoday-app": {
     "lastDeepEvalAt": "2026-11-30T02:57:32.906Z",
     "lastResolution": {
@@ -7140,6 +7136,17 @@
     },
     "openAnomalies": [],
     "lastScanAt": "2026-12-28T02:52:09.194Z"
+  },
+  "toolgoal-com": {
+    "lastDeepEvalAt": "2027-01-02T02:41:49.386Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 75, capable-utility)",
+      "at": "2027-01-02T02:41:49.386Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:41:49.386Z"
   },
   "toolmight-com": {
     "lastDeepEvalAt": "2026-11-24T02:45:57.915Z",
@@ -8188,6 +8195,17 @@
     "lastTitle": "Secure Random Password Generator",
     "lastSignals": []
   },
+  "www-resumefreepro-com": {
+    "lastDeepEvalAt": "2027-01-02T02:38:52.585Z",
+    "lastResolution": {
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 76, capable-utility)",
+      "at": "2027-01-02T02:38:52.585Z",
+      "closed": []
+    },
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:38:52.585Z"
+  },
   "www-sailtoworld-com-cliploom-video-to-thumbnail": {
     "lastDeepEvalAt": "2026-11-12T04:00:55.144Z",
     "lastResolution": {
@@ -8423,30 +8441,17 @@
     "lastSignals": []
   },
   "xueboyang1985-github-io-kindle-exporter": {
-    "openAnomalies": [
-      {
-        "code": "paywall_copy",
-        "severity": "medium",
-        "evidence": "Visible copy: \"Upgrade to PRO\"",
-        "firstSeenAt": "2027-01-01T06:05:36.870Z",
-        "lastSeenAt": "2027-01-01T06:05:36.870Z",
-        "seenCount": 1,
-        "evidencePaths": [
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-intent-1798783525246.png",
-          "/var/folders/70/lwskpl612dv33nq1j1f3fn040000gn/T/dogfood-xueboyang1985-github-io-kindle-exporter-outcome-1798783525246.png"
-        ]
-      }
-    ],
-    "lastScanAt": "2027-01-01T06:05:36.870Z",
+    "openAnomalies": [],
+    "lastScanAt": "2027-01-02T02:33:26.966Z",
     "lastTitle": "Kindle Highlights Exporter - Export Kindle Clippings to Markdown, CSV, JSON",
     "lastSignals": [
       "paywall_copy"
     ],
-    "lastDeepEvalAt": "2026-12-18T02:39:17.133Z",
+    "lastDeepEvalAt": "2027-01-02T02:33:26.966Z",
     "lastResolution": {
-      "outcome": "cleared",
-      "note": "Verified PRO banner is transparent freemium upsell for multi-book batch export; uploaded 2-book My Clippings.txt fixture and exported clean 239-byte Markdown without login and with 0 outgoing network payloads. Editorial score 80 remains accurate.",
-      "at": "2026-12-18T02:39:17.133Z",
+      "outcome": "editorial-updated",
+      "note": "CADES deep evaluation synced (overall 80, highly-recommended)",
+      "at": "2027-01-02T02:33:26.966Z",
       "closed": [
         "paywall_copy"
       ]

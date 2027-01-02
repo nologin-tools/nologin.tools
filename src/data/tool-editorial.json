@@ -3905,15 +3905,16 @@
     "en": {
       "bestFor": "Backend developers, DBAs, and students writing, executing, and sharing SQL schema and query fiddles across MySQL, PostgreSQL, and SQLite without an account.",
       "pros": [
-        "Executes DDL schema and SQL queries directly in separate editor panes without sign-in",
-        "Supports anonymous fiddle saving/forking and one-click Copy as Markdown for query results",
-        "Uses developer-focused EthicalAds alongside standard Google Analytics rather than ad-exchange trackers"
+        "Executes DDL schema and SQL queries directly in side-by-side CodeMirror panes without requiring sign-in",
+        "Supports anonymous fiddle saving and forking plus one-click Copy as Markdown for query results",
+        "Includes built-in Text to DDL helper and multiple database engine versions including MySQL v9"
       ],
       "cons": [
         "Private fiddles, starred bookmarks, and iframe embeds require upgrading to a paid PRO plan",
-        "Sends SQL statements to remote execution/revision endpoints and emits a Google Analytics beacon"
+        "Displays a Carbon sidebar ad and a dismissible DB Recruiter promo card in the bottom-right corner",
+        "Sends SQL statements to remote execution and revision endpoints alongside a Google Analytics beacon"
       ],
-      "privacyVerdict": "Observed 3 outgoing payloads during live testing: POST execute.db-fiddle.com/, POST prod-api.db-fiddle.com/v1/revisions, and POST www.google-analytics.com/j/collect. SQL code is executed server-side without requiring user authentication.",
+      "privacyVerdict": "Observed 3 outgoing network payloads during live testing: POST execute.db-fiddle.com/, POST prod-api.db-fiddle.com/v1/revisions, and POST www.google-analytics.com/j/collect. SQL schemas and queries are executed and saved server-side without requiring user login.",
       "alternativeTo": [
         "SQL Fiddle",
         "OneCompiler SQL",
@@ -3928,22 +3929,23 @@
         "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Re-evaluated Upgrade to PRO anomaly: loaded MySQL v9 example schema, filled fiddle title, ran query (47.42 ms toast / 0.2 ms query execution), saved revision anonymously, and triggered Copy as Markdown (273 chars, 22 lines MARKDOWN clipboard export, 183 ms max task, 0.02 CLS).",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:35:37.301Z"
+      "benchmarkNotes": "Re-evaluated Upgrade to PRO anomaly: clicked Load Example on MySQL v9, filled Fiddle Title ('NoLogin SQL Check'), clicked Run (25.05ms toast / 0.19ms query execution returning 2 rows), clicked Save to persist anonymously (toolbar switched to Update/Fork), and triggered Copy as Markdown (273 chars, 22 lines clean MARKDOWN clipboard capture; 93ms max task, 0.02 CLS, 3 outgoing payloads).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:34:26.215Z"
     },
     "zh": {
-      "bestFor": "需要在 MySQL、PostgreSQL 与 SQLite 之间免登录编写、执行并分享 SQL 建表与查询片段的后端开发者与学习者。",
+      "bestFor": "需要在免登录环境下编写、执行并分享 MySQL、PostgreSQL 和 SQLite SQL 表结构与查询片段的后端开发者、DBA 与学生。",
       "pros": [
-        "提供独立的 Schema DDL 与 Query SQL 双面板沙箱，免登录即可执行查询",
-        "支持匿名保存与 Fork 代码片段，以及一键将查询结果复制为 Markdown 表格",
-        "广告位采用面向开发者的 EthicalAds，未引入侵入式跨站广告联盟追踪"
+        "在左右双栏代码编辑器中免登录直接运行 DDL 建表语句与 SQL 查询",
+        "支持匿名保存与 Fork 修订版本，并提供一键 Copy as Markdown 导出查询结果",
+        "内置 Text to DDL 辅助工具与 MySQL v9 等多数据库引擎版本选择"
       ],
       "cons": [
-        "私有 Fiddle、收藏（Star）与网页内嵌（Embed）功能需升级付费 PRO 套餐",
-        "SQL 语句会发送至远端沙箱与版本接口执行保存，且页面加载包含 Google Analytics 遥测"
+        "私密 Fiddle、收藏 Star 与 iframe 嵌入功能需要升级付费 PRO 套餐",
+        "左侧栏展示 Carbon 广告且右下角出现可关闭的 DB Recruiter 推广卡片",
+        "SQL 执行与保存均发送到远端接口，同时触发 Google Analytics 统计信标"
       ],
-      "privacyVerdict": "实测期间观测到 3 次外发载荷：POST execute.db-fiddle.com/、POST prod-api.db-fiddle.com/v1/revisions 以及 POST www.google-analytics.com/j/collect。SQL 代码在服务端沙箱免登录执行。",
+      "privacyVerdict": "实测流程共记录 3 条外发网络载荷：POST execute.db-fiddle.com/、POST prod-api.db-fiddle.com/v1/revisions 与 POST www.google-analytics.com/j/collect。SQL 语句在服务端执行并匿名保存，未要求登录。",
       "alternativeTo": [],
       "productScore": {
         "overall": 79,
@@ -3954,9 +3956,9 @@
         "polish": 13
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "复测 Upgrade to PRO 提示异常：加载 MySQL v9 示例、填写标题并执行查询（47.42ms 完成、查询耗时 0.2ms），匿名点击 Save 保存版本并触发 Copy as Markdown 导出 273 字符（22 行）MARKDOWN 内容（最大阻塞 183ms，CLS 0.02）。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:35:37.301Z"
+      "benchmarkNotes": "复核 Upgrade to PRO 异常：在 MySQL v9 下点击 Load Example 加载示例，填写 Fiddle Title（NoLogin SQL Check），点击 Run 执行查询（提示 25.05ms，查询耗时 0.19ms，返回 2 行结果），点击 Save 匿名保存成功（工具栏切换为 Update/Fork），并点击 Copy as Markdown 捕获 273 字符（22 行）无水印 MARKDOWN 剪贴板数据（最大阻塞 93ms，CLS 0.02，3 条外发载荷）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:34:26.216Z"
     }
   },
   "mockaroo-com": {
@@ -8749,17 +8751,17 @@
   },
   "xueboyang1985-github-io-kindle-exporter": {
     "en": {
-      "bestFor": "Kindle readers wanting to parse local My Clippings.txt files into Markdown, CSV, or JSON in the browser without uploading reading history.",
+      "bestFor": "Kindle readers converting local My Clippings.txt files into Markdown, CSV, or JSON in the browser without uploading reading history.",
       "pros": [
-        "Parses My Clippings.txt locally in browser memory with zero network payloads observed",
-        "Provides built-in Load Sample Clippings demo alongside local file upload",
-        "Exports clean watermark-free Markdown, CSV, and JSON without login"
+        "Parses uploaded My Clippings.txt files in browser memory with zero outgoing network payloads observed during upload and export",
+        "Provides a one-click Load Sample Clippings demo alongside local file drag-and-drop and book-by-book accordion previews",
+        "Downloads clean, watermark-free Markdown, CSV, and JSON files without requiring sign-in"
       ],
       "cons": [
-        "Free export is limited to the first book in the file; exporting all books requires a one-time PRO purchase",
-        "Requires manual USB copy of My Clippings.txt from a Kindle device"
+        "Free exports only include the first book in a multi-book clippings file; exporting all books requires a one-time PRO upgrade",
+        "Requires manually copying My Clippings.txt from a Kindle device over USB"
       ],
-      "privacyVerdict": "Zero outgoing network payloads observed during navigation, file upload, and Markdown export; parsing runs in the browser without requiring sign-in.",
+      "privacyVerdict": "Zero outgoing network payloads were observed during navigation, sample loading, local 2-book My Clippings.txt parsing, and Markdown download; this bounded observation shows no upload egress during the tested workflow.",
       "alternativeTo": [
         "Readwise",
         "Clippings.io",
@@ -8775,22 +8777,22 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "Re-evaluated PRO banner anomaly: loaded sample clippings (3 books) and uploaded 2-book My Clippings.txt fixture (0ms max freeze, 0.03 CLS), then triggered Export as Markdown to download a 293 bytes MARKDOWN file with 0 outgoing network payloads.",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:34:28.181Z"
+      "benchmarkNotes": "Re-evaluated Upgrade to PRO anomaly: clicked Load Sample Clippings (3 books, 6 highlights, 2 notes; 0ms max freeze, 0.03 CLS), uploaded a custom 2-book My Clippings.txt fixture (parsed to 2 books, 2 highlights; 0ms max freeze, 0.08 CLS), and triggered Export as Markdown to download a 165-byte watermark-free MARKDOWN artifact with 0 outgoing network payloads.",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:33:26.947Z"
     },
     "zh": {
-      "bestFor": "希望在浏览器本地将 Kindle 的 My Clippings.txt 转换为 Markdown、CSV 或 JSON 且不上传阅读记录的 Kindle 读者。",
+      "bestFor": "需要将 Kindle 本地 My Clippings.txt 笔记文件在浏览器内解析并导出为 Markdown、CSV 或 JSON 的读者，无需上传阅读记录。",
       "pros": [
-        "直接在浏览器内存中本地解析 My Clippings.txt，实测零网络外发载荷",
-        "提供一键加载示例数据与本地文件上传两种入口",
-        "免登录即可导出无水印的 Markdown、CSV 与 JSON 文件"
+        "在浏览器内存中解析上传的 My Clippings.txt 文件，实测上传与导出全程零外发网络载荷",
+        "内置 Load Sample Clippings 示例加载与按书籍折叠预览，同时支持本地文件拖拽上传",
+        "免登录直接导出无水印的 Markdown、CSV 和 JSON 文件"
       ],
       "cons": [
-        "免费版仅支持导出文件中的第一本书，全部书籍批量导出需一次性购买 PRO",
-        "需要通过 USB 手动从 Kindle 设备拷贝 My Clippings.txt"
+        "免费版导出仅包含多本书籍文件中的第一本书，批量导出全部书籍需一次性升级 PRO",
+        "需要用户先通过 USB 从 Kindle 设备手动拷贝 My Clippings.txt 文件"
       ],
-      "privacyVerdict": "页面加载、上传测试文件与导出 Markdown 全程未观测到任何外发网络载荷，解析在浏览器端免登录完成。",
+      "privacyVerdict": "在页面加载、示例加载、上传两本书的 My Clippings.txt 文件解析及 Markdown 导出全程中，未观察到任何外发网络载荷；该结果仅覆盖本次受测流程，未发现数据上传行为。",
       "alternativeTo": [
         "Readwise",
         "Clippings.io",
@@ -8806,9 +8808,9 @@
         "polish": 13
       },
       "verdictTier": "highly-recommended",
-      "benchmarkNotes": "复测 PRO 提示异常：点击加载示例数据并上传含 2 本书的 My Clippings.txt 测试文件（0ms 最大阻塞、0.03 CLS），点击 Export as Markdown 成功下载 293 字节 MARKDOWN 文件，全程免登录且 0 外发请求。",
-      "testedAt": "2026-11",
-      "contentUpdatedAt": "2026-11-24T02:34:28.182Z"
+      "benchmarkNotes": "复核 Upgrade to PRO 异常：点击 Load Sample Clippings 加载 3 本书示例（6 条高亮、2 条笔记；最大阻塞 0ms，CLS 0.03），随后上传自定义双书 My Clippings.txt 夹具（解析为 2 本书、2 条高亮；最大阻塞 0ms，CLS 0.08），并点击 Export as Markdown 成功下载 165 字节无水印 MARKDOWN 文件，全程 0 外发载荷。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:33:26.947Z"
     }
   },
   "geometry-formulas-com-geometry-calculator": {
@@ -13843,10 +13845,10 @@
       ],
       "cons": [
         "Free links expire automatically after 3 days (Private) or 7 days (Public on Explore)",
-        "Emits multiple third-party analytics and telemetry beacons (PostHog, OpenPanel, Google Analytics, Cloudflare RUM)",
+        "Emits numerous third-party analytics and consent beacons (PostHog, OpenPanel, Cloudflare RUM, Google Funding Choices)",
         "Custom slugs, password protection, branding removal, and permanent hosting require a paid Pro tier"
       ],
-      "privacyVerdict": "Observed 26 outgoing network payloads during the publish flow, including POST /, POST /cdn-cgi/rum, POST openpanel.xhorizon.org/api/track, POST us.i.posthog.com/flags/, POST us.i.posthog.com/e/, and POST www.google-analytics.com/g/collect. Uploaded files are sent to dochost servers for hosted link generation.",
+      "privacyVerdict": "Observed 25 outgoing network payloads during the publish flow, including POST /, POST /cdn-cgi/rum, POST openpanel.xhorizon.org/api/track, POST us.i.posthog.com/flags/, POST us.i.posthog.com/e/, and POST fundingchoicesmessages.google.com. Uploaded files are sent to dochost servers for hosted link generation.",
       "alternativeTo": [
         "Surge.sh",
         "Tiiny Host",
@@ -13862,23 +13864,23 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "Re-evaluated Upgrade to Pro anomaly: uploaded sample.md fixture, selected Private visibility, clicked Get my link to publish https://dochost.co/d/eacnx44x?v=c plus a secret edit link, and triggered Copy link for a clean 33-char TEXT clipboard capture (0 ms max freeze, 0.06 CLS, 26 outgoing payloads).",
-      "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-19T02:34:09.031Z"
+      "benchmarkNotes": "Re-evaluated Upgrade to Pro anomaly: uploaded sample.md (4 KB, auto-detected Markdown), selected Private visibility (3-day expiry), clicked Get my link to publish https://dochost.co/d/ligkz2im?v=c plus a secret edit link, and triggered Copy link for a clean 33-char TEXT clipboard capture (0ms max freeze, 0.06 CLS, 25 outgoing payloads).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:35:27.876Z"
     },
     "zh": {
-      "bestFor": "需要将渲染后的 HTML 页面或 Markdown 文件免注册生成即时可分享链接的开发者、技术写作者与学生。",
+      "bestFor": "需要将 HTML 或 Markdown 文件免注册快速发布为可分享在线链接的开发者、技术写作者和学生。",
       "pros": [
-        "支持 Markdown、HTML、ZIP、PNG、JPG 即传即用并自动识别格式，免费额度单文件最高 1 MB",
-        "无需注册即可同时生成分享查看链接与带密钥的编辑更新链接",
-        "一键 Copy link 按钮可直接将干净的 33 字符链接写入剪贴板，无登录拦截"
+        "支持 Markdown、HTML、ZIP、PNG、JPG 拖拽上传并自动识别格式，免费版单文件上限 1 MB",
+        "无需注册即可生成公开/私密预览链接以及带密钥令牌的编辑链接",
+        "点击 Copy link 可无登录拦截直接复制 33 字符的纯净短链至剪贴板"
       ],
       "cons": [
-        "免费链接会在 3 天（私密）或 7 天（公开）后自动过期",
-        "页面触发多项第三方统计与遥测上报（PostHog、OpenPanel、Google Analytics、Cloudflare RUM）",
-        "自定义短链、密码保护、去除品牌标识与永久托管需升级 Pro"
+        "免费链接会自动过期（私密模式 3 天，公开模式 7 天）",
+        "页面触发较多第三方统计与合规信标（PostHog、OpenPanel、Cloudflare RUM、Google Funding Choices）",
+        "自定义短链、密码保护、去品牌与永久托管需要升级付费 Pro 套餐"
       ],
-      "privacyVerdict": "发布流程中共观测到 26 条外发网络载荷，包含 POST /、POST /cdn-cgi/rum、POST openpanel.xhorizon.org/api/track、POST us.i.posthog.com/flags/、POST us.i.posthog.com/e/ 及 POST www.google-analytics.com/g/collect。上传文件会发送至 dochost 服务器以生成托管链接。",
+      "privacyVerdict": "发布流程中共观察到 25 条外发网络载荷，包含 POST /、POST /cdn-cgi/rum、POST openpanel.xhorizon.org/api/track、POST us.i.posthog.com/flags/、POST us.i.posthog.com/e/ 及 POST fundingchoicesmessages.google.com。上传文件会发送至 dochost 服务器生成托管链接。",
       "alternativeTo": [
         "Surge.sh",
         "Tiiny Host",
@@ -13894,9 +13896,9 @@
         "polish": 12
       },
       "verdictTier": "capable-utility",
-      "benchmarkNotes": "复核 Upgrade to Pro 异常：上传 sample.md 夹具，切换为 Private 可见性，点击 Get my link 免登录发布 https://dochost.co/d/eacnx44x?v=c 并返回密钥编辑链接，点击 Copy link 捕获 33 字符纯文本剪贴板结果（最大阻塞 0ms，CLS 0.06，外发载荷 26 条）。",
-      "testedAt": "2026-12",
-      "contentUpdatedAt": "2026-12-19T02:34:09.031Z"
+      "benchmarkNotes": "复核 Upgrade to Pro 异常：上传 4 KB 的 sample.md（自动识别为 Markdown），选择 Private 可见性（免费保留 3 天），点击 Get my link 成功发布 https://dochost.co/d/ligkz2im?v=c 与带密钥的编辑链接，点击 Copy link 捕获 33 字符纯净 TEXT 剪贴板链接（最大阻塞 0ms，CLS 0.06，25 条外发载荷）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:35:27.877Z"
     }
   },
   "csv-safecheck-pages-dev": {
@@ -40681,6 +40683,230 @@
       "benchmarkNotes": "加载 5.0 秒 25fps 的 late-ticks.mp4 样本进入 3-Canvas 工作台，填入 -120 ms 偏移并测试单帧前后微调，直接导出经魔数校验的 33,236 字节标准 ISO MP4（主线程最大阻塞 0ms，CLS 0.17，无广告）。",
       "testedAt": "2027-01",
       "contentUpdatedAt": "2027-01-01T03:03:15.262Z"
+    }
+  },
+  "www-resumefreepro-com": {
+    "en": {
+      "bestFor": "Job seekers creating and exporting ATS-formatted resumes across 18+ templates in Single-Page or Multi-Page PDF without signing up.",
+      "pros": [
+        "Opens the full resume studio from /build with 18+ ATS templates (including Jake Resume and Two Column Classic) without requiring login",
+        "Provides section toggling, drag-and-drop section reordering, custom PDF filenames, and Single-Page vs Multi-Page export controls",
+        "Generates a clean 23.7 KB %PDF-1.4 document with zero commercial watermark and zero authentication wall"
+      ],
+      "cons": [
+        "PDF rendering runs server-side via api.resumefreepro.com/api/pdf/generate rather than locally in the browser",
+        "Two dismissible promotional banners at the top of the workspace and a sidebar layout shift (CLS 0.24) add visual clutter",
+        "Emits first-party proxied analytics and Sentry error telemetry payloads plus a Google Sign-In status check"
+      ],
+      "privacyVerdict": "Observed 8 outgoing network payloads during the create-and-export flow, including POST api.resumefreepro.com/api/pdf/generate for server-side PDF generation, first-party proxied analytics (POST edgefunc.resumefreepro.com/ingest/e/ and /ingest/i/v0/e/), Sentry proxy (POST api.resumefreepro.com/api/sentry/proxy), and GET accounts.google.com/gsi/status. No login or third-party ad trackers were observed.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 16,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Clicked Build My Resume to enter /build, filled title 'Senior Backend Engineer Resume', selected Jake Resume template, clicked Create My Resume to open the editor (/app/resume/0479577b-...), toggled the Sections panel, and triggered Download -> Download PDF (Single-Page mode). Captured a 23,732-byte valid %PDF-1.4 blob with zero watermark (0ms max freeze, 0.24 CLS, 8 outgoing payloads).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:38:52.566Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录使用 18+ 款 ATS 模板在线编辑简历，并按单页或多页模式导出无水印 PDF 的求职者。",
+      "pros": [
+        "通过 /build 无需登录即可进入完整简历编辑器，内置 Jake Resume、Two Column Classic 等 18+ 款 ATS 模板",
+        "支持分栏模块显隐开关、拖拽重排章节、自定义导出文件名以及 Single-Page / Multi-Page 导出切换",
+        "实测生成 23.7 KB 完整 %PDF-1.4 文件，无商业水印且无登录拦截墙"
+      ],
+      "cons": [
+        "PDF 渲染依赖远端接口 api.resumefreepro.com/api/pdf/generate 在服务端完成，非纯本地生成",
+        "编辑区顶部存在两条可关闭的产品推广横幅，展开侧栏时触发 0.24 的布局偏移（CLS）",
+        "会发送代理分析埋点、Sentry 错误上报以及 Google 登录状态检测请求"
+      ],
+      "privacyVerdict": "创建与导出流程共观察到 8 条外发网络载荷，包含服务端 PDF 生成接口 POST api.resumefreepro.com/api/pdf/generate、自有代理分析请求（edgefunc.resumefreepro.com/ingest/e/ 与 /ingest/i/v0/e/）、Sentry 代理上报（api.resumefreepro.com/api/sentry/proxy）以及 GET accounts.google.com/gsi/status。全程未强制登录，也未发现第三方广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 76,
+        "frictionless": 16,
+        "depth": 18,
+        "exportFreedom": 17,
+        "privacy": 13,
+        "polish": 12
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 Build My Resume 进入 /build，输入标题 Senior Backend Engineer Resume 并选中 Jake Resume 模板，点击 Create My Resume 进入编辑器，切换 Sections 面板后点击 Download -> Download PDF（Single-Page 模式），捕获到 23,732 字节的有效 %PDF-1.4 文件且无水印（最大阻塞 0ms，CLS 0.24，8 条外发载荷）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:38:52.566Z"
+    }
+  },
+  "toolgoal-com": {
+    "en": {
+      "bestFor": "Marketers, e-commerce sellers, and small business operators running ROAS, CTR, CPM, ROI, and margin calculations with clean CSV and printable exports without signing up.",
+      "pros": [
+        "Bundles 15 ad-free marketing, business, seller, and finance calculators with multi-mode tabs (e.g., Basic ROAS, Profit & Margins, Break-Even ROAS, Target ROAS)",
+        "Exports clean, watermark-free CSV files with calculation breakdowns and formula assumptions alongside Copy and Print / PDF buttons",
+        "Renders with 0ms main-thread freeze and 0.00 CLS without transmitting entered numeric inputs to remote APIs"
+      ],
+      "cons": [
+        "Displays a CookieYes consent bar on initial load before interacting with calculators",
+        "Emits CookieYes consent logging and WordPress LiteSpeed Cache vary requests during page navigation",
+        "Requires clicking from the hub page into individual calculator sub-pages rather than computing directly on the landing page"
+      ],
+      "privacyVerdict": "Observed 21 outgoing network payloads during navigation and consent rejection, consisting of CookieYes consent scripts/logs (POST log.cookieyes.com/api/v1/log, GET cdn-cookieyes.com/...) and WordPress LiteSpeed Cache (POST /wp-content/plugins/litespeed-cache/guest.vary.php). Entered financial figures were processed in the browser without uploading calculation payloads or loading third-party ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "Dismissed CookieYes banner via Reject All, opened /roas-calculator/, entered $25,000 revenue and $5,000 ad spend, clicked Calculate (5.00x ROAS, 500.00%, $20,000 revenue less ad spend), switched to Profit & Margins tab, and triggered CSV export to download a clean 326-byte UTF-8 BOM CSV with assumptions row (0ms max freeze, 0.00 CLS, 21 CookieYes/LiteSpeed payloads).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:41:49.366Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录测算 ROAS、CTR、CPM、ROI 与利润率，并将结果导出为纯净 CSV 或打印报表的营销人员、电商卖家与中小企业经营者。",
+      "pros": [
+        "集成 15 款无广告的营销、商业、电商与财务计算器，单款工具支持多模式切换（如 ROAS 的基础/利润/盈亏平衡/目标模式）",
+        "支持一键 Copy、Print / PDF 以及纯净无水印 CSV 文件下载，导出文件包含完整明细与计算假设",
+        "全程 0ms 主线程阻塞与 0.00 CLS，输入的财务数值不会上传至远端业务接口"
+      ],
+      "cons": [
+        "首次访问底部弹出 CookieYes 隐私同意横幅",
+        "页面浏览过程会触发 CookieYes 日志上报及 WordPress LiteSpeed Cache 缓存校验请求",
+        "首页为工具索引页，需点击进入对应子页面才能开始计算"
+      ],
+      "privacyVerdict": "测试过程共观察到 21 条外发网络载荷，主要为 CookieYes 合规配置与日志（POST log.cookieyes.com/api/v1/log、GET cdn-cookieyes.com/...）以及 WordPress LiteSpeed 缓存请求（POST /wp-content/plugins/litespeed-cache/guest.vary.php）。输入的业务计算数据在浏览器端处理，未向远端上传计算载荷，也未加载广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 75,
+        "frictionless": 14,
+        "depth": 16,
+        "exportFreedom": 17,
+        "privacy": 14,
+        "polish": 14
+      },
+      "verdictTier": "capable-utility",
+      "benchmarkNotes": "点击 Reject All 关闭 CookieYes 横幅后进入 /roas-calculator/，输入 25000 营收与 5000 广告花费并点击 Calculate（计算得 5.00x ROAS、500.00%、净差额 $20,000），切换 Profit & Margins 标签页并点击 CSV 导出，成功下载 326 字节带假设说明的无水印 CSV 文件（最大阻塞 0ms，CLS 0.00，21 条 CookieYes/LiteSpeed 载荷）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:41:49.366Z"
+    }
+  },
+  "subtle-lichen-mg2m-here-now": {
+    "en": {
+      "bestFor": "Users merging, reordering, rotating, splitting, or target-size compressing PDFs and images locally in the browser without uploading sensitive files or signing up.",
+      "pros": [
+        "Preloads a 6-page sample PDF workspace with live canvas thumbnails and lets users mix PDF, JPEG, PNG, and WebP files (up to 120 pages) with zero login",
+        "Supports drag-to-reorder, multi-select rotate/duplicate/delete, undo/redo, Combine/Split/Images export modes, page numbering, and target file-size compression (500 KB / 1 MB / 2 MB)",
+        "Exports a verified 84.6 KB multi-page PDF locally via Save file with zero commercial watermark and zero document upload egress"
+      ],
+      "cons": [
+        "Initial page load recorded a 0.14 CLS layout shift before thumbnails stabilized",
+        "Emits lightweight first-party host count payloads (POST /.herenow/data/flow) during navigation and actions",
+        "Hosted on a randomized here.now subdomain rather than a dedicated custom domain"
+      ],
+      "privacyVerdict": "Observed 3 outgoing network payloads (POST /.herenow/data/flow) corresponding to the hosting platform's privacy/count endpoint. Uploaded PDF and PNG fixtures were rendered and merged locally in browser memory without transmitting document files to external APIs or third-party ad trackers.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Switched UI to English, uploaded sample.pdf (1 page) and sample.png (1 page) which replaced the 6-page Coast.pdf sample (325.4 KB total across 2 canvas thumbnails), clicked Select all, clicked Create PDF to generate packet.pdf (82.6 KB, 2 pages), and clicked Save file to download an 84,581-byte valid PDF passing magic-byte and watermark checks (0ms max freeze, 0.14 CLS, 3 /.herenow/data/flow payloads).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:44:48.677Z"
+    },
+    "zh": {
+      "bestFor": "需要在浏览器本地免登录完成 PDF 与图片的合并、排页、旋转、拆分或按目标体积限容压缩，且不愿上传敏感文档的用户。",
+      "pros": [
+        "打开即加载 6 页示例 PDF 画布工作台，免登录即可混排 PDF、JPEG、PNG 与 WebP 文件（最高 120 页）",
+        "支持拖拽排页、多选旋转/复制/删除、撤销重做、合并/拆分/转图片三种输出模式、页脚页码以及按目标体积压缩（500 KB / 1 MB / 2 MB）",
+        "本地生成并导出 84.6 KB 双页 PDF，通过魔数校验且无水印、无文档上传外发"
+      ],
+      "cons": [
+        "首屏缩略图加载阶段产生 0.14 的布局偏移（CLS）",
+        "操作过程中会向宿主平台发送轻量计数请求（POST /.herenow/data/flow）",
+        "部署在随机生成的 here.now 二级域名下，尚无独立自定义域名"
+      ],
+      "privacyVerdict": "测试期间仅观察到 3 条发往宿主计数接口的请求（POST /.herenow/data/flow），上传的 PDF 与 PNG 测试夹具均在浏览器内存中完成本地渲染与合并，未观察到文档内容外发或第三方广告追踪器。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 84,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 12
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "切换至英文界面后依次上传 sample.pdf 与 sample.png 替换默认 6 页示例（渲染为 2 张画布缩略图，总计 325.4 KB），点击 Select all、Create PDF 生成 packet.pdf（82.6 KB，2 页），点击 Save file 成功下载 84,581 字节无水印有效 PDF（最大阻塞 0ms，CLS 0.14，3 条 /.herenow/data/flow 请求）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:44:48.678Z"
+    }
+  },
+  "nelpavo-cc": {
+    "en": {
+      "bestFor": "Teachers, instructors, and TAs building weighted grading rubrics, scoring students in a class roster, and exporting to Word, Google Docs, CSV, or one-page printouts without signing up.",
+      "pros": [
+        "Opens directly into an editable weighted rubric grid with 25 K-12 and subject templates, custom 3/4/5 levels, and proportional Scale weights to 100% calculation",
+        "Combines rubric authoring with an inline Grade a student scorecard, persistent browser localStorage saving, and a multi-student Class list",
+        "Exports clean watermark-free Rubric CSV, Class scores CSV, Word (.docx), Google Docs table copy, print-to-one-page sheets, and JSON project backups"
+      ],
+      "cons": [
+        "Emits a Cloudflare Web Analytics beacon (POST /cdn-cgi/rum) on page load",
+        "Adding and resetting criterion rows triggered a minor 0.13 CLS shift",
+        "Does not yet verify offline PWA/Service Worker support for disconnected classroom use"
+      ],
+      "privacyVerdict": "Observed 1 outgoing network payload (POST /cdn-cgi/rum) during navigation, rubric editing, grading, and CSV export. Rubric criteria, student scores, and localStorage state remained in the browser without uploading grading data to remote APIs.",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "Edited assignment title to 'Capstone Systems Design', added a 5th criterion ('Architecture', weight 10), clicked Scale weights to 100% (rescaled to 36.4/22.7/18.2/13.6/9.1 with live point updates), verified localStorage persistence across session restart, restored example rubric, clicked Save to class list, and exported Rubric CSV (1,069-byte valid UTF-8 BOM CSV with all criteria, weights, and level points; 0ms max freeze, 0.13 CLS, 1 /cdn-cgi/rum payload).",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:59:05.140Z"
+    },
+    "zh": {
+      "bestFor": "需要免登录创建加权评分量表（Rubric）、在线为班级学生打分，并导出 Word、Google Docs、CSV 或单页打印件的教师与助教。",
+      "pros": [
+        "打开即进入可编辑加权评分量表，内置 25 套分年级与学科模板、3/4/5 级自定义档位以及一键按比例归一化权重至 100%",
+        "集量表制作与学生打分卡（Grade a student）、班级成绩单（Class list）于一体，并支持浏览器 localStorage 自动持久化",
+        "提供无水印 Rubric CSV、Class scores CSV、Word (.docx)、Google Docs 表格复制、单页打印与 JSON 项目导入导出"
+      ],
+      "cons": [
+        "页面加载会发送一条 Cloudflare RUM 性能统计信标（POST /cdn-cgi/rum）",
+        "动态增删并重置评分维度行时触发 0.13 的轻微布局偏移（CLS）",
+        "尚未验证离线 PWA / Service Worker 支持"
+      ],
+      "privacyVerdict": "在编辑量表、学生打分与 CSV 导出全程中仅观察到 1 条 Cloudflare 统计信标（POST /cdn-cgi/rum），评分标准与学生成绩均保存在浏览器本地 localStorage，未发现教学数据上传至远端接口。",
+      "alternativeTo": [],
+      "productScore": {
+        "overall": 85,
+        "frictionless": 19,
+        "depth": 19,
+        "exportFreedom": 19,
+        "privacy": 15,
+        "polish": 13
+      },
+      "verdictTier": "highly-recommended",
+      "benchmarkNotes": "修改作业标题为 Capstone Systems Design，新增第 5 个维度 Architecture（权重 10）并点击 Scale weights to 100%（自动重算权重为 36.4/22.7/18.2/13.6/9.1 并实时更新各格分值），验证重启会话后 localStorage 持久化生效，恢复示例并保存班级列表后导出 Rubric CSV，获得 1,069 字节无水印完整 CSV 文件（最大阻塞 0ms，CLS 0.13，1 条 /cdn-cgi/rum 载荷）。",
+      "testedAt": "2027-01",
+      "contentUpdatedAt": "2027-01-02T02:59:05.141Z"
     }
   }
 }
